@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T19:03:00+00:00",
- "started": "2026-11-28T19:02:58+00:00",
+ "updated": "2026-11-28T19:08:05+00:00",
+ "started": "2026-11-28T19:08:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-11-28T19:02:58+00:00"
+   "hits": 100,
+   "checked": "2026-11-28T19:08:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-11-28T19:02:58+00:00"
+   "hits": 38,
+   "checked": "2026-11-28T19:08:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 29,
-   "checked": "2026-11-28T19:02:59+00:00"
+   "hits": 30,
+   "checked": "2026-11-28T19:08:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-11-28T19:02:59+00:00"
+   "checked": "2026-11-28T19:08:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-28T19:02:59+00:00"
+   "checked": "2026-11-28T19:08:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-11-28T19:02:59+00:00"
+   "checked": "2026-11-28T19:08:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-28T19:02:59+00:00"
+   "checked": "2026-11-28T19:08:03+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-11-28T19:02:59+00:00"
+   "checked": "2026-11-28T19:08:03+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-28T19:03:00+00:00"
+   "checked": "2026-11-28T19:08:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-28T19:03:00+00:00"
+   "checked": "2026-11-28T19:08:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-28T19:03:00+00:00"
+   "checked": "2026-11-28T19:08:04+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-28T19:03:00+00:00"
+   "checked": "2026-11-28T19:08:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-11-28T19:03:00+00:00"
+   "hits": 4,
+   "checked": "2026-11-28T19:08:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-28T19:03:00+00:00"
+   "checked": "2026-11-28T19:08:05+00:00"
   }
  },
  "items": [
@@ -124,6 +124,18 @@
    "via": "Google News",
    "published": "2026-11-28T19:00:00+00:00",
    "seen": "2026-11-28T19:02:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why gta 6 won t get a 60 fps mode on ps5 according to rockstar",
+   "title": "Why GTA 6 Won't Get A 60 FPS Mode On PS5, According To Rockstar",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10R2FKUTBrUmc4ZEt2azB4cFZTQk1VUGVWc0llckxqa0dfck1tN0daM21aMU03YjV6WWJWWExiTjltS05YcWVIbHY5Y3BxbjZXQWtSMlZXS2xxOS00ZGp5VU0xMmhtZ1lOcURnNVV3bHB0UnBDeWItRU5BQ2k?oc=5",
+   "outlet": "www.svg.com",
+   "via": "Google News",
+   "published": "2026-11-28T19:00:00+00:00",
+   "seen": "2026-11-28T19:08:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -232,6 +244,30 @@
    "via": "Google News",
    "published": "2026-11-28T18:26:00+00:00",
    "seen": "2026-11-28T18:32:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "all luxury watches in gta 6",
+   "title": "All Luxury Watches In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xczVrSXJFQ0UtWGlCc3gta3g3SnJ6cnRqQW1DNDJoZDEwWGU3Z2JrRWxKQjUzNlVFQUV3TDBsaTFSaUtWMWdSR3d0Y2FfWDFNS2ptY2NpOWtVbU13aDVUWThvRFRRNnlsWXE1WFR3?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-11-28T18:25:11+00:00",
+   "seen": "2026-11-28T19:08:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "don t miss this free car and garage in gta 6",
+   "title": "Don't Miss This Free Car And Garage In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96VjMwdjNFOHpTcklTSDh2MEpBYU9qMmx4Z0p6azlYb0VFUUR6c18wOWI0Rm83c3RXUk1GR05PUTliamJqNllxVktXSjQ1VU93b0k1bjFsSXAtcWNNRV8zNGt6REpwckx2VXBNY2NyMlVWTHpUZlZqSGxB?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-11-28T18:24:00+00:00",
+   "seen": "2026-11-28T19:08:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
