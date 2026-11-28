@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T16:07:12+00:00",
- "started": "2026-11-28T16:07:08+00:00",
+ "updated": "2026-11-28T16:12:15+00:00",
+ "started": "2026-11-28T16:12:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,149 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-11-28T16:07:08+00:00"
+   "checked": "2026-11-28T16:12:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-11-28T16:07:09+00:00"
+   "hits": 25,
+   "checked": "2026-11-28T16:12:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-11-28T16:07:09+00:00"
+   "hits": 48,
+   "checked": "2026-11-28T16:12:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-11-28T16:07:10+00:00"
+   "checked": "2026-11-28T16:12:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-28T16:07:10+00:00"
+   "checked": "2026-11-28T16:12:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-11-28T16:07:10+00:00"
+   "checked": "2026-11-28T16:12:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-28T16:07:10+00:00"
+   "checked": "2026-11-28T16:12:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-11-28T16:07:10+00:00"
+   "checked": "2026-11-28T16:12:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-28T16:07:11+00:00"
+   "checked": "2026-11-28T16:12:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-28T16:07:11+00:00"
+   "checked": "2026-11-28T16:12:14+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-28T16:07:12+00:00"
+   "checked": "2026-11-28T16:12:15+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-28T16:07:12+00:00"
+   "checked": "2026-11-28T16:12:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-28T16:07:12+00:00"
+   "checked": "2026-11-28T16:12:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-28T16:07:12+00:00"
+   "checked": "2026-11-28T16:12:15+00:00"
   }
  },
  "items": [
+  {
+   "id": "all paranormal and creepy missions in gta 6",
+   "title": "All Paranormal and Creepy missions in GTA 6",
+   "link": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-11-28T16:10:06+00:00",
+   "seen": "2026-11-28T16:12:13+00:00",
+   "summary": "All of GTA 6's weird and creepy missions",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 sold over 1 1 million units in spain across physical and digital",
+   "title": "GTA 6 Sold Over 1.1 Million Units in Spain Across Physical and Digital",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTjV0ZDQ2YnFkdkZJQjNVdUhhQUtPMmVBNXByeW91anFrZzJCTFpsd1Q0RHR4TTRNNWpfc3c4RS1UeFdrTEZFOEZjUU5NZjhEeGdVWEE5T0F1S0pEY19Ja0VRTTVFUmFpeGpweHZ0akNkNnJfZ0d4bG9mYjRWblBLR3UzTG4xcnJnaFZxOHBwc3JUekRqamI3THhyVEt3RzlQdXBBdFpEM3RCdmRRdzNj?oc=5",
+   "outlet": "VGChartz",
+   "via": "Google News",
+   "published": "2026-11-28T16:06:17+00:00",
+   "seen": "2026-11-28T16:12:11+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "after just over a week gta 6 is inching closer to the top 10 best selling games of all time",
+   "title": "After Just Over A Week, GTA 6 Is Inching Closer To The Top 10 Best-Selling Games Of All Time",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSmNQVGxMdGwtVHQ5NGRtVU0weUlBa1VIbzNydWxFSjVGb0hDd3l5WmpOS2M2dkJ5UzMtTWZXclhNaUZsYTlFUUwxVXFIR0NOVjFRaHVWMXBsRTV4SlZ3Z1d0cXJTRkNpWWFocEtMdHQ0V0w3N2RHc0RtZmxzM0JzSTBPbTZQSXZ2clNxT0hxRFptdENLdHlFNHQwcmdxS2lLVlJkQjZrRXd0Qm50ZV9pR3Z5LUVlY1o0aGF2TGYyaGV4WUk?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-11-28T16:02:23+00:00",
+   "seen": "2026-11-28T16:12:11+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": true
+  },
+  {
+   "id": "so did gta 6 live up to the hype",
+   "title": "So, Did GTA 6 Live up to the Hype?",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KN19aTF9uRjZ1RkoyUXhUWGlvRnJxOEdMT1lvUDRHQVdRRHRyYnFfTjJFNHdBMU5xLTM5M2FXNDBhMHZYX1Z2WGNwby05Z2hYVGYxWDBneHNBenB4OElUZEw4VGpKQQ?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-11-28T16:01:18+00:00",
+   "seen": "2026-11-28T16:12:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi on mac 3 to 6 fps in unofficial tests",
    "title": "GTA VI on Mac: 3 to 6 FPS in Unofficial Tests",
@@ -268,6 +316,18 @@
    "via": "Google News",
    "published": "2026-11-28T15:27:10+00:00",
    "seen": "2026-11-28T15:37:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "man goes on crime spree in d c on before claiming to be protagonist of grand theft auto vi",
+   "title": "Man goes on crime spree in D.C. on before claiming to be protagonist of ‘Grand Theft Auto VI’",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSE5uSUUyV18yQ2hqWU0wVmk4VkkyTlY4VXlEV0ktajhnV0g0OTA4WkxxMFV5R0ZYS2JDWTNMRTQ0Q2xBMUpMa3duYkNmbGtVTXUxSTF0SExnc3JnTFhwdXBScC0wc3RfYm12aC1CZHhrdWRYcFBpbV95Q2dwT0NlTnhZOXc4dEtMVWZycm0wVW5VbnAxXzJwaHFGbl83NnRMcGlDYno1UzVaYW1SUVBDY01Gc3o?oc=5",
+   "outlet": "Washington Times",
+   "via": "Google News",
+   "published": "2026-11-28T15:24:57+00:00",
+   "seen": "2026-11-28T16:12:11+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1098,6 +1158,18 @@
    "seen": "2026-11-28T10:10:16+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 criminal profile explained how to raise lower change your criminal status",
+   "title": "GTA 6 criminal profile explained - How to raise, lower & change your criminal status",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4SE5BMm9KbkhIT3hKNmF3ejVtTFFqSTJ5UDRPeU4yOWNtQnREVmNPT1NVUGotT2FGNkZWNlB1Z3N2LWEtNVlOWHNYRVNRZkdCRk11NHhmOGNLbGw4Q0dfWFNtemFSLWFyTUpnQjFNTQ?oc=5",
+   "outlet": "Khel Now",
+   "via": "Google News",
+   "published": "2026-11-28T10:00:00+00:00",
+   "seen": "2026-11-28T16:12:12+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
