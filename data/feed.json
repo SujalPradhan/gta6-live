@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T21:03:43+00:00",
- "started": "2026-11-28T21:03:39+00:00",
+ "updated": "2026-11-28T21:08:44+00:00",
+ "started": "2026-11-28T21:08:41+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-11-28T21:03:40+00:00"
+   "hits": 100,
+   "checked": "2026-11-28T21:08:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-11-28T21:03:40+00:00"
+   "hits": 41,
+   "checked": "2026-11-28T21:08:42+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 33,
-   "checked": "2026-11-28T21:03:41+00:00"
+   "hits": 46,
+   "checked": "2026-11-28T21:08:42+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-11-28T21:03:41+00:00"
+   "checked": "2026-11-28T21:08:43+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-28T21:03:41+00:00"
+   "checked": "2026-11-28T21:08:43+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-11-28T21:03:41+00:00"
+   "checked": "2026-11-28T21:08:43+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-28T21:03:42+00:00"
+   "checked": "2026-11-28T21:08:43+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-28T21:03:42+00:00"
+   "checked": "2026-11-28T21:08:43+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-28T21:03:42+00:00"
+   "checked": "2026-11-28T21:08:43+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-28T21:03:42+00:00"
+   "checked": "2026-11-28T21:08:44+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-28T21:03:43+00:00"
+   "checked": "2026-11-28T21:08:44+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-28T21:03:43+00:00"
+   "checked": "2026-11-28T21:08:44+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-28T21:03:43+00:00"
+   "checked": "2026-11-28T21:08:44+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-28T21:03:43+00:00"
+   "checked": "2026-11-28T21:08:44+00:00"
   }
  },
  "items": [
+  {
+   "id": "kevin holland addresses aftermath of gta 6 style ufc callout of mike perry",
+   "title": "Kevin Holland addresses aftermath of GTA 6-style UFC callout of Mike Perry",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSzFYQmtSR28yZjdHd2R0V0xJSWx2QnNScWRKakluLWhjdFFDVlVGZmtZcTY5ZE1OSGQxSkoyamRhWXBNWDFrZ3ZLbWxYdm5uZnNRSDNfQTdvSDM4Mnk1b3NDYS1xcWdtUHJHZWJZSUVGR3c3NU1fOU9oY0gwM2tySkk4OTdfTzdzZ3BKc2hyYzZZM0RmbGphVmZ1NlNETExIWHEw?oc=5",
+   "outlet": "MMA Sucka",
+   "via": "Google News",
+   "published": "2026-11-28T21:03:47+00:00",
+   "seen": "2026-11-28T21:08:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 s michael de santa trevor philips franklin clinton easter egg explained",
    "title": "GTA 6's Michael De Santa, Trevor Philips & Franklin Clinton Easter Egg Explained",
@@ -232,6 +244,18 @@
    "via": "Google News",
    "published": "2026-11-28T20:00:00+00:00",
    "seen": "2026-11-28T20:08:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find paul walker s car from fast and furious in gta 6",
+   "title": "Where To Find Paul Walker's Car From Fast And Furious In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LRDh2U3B2T1Rqd3B1WGZCSTBCNzgyaktxdlItM0YwME10RncyMTNXYXpvdzJ6UVQ0VlI2NWsyaUtDcFJtRzY4aXNyQllpTU91Sm9URl9jbnFHWGZDZUhiLUhCNDZmVk0?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-11-28T19:55:30+00:00",
+   "seen": "2026-11-28T21:08:41+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -367,6 +391,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "is efficiency overrated gta vi s record launch puts human craft back in the ai debate",
+   "title": "Is efficiency overrated? GTA VI's record launch puts human craft back in the AI debate",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNzA2ZUpKcEIyb2xMbzh0LTF1THQ4bDBMamhHNGoyUWh5UTlZbEJtRXc5QlRCNnVUWHlHVjlGT003MDh0MFdCUDBCYkZxNkxGVExhWHVyYnNSaHR5TlhYd0g2dTN4SVpoM1dkdldOeWVhZ3hmaEQ3eDJEWmRxajNtZXBrU25UekJ4ajB3SnFKcEJQTTd5QVhVOVZUOFA2d1UyZ0JST2pKeDJkdV9fQ3FPUDcteHNoSjlndHVSUmsybno2YWEwcnpqUXNUX3RWLUJtS0NlcTdn0gHbAUFVX3lxTFBQOTdLNUJaRGNyZDF2cUpVVnF3WUtJeTNMdVlOQm5ULU5VdEgyV2RtMUFWbWlrd19MX1Rhcmp1bllRN1o0ZTdFSFZodl8tRzR5OGstTDlZWWpGOGtLejdzejc4NmlwaGljTS1OcG5BZTlxVEVnd01SLTVFbW1iV0tWajZTdzVyU0VSNUw5Y1NxYktxRVQwTHpuNzZhS1BsRFZrUWVKeHRqcU9tUUo5QXBReEFQajFRZXA0V2tjUFJhTURvdmF6UjRnSTYxVEdWV0gwRkhvVThRVi04RQ?oc=5",
+   "outlet": "ET Now",
+   "via": "Google News",
+   "published": "2026-11-28T18:55:03+00:00",
+   "seen": "2026-11-28T21:08:42+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta 6 s lucia actor says she spent nearly a decade in the role",
