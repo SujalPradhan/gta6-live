@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T14:29:32+00:00",
- "started": "2026-11-29T14:29:27+00:00",
+ "updated": "2026-11-29T14:34:30+00:00",
+ "started": "2026-11-29T14:34:27+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-29T14:29:28+00:00"
+   "checked": "2026-11-29T14:34:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 46,
-   "checked": "2026-11-29T14:29:28+00:00"
+   "checked": "2026-11-29T14:34:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-11-29T14:29:29+00:00"
+   "checked": "2026-11-29T14:34:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-11-29T14:29:29+00:00"
+   "checked": "2026-11-29T14:34:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-29T14:29:29+00:00"
+   "checked": "2026-11-29T14:34:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-11-29T14:29:29+00:00"
+   "checked": "2026-11-29T14:34:29+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-29T14:29:30+00:00"
+   "checked": "2026-11-29T14:34:29+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-29T14:29:30+00:00"
+   "checked": "2026-11-29T14:34:30+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-29T14:29:30+00:00"
+   "checked": "2026-11-29T14:34:30+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T14:29:31+00:00"
+   "checked": "2026-11-29T14:34:30+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T14:29:31+00:00"
+   "checked": "2026-11-29T14:34:30+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-29T14:29:32+00:00"
+   "checked": "2026-11-29T14:34:30+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T14:29:32+00:00"
+   "checked": "2026-11-29T14:34:30+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-29T14:29:32+00:00"
+   "checked": "2026-11-29T14:34:30+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar plans sideways expansion for gta 6 to deliver more stuff faster",
+   "title": "Rockstar plans 'sideways expansion' for GTA 6 to deliver 'more stuff faster'",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSW1QY0RZNmJ6QUI1bmJaaHkxbTFVb1RRTlRBQWRMVDZBM254QzJDNnM4aDRHeENzY2FZMV9tUTFUN282MlBnVHhlbnFKYzhqVXFkTGw2dmFkZ1BIWFlhQTlUYWliOTBkbmFVb3pDMnd6dTJ6Y2I5Zk5GenRjWVQ4VFMtSzdMZW45SG1jOTNucGxwSmpkS2tQUTYxUmowWHZHeFQ5SlVpcWR5d2FnRFBJWENtSXJpanF5SEYyLV9R?oc=5",
+   "outlet": "TweakTown",
+   "via": "Google News",
+   "published": "2026-11-29T14:29:13+00:00",
+   "seen": "2026-11-29T14:34:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "12 particularly useful gta 6 tips the game hardly tells you about",
    "title": "12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
@@ -196,6 +208,18 @@
    "via": "Google News",
    "published": "2026-11-29T13:52:17+00:00",
    "seen": "2026-11-29T14:14:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 pc release date rockstar still hasn t announced it but q1 2027 is the reported target",
+   "title": "GTA 6 PC Release Date: Rockstar Still Hasn't Announced It, but Q1 2027 Is the Reported Target",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5Q2JRQ1RpVHF1RkRJbWtLSEtLTDNLRFhHMmxia3RyaWQyNzZJc1VuN05qQzNUcHRpNjBvS2dHTVN0YzVvTGk1blQ4eGFDYm4ycGNFRXd3ZTBkZTFNUXA1cXhjOG5sQQ?oc=5",
+   "outlet": "TalkEsport",
+   "via": "Google News",
+   "published": "2026-11-29T13:43:26+00:00",
+   "seen": "2026-11-29T14:34:28+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -402,6 +426,18 @@
    "seen": "2026-11-29T12:18:10+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 how to make jason s 1970 vapid ganado easy to drive",
+   "title": "GTA 6: How To Make Jason's 1970 Vapid Ganado Easy To Drive",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWc3VFJWaEZnRlIta2pTaHpET1NrUHYzN3pHQUNWS3RRdVBvakRybHpvVGFnaDlHU0VZQnRydnpxZXo4Ukx6emFqYU1TNkdjTlVIY3JMaUhUWWR3cmRLWERBNmdXUTFFV2JTclo1WEs4bFJyX29SY3ZpWWh5UGFGSEdPaUthSjJR?oc=5",
+   "outlet": "HotCars",
+   "via": "Google News",
+   "published": "2026-11-29T12:00:15+00:00",
+   "seen": "2026-11-29T14:34:28+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -1482,6 +1518,18 @@
    "seen": "2026-11-29T01:49:58+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "what happened there mrbeast reacts to nick eh 30 s uncharacteristic behavior in gta vi streams",
+   "title": "“What Happened There?”: MrBeast Reacts to Nick Eh 30’s Uncharacteristic Behavior in GTA VI Streams",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdVlxYVBfSWRkVlZza1FRRk1LclM5SUhrNTM3OTJSZ1VrVmVGSW5reHl0dUdRLVU4SkUwZWVETjVsX3g5SEhGVVpuOWtpcXM5djQtRFc1TmZMdC1FbDlOTXppa2VuQWFURlNaTkdjaVVCczFuSHllZGVSS0R1WW02UldINXh4aERQdHAxR3RXWk5ncjZocVpIVnprWkJCaTVIQTgwVWxLZmV5VGtKb2NJMjdFcC1hbmt1NTJaYXdfTU5iTHdWNlRkeGgzUGY0M2N0NkQ1ZWlvYTZSUEU2LWNod2JwQ18yb3lrNlEwNllodWI?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2026-11-29T01:38:36+00:00",
+   "seen": "2026-11-29T14:34:29+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
