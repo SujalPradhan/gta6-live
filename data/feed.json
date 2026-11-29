@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T15:09:45+00:00",
- "started": "2026-11-29T15:09:38+00:00",
+ "updated": "2026-11-29T15:14:45+00:00",
+ "started": "2026-11-29T15:14:40+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-29T15:09:39+00:00"
+   "checked": "2026-11-29T15:14:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-11-29T15:09:39+00:00"
+   "hits": 27,
+   "checked": "2026-11-29T15:14:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-11-29T15:09:40+00:00"
+   "hits": 43,
+   "checked": "2026-11-29T15:14:42+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-11-29T15:09:42+00:00"
+   "checked": "2026-11-29T15:14:42+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-29T15:09:42+00:00"
+   "checked": "2026-11-29T15:14:42+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-11-29T15:09:42+00:00"
+   "checked": "2026-11-29T15:14:42+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-29T15:09:43+00:00"
+   "checked": "2026-11-29T15:14:43+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-29T15:09:43+00:00"
+   "checked": "2026-11-29T15:14:43+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-29T15:09:43+00:00"
+   "checked": "2026-11-29T15:14:43+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T15:09:44+00:00"
+   "checked": "2026-11-29T15:14:44+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T15:09:44+00:00"
+   "checked": "2026-11-29T15:14:44+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-29T15:09:44+00:00"
+   "checked": "2026-11-29T15:14:44+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T15:09:44+00:00"
+   "checked": "2026-11-29T15:14:44+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-29T15:09:45+00:00"
+   "checked": "2026-11-29T15:14:45+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 players say simple ps5 settings trick fixes graphics downgrade after first patch",
+   "title": "GTA 6 players say simple PS5 settings trick fixes graphics downgrade after first patch",
+   "link": "https://www.dexerto.com/gta/gta-6-players-say-simple-ps5-settings-trick-fixes-graphics-downgrade-after-first-patch-3431987/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-11-29T15:13:46+00:00",
+   "seen": "2026-11-29T15:14:43+00:00",
+   "summary": "Players say switching a few console display settings brings back the game’s original lighting and reflections.",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "i ve never liked gta games gta 6 changed my mind",
    "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
@@ -124,6 +136,18 @@
    "via": "Google News",
    "published": "2026-11-29T15:00:00+00:00",
    "seen": "2026-11-29T15:09:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "woman tells men threatened by housework in gta 6 you need some therapy",
+   "title": "Woman Tells Men Threatened by Housework in ‘GTA 6’: ‘You Need Some Therapy’",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQy1lZEVlbU55NmF5Q1NNOUN4UjFoMnMyRWtiRTNjdGktNGFiNGRDVThHM1pqY3hja3hUUmJLd1ZJc2MwU0ZvN1dIamZtREwxbFh1LWcxN3FqQm92ODVaN3F1cklLcXdlRnFOXzZqdEgtTTJiOWRSM3ZKY2Q1cERIcENpYlY1bWs?oc=5",
+   "outlet": "AOL.com",
+   "via": "Google News",
+   "published": "2026-11-29T14:54:30+00:00",
+   "seen": "2026-11-29T15:14:41+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1050,6 +1074,18 @@
    "seen": "2026-11-29T07:36:48+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": true
+  },
+  {
+   "id": "gta 6 first week 7 surprises records and revelations",
+   "title": "GTA 6 First Week: 7 Surprises, Records and Revelations",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeUppbXRFRUZxbXdEWHZQZk1pUUlJbkl1RU5hZGRtNmVmSWNhc2JBNEhPcXN4TmlidmR2clRSYmFYQjlGcUpPMWdZeGVjNVV3NllHMDJzaGhSVGl0Wjl4Y2x4QjZIYUFoNHVVNEhtb0w2VHRTYUFqcTBsSkV5V2IyMmN6YTdzWTRLQm5MTDN3TnU5VUs1M2Zj?oc=5",
+   "outlet": "BetUS",
+   "via": "Google News",
+   "published": "2026-11-29T07:30:54+00:00",
+   "seen": "2026-11-29T15:14:41+00:00",
+   "summary": "",
+   "topic": "News",
    "record": true
   },
   {
