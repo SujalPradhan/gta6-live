@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T08:07:04+00:00",
- "started": "2026-11-29T08:07:01+00:00",
+ "updated": "2026-11-29T08:11:58+00:00",
+ "started": "2026-11-29T08:11:55+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-11-29T08:07:01+00:00"
+   "checked": "2026-11-29T08:11:55+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-11-29T08:07:02+00:00"
+   "hits": 27,
+   "checked": "2026-11-29T08:11:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-11-29T08:07:02+00:00"
+   "hits": 48,
+   "checked": "2026-11-29T08:11:56+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-11-29T08:07:02+00:00"
+   "checked": "2026-11-29T08:11:56+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-29T08:07:03+00:00"
+   "checked": "2026-11-29T08:11:56+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-11-29T08:07:03+00:00"
+   "checked": "2026-11-29T08:11:57+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-29T08:07:03+00:00"
+   "checked": "2026-11-29T08:11:57+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-29T08:07:03+00:00"
+   "checked": "2026-11-29T08:11:57+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-29T08:07:03+00:00"
+   "checked": "2026-11-29T08:11:57+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T08:07:04+00:00"
+   "checked": "2026-11-29T08:11:57+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T08:07:04+00:00"
+   "checked": "2026-11-29T08:11:58+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-29T08:07:04+00:00"
+   "checked": "2026-11-29T08:11:58+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T08:07:04+00:00"
+   "checked": "2026-11-29T08:11:58+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-29T08:07:04+00:00"
+   "checked": "2026-11-29T08:11:58+00:00"
   }
  },
  "items": [
+  {
+   "id": "take two ceo says generative ai had zero part in building gta vi",
+   "title": "Take-Two CEO says generative AI had zero part in building GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpNWdVVFR2bWJiQzFvNnk4SWNBMFRfTjdPcVRVMExpZHVvYkM5b1BQZ2JGeEVISXY2S0phaTB1V3pleUVRejE3YVVvQTFWbDFTS3FyaFlRdzhqZ1pVdXJUczVsZ0VvdDdnNE56eUl5YVNnY21V?oc=5",
+   "outlet": "Crypto Briefing",
+   "via": "Google News",
+   "published": "2026-11-29T08:05:13+00:00",
+   "seen": "2026-11-29T08:11:55+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "how to open bank vault doors in gta 6",
    "title": "How to Open Bank Vault Doors in GTA 6",
@@ -127,6 +139,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 becomes 12th best selling game of all time in just ten days report",
+   "title": "GTA 6 becomes 12th best-selling game of all time in just ten days - Report",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOFl1NHlKYnhSTlZUR2R0YWlqVEszeVp4OEdMTnJ0Z0hlelhreUU5ZXJMdm5zUU5yYzJLd2xiSU1ad0ZfbXFDdENZdGJBQm13cUhmVUZoQ0k0Y2lVbnc2di1DZUwwX1JVRUJQWFBaT3BjOG5aazkwTzF0LTdKMXlya0xjTk1tMHJuRXc?oc=5",
+   "outlet": "Khel Now",
+   "via": "Google News",
+   "published": "2026-11-29T07:52:00+00:00",
+   "seen": "2026-11-29T08:11:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta 6 and ai what zelnick s statement covers",
@@ -184,6 +208,18 @@
    "via": "Google News",
    "published": "2026-11-29T07:00:00+00:00",
    "seen": "2026-11-29T07:16:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "black eagle warehouse safe code legendary gun locations in gta 6",
+   "title": "Black Eagle Warehouse Safe Code & Legendary Gun Locations In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIV2pPZ0ZJXzFac2dvWmxrdmJvUGxNQUJTV0ctUkNjbTdhT1Jpb05OSjZMdVdHVjc0SHNIS1BvcW1IdnJROE1kRGY4VUQwOVExWVVMZTVtaVdDWFY4NmdNVg?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-11-29T06:52:45+00:00",
+   "seen": "2026-11-29T08:11:55+00:00",
    "summary": "",
    "topic": "News",
    "record": false
