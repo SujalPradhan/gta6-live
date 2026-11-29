@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T18:05:35+00:00",
- "started": "2026-11-29T18:05:31+00:00",
+ "updated": "2026-11-29T18:10:36+00:00",
+ "started": "2026-11-29T18:10:32+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-29T18:05:32+00:00"
+   "checked": "2026-11-29T18:10:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 26,
-   "checked": "2026-11-29T18:05:32+00:00"
+   "hits": 47,
+   "checked": "2026-11-29T18:10:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 30,
-   "checked": "2026-11-29T18:05:32+00:00"
+   "hits": 42,
+   "checked": "2026-11-29T18:10:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-29T18:05:32+00:00"
+   "checked": "2026-11-29T18:10:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-29T18:05:33+00:00"
+   "checked": "2026-11-29T18:10:33+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-11-29T18:05:33+00:00"
+   "checked": "2026-11-29T18:10:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-29T18:05:33+00:00"
+   "checked": "2026-11-29T18:10:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-29T18:05:33+00:00"
+   "checked": "2026-11-29T18:10:34+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-29T18:05:33+00:00"
+   "checked": "2026-11-29T18:10:35+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T18:05:34+00:00"
+   "checked": "2026-11-29T18:10:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T18:05:34+00:00"
+   "checked": "2026-11-29T18:10:35+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-29T18:05:34+00:00"
+   "checked": "2026-11-29T18:10:35+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T18:05:34+00:00"
+   "checked": "2026-11-29T18:10:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-29T18:05:35+00:00"
+   "checked": "2026-11-29T18:10:36+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-11-29T18:04:17+00:00",
    "seen": "2026-11-29T18:05:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 hacker released from custody on day of seven year sentencing",
+   "title": "GTA 6 hacker released from custody on day of seven-year sentencing",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91V05UajJKd1ZRRkV0VEVuTlVOeFI4REN4RldUdUpMSlFGNkEzbHU2b3Z2UFJDdXlXWkFueHhWN1FOSXJ3cTZSY0NZeWI3LW5FXzA3VTNOcW54MUlFZjVR?oc=5",
+   "outlet": "The Jerusalem Post",
+   "via": "Google News",
+   "published": "2026-11-29T18:03:08+00:00",
+   "seen": "2026-11-29T18:10:32+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -448,6 +460,18 @@
    "via": "Google News",
    "published": "2026-11-29T16:27:57+00:00",
    "seen": "2026-11-29T17:05:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 developer explains why the game features faster movement and more realistic animations",
+   "title": "GTA 6 developer explains why the game features faster movement and more realistic animations",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2QzMUFjTWhnTVQtUThzazZReFEzelFOQksyOVZVRl9nLVFueUktbzlSOU1OeUdyZkp6WHBlLWVQUG1XMXRkNlhTSDdUcjh3S25xT290Vmh6RXdhSTlNcTRWN1JDalJLSmgyTFRfdFpGbEUxaEpsUjBXTEZVSDFIWGRJaEFJRjU2bFdheGZ6VEZ0aXFselRkcDFWRFNXdGdjVVBqSURSNXgyZ3dpYmhZak9iZHpZZzg?oc=5",
+   "outlet": "Tech Edition",
+   "via": "Google News",
+   "published": "2026-11-29T16:15:33+00:00",
+   "seen": "2026-11-29T18:10:32+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1482,6 +1506,18 @@
    "seen": "2026-11-29T10:12:39+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "is playing gta 6 cheating we asked a relationship therapist",
+   "title": "Is playing 'GTA 6' cheating? We asked a relationship therapist.",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BSXU2NTZ3SHJMaXpWVURsa3gwS2puamhDSTdHdUF5STcwRDNmQmFyLXJYLXlscmVLdVN6VXFNajRqUmZHRU5lcjg1OUdfUDUySHFkWVlpTlo4NVRQZWpj?oc=5",
+   "outlet": "Mashable",
+   "via": "Google News",
+   "published": "2026-11-29T10:00:00+00:00",
+   "seen": "2026-11-29T18:10:32+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
