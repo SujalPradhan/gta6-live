@@ -1,106 +1,106 @@
 {
- "updated": "2026-11-29T10:07:59+00:00",
- "started": "2026-11-29T10:07:37+00:00",
+ "updated": "2026-11-29T10:12:41+00:00",
+ "started": "2026-11-29T10:12:37+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-11-29T10:07:43+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-11-29T10:12:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-11-29T10:07:49+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 27,
+   "checked": "2026-11-29T10:12:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-11-29T10:07:56+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 38,
+   "checked": "2026-11-29T10:12:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-11-29T10:07:56+00:00"
+   "checked": "2026-11-29T10:12:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-29T10:07:56+00:00"
+   "checked": "2026-11-29T10:12:39+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-11-29T10:07:57+00:00"
+   "checked": "2026-11-29T10:12:39+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-29T10:07:57+00:00"
+   "checked": "2026-11-29T10:12:39+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-29T10:07:57+00:00"
+   "checked": "2026-11-29T10:12:40+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-29T10:07:57+00:00"
+   "checked": "2026-11-29T10:12:40+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T10:07:58+00:00"
+   "checked": "2026-11-29T10:12:40+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T10:07:58+00:00"
+   "checked": "2026-11-29T10:12:41+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-29T10:07:58+00:00"
+   "checked": "2026-11-29T10:12:41+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T10:07:59+00:00"
+   "checked": "2026-11-29T10:12:41+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-29T10:07:59+00:00"
+   "checked": "2026-11-29T10:12:41+00:00"
   }
  },
  "items": [
@@ -114,6 +114,18 @@
    "seen": "2026-11-29T10:02:34+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "will gta 6 get a story dlc here s everything that you need to know",
+   "title": "Will GTA 6 get a story DLC? Here's everything that you need to know",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xelgwemNJU3BnVGNKUkozaWdGU1N6d0txekx2eUs4czZzakRRVVI2Z3o5Z2trb0ZGUGpqU0pJR0p3WnY5Z2RpWXJPWUh4em1RRzBFTzlQVjNWaTI5Sy1Fek5QNTN3TUhCdXU2YU5XblY1VWtVZUE0?oc=5",
+   "outlet": "Khel Now",
+   "via": "Google News",
+   "published": "2026-11-29T10:00:00+00:00",
+   "seen": "2026-11-29T10:12:39+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -340,6 +352,18 @@
    "via": "Google News",
    "published": "2026-11-29T07:14:54+00:00",
    "seen": "2026-11-29T09:02:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "unique weapon variants gta 6 guide",
+   "title": "Unique Weapon Variants - GTA 6 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlSks3alJ4ZlFHTUVWemF0MXdmWmJEQXo4OVZ6Q1k1MXFMd1BtMktGeEU3ajN2SnpjaVRkbElOdnNjYVhzelJlN0lKRUdWS0hCWFRNRXhmQWQ3WnhhVUtfS1ROamE?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-11-29T07:13:00+00:00",
+   "seen": "2026-11-29T10:12:38+00:00",
    "summary": "",
    "topic": "News",
    "record": false
