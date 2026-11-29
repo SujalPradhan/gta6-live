@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T00:34:41+00:00",
- "started": "2026-11-29T00:34:38+00:00",
+ "updated": "2026-11-29T00:39:42+00:00",
+ "started": "2026-11-29T00:39:39+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-11-29T00:34:38+00:00"
+   "hits": 98,
+   "checked": "2026-11-29T00:39:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-11-29T00:34:38+00:00"
+   "checked": "2026-11-29T00:39:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-11-29T00:34:39+00:00"
+   "hits": 33,
+   "checked": "2026-11-29T00:39:40+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-11-29T00:34:39+00:00"
+   "checked": "2026-11-29T00:39:40+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-29T00:34:39+00:00"
+   "checked": "2026-11-29T00:39:40+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-11-29T00:34:39+00:00"
+   "checked": "2026-11-29T00:39:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-29T00:34:40+00:00"
+   "checked": "2026-11-29T00:39:41+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-29T00:34:40+00:00"
+   "checked": "2026-11-29T00:39:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-29T00:34:40+00:00"
+   "checked": "2026-11-29T00:39:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T00:34:40+00:00"
+   "checked": "2026-11-29T00:39:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T00:34:41+00:00"
+   "checked": "2026-11-29T00:39:41+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-29T00:34:41+00:00"
+   "checked": "2026-11-29T00:39:41+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T00:34:41+00:00"
+   "checked": "2026-11-29T00:39:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-29T00:34:41+00:00"
+   "checked": "2026-11-29T00:39:42+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto fans make awesome resource for gta 6 fits",
+   "title": "Grand Theft Auto Fans Make Awesome Resource for GTA 6 Fits",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPREl4Vzc0Zlh5SFh2bU9UWFFRS05iVzZFYUtMUFpzdjUycGlfcHQ5eC1rUENmeFBkRnZYbmh0VzdybkZfMHRUeFBQcFNXdHVXc182dG5pZS1Nb0ROWnRoVnFzRUF6R1Y0Wm1lelduTHR4bXFDa1NYdkJBbUN4b3o1OHJGN3oxblJPaW96dEx4Y3JkRlBBWGtv?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-11-29T00:32:23+00:00",
+   "seen": "2026-11-29T00:39:39+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "gta 6 is reportedly taking down thousands of fan projects that crack open the game s code and some claim even claude ai refuses to help so f",
    "title": "🎮 GTA 6 is reportedly taking down thousands of fan projects that crack open the game's code, and some claim even Claude AI refuses to help. So fans moved it all onto private computers no one can touch. This clip claims to show what's running there now. 👀",
@@ -114,6 +126,18 @@
    "seen": "2026-11-29T00:34:38+00:00",
    "summary": "",
    "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "cocaine use orgies and full frontal nudity what your kids may already be seeing in gta vi",
+   "title": "Cocaine use, orgies and full-frontal nudity: What your kids may already be seeing in GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNHVqWjExNkhBLW1tOVV0OXdOSlVFUGxNUXA4cGJJQlJxbzJyRnVwUE5mclAtUFpRT1J4cHJvbTdMUnM0N0NoNEUzN3FURmJ1dzhFVzRDcU16VWdYeV9sN1dsNXhYTnVaeGxHQzJ3cjhDa0R1dUhINUxDeTBxS0s1WnlCMGVjYkluWGhtVDRwYTg2RkRZNUNSRjhQU3k2MlBPa1NXSzVhaURMa2wwN19ybXBTMEd5ZjVGQ1l3OU5FSnlqaURNcnY1bmptYmFwODdYVnU0NjE4WTVSTi1abnI4OC0xWl8yNUJ6UkRxOGh2WFQ3dzhBdzF0ZEMwR25yeFJ6anVaY00zazQ?oc=5",
+   "outlet": "Source ONE News",
+   "via": "Google News",
+   "published": "2026-11-29T00:23:00+00:00",
+   "seen": "2026-11-29T00:39:39+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -940,6 +964,18 @@
    "via": "Google News",
    "published": "2026-11-28T18:32:17+00:00",
    "seen": "2026-11-28T19:13:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "florida rep anna paulina luna responds to comparisons with gta 6 character don t hate the player hate the game",
+   "title": "Florida Rep. Anna Paulina Luna responds to comparisons with ‘GTA 6’ character: ‘Don’t hate the player, hate the game’",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QMkxFMnJJMkQ2aEkzNGlHV1BjQXlyQmNzUGhfUjdBUW5wZzlTVHJMVmtpS1cxMDU5SnZtaldQWkNkbHl4SXlhRWVVOW5udWY1X0ZhdTZFM0VhNjhXSDB4bkF6WGtlYkdFaTkxSTBZRFB4ZU4wd0RGUk9LNHBLdw?oc=5",
+   "outlet": "AOL.com",
+   "via": "Google News",
+   "published": "2026-11-28T18:30:24+00:00",
+   "seen": "2026-11-29T00:39:39+00:00",
    "summary": "",
    "topic": "News",
    "record": false
