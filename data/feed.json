@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T20:46:30+00:00",
- "started": "2026-11-29T20:46:25+00:00",
+ "updated": "2026-11-29T20:51:31+00:00",
+ "started": "2026-11-29T20:51:27+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-29T20:46:26+00:00"
+   "checked": "2026-11-29T20:51:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-11-29T20:46:26+00:00"
+   "hits": 25,
+   "checked": "2026-11-29T20:51:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-11-29T20:46:27+00:00"
+   "hits": 42,
+   "checked": "2026-11-29T20:51:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-29T20:46:27+00:00"
+   "checked": "2026-11-29T20:51:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-29T20:46:27+00:00"
+   "checked": "2026-11-29T20:51:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-11-29T20:46:27+00:00"
+   "checked": "2026-11-29T20:51:29+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-29T20:46:28+00:00"
+   "checked": "2026-11-29T20:51:30+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-29T20:46:28+00:00"
+   "checked": "2026-11-29T20:51:30+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-29T20:46:28+00:00"
+   "checked": "2026-11-29T20:51:30+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T20:46:29+00:00"
+   "checked": "2026-11-29T20:51:30+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T20:46:29+00:00"
+   "checked": "2026-11-29T20:51:31+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-29T20:46:29+00:00"
+   "checked": "2026-11-29T20:51:31+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-11-29T20:46:29+00:00"
+   "hits": 6,
+   "checked": "2026-11-29T20:51:31+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-29T20:46:30+00:00"
+   "checked": "2026-11-29T20:51:31+00:00"
   }
  },
  "items": [
+  {
+   "id": "an unofficial gta 6 tool targets the 30fps cap on jailbroken ps5 after rockstar said the pro was not powerful enough for higher frame rates",
+   "title": "An unofficial GTA 6 tool targets the 30fps cap on jailbroken PS5 — after Rockstar said the Pro was “not powerful enough” for higher frame rates",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXdEMDVVZ2NEYTVublhtZ3VfWVlFZkdQSkxCOUVpdTQ3TnZLY2dpYTFyTmh1RWJOSUR0Q0xNTU9vaVZjc0RtdklHRUw3bWRfTGVRNWNxSWN6dXQ3TVg2OGdERzhqaGwyRElkQW5lQjkzNjJGY2gwSXQxdTR4aGlVbQ?oc=5",
+   "outlet": "MIXED News",
+   "via": "Google News",
+   "published": "2026-11-29T20:48:46+00:00",
+   "seen": "2026-11-29T20:51:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "ps store issues rare gta 6 ps5 refunds as crashes persist after first update",
+   "title": "PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPamFnTU5aSTRyZjhhT0hsWVRjaFlBZkN5QlJxckFnYWdCelNPNHo2MnNXNTV2MjhmY2I0eEtFYmJWWVlXeUxDbi10T0ZTNDgwYmlRS29NZ2YtR3ZtMDlnZE5WZ0pPOFVZaFdmWGtaVTRjQmQzanNuTXBwazZzamRtY01Nak9BRU03UEpNZDBOZ2VnRHZxX1hmeFdJaS1JM0lWQXpOeS1ZLTBxZzNzRUlyYlZHdzFYSUlWajZaXzBn?oc=5",
+   "outlet": "Notebookcheck",
+   "via": "Google News",
+   "published": "2026-11-29T20:46:00+00:00",
+   "seen": "2026-11-29T20:51:28+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
   {
    "id": "grand theft auto vi the album becomes first game soundtrack to hit no 1 on billboard 200",
    "title": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
