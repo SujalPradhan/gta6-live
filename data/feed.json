@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T19:30:59+00:00",
- "started": "2026-11-29T19:30:55+00:00",
+ "updated": "2026-11-29T19:36:07+00:00",
+ "started": "2026-11-29T19:36:04+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-29T19:30:55+00:00"
+   "checked": "2026-11-29T19:36:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-11-29T19:30:55+00:00"
+   "checked": "2026-11-29T19:36:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-11-29T19:30:56+00:00"
+   "hits": 26,
+   "checked": "2026-11-29T19:36:05+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-29T19:30:56+00:00"
+   "checked": "2026-11-29T19:36:05+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-29T19:30:56+00:00"
+   "checked": "2026-11-29T19:36:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-11-29T19:30:57+00:00"
+   "checked": "2026-11-29T19:36:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-29T19:30:57+00:00"
+   "checked": "2026-11-29T19:36:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-29T19:30:57+00:00"
+   "checked": "2026-11-29T19:36:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-29T19:30:58+00:00"
+   "checked": "2026-11-29T19:36:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T19:30:58+00:00"
+   "checked": "2026-11-29T19:36:06+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T19:30:59+00:00"
+   "checked": "2026-11-29T19:36:07+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-29T19:30:59+00:00"
+   "checked": "2026-11-29T19:36:07+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T19:30:59+00:00"
+   "checked": "2026-11-29T19:36:07+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-29T19:30:59+00:00"
+   "checked": "2026-11-29T19:36:07+00:00"
   }
  },
  "items": [
@@ -148,6 +148,18 @@
    "via": "Google News",
    "published": "2026-11-29T19:13:42+00:00",
    "seen": "2026-11-29T19:25:54+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 buzz prompts cop caution against real life imitation scams",
+   "title": "GTA 6 buzz prompts cop caution against real-life imitation, scams",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdm1ITFJ2X3pzamM3ZFd0a1VhMGdVYnQ1dTBUSTU2LW1HeWcxNlEzajlUUjM2NHdxelVwV3FpOWVScUY3RFJYbjlEd2xXbm1RVUV6SlF5OTRrWVI1SmhJNXItWmlCdFNNYnpxQmZIMTdQSURaWUZsTWItN01IUFFqemprd3kyX2thSnVIM3dUNnNSdmdIVUFVX0lXMThlVl9pRDFMeVkzU3lJVEdDYXdrcGlkd2h5RnZxem93YXRKMjNkUk1ITnlPc2o3Wk1hVkdvR25UUndR0gHbAUFVX3lxTFAtRjE3azlKRXphREx3a1hrZjE2OEdSVzk1MHQ3VC1OV1pCLXp3SU9kSl9tcjl2OUJNR05aVVZLUGp1azBYMXdMMVZpQUpHV2tramdOQi1PMmdWQjJiOFBoYTNxMmd4b0NSbDI1VFZRbmVPanVGZ0Z2dXRxR3VOclZ5dVk3U3lzUEtadE9BMGZabHhFZnZlNlF3Q1ItdHktNnBUYXZkMWJvZTNqb2pjbEFxOENDY2ZEaW12U1JTOUl3alZYa1dnaWtxODAxdGNKZXllbWNDMjI1VDgwNA?oc=5",
+   "outlet": "The Times of India",
+   "via": "Google News",
+   "published": "2026-11-29T19:13:00+00:00",
+   "seen": "2026-11-29T19:36:04+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -657,6 +669,18 @@
    "record": false
   },
   {
+   "id": "10 best standout vehicles in gta 6 you must get now",
+   "title": "10 Best Standout Vehicles in GTA 6 You Must Get Now",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1idlpQYllrSU9OOGlaNFlMZk5fVm5xeVlQcFNmdlZDNUxFMEFTTDlyYWI1cExoUDNweGJjLXM0WHBWTWJtMGl2aVNwN0VycURZdkNaM2ZYWk1VWDNr0gFiQVVfeXFMTlBCbHBDMUhyRHFpR2VCYVdST1RMaUVnWXZPbGZfbUwwb2ZxQ1hlMWNaYkJ2VHgyLVZEWGZiN0M3WWU4OHlJRE4tRmFpczB2dXF4MWtmc1JmaUl3VXZPQmlQTEE?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-11-29T16:26:24+00:00",
+   "seen": "2026-11-29T19:36:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 developer explains why the game features faster movement and more realistic animations",
    "title": "GTA 6 developer explains why the game features faster movement and more realistic animations",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2QzMUFjTWhnTVQtUThzazZReFEzelFOQksyOVZVRl9nLVFueUktbzlSOU1OeUdyZkp6WHBlLWVQUG1XMXRkNlhTSDdUcjh3S25xT290Vmh6RXdhSTlNcTRWN1JDalJLSmgyTFRfdFpGbEUxaEpsUjBXTEZVSDFIWGRJaEFJRjU2bFdheGZ6VEZ0aXFselRkcDFWRFNXdGdjVVBqSURSNXgyZ3dpYmhZak9iZHpZZzg?oc=5",
@@ -784,6 +808,18 @@
    "via": "Google News",
    "published": "2026-11-29T15:53:47+00:00",
    "seen": "2026-11-29T18:40:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "want to play gta 6 on a mac here s how unofficial projects are making it possible",
+   "title": "Want to play GTA 6 on a Mac? Here's how unofficial projects are making it possible",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMklOSWZyTVRKUmdXZXE5T0VfbjhFZFZKTURaWjZnekdqclBmVjhOeGVIMVNER28wTXpzMk8zaTV5VHdoQVljSXV0eGRaMTUwRXBrNXljUFJXYmt5RkMzRW5peWFKLVFMM244LTlHWGVja2dBcEY0aUVUZWNlWkhfWkd1WXZMVmJVQTU5Y3NPZVdyUGtqNUdfbWlibW5USWxNS1lqRndNb1Byb1dJLWJDeWVQU1dYVnJKbkxKSnhRR1ZBcTDSAcgBQVVfeXFMTlpneEdEa0cwMmhVMzJJNmFZZDFZVUlKTC1Yb1I5Smsta0N6NGNlYmo2RmFIWmtvOXpITmFDS05aNVFKZUZRakt6Vl91aFFCZjNRSk82Smk3Q0ZuT3RUaWRlOGFjUzhMM0RfU2hUZjZSbjVlX1FuVXE1QjlWWWM5blFVZ2VRS0FfcVpRMXFwZFFXYVU4eVB6SGw0Wi1fRFJxb2JWbHpxVWhMazNoRmFoRWY2S2JibDFEZGxYSnNQWGdMSFhYQU5ieDI?oc=5",
+   "outlet": "Firstpost",
+   "via": "Google News",
+   "published": "2026-11-29T15:45:11+00:00",
+   "seen": "2026-11-29T19:36:04+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1625,6 +1661,18 @@
    "published": "2026-11-29T11:03:25+00:00",
    "seen": "2026-11-29T11:12:56+00:00",
    "summary": "\"We can get a higher-fidelity experience because of this\"",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar completely rewrote the vehicle simulation for every vehicle type in gta 6 all to make things even more realistic",
+   "title": "Rockstar \"completely rewrote the vehicle simulation for every vehicle type\" in GTA 6 all to make things even more realistic",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOS0xlS0hDOHo1c2JhRUtwTHpCMGtGQkRPOFRtQWE1NVd2WGJOaWsxVFF4Rk5pUWRKTWN1enhJYlhYdXk3MHF3T05kbWFTRUVuQlBEaFFRRXFCWUMtbm1nM2prcEYyeDRGR245UEVMMTdtU3pJQTBHUmsyaV9zMmppcHIxY2kyLXplX2F4eWZBV3B0N0hsWHY1RzNzY2E2WXhiR3BpeDRtM0ZIbFItamNFOUxnSGlCSFF5WE85Zi1FcDNaREUyamdDaFVhZEJXRmZnZklpOVQ0blUwT3VTOVVnazlJN3Ywb3plTE44clRKR0FaZjlFR0FnWEd4al9iRkhKa1E?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-11-29T11:03:25+00:00",
+   "seen": "2026-11-29T19:36:04+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
