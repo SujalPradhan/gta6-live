@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T14:03:52+00:00",
- "started": "2026-11-29T14:03:49+00:00",
+ "updated": "2026-11-29T14:14:25+00:00",
+ "started": "2026-11-29T14:14:22+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-11-29T14:03:49+00:00"
+   "hits": 99,
+   "checked": "2026-11-29T14:14:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 27,
-   "checked": "2026-11-29T14:03:50+00:00"
+   "hits": 47,
+   "checked": "2026-11-29T14:14:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-11-29T14:03:50+00:00"
+   "hits": 43,
+   "checked": "2026-11-29T14:14:23+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-11-29T14:03:50+00:00"
+   "checked": "2026-11-29T14:14:23+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-29T14:03:51+00:00"
+   "checked": "2026-11-29T14:14:24+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-11-29T14:03:51+00:00"
+   "checked": "2026-11-29T14:14:24+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-29T14:03:51+00:00"
+   "checked": "2026-11-29T14:14:24+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-29T14:03:51+00:00"
+   "checked": "2026-11-29T14:14:24+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-29T14:03:51+00:00"
+   "checked": "2026-11-29T14:14:24+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T14:03:51+00:00"
+   "checked": "2026-11-29T14:14:24+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-29T14:03:52+00:00"
+   "checked": "2026-11-29T14:14:24+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-29T14:03:52+00:00"
+   "checked": "2026-11-29T14:14:25+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-29T14:03:52+00:00"
+   "checked": "2026-11-29T14:14:25+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-29T14:03:52+00:00"
+   "checked": "2026-11-29T14:14:25+00:00"
   }
  },
  "items": [
+  {
+   "id": "12 particularly useful gta 6 tips the game hardly tells you about",
+   "title": "12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR19FdnNzMWpiMmQ3cjI1bF90YzJqQ1dZZjF2WnhMMHc0cFdBdWprQzBzdWd3eEJzNjVFdUlSWW5pS0poYnZlR0VnZGl3c0V3eUxVaE9jeUZEeEhIV01IWmd5VXN5cU05WndsMFI3aHhmOWppQVRaV3o4T3JoQlhsbUF1R1E5SmlMTW1IdVlicXlhZjREbURwWEtyR1hRSXcz?oc=5",
+   "outlet": "Pure Xbox",
+   "via": "Google News",
+   "published": "2026-11-29T14:03:59+00:00",
+   "seen": "2026-11-29T14:14:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 chapter 5 mission list how long it takes and what to do before the finale",
+   "title": "GTA 6 Chapter 5 Mission List – How Long It Takes and What to Do Before the Finale",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVG1NU3JXUVlEUjBjaVdHVmpTSWtyUkFPZmdla3pMdjhfZnpqR1pjdlp1QTBWbEhJRXM2dHRxYnVKRFZmeXVYWG5TVGhyazVSZjhiWnNxSGg0N1hoNVNOVTJVUnRoUHh5ZjA3eVFR?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-11-29T14:03:38+00:00",
+   "seen": "2026-11-29T14:14:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi s snapmatic app offers entertainment and unlocks game content",
+   "title": "GTA VI’s Snapmatic app offers entertainment and unlocks game content",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdGR1bm9SSnNuMm5Zdm5JaGlaRnBGbVdFQjVUSjlTNXp3V0RDQmpDa21DMDVqZWI3MnktcG5oRHBEME0tVlYyNkNTbU1yYlJLMFR0dTlwaUhuVW1GUXUzX1BoWk83Y2d4SktMM1IzTTBEUndHYVRZUjBoZ0dneC0zOEZsbzh4SUJOcVVVbGFIVzQ3VzFGeGUwdGtURQ?oc=5",
+   "outlet": "Crypto Briefing",
+   "via": "Google News",
+   "published": "2026-11-29T14:03:19+00:00",
+   "seen": "2026-11-29T14:14:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi s instagram clone is a time waster that s worth your time",
    "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
@@ -124,6 +160,42 @@
    "via": "Google News",
    "published": "2026-11-29T14:00:00+00:00",
    "seen": "2026-11-29T14:03:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 sparks massive console sales more than doubling playstation and xbox sales but which system won",
+   "title": "GTA 6 Sparks Massive Console Sales, More Than Doubling PlayStation and Xbox Sales But Which System Won?",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdWVyeUNSZ1VhVnJNTzZEc0lIUVU5bGVqdzBqbFRJVDdITm50ZVVUTXVNaFYtRHZWekFDWTFVbGxpV2hURHd0RjBvU01SaTR5bnZJSkdXV1dUbllYZ29PcW1QX3NYQXJvUWJwZTBoejloeFR5Yzk5TE9vYWswXzJkbEJTZ1llaTN5UW51U1pOVzJTcHl5TGFjU2tWUmFrNTQ0SWpxdURDdEhCbmh6X1RnemJWTWZlZW05dU5mdDVUVzJZYWl1bTNtMEFqdjRrZGc?oc=5",
+   "outlet": "www.levelup.com",
+   "via": "Google News",
+   "published": "2026-11-29T14:00:00+00:00",
+   "seen": "2026-11-29T14:14:22+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "feature 12 particularly useful gta 6 tips the game hardly tells you about",
+   "title": "Feature: 12 Particularly Useful GTA 6 Tips The Game Hardly Tells You About",
+   "link": "https://www.purexbox.com/features/12-particularly-useful-gta-6-tips-the-game-hardly-tells-you-about",
+   "outlet": "Pure Xbox",
+   "via": "Pure Xbox",
+   "published": "2026-11-29T14:00:00+00:00",
+   "seen": "2026-11-29T14:14:24+00:00",
+   "summary": "Quality-of-life features to make your experience better! You've probably figured out by now that as much as GTA 6 does a good job at helping you understand how to control the game and progress from mission-to-mission, there's also a ton of other stuff that's left mostly unsaid. It turns out there's more of that stuff than we ever anticipated. In recent days, websites and GTA communities have been ",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "travis scott featuring gta vi the album on track for impressive debut",
+   "title": "Travis Scott-Featuring 'GTA VI: The Album' on Track for Impressive Debut",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWJUUkFseDhxUXNMLVJZM2tCSDYzRlFudE5Pem1LLWdQcXZOeFhuTGFFYWxnNV9xTGdSRzZtZEhONWk1TlJBOElWU29pc1lxeEVISmlTNDJ3a1VZeEZsMDRoaXZxNXJmYllrblptU0V1b0ZBeC05Ry1FY0JHWWowangzOVV6REt4QmdnX2JVMTR1YVFVVFFxZGxBQ1NYdVBVSHRGaERHQ1Y3Zw?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-11-29T13:52:17+00:00",
+   "seen": "2026-11-29T14:14:22+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -2188,6 +2260,18 @@
    "via": "Google News",
    "published": "2026-11-28T22:00:00+00:00",
    "seen": "2026-11-28T22:03:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "video poirier s infamous airport arrest gets wild gta 6 makeover",
+   "title": "Video! Poirier’s Infamous Airport Arrest Gets Wild GTA 6 Makeover",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMXpKRHZVTmtUaUpmRWxjdVE0T1RuSDN2ZnkzZmJENjhhVk1zRXdlN3F5OE9uQWhMQUFZbl9GZmhQSWpUcXJjbmthWlJUck5BdXVrRVk4VC1nWXZrbTluMGZXMUNHWWhvY0thVTZaQ2xJNWZZMHNNRUZ0YnBjSmF4cTRYTG5pZzR2cTZUc0c4ZEdIUlg0?oc=5",
+   "outlet": "Yahoo Sports",
+   "via": "Google News",
+   "published": "2026-11-28T22:00:00+00:00",
+   "seen": "2026-11-29T14:14:23+00:00",
    "summary": "",
    "topic": "News",
    "record": false
