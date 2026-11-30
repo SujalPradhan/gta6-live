@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T20:59:49+00:00",
- "started": "2026-11-30T20:59:46+00:00",
+ "updated": "2026-11-30T21:04:47+00:00",
+ "started": "2026-11-30T21:04:43+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,173 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T20:59:46+00:00"
+   "checked": "2026-11-30T21:04:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 67,
-   "checked": "2026-11-30T20:59:47+00:00"
+   "hits": 69,
+   "checked": "2026-11-30T21:04:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-11-30T20:59:47+00:00"
+   "checked": "2026-11-30T21:04:45+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T20:59:47+00:00"
+   "checked": "2026-11-30T21:04:45+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T20:59:48+00:00"
+   "checked": "2026-11-30T21:04:45+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-11-30T20:59:48+00:00"
+   "checked": "2026-11-30T21:04:45+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-11-30T20:59:48+00:00"
+   "checked": "2026-11-30T21:04:46+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-30T20:59:48+00:00"
+   "checked": "2026-11-30T21:04:46+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-11-30T20:59:48+00:00"
+   "hits": 1,
+   "checked": "2026-11-30T21:04:46+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T20:59:48+00:00"
+   "checked": "2026-11-30T21:04:46+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T20:59:49+00:00"
+   "checked": "2026-11-30T21:04:47+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T20:59:49+00:00"
+   "checked": "2026-11-30T21:04:47+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T20:59:49+00:00"
+   "checked": "2026-11-30T21:04:47+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T20:59:49+00:00"
+   "checked": "2026-11-30T21:04:47+00:00"
   }
  },
  "items": [
+  {
+   "id": "even gta 6 the album is breaking records after becoming the first video game soundtrack to ever top the billboard charts",
+   "title": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
+   "link": "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
+   "outlet": "Eurogamer",
+   "via": "Eurogamer",
+   "published": "2026-11-30T21:02:40+00:00",
+   "seen": "2026-11-30T21:04:45+00:00",
+   "summary": "GTA 6 's record-breaking success has extended well beyond the game itself. GTA 6: The Album just became the first-ever video game project to hit number one on the Billboard 200 chart. Read more",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "without gta 6 on pc steam users flock to the next best thing",
+   "title": "Without GTA 6 on PC, Steam Users Flock to the Next Best Thing",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aTWJsU1lpQlBrU2REd1ozLXBDdk16d21EaDFBU3RQZ054ek5OVXJ4R1RfYUNmcHVSNDZuQUQyLTluSF9TR3FhanFBMF9OTWxyeUJMcmEwRFhZZzJ4dWR4TjBpUjVIUQ?oc=5",
+   "outlet": "Comic Book Resources",
+   "via": "Google News",
+   "published": "2026-11-30T21:01:45+00:00",
+   "seen": "2026-11-30T21:04:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi album beats every soundtrack debut in 26 years of german chart data",
+   "title": "GTA VI album beats every soundtrack debut in 26 years of German chart data",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU21PYU45T29sQm9GdEw3bkpKcWtYbHA5YmcyUjI5NkN0cDdMb3EzYXRGbGRyY2RYalZhcVlGWVVrblZrTm14QkdMTm1ubDNMTjdKSkYxczF6bVp5WEtoWG1CbjIybV9JbXM3eloyc2V3anVudzhzRjBiQ1VnMDhOcTRnY0phWklxTjZyaWdNb3JGbk1ILUU0?oc=5",
+   "outlet": "PPC Land",
+   "via": "Google News",
+   "published": "2026-11-30T21:00:47+00:00",
+   "seen": "2026-11-30T21:04:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "grand theft auto vi the album makes history as first video game soundtrack to top billboard 200 chart",
+   "title": "Grand Theft Auto VI The Album Makes History As First Video Game Soundtrack To Top Billboard 200 Chart",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTmxRcFFXWkRjZS1Za01tZjJGWjN5YmFwZk5UQks0Q3BqZFR3TEt1cUVUSVprTVlIVTNFRlJITFMxUU5tV1ZBZnBnYVVoelRod0RTVG5zaG82VkxyZ0VsUEdtODkxM0J1WjFocGNNT2E1d1otZFVmOGVRdlljYmpCVm9GMzRRWTZFN3hWWHlPTGhQRm82NGZEZ21QTFZIN0dudWluUkNjMmtnUzlTcU1SMmtYVFRuX1I3Vm9qbHJkVl9aUVVsN1E3QU1mN2NLcmEzTW5BYXRDUUMxQdIB3wFBVV95cUxNZno3MEx1d0M5NUZid1lValdVclJueW85cThPdXIybWJDYkFlSlN0WnlUTzJSVE5pUTJlb2pBUGgxUGJMZUVRSmZ5Wml2Y3dUc2NEeVBZM3QxZElNRkdYZVFGc3dNUU5HaVdhc1pSTWlTTkxjOUdpTjBUdkdSS3RNRm5IQXo5RnZ4STF5ZnhDVWMtSmRmTEdYWlFSVEFONjRrN2hSaGk0c0NROF9hY09Oa3JGZWhxRUtmWGtjVHlMTnprVF9aYXF5UXhUXzFwVTg2UG8zb2xLUUlsM0piOE1j?oc=5",
+   "outlet": "mxdwn Music",
+   "via": "Google News",
+   "published": "2026-11-30T20:59:32+00:00",
+   "seen": "2026-11-30T21:04:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "the game awards got gta vi right its jury still needs fixing",
+   "title": "The Game Awards Got GTA VI Right. Its Jury Still Needs Fixing",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xa2tHamVLcEI2VjI5Vng3Uk9zYWxoamVHUDNnNzNsZUpPcjVaemRnaTltWEhKNWQ3eXJWbTVpYmZValZOb0VDMmdvTUZoQi15amhGRERNd0FuTnVlbk1OSm56dFRlejhYNWh2dQ?oc=5",
+   "outlet": "Substack",
+   "via": "Google News",
+   "published": "2026-11-30T20:58:47+00:00",
+   "seen": "2026-11-30T21:04:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 how to lower your criminal profile to get the best ending",
+   "title": "GTA 6: How To Lower Your Criminal Profile To Get The Best Ending",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55NWU0NHFaVzZsRFVKRU1DbzVUZmVXMmdkT09kc29IcTNnMFdHUzVESlJEaXU4OWtwWld1a1VNRGlDbU4taVNTNzVCdVZGV0Z2VmdnN2R6dEpUV043ZXBwejl0UWFhaUE4NkwzdVR3cmpEd3RpaWx1dXE3QjZFZw?oc=5",
+   "outlet": "www.svg.com",
+   "via": "Google News",
+   "published": "2026-11-30T20:58:32+00:00",
+   "seen": "2026-11-30T21:04:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "all golden weapon locations in gta 6 every gold plated gun",
    "title": "All Golden Weapon Locations in GTA 6—Every Gold-Plated Gun",
