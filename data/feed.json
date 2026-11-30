@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T11:06:02+00:00",
- "started": "2026-11-30T11:05:58+00:00",
+ "updated": "2026-11-30T11:11:05+00:00",
+ "started": "2026-11-30T11:11:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-11-30T11:05:58+00:00"
+   "hits": 100,
+   "checked": "2026-11-30T11:11:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-11-30T11:05:58+00:00"
+   "hits": 35,
+   "checked": "2026-11-30T11:11:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 29,
-   "checked": "2026-11-30T11:05:59+00:00"
+   "hits": 28,
+   "checked": "2026-11-30T11:11:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T11:05:59+00:00"
+   "checked": "2026-11-30T11:11:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-11-30T11:05:59+00:00"
+   "checked": "2026-11-30T11:11:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T11:05:59+00:00"
+   "checked": "2026-11-30T11:11:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-11-30T11:06:00+00:00"
+   "checked": "2026-11-30T11:11:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 15,
-   "checked": "2026-11-30T11:06:00+00:00"
+   "hits": 16,
+   "checked": "2026-11-30T11:11:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T11:06:00+00:00"
+   "checked": "2026-11-30T11:11:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:06:01+00:00"
+   "checked": "2026-11-30T11:11:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:06:01+00:00"
+   "checked": "2026-11-30T11:11:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T11:06:01+00:00"
+   "checked": "2026-11-30T11:11:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T11:06:01+00:00"
+   "checked": "2026-11-30T11:11:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T11:06:02+00:00"
+   "checked": "2026-11-30T11:11:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "red dead redemption 2 pc hits highest player count ever as fans wait for gta 6 port",
+   "title": "Red Dead Redemption 2 PC hits highest player count ever as fans wait for GTA 6 port",
+   "link": "https://www.dexerto.com/gaming/red-dead-redemption-2-pc-hits-highest-player-count-ever-as-fans-wait-for-gta-6-port-3432087/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-11-30T11:10:17+00:00",
+   "seen": "2026-11-30T11:11:04+00:00",
+   "summary": "Red Dead Redemption 2 has reached its highest player count on Steam as PC players patiently wait for a GTA 6 port.",
+   "topic": "Players",
+   "record": true
+  },
+  {
+   "id": "gta 6 drops patch update 930 087 001 as framerate and autosave improved",
+   "title": "GTA 6 drops patch update 930.087.001 as framerate and autosave improved",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMktCblBuTmNLYkFIMlF5WHMyZW5YQTAyQ0JmQlAyNnV3QW55c2JjaW1UT2JSWUNtVURTTmNhcWM1SEJGSThVT2lENldNc1VBZFFYLTJFVmFMQndiaktCaGxxUXUzMmJHQkdqOXdIRmE1ZUlTLTJMQ3BBUTdRcWJNMkV2a0pRazNtNUdFNjJnY2gzbkZrMTZIZGR4ZEJTLWNoQjBGMg?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-11-30T11:08:35+00:00",
+   "seen": "2026-11-30T11:11:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 gets its biggest update so far includes fix for two big xbox glitches",
    "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
@@ -150,6 +174,18 @@
    "seen": "2026-11-30T11:05:58+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 hides new haircuts facial hair and makeup in collectable magazines how to find every magazine sty",
+   "title": "GTA 6 hides new haircuts, facial hair and makeup in collectable magazines; how to find every Magazine Sty",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQTGZUMWh2ZUI3Nl9CTDJaNlMwRXl0RzVnNkZGblQxc0NzSDVCQ3RsY1QyTHFKX2VYNDFwRnZXaGhxTWJFQmxkajRsbkdFRjFUWlFSRlVpNjk4dk9IODMzamlVRkxvTnI3T1FUb1E4N2owclRvam9ETEJHVmFRT3NlTmtxdno1NVQ5SnFyMXlNTlN4b1FOdF9VZF9UenlucFFfWjNhN1EtbmlCQ0F5RkRIVHcxLXhDc3JnU29RaVNQR1dBVE4yUHZ0bHNrM2hUbWZZVW5Fb1RJZnU0ZDFBZlc5OEJHZUFrOVZnV1lYb3czX01FWTNZblNJOW9Xb2wwRmhKeHEwbnc2SzJ2ZndiYkZsaElsRFF1cVNUYXVoRVd6aDBMWVN1cURCQzVxTmRDUdIBswJBVV95cUxOX1ZTU3lzRUk5ZEk5eUltT0pWclpvbkNhNWJuMDNKR2JsMHcwSVMwMVRDeHdXS09qZE5lYXJKanZQTlhYZVdUdmtIYVhiaF95T05xNENrMHVNRzNZalhIZmg5aUtadlItTTRsSVBITDJSazBjMkI2STZ1UHRITTlTcUJYY09XSFFPbFZDMEx4N1hPSHRuZlZQVGJreDlGelVxbGlhbFNONGg2SWxvUFB1cHpORDdRck5GU2VWY0h1QjJGN2hHMlhvTEJhdGRJbFpwUFhuSjNBV29SMzE1R0JVUDNnUV9qLTh6RzYwQ2hTc3prNDFhenFjeGYzT3FyVTNiMllqZW1JejBSM0JSM24tVm5Xc3hGd09XWGkxY2o5ZHdqVUI2bm82dGRqbmVCb2gxNXBz?oc=5",
+   "outlet": "The Times of India",
+   "via": "Google News",
+   "published": "2026-11-30T10:58:00+00:00",
+   "seen": "2026-11-30T11:11:02+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
