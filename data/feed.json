@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T11:21:06+00:00",
- "started": "2026-11-30T11:21:03+00:00",
+ "updated": "2026-11-30T11:26:11+00:00",
+ "started": "2026-11-30T11:26:07+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T11:21:04+00:00"
+   "checked": "2026-11-30T11:26:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-11-30T11:21:04+00:00"
+   "hits": 38,
+   "checked": "2026-11-30T11:26:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 52,
-   "checked": "2026-11-30T11:21:04+00:00"
+   "hits": 28,
+   "checked": "2026-11-30T11:26:08+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T11:21:05+00:00"
+   "checked": "2026-11-30T11:26:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-11-30T11:21:05+00:00"
+   "checked": "2026-11-30T11:26:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T11:21:05+00:00"
+   "checked": "2026-11-30T11:26:09+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-11-30T11:21:05+00:00"
+   "checked": "2026-11-30T11:26:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T11:21:05+00:00"
+   "checked": "2026-11-30T11:26:09+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T11:21:06+00:00"
+   "checked": "2026-11-30T11:26:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:21:06+00:00"
+   "checked": "2026-11-30T11:26:10+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:21:06+00:00"
+   "checked": "2026-11-30T11:26:11+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T11:21:06+00:00"
+   "checked": "2026-11-30T11:26:11+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T11:21:06+00:00"
+   "checked": "2026-11-30T11:26:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T11:21:06+00:00"
+   "checked": "2026-11-30T11:26:11+00:00"
   }
  },
  "items": [
@@ -115,6 +115,30 @@
    "summary": "Grand Theft Auto 6 has just received a big new patch on PlayStation 5 and Xbox Series X/S. Read more",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "gta 6 gets biggest patch yet addressing all areas of the game mission bugs player bugs graphics bugs and more",
+   "title": "GTA 6 gets biggest patch yet, addressing all areas of the game - mission bugs, player bugs, graphics bugs, and more",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObDR5Qm1pdWk4QVRJMmJuLU1NQmtobzBISkRjNXhycWhFSnVEYUxpcHh3Wml3V2cxZTBUYnhqVmkxbXhZdlpYRFhUSV9oNHFSeC13VThCR0M1MFNac2FleE82M2dERTNPVFN1c2k5M1U4WWJZTGh3SmZFaldqcll6NU1B?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-11-30T11:17:20+00:00",
+   "seen": "2026-11-30T11:26:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "nickeh30 gets gta 6 s worst ending after 12 days played",
+   "title": "NickEh30 Gets GTA 6's Worst Ending After 12 Days Played",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONjRRblZYeGVLZk16MXBBdzFqQ25yaWxidFdSY3Jhell2WEZqNjA3N3Q1V1V4a29jRTFheTUtblZwSldOcG1WMm1oTW1mekNjM3E1dTZ0ZHBxWmEwSnJramFXTFhZMmhyM3dhaEVlMFFOSUwxcVBqRUhoY3BoVWhFa3Zn?oc=5",
+   "outlet": "theloadout.com",
+   "via": "Google News",
+   "published": "2026-11-30T11:16:21+00:00",
+   "seen": "2026-11-30T11:26:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "red dead redemption 2 hits new steam player record following gta 6 launch",
@@ -189,6 +213,18 @@
    "record": true
   },
   {
+   "id": "gta 6 update 01 003 000 rolling out now no patch notes yet",
+   "title": "GTA 6 Update 01.003.000 Rolling Out Now — No Patch Notes Yet",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVFyZEpzbFd2OEhZSmtaem9RdUVZcUUwRDdjeUZfY1VqUGlRQi1vYkpfdk9GZUxqZFBVLVJuVVdrbWNzNkhSaXdyQl82aEg4Tl8yeXVyRG92eW5pemdHdG5aZVNjenA0SGRKOHpVS3hrckZ5NDBZRmJwZ2tTT0ZwbEJTNE1MNXFDdmdoWmtyR1JmbWZ0cXhXbG9RSHFOT0VpVXVhQndnRl8wb2JQOWl3STlOY1prNm9B?oc=5",
+   "outlet": "IGN Southeast Asia",
+   "via": "Google News",
+   "published": "2026-11-30T11:05:09+00:00",
+   "seen": "2026-11-30T11:26:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 gets its biggest update so far includes fix for two big xbox glitches",
    "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
    "link": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
@@ -199,6 +235,18 @@
    "summary": "Here are all the patch notes. Rockstar has just announced the biggest update yet for GTA 6 , releasing at some point today (November 30th) across Xbox Series X, Xbox Series S and PS5. The entire update is focused around fixes rather than adding new features. One of the highlight fixes here from an Xbox perspective is to do with the FPS glitch that unlocked the frame rate when exploiting a Quick Re",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "playstation leaks massive gta vi player count as gta online draws millions",
+   "title": "PlayStation Leaks Massive GTA VI Player Count As GTA Online Draws Millions",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSVZneUFIelh1X2VDQWk0M29BWnVLR2FUem5EMzVDWm5JcklLSk1na3FVOEVhcmkxbjRHcWpJTF9rV3VyTXRPWW9aUDZXUXRhVHdfdUdJVDZ1V0dLUHBKVHlxWG5VQU1xSEQxVVo4clZFZmJhdmx4S1dpaklybEItRFdfMWFmREdreVdKVnZZOTlDVFJIUVRLRHA4R0diUQ?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-11-30T11:02:33+00:00",
+   "seen": "2026-11-30T11:26:07+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
   },
   {
    "id": "nickeh30 hails gta 6 as best game he has ever played despite getting worst ending fans say cops of leonida can finally rest",
@@ -246,6 +294,18 @@
    "seen": "2026-11-30T11:05:58+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "of polar bears dinos and a marvel crossover our discoveries and favourite moments in gta vi",
+   "title": "Of polar bears, dinos and a Marvel crossover: Our discoveries and favourite moments in «GTA VI»",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1Jlc1ZYNzZ4YUNXZGhvOFJQZzUwVzBfYi01amNkbF84SjF4dVByYURTU3BzQ0VNUjVhRDduX3VFaEk4NkYwSUJyQ2lobFdheHpiT2NZb09PMmxpTG5vb0JkVnp5YkM1cFlEb0U2OGpxYUZKSWRoUVJEVHluZTBNd3AtTHQtSWdFRXVHM3pHTXE2T3ZpZ2dTekRUWnB2TVlmZ0pqWHZUZkwtM3pRcks2UTJ1blZaYzl2Yy1Ra0RaeXdIYl8wN19r?oc=5",
+   "outlet": "OutNow",
+   "via": "Google News",
+   "published": "2026-11-30T11:00:00+00:00",
+   "seen": "2026-11-30T11:26:07+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
