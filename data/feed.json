@@ -1,106 +1,106 @@
 {
- "updated": "2026-11-30T14:57:31+00:00",
- "started": "2026-11-30T14:57:25+00:00",
+ "updated": "2026-11-30T15:02:38+00:00",
+ "started": "2026-11-30T15:02:30+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 100,
-   "checked": "2026-11-30T14:57:25+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-11-30T15:02:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-11-30T14:57:26+00:00"
+   "hits": 50,
+   "checked": "2026-11-30T15:02:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 52,
-   "checked": "2026-11-30T14:57:26+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-11-30T15:02:31+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T14:57:26+00:00"
+   "checked": "2026-11-30T15:02:32+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T14:57:27+00:00"
+   "checked": "2026-11-30T15:02:32+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T14:57:29+00:00"
+   "checked": "2026-11-30T15:02:36+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T14:57:29+00:00"
+   "checked": "2026-11-30T15:02:36+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T14:57:29+00:00"
+   "checked": "2026-11-30T15:02:36+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T14:57:29+00:00"
+   "checked": "2026-11-30T15:02:37+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T14:57:30+00:00"
+   "checked": "2026-11-30T15:02:37+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T14:57:30+00:00"
+   "checked": "2026-11-30T15:02:38+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T14:57:30+00:00"
+   "checked": "2026-11-30T15:02:38+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T14:57:30+00:00"
+   "checked": "2026-11-30T15:02:38+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T14:57:31+00:00"
+   "checked": "2026-11-30T15:02:38+00:00"
   }
  },
  "items": [
@@ -127,6 +127,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "the gta vi soundtrack set a record by topping the billboard 200 album chart",
+   "title": "The GTA VI soundtrack set a record by topping the Billboard 200 album chart",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnpMNVR5UDVGYlN1clVjMnNjQUlrbWwwSGh2cktMTlNhaU5YQmpZZ3RoSXVTM1p5dFdXdWVoZktvRDlmd210aVlXTlFGb1NIenN3N2d2M1hjeXJ4ZWFSam9sNTMtZmJRU0x5NVJiQzZoemt4djQ3UjB6My1keW9qOUxjRWFsbUphcHRQYXVQTmw0al9UU2dDcHJLaEx3REh3RHJPTlB0RXFDQndqanoxRGVzWdIBuAFBVV95cUxQdzVKMWs5dFZoYnZvazBDbjQ4elBPdlRGbmsyTWt2WVpWZGNrY1NvSmFrMjFYNHlNUnVCZUtoTUFZaW5RR2ZWb3ZKLVp3VWhvc0txczdrNVEtc0V0UFZXZFRDZkI3dHF0dGg1Zk5fQjRrSlZmQmVpZHNUZWhOQXhzMG92R2NfVjN5TVVQMjh0U19LWjY3RjlxYktYcXFXZE9XUC14T1NjeGp6U0M2bV96MUE4NldFR09W?oc=5",
+   "outlet": "LIGA.net",
+   "via": "Google News",
+   "published": "2026-11-30T14:51:19+00:00",
+   "seen": "2026-11-30T15:02:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta 6 president s bunker codes tank",
