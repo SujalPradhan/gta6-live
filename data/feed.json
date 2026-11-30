@@ -1,109 +1,157 @@
 {
- "updated": "2026-11-30T22:10:06+00:00",
- "started": "2026-11-30T22:10:02+00:00",
+ "updated": "2026-11-30T22:15:08+00:00",
+ "started": "2026-11-30T22:15:04+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-11-30T22:10:02+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-11-30T22:15:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 66,
-   "checked": "2026-11-30T22:10:03+00:00"
+   "hits": 75,
+   "checked": "2026-11-30T22:15:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T22:10:03+00:00"
+   "checked": "2026-11-30T22:15:05+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T22:10:03+00:00"
+   "checked": "2026-11-30T22:15:06+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T22:10:04+00:00"
+   "checked": "2026-11-30T22:15:06+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-11-30T22:10:04+00:00"
+   "checked": "2026-11-30T22:15:06+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T22:10:04+00:00"
+   "checked": "2026-11-30T22:15:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-30T22:10:05+00:00"
+   "checked": "2026-11-30T22:15:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-11-30T22:10:05+00:00"
+   "checked": "2026-11-30T22:15:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T22:10:05+00:00"
+   "checked": "2026-11-30T22:15:07+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T22:10:06+00:00"
+   "checked": "2026-11-30T22:15:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T22:10:06+00:00"
+   "checked": "2026-11-30T22:15:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T22:10:06+00:00"
+   "checked": "2026-11-30T22:15:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T22:10:06+00:00"
+   "checked": "2026-11-30T22:15:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "my first week and a bit with gta 6 a diary of getting sidetracked",
+   "title": "My First Week And A Bit With GTA 6: A Diary of Getting Sidetracked",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDk3X21DNlBvenpxdnBEZFJsd1BDN0V5MHFrVG9FanM0c3hfelVLemlMZk9MZHQzanBfM0NLbC1nVFM2YmN4Nk9Qc2xfalE4cEhEa3E3QmVyRlp6eFlqU3dHMTVkeUpTWFhXb1NIR0FLeUdseU9Yb2F1YWVRRkxoclB1LVVzd05fdEs5UXhrV3FIakxHMGpIdDY3Mnp5VHkwaUk1RzFZWGw?oc=5",
+   "outlet": "wolfsgamingblog.com",
+   "via": "Google News",
+   "published": "2026-11-30T22:10:34+00:00",
+   "seen": "2026-11-30T22:15:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is so big even the official soundtrack tops billboard 200",
+   "title": "GTA 6 is so big even the official soundtrack tops Billboard 200",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3dKd1EzUnNDMGJGUnBOa25NTHlmWW9wdzlzT0s2VHQ0VlpXZVFwemJNamZBeExYSVFSa1RuY19uSnBrNGgyZjBUdUlEV25fVUZzOWdBMkNPTUVWQUdfRFMyc0JFdC1reXFaV0JMREF0QW1GalFQcG5xcXQyNW5KOVAyWlBvY2NFWGp6VGlJZ1NjX0Y5NDB2UEVBemY?oc=5",
+   "outlet": "Pixelkin",
+   "via": "Google News",
+   "published": "2026-11-30T22:06:55+00:00",
+   "seen": "2026-11-30T22:15:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "how to find the hidden silent hill easter egg in gta vi",
+   "title": "How to Find the Hidden Silent Hill Easter Egg in GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLXRkXzhsbzNveUZWbGxpOThHbHJfSXJvVzcwdG5NcnBZVExncC1Nck1JRXc1amZMUWVtc05ycGVHSV82V1JTSUlETzE2UXhkYUtKMDVXNF9PVlpBa0hUWktyaWpKeWpFYkxiNTNNNGkycngyQkRMUzVTTEN1RFhINTI4cFpLUQ?oc=5",
+   "outlet": "Rely on Horror",
+   "via": "Google News",
+   "published": "2026-11-30T22:05:45+00:00",
+   "seen": "2026-11-30T22:15:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "opinion gta vi isn t inherently bad men s sexualization of women is",
+   "title": "OPINION: GTA VI isn’t inherently bad — men’s sexualization of women is",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2VPcWNwQkwyUGVTejcxd0c0TDBoeHd5WHYybVdTd3hZZ1d4ekZ0ZV8ySVprckQxNnlvalBGc09FbHp5MVBqS1VXLThrN2h6N1drY1JYUmFUbU1mLS10cTZCaTlLeGhDRUo5MFhWeGFhZUI5UkdpU0lXVS1Za0xDZmdlTkpJVEE2LWloZG9vUmRYcXZrVE54bkpIVWZfNkMzYVZlTERmTWlkdw?oc=5",
+   "outlet": "thesunflower.com",
+   "via": "Google News",
+   "published": "2026-11-30T22:05:26+00:00",
+   "seen": "2026-11-30T22:15:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 flight physics what the reports describe",
    "title": "GTA 6 flight physics: what the reports describe",
