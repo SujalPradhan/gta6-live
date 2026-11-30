@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T06:39:28+00:00",
- "started": "2026-11-30T06:39:23+00:00",
+ "updated": "2026-11-30T06:44:26+00:00",
+ "started": "2026-11-30T06:44:22+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 94,
-   "checked": "2026-11-30T06:39:23+00:00"
+   "hits": 97,
+   "checked": "2026-11-30T06:44:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 29,
-   "checked": "2026-11-30T06:39:24+00:00"
+   "checked": "2026-11-30T06:44:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-11-30T06:39:24+00:00"
+   "hits": 27,
+   "checked": "2026-11-30T06:44:23+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-11-30T06:39:24+00:00"
+   "checked": "2026-11-30T06:44:24+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T06:39:25+00:00"
+   "checked": "2026-11-30T06:44:24+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-11-30T06:39:25+00:00"
+   "checked": "2026-11-30T06:44:24+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T06:39:25+00:00"
+   "checked": "2026-11-30T06:44:24+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T06:39:26+00:00"
+   "checked": "2026-11-30T06:44:25+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T06:39:26+00:00"
+   "checked": "2026-11-30T06:44:25+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T06:39:27+00:00"
+   "checked": "2026-11-30T06:44:25+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T06:39:27+00:00"
+   "checked": "2026-11-30T06:44:26+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T06:39:27+00:00"
+   "checked": "2026-11-30T06:44:26+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T06:39:28+00:00"
+   "checked": "2026-11-30T06:44:26+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T06:39:28+00:00"
+   "checked": "2026-11-30T06:44:26+00:00"
   }
  },
  "items": [
+  {
+   "id": "neuralink video shows paralysed patient playing gta 6 using brainwaves",
+   "title": "Neuralink video shows paralysed patient playing GTA 6 using brainwaves",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1NmejN2LWZPZlJseDNrQU5UWnRBb01acEVxd2xxdnhPaDNLWXRjempCT183d1pvUnBiRGh5ZkptUmFvOVlWaVBUZktVbnZNcEdGcDc3eDNOUzRjakhnZ0JCSXlQMU9nR1hjdFZEblVPUG1RRWNPQkZNLVBnWTRoakxJb1hPQlduSTB4R29Ta09FbUlMWjA0WnY1X2ZRX29IUHM0czFacTkyZ1NTY3k2dm5INXlpQQ?oc=5",
+   "outlet": "Bangkok Post",
+   "via": "Google News",
+   "published": "2026-11-30T06:27:00+00:00",
+   "seen": "2026-11-30T06:44:23+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "quick take how did gta vi s soundtrack make billboard history seven things to know",
    "title": "QUICK TAKE | How Did GTA VI’s Soundtrack Make Billboard History? Seven Things to Know",
@@ -139,6 +151,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "want to discuss grand theft auto vi with gaming friends here s a primer",
+   "title": "Want to discuss ‘Grand Theft Auto VI’ with gaming friends? Here’s a primer",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSVNjNWxBYVVsZVp1Z0VSMUlhTWxtTTFiNFhjMEJsNG5EbUdRN2p6U2xIdVRSUjkxYmFCTVZZZEFCRGxmZmJKMjAzeE82b0xPZldjaTR3cTNTY05Pck42UWZzZHduVzhoN2hVd3UtYlpRU0kxSXd2LXBKTkNIcGJhbTBkYllOTnI4MzZpM0ppQTVZZm9XU0pjOGd5bWlHeWxsb2lseDBKM0pfZS0wajdj?oc=5",
+   "outlet": "Jamaica Gleaner",
+   "via": "Google News",
+   "published": "2026-11-30T06:06:55+00:00",
+   "seen": "2026-11-30T06:44:23+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 reportedly records 43 8 million weekly psn players more than twice fortnite",
