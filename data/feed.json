@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T03:53:39+00:00",
- "started": "2026-11-30T03:53:36+00:00",
+ "updated": "2026-11-30T03:58:41+00:00",
+ "started": "2026-11-30T03:58:37+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 93,
-   "checked": "2026-11-30T03:53:36+00:00"
+   "hits": 97,
+   "checked": "2026-11-30T03:58:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-11-30T03:53:36+00:00"
+   "hits": 25,
+   "checked": "2026-11-30T03:58:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-11-30T03:53:37+00:00"
+   "checked": "2026-11-30T03:58:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-11-30T03:53:37+00:00"
+   "checked": "2026-11-30T03:58:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T03:53:37+00:00"
+   "checked": "2026-11-30T03:58:39+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-11-30T03:53:37+00:00"
+   "checked": "2026-11-30T03:58:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T03:53:37+00:00"
+   "checked": "2026-11-30T03:58:40+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T03:53:38+00:00"
+   "checked": "2026-11-30T03:58:40+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T03:53:38+00:00"
+   "checked": "2026-11-30T03:58:40+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T03:53:38+00:00"
+   "checked": "2026-11-30T03:58:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T03:53:38+00:00"
+   "checked": "2026-11-30T03:58:41+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T03:53:38+00:00"
+   "checked": "2026-11-30T03:58:41+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T03:53:39+00:00"
+   "checked": "2026-11-30T03:58:41+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T03:53:39+00:00"
+   "checked": "2026-11-30T03:58:41+00:00"
   }
  },
  "items": [
+  {
+   "id": "from tin city to vice city",
+   "title": "From Tin City to Vice City",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWl95c1puSjlmdFVYWUFUaHZDLTA5SGpIV1dpTDE1QkhvLWVwLUwxRTZkVS16MjdVd0dYQ0g1WHlrdUdpV2Q5S3ZYV085NHpKaTFhQUx0V0E2Yk5Fd2pzT2I4aXluS1lPdVhzRld4YTMwZWR3NjZvdzJtX0RZcVB1a0ROSUdzMjFIT3J5YTBjVGdoamtYVVdfdWhwS09GT2E3VHdhcXhBOF82NVZrTi1JOXhiOXpkcjJxODhTekdrV09QVkk?oc=5",
+   "outlet": "Florida Weekly",
+   "via": "Google News",
+   "published": "2026-11-30T03:49:31+00:00",
+   "seen": "2026-11-30T03:58:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "red dead redemption 2 sets new steam player record as gta 6 fever grows",
+   "title": "Red Dead Redemption 2 Sets New Steam Player Record as GTA 6 Fever Grows",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1dvTzNBck1EQk96VXdWRHJNZ0FpS3lDUUprTWdjY0FNM05helJtWjlxQjFZbGswMV9tdG1mTXlWTWw3bXd5NS1NWTUwSUhJMTd2SmNzNm9QXzAyNERLMlV3cGltdEQ2LU4wbzhxdV93TG13YWtaN0JzVlNSYWFCeHhHbkI1bGwxT1dkallJTmtGVmJJR3JxVDM5dXZDOEE?oc=5",
+   "outlet": "SSBCrack",
+   "via": "Google News",
+   "published": "2026-11-30T03:49:11+00:00",
+   "seen": "2026-11-30T03:58:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "rockstar says gta 6 s criminal profile changes what gta can be and expects some players to reject its new approach",
    "title": "Rockstar says GTA 6’s criminal profile changes “what GTA can be” — and expects some players to reject its new approach",
@@ -2140,6 +2164,18 @@
    "via": "Google News",
    "published": "2026-11-29T15:16:52+00:00",
    "seen": "2026-11-29T18:05:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 launch delights fans with jason and lucia moments",
+   "title": "GTA 6 Launch Delights Fans with Jason and Lucia Moments",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ScGs4SWdyUVY2R2VYcWRYdHREdS00UWpfMnlBT29fOHlYOHprVXVic3BKU1JtUjI2eWk4a1I2MEFDZFpMZm1UV01oT2kyOWlpUHVZOVNJbw?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-11-29T15:15:18+00:00",
+   "seen": "2026-11-30T03:58:39+00:00",
    "summary": "",
    "topic": "News",
    "record": false
