@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T11:16:08+00:00",
- "started": "2026-11-30T11:16:03+00:00",
+ "updated": "2026-11-30T11:21:06+00:00",
+ "started": "2026-11-30T11:21:03+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T11:16:04+00:00"
+   "checked": "2026-11-30T11:21:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 49,
-   "checked": "2026-11-30T11:16:04+00:00"
+   "checked": "2026-11-30T11:21:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 52,
-   "checked": "2026-11-30T11:16:05+00:00"
+   "checked": "2026-11-30T11:21:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T11:16:05+00:00"
+   "checked": "2026-11-30T11:21:05+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-11-30T11:16:05+00:00"
+   "checked": "2026-11-30T11:21:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T11:16:06+00:00"
+   "checked": "2026-11-30T11:21:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-11-30T11:16:06+00:00"
+   "checked": "2026-11-30T11:21:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T11:16:06+00:00"
+   "checked": "2026-11-30T11:21:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T11:16:07+00:00"
+   "checked": "2026-11-30T11:21:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:16:07+00:00"
+   "checked": "2026-11-30T11:21:06+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:16:08+00:00"
+   "checked": "2026-11-30T11:21:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T11:16:08+00:00"
+   "checked": "2026-11-30T11:21:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T11:16:08+00:00"
+   "checked": "2026-11-30T11:21:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T11:16:08+00:00"
+   "checked": "2026-11-30T11:21:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 receives its biggest update yet and here s what it fixes",
+   "title": "GTA 6 receives its biggest update yet, and here's what it fixes",
+   "link": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+   "outlet": "Eurogamer",
+   "via": "Eurogamer",
+   "published": "2026-11-30T11:17:20+00:00",
+   "seen": "2026-11-30T11:21:05+00:00",
+   "summary": "Grand Theft Auto 6 has just received a big new patch on PlayStation 5 and Xbox Series X/S. Read more",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "red dead redemption 2 hits new steam player record following gta 6 launch",
+   "title": "Red Dead Redemption 2 Hits New Steam Player Record Following GTA 6 Launch",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZjlkNmx1QlR2UUNzdlRJbG9tVjFYWE9oMWcxZ01kQ2xfWi1UTDhsZVZCMWpRdDAyaVJqa0V6ZWpPY2J5dEd4eUl3anF4NmZNdXplNmwxQ1UzTEtsU1BHN1ZwMXFjT2diRkhnaWRnOGVFZHEtMG9rUV9xNVNWbm5LdVFVYzVCNnF4eE5KOWlfS3J6cXNxdThBUzVXSEtfR0dvN3Rv?oc=5",
+   "outlet": "GameWatcher",
+   "via": "Google News",
+   "published": "2026-11-30T11:15:00+00:00",
+   "seen": "2026-11-30T11:21:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "gta 6 fomo is sending pc players back to red dead redemption 2",
    "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
@@ -153,6 +177,18 @@
    "record": false
   },
   {
+   "id": "gta vi one final time is this the last game you may ever need to buy",
+   "title": "GTA VI One Final Time: Is this the last game you may ever need to buy?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GWTI5SGMzRFBOXzVWbXNzbno0N2lqQno5dF9oczdqVzVvSm9jLVJqZkpZVmYyc0ZzT0ZsSEJuc29ENzBtb3A2T01WT2hfZ05EWXFXb01Gc1VfdVJTay1WSFU0cy1MRG91?oc=5",
+   "outlet": "Telangana Today",
+   "via": "Google News",
+   "published": "2026-11-30T11:07:49+00:00",
+   "seen": "2026-11-30T11:21:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
    "id": "gta 6 gets its biggest update so far includes fix for two big xbox glitches",
    "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
    "link": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
@@ -161,6 +197,18 @@
    "published": "2026-11-30T11:03:00+00:00",
    "seen": "2026-11-30T11:06:01+00:00",
    "summary": "Here are all the patch notes. Rockstar has just announced the biggest update yet for GTA 6 , releasing at some point today (November 30th) across Xbox Series X, Xbox Series S and PS5. The entire update is focused around fixes rather than adding new features. One of the highlight fixes here from an Xbox perspective is to do with the FPS glitch that unlocked the frame rate when exploiting a Quick Re",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "nickeh30 hails gta 6 as best game he has ever played despite getting worst ending fans say cops of leonida can finally rest",
+   "title": "NickEh30 Hails GTA 6 As Best Game He Has Ever Played Despite Getting Worst Ending, Fans Say \"Cops Of leonida Can Finally Rest\"",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYUtnNVhpU2NkaUhod0c5QkxFLTQwdDdQSkVMTmlXZmZVb1hfUHl5ajNmZkhOUUlmaGZOZUx0RWRnZ3JOOFBCQXNTNjlkc0xpenlWRm1KOEFpTEtaVzR1Sms4UF9WRmtscDYwTVZGemRNZm8ta0w2bmhuVkZaSUkwZl9YVUE0dnZUaW81cE9kcTkwQXNrQ0J2Sm5ETUFHNmhUWVVfRkwwN3c5U2NwU09sdlN5WWp1UGhBWlZjelBtOVlzNWJzdHZkOVlJYjJkUTFuc3Iwdjl2XzdkYWZ5TFVfek9YMjB2bENBZTg2bFJIRllXSWdjNWpzOTkwTE1oUG95amc?oc=5",
+   "outlet": "NDTV Sports",
+   "via": "Google News",
+   "published": "2026-11-30T11:02:01+00:00",
+   "seen": "2026-11-30T11:21:04+00:00",
+   "summary": "",
    "topic": "News",
    "record": true
   },
