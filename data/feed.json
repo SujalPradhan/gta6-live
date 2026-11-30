@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T18:08:34+00:00",
- "started": "2026-11-30T18:08:30+00:00",
+ "updated": "2026-11-30T18:13:37+00:00",
+ "started": "2026-11-30T18:13:33+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T18:08:30+00:00"
+   "checked": "2026-11-30T18:13:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 58,
-   "checked": "2026-11-30T18:08:31+00:00"
+   "hits": 65,
+   "checked": "2026-11-30T18:13:34+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-11-30T18:08:31+00:00"
+   "hits": 52,
+   "checked": "2026-11-30T18:13:34+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T18:08:31+00:00"
+   "checked": "2026-11-30T18:13:34+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T18:08:32+00:00"
+   "checked": "2026-11-30T18:13:35+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 40,
-   "checked": "2026-11-30T18:08:32+00:00"
+   "checked": "2026-11-30T18:13:35+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-11-30T18:08:32+00:00"
+   "checked": "2026-11-30T18:13:35+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-11-30T18:08:33+00:00"
+   "checked": "2026-11-30T18:13:35+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 5,
-   "checked": "2026-11-30T18:08:33+00:00"
+   "hits": 4,
+   "checked": "2026-11-30T18:13:35+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T18:08:33+00:00"
+   "checked": "2026-11-30T18:13:36+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T18:08:34+00:00"
+   "checked": "2026-11-30T18:13:36+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T18:08:34+00:00"
+   "checked": "2026-11-30T18:13:36+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T18:08:34+00:00"
+   "checked": "2026-11-30T18:13:37+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T18:08:34+00:00"
+   "checked": "2026-11-30T18:13:37+00:00"
   }
  },
  "items": [
@@ -174,6 +174,18 @@
    "seen": "2026-11-30T17:58:29+00:00",
    "summary": "A 21-year-old Virginia man who allegedly claimed to be GTA 6’s Jason Duval has been arrested following a Thanksgiving crime spree.",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi new gadgets to push cyber monday sales over 15 billion data shows euronext markets real time stock market data live",
+   "title": "GTA VI, new gadgets to push Cyber Monday sales over $15 billion, data shows - Euronext Markets: Real-time Stock Market Data | live",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3IwWGdSUDZyZTdVMTNKaEkxejExZG9UOTJYVTJBRUJPZFFrazF3MTlScXcyOVpuc1NPbkdhRUF1OWJxSjdPWllMc3ZzRzcxTVBWZWdsTWthbWxfbVNkNlUzbW5KenZJOVB2cXRBZVkwWlpXNVpOVzBXMDVqMkJWclQtV3dEMFpkQ09wMV9xMXVYYVg5YTV1Nlp0SGI2Zm1GNUpVSVRQczlHcHdxdFBWUlV0QQ?oc=5",
+   "outlet": "Euronext Markets: Real-time Stock Market Data | live",
+   "via": "Google News",
+   "published": "2026-11-30T17:48:25+00:00",
+   "seen": "2026-11-30T18:13:33+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -1132,6 +1144,18 @@
    "via": "Google News",
    "published": "2026-11-30T15:16:00+00:00",
    "seen": "2026-11-30T15:22:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "grand theft auto vi the album makes history as the first video game soundtrack to reach no 1 on the billboard 200 see the numbers",
+   "title": "'Grand Theft Auto VI: The Album' makes history as the first video game soundtrack to reach No. 1 on the Billboard 200 — see the numbers",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV01yV2IzckY2VXJrbGRLS1dVaHBlbHNnOUdtT2V6UDhsRm93d21KNWZzNXJFLWpoNmg4OTVtUmswREtjOEhoZXJRZGZuTlQyWTRFRFFzQkxrYWlRTEFUUkNQengtVmsyaHkwSDRqdlVYQVNvdlE1S1I1WlZ4U3JkcXF2MDdNc3NCZ0w5X1c2OHRIeXhTUExIRkRFS0I2RGlYd2o0UA?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-11-30T15:15:53+00:00",
+   "seen": "2026-11-30T18:13:33+00:00",
    "summary": "",
    "topic": "News",
    "record": true
