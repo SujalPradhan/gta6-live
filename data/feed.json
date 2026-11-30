@@ -1,109 +1,133 @@
 {
- "updated": "2026-11-30T10:45:55+00:00",
- "started": "2026-11-30T10:45:51+00:00",
+ "updated": "2026-11-30T10:51:01+00:00",
+ "started": "2026-11-30T10:50:58+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-11-30T10:45:51+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-11-30T10:50:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-11-30T10:45:52+00:00"
+   "checked": "2026-11-30T10:50:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 28,
-   "checked": "2026-11-30T10:45:52+00:00"
+   "hits": 52,
+   "checked": "2026-11-30T10:50:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T10:45:52+00:00"
+   "checked": "2026-11-30T10:50:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-11-30T10:45:52+00:00"
+   "checked": "2026-11-30T10:50:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T10:45:53+00:00"
+   "checked": "2026-11-30T10:50:59+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 13,
-   "checked": "2026-11-30T10:45:53+00:00"
+   "hits": 11,
+   "checked": "2026-11-30T10:50:59+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-30T10:45:53+00:00"
+   "checked": "2026-11-30T10:51:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T10:45:53+00:00"
+   "checked": "2026-11-30T10:51:00+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T10:45:54+00:00"
+   "checked": "2026-11-30T10:51:00+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T10:45:54+00:00"
+   "checked": "2026-11-30T10:51:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T10:45:54+00:00"
+   "checked": "2026-11-30T10:51:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T10:45:54+00:00"
+   "checked": "2026-11-30T10:51:01+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T10:45:55+00:00"
+   "checked": "2026-11-30T10:51:01+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 new update patches out xbox frame rates and first person view exploits",
+   "title": "GTA 6 new update patches out XBOX frame rates and first-person view exploits",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VRXNZQVVCbGRqLXZFUmhHcU1sME1vX25xM0VjY2FlaWE4QXk0TlNQTVlZQkJsNW5GMk5HQXBaVktUUTZHV2x3enZxMnlFek12dkFmOG5ncmhMNEg5NGhsWGNrUGQ2QQ?oc=5",
+   "outlet": "Indy100",
+   "via": "Google News",
+   "published": "2026-11-30T10:46:25+00:00",
+   "seen": "2026-11-30T10:50:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 update 1 003 released on november 30",
+   "title": "GTA 6 Update 1.003 Released on November 30",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWpKNzNfWlVjTDN0S3dpSERHT004N0lTQ3lSQUVHb2VDc290d1p1MlFFaVV0RHg3WXNvUGh5Q3VIT2E1NkpQUUN4VW5CT0Q4cXY4alZNV3ZSdVVoM1Q5TEZmNDhoSHF4YzJfWl9MS1o5QU9IVUJFQzVIZklHbHM0c0Rqb09JcTNsZk1Qdi1oSQ?oc=5",
+   "outlet": "MP1st",
+   "via": "Google News",
+   "published": "2026-11-30T10:41:27+00:00",
+   "seen": "2026-11-30T10:50:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "today s gta 6 title update full patch notes and all fixes explained",
    "title": "Today’s GTA 6 Title Update—Full Patch Notes and All Fixes, Explained",
@@ -113,6 +137,30 @@
    "published": "2026-11-30T10:41:21+00:00",
    "seen": "2026-11-30T10:45:53+00:00",
    "summary": "The latest Grand Theft Auto 6 update is here and the patch notes are readily available for you to read through. Here's the full list! The post Today’s GTA 6 Title Update—Full Patch Notes and All Fixes, Explained appeared first on Insider Gaming .",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "today s gta 6 title update full patch notes fixes and file size explained",
+   "title": "Today’s GTA 6 Title Update—Full Patch Notes, Fixes, and File Size, Explained",
+   "link": "https://insider-gaming.com/gta-6-patch-notes-today-update/",
+   "outlet": "Insider Gaming",
+   "via": "Insider Gaming",
+   "published": "2026-11-30T10:41:21+00:00",
+   "seen": "2026-11-30T10:51:00+00:00",
+   "summary": "The latest Grand Theft Auto 6 update is here and the patch notes are readily available for you to read through. Here's the full list! The post Today’s GTA 6 Title Update—Full Patch Notes, Fixes, and File Size, Explained appeared first on Insider Gaming .",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi hits 120 fps on ps5 pro with frame generation yet it s nvidia dlss 5 that makes the game feel like real life",
+   "title": "Grand Theft Auto VI Hits 120 FPS on PS5 Pro With Frame Generation, Yet It’s NVIDIA DLSS 5 That Makes the Game Feel Like Real Life",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBueU82YkpaU2Q5QWZwbzUyLThIcGR4R1hfVUpOUXBfYjFtNjE1VDJTSWI2M1FfZ1V1M1FJYy01X0poRkZkUHpKWVc2bGN3bkhwN2JGeWgzcnZzOGstWHVnUWlHazVQVGd6d3IyVDNjcUtYcUZUUTdCNmFVY9IBgAFBVV95cUxQU0JxT0JNb0dtR0xWa09xczdfYmFmeklUcXktamR5QzViUl9LOFVDYkhWVUNEeGhqN0lvd25KOERrdjYtTy1yUXhHcGpuZXlkWk4zRkdEN29HRmxWLUg5ZktEV2EzTzVIX3hWRDR4U2JLUHZJTFFaakhoR3VpeFFpaw?oc=5",
+   "outlet": "Wccftech",
+   "via": "Google News",
+   "published": "2026-11-30T10:36:40+00:00",
+   "seen": "2026-11-30T10:50:58+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
@@ -172,6 +220,18 @@
    "via": "Google News",
    "published": "2026-11-30T10:30:00+00:00",
    "seen": "2026-11-30T10:40:50+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "gta 6 players become eligible for refund on playstation 5 following blackout error code",
+   "title": "GTA 6 players become eligible for refund on PlayStation 5 following 'blackout' error code",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc3V4VGd1bGkzMk1SNko1X0t2aGdHWFRFR00waWFNQW13dVB6aHd4QnV4cGRtbXNKMmNBWFFKbW96QTJDckdNSzk0bENCSTFWbDJ0Ym1Wd0dWblJ0S3g5SjIxZWl3dy1nM3VVbUVWLTREN2V1bXRIbkZmRnFtNG9EMC1IaTdXNHZUeHQ1S0Q1UGV2MG82M25jUWVtSUVYQzBa?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-11-30T10:30:00+00:00",
+   "seen": "2026-11-30T10:50:58+00:00",
    "summary": "",
    "topic": "Outage",
    "record": false
@@ -393,6 +453,18 @@
    "record": true
   },
   {
+   "id": "gta 6 monopolized attention in launch week",
+   "title": "GTA 6 Monopolized Attention in Launch Week",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWmF4d1g0akhjSGQ3MGtLVjR6V3FsVVBRTFRKN0lmZzJaVHZfN0hhRXZJRXB1MEZYV2FOa3NzazFoby1xeUhrNEMybTRndWxOUFRNRldxaEpnUGFrNktqVzY4NEg1cEFfMjMzM0p2MXNCNTFsakZNVG1HZ1FYSXdRdXpQMzHSAYQBQVVfeXFMTlpheHdYNGpIY0hkNzBrS1Y0eldxbFVQUUxUSjdJZmcyWlR2XzdIYUV2SUVwdTBGWFdhTmtzc2sxaG8tcXlIazRDMm00Z3VsTlBUTUZXcWhKZ1BhazZLalc2ODRINXBBXzIzMzNKdjFzQjUxbGpGTVRtR2dRWEl3UXV6UDMx?oc=5",
+   "outlet": "Gamesurf",
+   "via": "Google News",
+   "published": "2026-11-30T09:55:56+00:00",
+   "seen": "2026-11-30T10:50:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 fomo sends red dead redemption 2 to its biggest ever steam player count",
    "title": "GTA 6 FOMO Sends Red Dead Redemption 2 To Its Biggest-Ever Steam Player Count",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUozVDgyU2NiY2ZMMjJMYTBuZVF3RXJQaWJJY2IxbHBtZXN0c013TFdwd2twNEwzdUt0LXRHSEhJcEhXYk42ZFJBdmlpOUY1cENPTVNPZzIyTV9yS2xtSGRjQ0ZuOU56ZlRlVFdyZXVlMDc5N3FTODI1djJBT3hFSFA1aW5kRUJlekp1SElhR2ZmLU9ONHBhZDYtelhSbG56R1NfLTM0OWxXeGYzdFpPUFRDSlUxSHVKLXhN0gHAAUFVX3lxTE5pXzMtTWx5XzFGLVUySk1qSTg3a3Z5Sml0eXgzcXl2NmRmWXV6eGFPb2RlRnNjYWFfLXUtU21NRG9CYzllamJoUldHY0VqOEkwWDVOVEoyZ180bk95RHhiZ0VLa2xIeEFYa3hEb3BSV1UwOU85WEROOGh4X3BDTVg4b2RoR3hXNTFZakpGdnhrcWZCLVYwV0prSS1EMFczcTc5Q0xEZFRNX2JQa1RPOTVNOXpkTzExSU1HYUNSaDBmSw?oc=5",
@@ -427,6 +499,18 @@
    "summary": "GTA 6 has made Billboard history, becoming the first video game soundtrack to reach No. 1 on the Billboard 200 after racking up more than 80 million US streams in its opening week.",
    "topic": "Streaming",
    "record": true
+  },
+  {
+   "id": "today s steam gta 6 waiting players swarm in red dead redemption 2 hits max concurrent players",
+   "title": "[Today's steam] GTA 6 waiting players swarm in, Red Dead Redemption 2 hits max concurrent players",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtbWNScjlmX184ZFBMamVvcUNJY1lLc3dNSDNuR3o0czVkZVpkQnFrQUJra1Qwb1JjWFVPcmQzQU84UE9MaXgtMTdWLVhpRUxzRGZaR3IzWEVnZw?oc=5",
+   "outlet": "게임메카",
+   "via": "Google News",
+   "published": "2026-11-30T09:40:24+00:00",
+   "seen": "2026-11-30T10:50:59+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
   },
   {
    "id": "gta vi quickly drains the dualsense s battery due to its use of adaptive triggers",
