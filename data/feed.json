@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T15:27:41+00:00",
- "started": "2026-11-30T15:27:35+00:00",
+ "updated": "2026-11-30T15:32:42+00:00",
+ "started": "2026-11-30T15:32:38+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T15:27:36+00:00"
+   "checked": "2026-11-30T15:32:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-11-30T15:27:36+00:00"
+   "hits": 53,
+   "checked": "2026-11-30T15:32:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 31,
-   "checked": "2026-11-30T15:27:37+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-11-30T15:32:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T15:27:37+00:00"
+   "checked": "2026-11-30T15:32:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T15:27:37+00:00"
+   "checked": "2026-11-30T15:32:40+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T15:27:39+00:00"
+   "checked": "2026-11-30T15:32:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T15:27:39+00:00"
+   "checked": "2026-11-30T15:32:40+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T15:27:39+00:00"
+   "checked": "2026-11-30T15:32:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T15:27:39+00:00"
+   "checked": "2026-11-30T15:32:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T15:27:40+00:00"
+   "checked": "2026-11-30T15:32:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T15:27:40+00:00"
+   "checked": "2026-11-30T15:32:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T15:27:41+00:00"
+   "checked": "2026-11-30T15:32:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T15:27:41+00:00"
+   "checked": "2026-11-30T15:32:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T15:27:41+00:00"
+   "checked": "2026-11-30T15:32:42+00:00"
   }
  },
  "items": [
+  {
+   "id": "from donald duck to gta vi emmy winning voice actor daniel ross talks blockbuster video game",
+   "title": "From Donald Duck to GTA VI: Emmy-winning voice actor Daniel Ross talks blockbuster video game",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPamZ0RlIwcmZ3cDlrS3kzQ1c3cVZWUVdjUkhRbm9Gblc3SEwycXp6a2ZOMm8wMWJnU2poN0Y5bktrdVV0LWViNE5UU0d2SmVIRloya2NQSUh4SXplUDY3YUJHZG4zOEhhdUhCY1hoelRlSFJnb0dFX3JnMUctQ2Z6NzMwQjNUVFpZT3V6NHVoR1Y2aTdyZ2ZibGhjdWRnWmlXU2llR3FGWGJ6bF9BYlJEb091LTVmQjMtdzBDdER2NXlGVzJaYkJCNVltdURObkNYYUE?oc=5",
+   "outlet": "Queen City News",
+   "via": "Google News",
+   "published": "2026-11-30T15:29:01+00:00",
+   "seen": "2026-11-30T15:32:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi gets its first major update",
+   "title": "GTA VI Gets Its First Major Update",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JTmtSamw1dkdfUTRNSnVvVEpJQWpEa1phNnMtdGdQOERsc3RMQnZVTmJIZGxIUWM4WDZweTlITXpaejZLRU5RbEIwRFBGb2VzeDduWmFjRkhBQkc2Tk83SjJkWmNVYTRzV1FHT3M2VXFtd0x0Skln?oc=5",
+   "outlet": "Comics Gaming Magazine",
+   "via": "Google News",
+   "published": "2026-11-30T15:26:47+00:00",
+   "seen": "2026-11-30T15:32:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi debuts in 1st on the french charts",
    "title": "Grand Theft Auto VI Debuts in 1st on the French Charts",
@@ -112,6 +136,18 @@
    "via": "Google News",
    "published": "2026-11-30T15:21:21+00:00",
    "seen": "2026-11-30T15:27:36+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "when does moses give you the emperor sultan in gta 6",
+   "title": "When does Moses give you the Emperor Sultan in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uQnk3YmhZZGR6YWxqVDBKV3ZiZThVZTVaOTV3X05yaXVDd0RtbG5uLU9DMnJ5dGt0MTA0SGI0YnBKN2hlYjV5bXpXX3Z0VjVfYi1FVWQyeWZ4SXNXS3RxdnFMYU84Tk5Pa21N?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-11-30T15:21:00+00:00",
+   "seen": "2026-11-30T15:32:38+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -522,6 +558,18 @@
    "seen": "2026-11-30T14:42:21+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 statistics 2026 sales player count revenue",
+   "title": "GTA 6 Statistics (2026) – Sales, Player Count & Revenue",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UaFM0ejhMcnpvb1Q5STVicEVvNmJISWJtTURRSW1NTnZwdm10U3pQaEdWQ2daVzFleTkxTEdWSHI0OUY5RkRXRlBoMlBfVm80YzZVcHM1OGo?oc=5",
+   "outlet": "DemandSage",
+   "via": "Google News",
+   "published": "2026-11-30T14:26:25+00:00",
+   "seen": "2026-11-30T15:32:39+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
