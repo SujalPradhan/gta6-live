@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T12:21:35+00:00",
- "started": "2026-11-30T12:21:31+00:00",
+ "updated": "2026-11-30T12:26:29+00:00",
+ "started": "2026-11-30T12:26:25+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,150 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-11-30T12:21:32+00:00"
+   "hits": 99,
+   "checked": "2026-11-30T12:26:25+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-11-30T12:21:32+00:00"
+   "hits": 47,
+   "checked": "2026-11-30T12:26:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 51,
-   "checked": "2026-11-30T12:21:32+00:00"
+   "hits": 29,
+   "checked": "2026-11-30T12:26:26+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T12:21:33+00:00"
+   "checked": "2026-11-30T12:26:26+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T12:21:33+00:00"
+   "checked": "2026-11-30T12:26:26+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T12:21:33+00:00"
+   "checked": "2026-11-30T12:26:27+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T12:21:33+00:00"
+   "checked": "2026-11-30T12:26:27+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T12:21:33+00:00"
+   "checked": "2026-11-30T12:26:27+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-11-30T12:21:33+00:00"
+   "hits": 7,
+   "checked": "2026-11-30T12:26:28+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T12:21:34+00:00"
+   "checked": "2026-11-30T12:26:28+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T12:21:34+00:00"
+   "checked": "2026-11-30T12:26:28+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T12:21:34+00:00"
+   "checked": "2026-11-30T12:26:29+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T12:21:35+00:00"
+   "checked": "2026-11-30T12:26:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T12:21:35+00:00"
+   "checked": "2026-11-30T12:26:29+00:00"
   }
  },
  "items": [
+  {
+   "id": "13 big features missing from gta 6 compared to previous games",
+   "title": "13 Big Features Missing From GTA 6 Compared to Previous Games",
+   "link": "https://insider-gaming.com/features-missing-gta-6/",
+   "outlet": "Insider Gaming",
+   "via": "Insider Gaming",
+   "published": "2026-11-30T12:25:13+00:00",
+   "seen": "2026-11-30T12:26:28+00:00",
+   "summary": "GTA 6 is an absolutely unbelievable game, but Rockstar Games has omitted some features seen in previous Grand Theft Auto titles. The post 13 Big Features Missing From GTA 6 Compared to Previous Games appeared first on Insider Gaming .",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 has a new update which fixes around 120 bugs and other issues",
+   "title": "GTA 6 has a new update which fixes around 120 bugs and other issues",
+   "link": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-11-30T12:23:09+00:00",
+   "seen": "2026-11-30T12:26:26+00:00",
+   "summary": "The version 930.087.001 patch is available now",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "should you kill gustavo in gta 6 kill or spare gustavo explained",
+   "title": "Should You Kill Gustavo in GTA 6? Kill or Spare Gustavo Explained",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhTTNDWndJY21veW1RMDF4d25FMlhsZW5LbkFCVWRJbHRxYlBabkR2YXNwdWVaNTlPMjBGc2R6WU9RZHdBa2VRRTc1d0haQWVQajZaelJLV2dxOVRjdzUxcS1rQWUwM0xvMXFnaVRfdw?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-11-30T12:20:29+00:00",
+   "seen": "2026-11-30T12:26:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "this will half kill the game for me new gta 6 patch just nuked the first person glitch and now some are calling rockstar the fun police",
+   "title": "'This Will Half Kill the Game for Me' — New GTA 6 Patch Just Nuked the First-Person Glitch, and Now Some Are Calling Rockstar the Fun Police",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSHJfd1V2YndscGJBTVR6SnZPMmZfd0RkOTBxemZFZEdFcXNoekh6eEhHc2ZldGF6RzFwQ0JSenZ5VDl4S3AtdU82MDh4RUhBMWpJSHZyaDhremM1S01NMmZqdHU5SWRkWUFESVFsY1diQXJ1allFYVpqX3J4QXl2MVp3?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-11-30T12:19:42+00:00",
+   "seen": "2026-11-30T12:26:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 bravado gauntlet hellfire location",
    "title": "GTA 6 Bravado Gauntlet Hellfire location",
@@ -220,6 +268,30 @@
    "via": "Google News",
    "published": "2026-11-30T11:55:00+00:00",
    "seen": "2026-11-30T12:01:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 update 1 0 3 fixes hundreds of bugs across leonida",
+   "title": "GTA 6 Update 1.0.3 Fixes Hundreds of Bugs Across Leonida",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3U4Q3V0NlB2dGlaQWhQZXpRczNXbm9qd0l2S3dtV2E4STVQU2JmSUpNM1pCRWtTVEREQzR0MDBwR3V6SDN4R3dGQmVwOG1TeVJnYTVDalgyUFdfbENsZEpGUDRkaWtKUnllUUUza2p5MHVBZDN4bnowNnV0akVpSDZUdXRPSUQ1cHc?oc=5",
+   "outlet": "GameWatcher",
+   "via": "Google News",
+   "published": "2026-11-30T11:55:00+00:00",
+   "seen": "2026-11-30T12:26:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 930 087 001 patch notes november 30 2026",
+   "title": "GTA 6 930.087.001 Patch Notes: November 30, 2026",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeW9rSEtrUEF6TmNpMzlBRUI4UDdEeGJlOWZUVGcxOG92aEFCdUppUWpQSWlQc1VGZGxHcUFSaDJPeWxVWm5vUHZHRDFUNEI4LV9qd1YtYTJRMDZ1cTZXcHljamgteUtoSXZBRldRZUZQanhvY3gwNHlNTXg3MWhYZ3NIdXROMU0?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-11-30T11:54:55+00:00",
+   "seen": "2026-11-30T12:26:25+00:00",
    "summary": "",
    "topic": "News",
    "record": false
