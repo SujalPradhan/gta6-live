@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T10:20:51+00:00",
- "started": "2026-11-30T10:20:49+00:00",
+ "updated": "2026-11-30T10:25:55+00:00",
+ "started": "2026-11-30T10:25:52+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-11-30T10:20:49+00:00"
+   "checked": "2026-11-30T10:25:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 31,
-   "checked": "2026-11-30T10:20:49+00:00"
+   "hits": 45,
+   "checked": "2026-11-30T10:25:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 28,
-   "checked": "2026-11-30T10:20:50+00:00"
+   "hits": 50,
+   "checked": "2026-11-30T10:25:53+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T10:20:50+00:00"
+   "checked": "2026-11-30T10:25:53+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T10:20:50+00:00"
+   "checked": "2026-11-30T10:25:54+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T10:20:50+00:00"
+   "checked": "2026-11-30T10:25:54+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-11-30T10:20:50+00:00"
+   "checked": "2026-11-30T10:25:54+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-30T10:20:50+00:00"
+   "checked": "2026-11-30T10:25:54+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T10:20:50+00:00"
+   "checked": "2026-11-30T10:25:54+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T10:20:50+00:00"
+   "checked": "2026-11-30T10:25:54+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T10:20:51+00:00"
+   "checked": "2026-11-30T10:25:55+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T10:20:51+00:00"
+   "checked": "2026-11-30T10:25:55+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T10:20:51+00:00"
+   "checked": "2026-11-30T10:25:55+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T10:20:51+00:00"
+   "checked": "2026-11-30T10:25:55+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar games and justice previews debut of grand theft auto vi original score with the new song pusher",
+   "title": "Rockstar Games and Justice previews debut of ‘Grand Theft Auto VI: Original Score’ with the new song ‘Pusher’",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVmJIQkdxS045SFZDOXlnVXA1MmgxNEcyTl90WEQ4SlE0bEJGOVhHQlI1cnpUWVJRcGp4bGdIVVBvTVM1VHg4NEs5cW9laEFNUDBWSU5GRWg3UWx5R0M3VlQwRnlSekctMTc3cUJwVHlfRWxpa3p0eW1VeS1qYkZwN2ZIUHNRakI3TEVTbnQ2QUZrM1VIaWVXMzhiYmY0dmlWNGlzZlYwOEF3NEFWa1E0ZXlpSFBhVF9tRlZBaWp0djlQcmhXMXZlMk54aERHYWRSX3hYSGM2di0?oc=5",
+   "outlet": "95.3 X95",
+   "via": "Google News",
+   "published": "2026-11-30T10:22:09+00:00",
+   "seen": "2026-11-30T10:25:52+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 reportedly sells 53 million copies in just one week",
+   "title": "GTA 6 Reportedly Sells 53 Million Copies in Just One Week",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnUyRXNBRVJmckZST0NMTkc4ZzlCT2htZy1WdVhaTnF5aEM0TGxMVjk0T2lDUUd4U213cWRIYTh1cnNNQXhCYUVWXzJsMVNXSW5aRThxVnEyVW1SRGtLQmJNOGlpeDdQell5R2E2M1lnNUExRkx5YThDTHhzcnFnMjUxUHJOT2dNZUxxckdIdXlrNV9KdHRaZ25n?oc=5",
+   "outlet": "Sports Tiger",
+   "via": "Google News",
+   "published": "2026-11-30T10:19:56+00:00",
+   "seen": "2026-11-30T10:25:53+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 players discover hidden undead nightmare easter egg",
+   "title": "GTA 6 Players Discover Hidden Undead Nightmare Easter Egg",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXJIMGNsME0zWkZGRnBrSzZkY3hpSWxhSzkzMTRmQVVoY0xSMG1GMkN0c1JDeUNqX1dQRnBHUFktNzBIV1hvQURpS2p5dWhkNjFaX2xmNmJ0UmVjVHdDMGxJdHlYRlYtZTR6UXFqdzBWZUpGYWlGbEpRSzZxMG1JVlYza3c5MzYtOHhUUkNTRTBsbzlXTEVDbHI2Q0o0d2c?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-11-30T10:14:37+00:00",
+   "seen": "2026-11-30T10:25:53+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "new gta 6 update rolling out today in phases",
    "title": "New GTA 6 Update Rolling Out Today in Phases",
@@ -388,6 +424,18 @@
    "via": "Google News",
    "published": "2026-11-30T09:25:01+00:00",
    "seen": "2026-11-30T09:40:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta vi breaks records with billboard no 1 album",
+   "title": "GTA VI Breaks Records With Billboard No. 1 Album",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1keFdkLUNsRVk4Zk8yTTVhU19lcnlyM1I2c2Ywd0JvNEEzTEFRWXNqSzVMQlo2VENma0tlWEp6RlNaNG5SOVl4V3h4YUJXay00WnhyWlVfVmt5a09EbGNCc1F0TE5oN0tDQk4wTlIyblduN290SlNBVFc5TVJFMDQ?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-11-30T09:25:01+00:00",
+   "seen": "2026-11-30T10:25:52+00:00",
    "summary": "",
    "topic": "News",
    "record": true
@@ -1159,6 +1207,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta vi the album becomes first game soundtrack to top billboard 200",
+   "title": "GTA VI: The Album Becomes First Game Soundtrack to Top Billboard 200",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLVdIbjRmT1ptUXdKSzhLWVktRjB2ZGl3dDJlTDlBTGczZGlFS3p0M28xTGJWUUIwTjhOMkZsLUV6cG90cDVLSGl3UXVMY3VEdk4yaEo4S2pWNXFRQ3dTTXlrZUZvVk03WXMyVEh3dEppY0JkUUJhajV4VXoxLTE2WVZyWWlyTFRRam5ORHJQVV9uMWprRVZwbENIOUJIS0VyYk9uMExpSkc2QzN3S1hJXy0tRmprMmg1UE9BdXZqRC01MFZkR2I2ZFg1NA?oc=5",
+   "outlet": "GosuGamers",
+   "via": "Google News",
+   "published": "2026-11-30T04:21:36+00:00",
+   "seen": "2026-11-30T10:25:52+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "locked into gta 6 i found the 3 best ps5 deals to take your experience to the next level from 54",
