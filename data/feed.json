@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T11:56:18+00:00",
- "started": "2026-11-30T11:56:15+00:00",
+ "updated": "2026-11-30T12:01:23+00:00",
+ "started": "2026-11-30T12:01:19+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-11-30T11:56:15+00:00"
+   "hits": 99,
+   "checked": "2026-11-30T12:01:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-11-30T11:56:15+00:00"
+   "hits": 39,
+   "checked": "2026-11-30T12:01:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 29,
-   "checked": "2026-11-30T11:56:16+00:00"
+   "hits": 50,
+   "checked": "2026-11-30T12:01:20+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T11:56:16+00:00"
+   "checked": "2026-11-30T12:01:21+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T11:56:16+00:00"
+   "checked": "2026-11-30T12:01:21+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T11:56:16+00:00"
+   "checked": "2026-11-30T12:01:21+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 9,
-   "checked": "2026-11-30T11:56:16+00:00"
+   "hits": 8,
+   "checked": "2026-11-30T12:01:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T11:56:16+00:00"
+   "checked": "2026-11-30T12:01:22+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T11:56:17+00:00"
+   "checked": "2026-11-30T12:01:22+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:56:17+00:00"
+   "checked": "2026-11-30T12:01:22+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:56:17+00:00"
+   "checked": "2026-11-30T12:01:23+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T11:56:17+00:00"
+   "checked": "2026-11-30T12:01:23+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T11:56:17+00:00"
+   "checked": "2026-11-30T12:01:23+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T11:56:18+00:00"
+   "checked": "2026-11-30T12:01:23+00:00"
   }
  },
  "items": [
+  {
+   "id": "the gta vi unofficial pc port now supports ultra wide aspect rations and 180 fps with frame generation",
+   "title": "The GTA VI unofficial PC port now supports ultra-wide aspect rations and 180 FPS with frame generation",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc1B5RFBjODMyUEVYWlExOHJKSVV3TGRMekpTdjdsemZsbFRWUFF4ZEt4OTd4NUE3QTNFUEhHb2RHd2hDN0U4Vk9EcjlTcXlUemlIb0tfb2ZuZDVWbnNGNnNZU3VYQVRKdEZOa1FWYXYtY091dm9GUV8zLXFPcVBaZnB2R0U2YWMxSnZaM01WYlh2MkEzdldMS3ZqT3N2Nkwta2xOVldsOTh5aWxlZ29qdGR0bV84Y0JneDBzeTRoeWpYaU5mQktDZTBPQTV6VTR0YmVtVW9Zc25aM3lubUZidTVpeVYtSUE?oc=5",
+   "outlet": "Instant Gaming News",
+   "via": "Google News",
+   "published": "2026-11-30T11:57:10+00:00",
+   "seen": "2026-11-30T12:01:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 update 930 087 001 patch notes all fixes",
+   "title": "GTA 6 Update 930.087.001 Patch Notes: All Fixes",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3U4Q3V0NlB2dGlaQWhQZXpRczNXbm9qd0l2S3dtV2E4STVQU2JmSUpNM1pCRWtTVEREQzR0MDBwR3V6SDN4R3dGQmVwOG1TeVJnYTVDalgyUFdfbENsZEpGUDRkaWtKUnllUUUza2p5MHVBZDN4bnowNnV0akVpSDZUdXRPSUQ1cHc?oc=5",
+   "outlet": "GameWatcher",
+   "via": "Google News",
+   "published": "2026-11-30T11:55:00+00:00",
+   "seen": "2026-11-30T12:01:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "red dead 2 and old grand theft auto games surge on steam as pc players look to scratch gta 6 itch",
+   "title": "Red Dead 2 and old Grand Theft Auto games surge on Steam as PC players look to scratch GTA 6 itch",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2-and-old-grand-theft-auto-games-surge-on-steam-as-pc-players-look-to-scratch-gta-6-itch-while-rockstar-hopefully-works-on-a-port/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-11-30T11:54:16+00:00",
+   "seen": "2026-11-30T12:01:21+00:00",
+   "summary": "Even Manhunt had its peak after GTA 6 launched",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "where is the super mario easter egg in gta 6 location explained",
    "title": "Where is the Super Mario Easter egg in GTA 6? Location explained",
