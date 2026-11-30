@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T13:31:59+00:00",
- "started": "2026-11-30T13:31:55+00:00",
+ "updated": "2026-11-30T13:36:59+00:00",
+ "started": "2026-11-30T13:36:56+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T13:31:56+00:00"
+   "checked": "2026-11-30T13:36:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-11-30T13:31:56+00:00"
+   "hits": 47,
+   "checked": "2026-11-30T13:36:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 29,
-   "checked": "2026-11-30T13:31:56+00:00"
+   "hits": 52,
+   "checked": "2026-11-30T13:36:57+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T13:31:57+00:00"
+   "checked": "2026-11-30T13:36:57+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T13:31:57+00:00"
+   "checked": "2026-11-30T13:36:57+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T13:31:57+00:00"
+   "checked": "2026-11-30T13:36:57+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T13:31:57+00:00"
+   "checked": "2026-11-30T13:36:58+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T13:31:58+00:00"
+   "checked": "2026-11-30T13:36:58+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 8,
-   "checked": "2026-11-30T13:31:58+00:00"
+   "hits": 7,
+   "checked": "2026-11-30T13:36:58+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T13:31:58+00:00"
+   "checked": "2026-11-30T13:36:58+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T13:31:59+00:00"
+   "checked": "2026-11-30T13:36:58+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T13:31:59+00:00"
+   "checked": "2026-11-30T13:36:58+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T13:31:59+00:00"
+   "checked": "2026-11-30T13:36:58+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T13:31:59+00:00"
+   "checked": "2026-11-30T13:36:59+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto vi soundtrack becomes first video game album to debut at number one on billboard 200",
+   "title": "Grand Theft Auto VI soundtrack becomes first video game album to debut at Number One on Billboard 200",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTnpyX3dsZFVQeXJKVEd2MGd2RFl1aG1rcWJPS3FLQWNBVDZRc05FVWlYeExUYllxV0FGU1RyWU84WjU2Rm1lSFdPVHFOSjZ2R0M3SlltUFAxeGpEVWpYeC14emlhUjFENzVsSE5xeFNZdEY4WnViZ2hkTVRkSEpsQm5YR2ZOZndMdG5JTFFKa090NHc5bWtJX3dpNldEV3lZWDMxNm5BS29LVF9aZlptQnM1Z2tRZU5qRnRVMnFuUzJ2c1MtT0ZxTDQ5Ul9IUGNjX0JsaE40M1RyY3pzVXQ2b0x3?oc=5",
+   "outlet": "Contactmusic.com",
+   "via": "Google News",
+   "published": "2026-11-30T13:35:15+00:00",
+   "seen": "2026-11-30T13:36:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "if you love grand theft auto vi there s one movie you need to watch next",
+   "title": "If You Love 'Grand Theft Auto VI,' There's One Movie You Need to Watch Next",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU3g4UTdKdERGTGhoamxRQ0ZLSUJyWnpoTVBRZVlBeUVaSUNzOHBybUdQTmxRQUdsLThoNmFoY2FmY1VZQkRSUThYQVpFX2xSNFd3aUlPX2FyT3Zud2J6cUVOOWxKcGNDWHBPdGIzMDJmb005VGsyQzUxb2xlSml2SUlfaC1UeEszVFBv?oc=5",
+   "outlet": "Lifehacker",
+   "via": "Google News",
+   "published": "2026-11-30T13:30:00+00:00",
+   "seen": "2026-11-30T13:36:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 pc port developer admits claude is the one doing this as the port scene turns on itself",
    "title": "GTA 6 PC port developer admits 'Claude is the one doing this' as the port scene turns on itself",
@@ -151,6 +175,30 @@
    "summary": "",
    "topic": "Players",
    "record": true
+  },
+  {
+   "id": "the jaguars celebrate win with perfect gta 6 meme",
+   "title": "The Jaguars celebrate win with perfect 'GTA 6' meme",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03Mk0xZmlWTndsa3c5VXNxemdUNUc0X0ZMNVlZeEpybDFPbWhNVnFiczhGamhLTmp1ajVXY1cwZW9xTEJsdUVyMGQtXzFORUd4YXUzMlExaGV3azctTnhqYW5SZkw?oc=5",
+   "outlet": "Fresno Bee",
+   "via": "Google News",
+   "published": "2026-11-30T13:17:00+00:00",
+   "seen": "2026-11-30T13:36:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "comedian says she kept her gta 6 role secret from her husband for two years",
+   "title": "Comedian Says She Kept Her GTA 6 Role Secret From Her Husband for Two Years",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOTNleHUzSllXNWxuYndDV0dOcU0tbUpUVk1nUVlOcE9ONWZRcUI2aDBsMGU1WDhtbzFyeVliZ1lvcVpfcEo4Ny1KSUdmMlJuWkZyaUJaU3VwTGRZNHdkLXNNQkVSc0ZCZTlfdGJNbVlpSE9Rc0J6ald0RzFZN19lZkk1aVJScHlUU09LWTItV2VQQ2ZMbzFuZ0VQZHV4ZzhFMFVRVjVRZ3dXMG8?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-11-30T13:15:35+00:00",
+   "seen": "2026-11-30T13:36:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 patch removes first person mode glitch",
@@ -306,6 +354,18 @@
    "seen": "2026-11-30T12:51:42+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rblx stock upgraded da davidson says gta vi concerns feel well understood sees ai driven growth ahead",
+   "title": "RBLX Stock Upgraded: DA Davidson Says GTA VI Concerns 'Feel Well Understood,' Sees AI-Driven Growth Ahead",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ2dEcnJvUHM4aHgwOTJldFpxekFOaXRZblhsX3o5MTJQbThzeFN2Vm5mR2ItbHM3eEk0bWl4RXhRYWplU0QtZ253NkE5Tk5xdTVrX1I2eW9ZdVlXa2twUWFUcVN1X2RuYnpsRkgwQkdNUlZIQUVLajMwckx4MGV5MmRGc1V0OVkyM3VUb2x4dGdmVGpvM2JKR3BCcDVEaEpGWk1MWmt3NGtIWjlyN012bFMybm9QeXpNZW12WV9xRTFZSXB4b2ZIWHFqZU5KVzFEaVNHTno4MTF5MVNkRFI4eXV5cWlnRThnVmd2RFQzMTJWeVZ5?oc=5",
+   "outlet": "TradingView",
+   "via": "Google News",
+   "published": "2026-11-30T12:39:21+00:00",
+   "seen": "2026-11-30T13:36:56+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -700,6 +760,18 @@
    "via": "Google News",
    "published": "2026-11-30T11:55:00+00:00",
    "seen": "2026-11-30T12:26:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "new gta 6 update fixes hundreds of bugs across leonida",
+   "title": "New GTA 6 Update Fixes Hundreds of Bugs Across Leonida",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3U4Q3V0NlB2dGlaQWhQZXpRczNXbm9qd0l2S3dtV2E4STVQU2JmSUpNM1pCRWtTVEREQzR0MDBwR3V6SDN4R3dGQmVwOG1TeVJnYTVDalgyUFdfbENsZEpGUDRkaWtKUnllUUUza2p5MHVBZDN4bnowNnV0akVpSDZUdXRPSUQ1cHc?oc=5",
+   "outlet": "GameWatcher",
+   "via": "Google News",
+   "published": "2026-11-30T11:55:00+00:00",
+   "seen": "2026-11-30T13:36:56+00:00",
    "summary": "",
    "topic": "News",
    "record": false
