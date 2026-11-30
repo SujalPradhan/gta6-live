@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T20:19:33+00:00",
- "started": "2026-11-30T20:19:29+00:00",
+ "updated": "2026-11-30T20:24:32+00:00",
+ "started": "2026-11-30T20:24:28+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T20:19:29+00:00"
+   "checked": "2026-11-30T20:24:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 65,
-   "checked": "2026-11-30T20:19:30+00:00"
+   "hits": 60,
+   "checked": "2026-11-30T20:24:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-11-30T20:19:30+00:00"
+   "hits": 52,
+   "checked": "2026-11-30T20:24:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T20:19:30+00:00"
+   "checked": "2026-11-30T20:24:30+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T20:19:30+00:00"
+   "checked": "2026-11-30T20:24:30+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-11-30T20:19:31+00:00"
+   "checked": "2026-11-30T20:24:30+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-11-30T20:19:31+00:00"
+   "checked": "2026-11-30T20:24:31+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-30T20:19:31+00:00"
+   "checked": "2026-11-30T20:24:31+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-11-30T20:19:31+00:00"
+   "checked": "2026-11-30T20:24:31+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T20:19:32+00:00"
+   "checked": "2026-11-30T20:24:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T20:19:32+00:00"
+   "checked": "2026-11-30T20:24:32+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T20:19:33+00:00"
+   "checked": "2026-11-30T20:24:32+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T20:19:33+00:00"
+   "checked": "2026-11-30T20:24:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T20:19:33+00:00"
+   "checked": "2026-11-30T20:24:32+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s perfect first heist is burdened by one imperfect minigame",
+   "title": "GTA 6’s “Perfect” First Heist Is Burdened By One Imperfect Minigame",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0xNR0lHMWNrVFFsLW5kemdEYUNLNUd0UVlHWVA1NmJ0S09NM3NrU3MwckwweDdDVTg1ZDlmc3NuUzJ5N05CcnpQdE5JejdIQTc5UmFFT0hVczcwQUh4bHBwTGdlTldIc3R5UlJlaXZIUDZIR20wMGhEQXRKRWkwZlpMeE9YRXY4QS1CU1d1WXprUm82SW1fakpsalpmd2ky?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-11-30T20:21:54+00:00",
+   "seen": "2026-11-30T20:24:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "finding famous skate spots in gta 6",
+   "title": "FINDING FAMOUS SKATE SPOTS IN GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVW85NmVWS251YVVfOVBETFJDV2hsTlRzMTZKNUpfU0oyWjd3WVB1OWdsNjNfNTA1dzZrT3ptME9RWURxeU8wdHNoNGJIQWRyeHU4ZWZ1bVgyY2NrVUx0Ml9BNTZfX2hqSXA1a2FuY0RteHhEeWNXUEZXRkRWMEdYdHRGX0c1ZHNhU1NGdkxzcTVvczlUeDBwNHJR?oc=5",
+   "outlet": "Jenkem Magazine",
+   "via": "Google News",
+   "published": "2026-11-30T20:19:12+00:00",
+   "seen": "2026-11-30T20:24:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "take two interactive and gaming stocks outlook amid gta vi",
+   "title": "Take-Two Interactive and gaming stocks outlook amid GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZVNteHo4Snd3Qk9FenFHQjJOVWhaY1pJdDJkODN2UWR0dEN6RzlldHhpcC1DZzZyN2hQVUJIYks2MDhiUmozTGtnT282QUFCZ2lZREJWc3c3TTJ2aGNSR2ZEd0phdGw4Zk5JUUpja25hYXhZTEdnanNkanRkV0NLdlZuSk5wenlicnUwck9yVTRsMVlNQ1kxeGVwY0NsRWlUMGY3ZmV1M2NycHhkbllHZ1FLWFEzQ2ZDN1VR?oc=5",
+   "outlet": "Investing.com",
+   "via": "Google News",
+   "published": "2026-11-30T20:19:00+00:00",
+   "seen": "2026-11-30T20:24:28+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "gta 6 launch pulled gym visits down could the dip last through the holidays",
    "title": "GTA 6 Launch Pulled Gym Visits Down — Could the Dip Last Through the Holidays?",
@@ -114,6 +150,18 @@
    "seen": "2026-11-30T20:19:29+00:00",
    "summary": "",
    "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "gta 6 will be getting sideways expansion dlc sooner than you think",
+   "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJVFg3Q2R1bHItWlpPc1JIeUpqOHdQU2tlLXh3UTBFclNmQ2h4MmZBT0dIaWwyUTllczlJTFJ4bjQ0aDVnZEQydDdqZ05HSUV4YnpKZTR1MEVNc0o2Vm1ZUlo0aXJSeHFxMjNaMmRRUU8zaWZIMkZ3?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-11-30T20:14:23+00:00",
+   "seen": "2026-11-30T20:24:28+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
