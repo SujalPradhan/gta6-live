@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T14:37:20+00:00",
- "started": "2026-11-30T14:37:16+00:00",
+ "updated": "2026-11-30T14:42:24+00:00",
+ "started": "2026-11-30T14:42:20+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T14:37:17+00:00"
+   "checked": "2026-11-30T14:42:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-11-30T14:37:17+00:00"
+   "hits": 49,
+   "checked": "2026-11-30T14:42:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 52,
-   "checked": "2026-11-30T14:37:18+00:00"
+   "hits": 30,
+   "checked": "2026-11-30T14:42:22+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T14:37:18+00:00"
+   "checked": "2026-11-30T14:42:22+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T14:37:18+00:00"
+   "checked": "2026-11-30T14:42:22+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T14:37:18+00:00"
+   "checked": "2026-11-30T14:42:22+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T14:37:18+00:00"
+   "checked": "2026-11-30T14:42:23+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T14:37:19+00:00"
+   "checked": "2026-11-30T14:42:23+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T14:37:19+00:00"
+   "checked": "2026-11-30T14:42:23+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T14:37:19+00:00"
+   "checked": "2026-11-30T14:42:23+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T14:37:19+00:00"
+   "checked": "2026-11-30T14:42:24+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T14:37:19+00:00"
+   "checked": "2026-11-30T14:42:24+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T14:37:19+00:00"
+   "checked": "2026-11-30T14:42:24+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T14:37:20+00:00"
+   "checked": "2026-11-30T14:42:24+00:00"
   }
  },
  "items": [
+  {
+   "id": "online red dead redemption 2 steam exceeded 105 users due to the lack of gta 6 on pc",
+   "title": "Online Red Dead Redemption 2 Steam exceeded 105 users due to the lack of GTA 6 on PC.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX044N3E1enhPUHdXWUxMWVp0VnlmNWxSbW5XWDZxcEhYSFFKdEJ3MUpBNFFqZHJIaHBfbEJaS19nMDNPMnJnTDVpU29zV01nVUh2UnZZTTBTVExJM2lkTVl6ajk3TkM2Q0NNem9DN3U1UTZuZDNhRmZTZHpZS0Zjdkw1X19pN200c1BVNUdXMXVINmZwUnZkU2RMbmFLMEN1V1dTSVVoY2pXazBpUDhvMHhxMVFkcFRzN1NNR05KOHN2OVNWWTg1dg?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-11-30T14:35:04+00:00",
+   "seen": "2026-11-30T14:42:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 tops ps5 with 43 8 million weekly players",
+   "title": "GTA 6 Tops PS5 With 43.8 Million Weekly Players",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWowdGJwOXdzLW8zYUhVV0J1WHdLZHVUV0h2bjNzUmVNUkU3NmJiM3d6dDcxaEx1bEtTZkZCZE5HTmFQX19yQlV0d1RBc1VhcGx2ZDd0RzF5MGQxc2NMMkVxOGJKSloyVTJKaGszbW91T3pIV1hLbWxRWi1sVGEzR0pPNU5sdw?oc=5",
+   "outlet": "destroy all fanboys!",
+   "via": "Google News",
+   "published": "2026-11-30T14:34:28+00:00",
+   "seen": "2026-11-30T14:42:21+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": true
+  },
   {
    "id": "gta 6 s new ps5 and xbox update fixes blocked missions and crashes and rockstar says one bug needs a restart",
    "title": "GTA 6’s new PS5 and Xbox update fixes blocked missions and crashes — and Rockstar says one bug needs a restart",
@@ -139,6 +163,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "man claiming to be gta vi s jason duval arrested after dc crime spree",
+   "title": "Man claiming to be GTA VI’s ‘Jason Duval’ arrested after DC crime spree",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFhfVU1uU0EyS0dpaUhMTUIzTXJkckJ5YlR5UVNELXJ6cVFpaWFQc2xSdE5tT1lvMWVnTVRnNDJYYlpnY3JFcnhRZ2syUlJRaWRPVlRfcXhtWGpOSEFaZmY1bGp3NnBkTkU4dWhrbWVTNVplcm52RUpGYUZGbmVOUENLeGk4NUpta3doZmdubk91cVZXQTBWVzVyNW90M3JMVWtUYVhNTlJwN1pfdU1RQy1hNWJhczk5QWdOQ1Q1Vk95OE3SAcgBQVVfeXFMTjdwUlRzRDVrcGpnN3FoMk9NeGpyZ0ZsRkN2Rm9hUWZ2UkI5enJxZWdBSDI3bVVWRS1rUnJXSUl6clhkdjNZYWthMWtBbUVyUlJja01DbUhvUlZIV2gxWklEZzVGSk5PamtZbUxLYms5THlWTnVLTEJZVlRUNTJ2TGtxd3NVcURKUzhnQkR0WXN4b0xZTWYtUHNkSnN1LTNCUDdYalJOOGVDUXZFbnZXVWkzb2hCcWNIRC1RRDgtMTNnaWlQX3BZZzg?oc=5",
+   "outlet": "DC News Now",
+   "via": "Google News",
+   "published": "2026-11-30T14:26:50+00:00",
+   "seen": "2026-11-30T14:42:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "this is what gta vi looks like on a 10 year old geforce gtx 1060",
