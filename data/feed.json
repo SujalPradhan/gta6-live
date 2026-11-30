@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T12:16:27+00:00",
- "started": "2026-11-30T12:16:22+00:00",
+ "updated": "2026-11-30T12:21:35+00:00",
+ "started": "2026-11-30T12:21:31+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-11-30T12:16:23+00:00"
+   "hits": 100,
+   "checked": "2026-11-30T12:21:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-11-30T12:16:23+00:00"
+   "hits": 40,
+   "checked": "2026-11-30T12:21:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 51,
-   "checked": "2026-11-30T12:16:24+00:00"
+   "checked": "2026-11-30T12:21:32+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T12:16:24+00:00"
+   "checked": "2026-11-30T12:21:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T12:16:24+00:00"
+   "checked": "2026-11-30T12:21:33+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T12:16:26+00:00"
+   "checked": "2026-11-30T12:21:33+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T12:16:26+00:00"
+   "checked": "2026-11-30T12:21:33+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T12:16:26+00:00"
+   "checked": "2026-11-30T12:21:33+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T12:16:26+00:00"
+   "checked": "2026-11-30T12:21:33+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T12:16:27+00:00"
+   "checked": "2026-11-30T12:21:34+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T12:16:27+00:00"
+   "checked": "2026-11-30T12:21:34+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T12:16:27+00:00"
+   "checked": "2026-11-30T12:21:34+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T12:16:27+00:00"
+   "checked": "2026-11-30T12:21:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T12:16:27+00:00"
+   "checked": "2026-11-30T12:21:35+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 bravado gauntlet hellfire location",
+   "title": "GTA 6 Bravado Gauntlet Hellfire location",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YNjdaTDBneHphNnh1bE9ORDBkR2I3bU9WcVlUMC1zdF83MjBkOEJza0psRTFkUlZmNzhrNHVXRmZSYmxVM0haZ1VQTDRsMXFPT1pCTW1fTXVRQU52QjNQU19NYnlqcklTQXp0MTVTSHlxdzBF?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-11-30T12:14:50+00:00",
+   "seen": "2026-11-30T12:21:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi soundtrack makes history as first video game album to top billboard 200",
    "title": "GTA VI Soundtrack Makes History as First Video Game Album to Top Billboard 200",
@@ -163,6 +175,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "grand theft auto vi the album is the first game soundtrack ever to hit no 1 on the billboard 200 with 165k first week units",
+   "title": "Grand Theft Auto VI: The Album Is the First Game Soundtrack Ever to Hit No. 1 on the Billboard 200, With 165K First-Week Units",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1NtUGJkWjB0Q28xaGpMTHc2WGxDSm9JSUJIN0VQZWI0RXljS0xMemtFbHlMWkdGTUowX2UzVmVUc3pVVVF6YWw5Q2JvdEsyZlJlNkhldTlnbjNIZUhqTDNlTWJBTFdveGdDUlVSbjEwcXA1RV9WRFBGMERReTZoTmY5SnJ5a3FjRlVzdk1wbER4c3B5VVl3d0h5OFFFNWvSAaQBQVVfeXFMTnppX08zSHFpNXFZWkNCbmJibzRxTkpxTnF6MTFZOFd5Z1VFQ01RcEp2a0VNa1RvOThSUmtiRnV3MXBVVjdjYXhoTzk1bUwtNjRJRk5sZnFwU0xLeS05dW8xdXJaRFVUUmNoQzlpZXd3UlpwLWw2TVV1TVN1RloxSENWa3ZXV2d2YlZKNlRObC1oTTBFazVjZmJJZlR2azJjU2NWWWw?oc=5",
+   "outlet": "Wccftech",
+   "via": "Google News",
+   "published": "2026-11-30T12:00:00+00:00",
+   "seen": "2026-11-30T12:21:32+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
   },
   {
    "id": "gta 6 just got its biggest free update yet",
