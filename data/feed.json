@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T18:33:54+00:00",
- "started": "2026-11-30T18:33:50+00:00",
+ "updated": "2026-11-30T18:38:53+00:00",
+ "started": "2026-11-30T18:38:50+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T18:33:50+00:00"
+   "checked": "2026-11-30T18:38:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 57,
-   "checked": "2026-11-30T18:33:51+00:00"
+   "checked": "2026-11-30T18:38:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-11-30T18:33:51+00:00"
+   "hits": 51,
+   "checked": "2026-11-30T18:38:51+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-11-30T18:33:52+00:00"
+   "hits": 5,
+   "checked": "2026-11-30T18:38:52+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T18:33:52+00:00"
+   "checked": "2026-11-30T18:38:52+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-11-30T18:33:52+00:00"
+   "checked": "2026-11-30T18:38:52+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-11-30T18:33:52+00:00"
+   "checked": "2026-11-30T18:38:52+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 17,
-   "checked": "2026-11-30T18:33:53+00:00"
+   "hits": 16,
+   "checked": "2026-11-30T18:38:52+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T18:33:53+00:00"
+   "checked": "2026-11-30T18:38:52+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T18:33:53+00:00"
+   "checked": "2026-11-30T18:38:53+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T18:33:54+00:00"
+   "checked": "2026-11-30T18:38:53+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T18:33:54+00:00"
+   "checked": "2026-11-30T18:38:53+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T18:33:54+00:00"
+   "checked": "2026-11-30T18:38:53+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T18:33:54+00:00"
+   "checked": "2026-11-30T18:38:53+00:00"
   }
  },
  "items": [
+  {
+   "id": "waiting for gta 6 online here s when you may be able to play with friends",
+   "title": "Waiting for GTA 6 Online? Here's When You May Be Able to Play With Friends",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmpGbWNqUExvNmJybG52bnAwaXlnMnE0VWhOUDR5X01zUDk4dTh0RGR6NTlmTWYwTkJ0N3U2N0pJV1Fld3haTndTZng3dUNTSFJVcjVSelM4QXJ6WkE0UkFRU0tzdTBtRng0V3UyQkQ2c0I4LWlXQmJsczZrandTeEpGVkVjNlFtYmpHSVFwZlBiRFdrUE4yVlYtZTBZY3JxSzJyRGFfXzNfUQ?oc=5",
+   "outlet": "PCMag",
+   "via": "Google News",
+   "published": "2026-11-30T18:37:18+00:00",
+   "seen": "2026-11-30T18:38:51+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 accounted for over 40 of all us ps5 and global xbox series playtime in its launch week",
+   "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkUxMGR5ME1IMVJyVUpmVVBpSllSenpQNHdIVlpadjNSZnJVeGdwUkF4TjRKZ2hITTRCQ0RxYXFZRTBQLS1ZS3JXcU5ycU1fb3NyZVV4anF2ZXF0V1FPSFJNYnVWc2VkWFNJNTYzY2wyalpjS3Y2U05QSWQ1YnRsWGF6ckxMbjlUbEZNcUU4b3RTLURycUZ6ZzRsTW02RThiazUxdEFIaEpyUU5tUl9qdjcwWC00TEdRLU14cVdDMA?oc=5",
+   "outlet": "GamesIndustry.biz",
+   "via": "Google News",
+   "published": "2026-11-30T18:35:30+00:00",
+   "seen": "2026-11-30T18:38:51+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto 6 is likely to only get bigger in the future",
    "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
@@ -125,6 +149,18 @@
    "published": "2026-11-30T18:25:27+00:00",
    "seen": "2026-11-30T18:28:57+00:00",
    "summary": "Learn how to complete the obstacle course, pull the lever and unlock the Stamina boost and secret tattoo.",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 crossed 40 percent of all playtime on ps5 and xbox series x s last week",
+   "title": "GTA 6 Crossed 40 Percent of All Playtime on PS5 and Xbox Series X/S Last Week",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZGUwdlk0U2I4R19peVFIa1l3RmQwbWUxVllaemFDWjRqbVNrYXNBZ1JReEVXNldxZjJWSGRhZmt5SUNmTkZLNTdDTHJOOGZxSW1rZmYzZmE3Q28zZW1mNldtSEJKUmVTNWw4dl9hc2MxQk9WSjVIRHk1OHJKX3pNdk8ycFJ0bGtQdGNMamVpamdBdC1BZmRLS0JmRUJ1MnhGUkE?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-11-30T18:23:24+00:00",
+   "seen": "2026-11-30T18:38:51+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
