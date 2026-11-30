@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T09:59:56+00:00",
- "started": "2026-11-30T09:59:51+00:00",
+ "updated": "2026-11-30T10:00:40+00:00",
+ "started": "2026-11-30T10:00:37+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-11-30T09:59:52+00:00"
+   "checked": "2026-11-30T10:00:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 32,
-   "checked": "2026-11-30T09:59:52+00:00"
+   "hits": 46,
+   "checked": "2026-11-30T10:00:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 28,
-   "checked": "2026-11-30T09:59:52+00:00"
+   "hits": 52,
+   "checked": "2026-11-30T10:00:38+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T09:59:53+00:00"
+   "checked": "2026-11-30T10:00:38+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T09:59:53+00:00"
+   "checked": "2026-11-30T10:00:38+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T09:59:53+00:00"
+   "checked": "2026-11-30T10:00:39+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-11-30T09:59:54+00:00"
+   "checked": "2026-11-30T10:00:39+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-30T09:59:54+00:00"
+   "checked": "2026-11-30T10:00:39+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T09:59:54+00:00"
+   "checked": "2026-11-30T10:00:39+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:59:55+00:00"
+   "checked": "2026-11-30T10:00:40+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:59:55+00:00"
+   "checked": "2026-11-30T10:00:40+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T09:59:55+00:00"
+   "checked": "2026-11-30T10:00:40+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:59:55+00:00"
+   "checked": "2026-11-30T10:00:40+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T09:59:56+00:00"
+   "checked": "2026-11-30T10:00:40+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 fomo sends red dead redemption 2 to its biggest ever steam player count",
+   "title": "GTA 6 FOMO Sends Red Dead Redemption 2 To Its Biggest-Ever Steam Player Count",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUozVDgyU2NiY2ZMMjJMYTBuZVF3RXJQaWJJY2IxbHBtZXN0c013TFdwd2twNEwzdUt0LXRHSEhJcEhXYk42ZFJBdmlpOUY1cENPTVNPZzIyTV9yS2xtSGRjQ0ZuOU56ZlRlVFdyZXVlMDc5N3FTODI1djJBT3hFSFA1aW5kRUJlekp1SElhR2ZmLU9ONHBhZDYtelhSbG56R1NfLTM0OWxXeGYzdFpPUFRDSlUxSHVKLXhN0gHAAUFVX3lxTE5pXzMtTWx5XzFGLVUySk1qSTg3a3Z5Sml0eXgzcXl2NmRmWXV6eGFPb2RlRnNjYWFfLXUtU21NRG9CYzllamJoUldHY0VqOEkwWDVOVEoyZ180bk95RHhiZ0VLa2xIeEFYa3hEb3BSV1UwOU85WEROOGh4X3BDTVg4b2RoR3hXNTFZakpGdnhrcWZCLVYwV0prSS1EMFczcTc5Q0xEZFRNX2JQa1RPOTVNOXpkTzExSU1HYUNSaDBmSw?oc=5",
+   "outlet": "News18",
+   "via": "Google News",
+   "published": "2026-11-30T09:53:21+00:00",
+   "seen": "2026-11-30T10:00:38+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": true
+  },
   {
    "id": "i don t know if this is part of a gta vi mission but it does such a good job of explaining so much of what goes on online writer mhedi",
    "title": "I don't know if this is part of a GTA VI mission, but it does such a good job of explaining so much of what goes on online. 😂 Writer: Mhedi",
