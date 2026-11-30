@@ -1,109 +1,157 @@
 {
- "updated": "2026-11-30T15:02:38+00:00",
- "started": "2026-11-30T15:02:30+00:00",
+ "updated": "2026-11-30T15:07:36+00:00",
+ "started": "2026-11-30T15:07:32+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-11-30T15:02:30+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-11-30T15:07:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-11-30T15:02:31+00:00"
+   "hits": 46,
+   "checked": "2026-11-30T15:07:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-11-30T15:02:31+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 32,
+   "checked": "2026-11-30T15:07:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T15:02:32+00:00"
+   "checked": "2026-11-30T15:07:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T15:02:32+00:00"
+   "checked": "2026-11-30T15:07:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T15:02:36+00:00"
+   "checked": "2026-11-30T15:07:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-11-30T15:02:36+00:00"
+   "hits": 8,
+   "checked": "2026-11-30T15:07:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T15:02:36+00:00"
+   "checked": "2026-11-30T15:07:35+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T15:02:37+00:00"
+   "checked": "2026-11-30T15:07:35+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T15:02:37+00:00"
+   "checked": "2026-11-30T15:07:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T15:02:38+00:00"
+   "checked": "2026-11-30T15:07:36+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T15:02:38+00:00"
+   "checked": "2026-11-30T15:07:36+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T15:02:38+00:00"
+   "checked": "2026-11-30T15:07:36+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T15:02:38+00:00"
+   "checked": "2026-11-30T15:07:36+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 tips to win races and beat the rubberbanding",
+   "title": "GTA 6: Tips To Win Races (and Beat the Rubberbanding)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOVVDTUNzNDJLeGFsb3puMmk5Nl9wVm9mZHJmbk1lVk50cFd5WkdXQ1R4UTBVT0ZHQm9YSGRGR0xhSVZ2aGFnWWo1bFZ5bDJNLXdGQ3NxdVNmZ0pTcm1GUDM4YkYtVC1jTmFMZ2Fuel9xVDBZWEpIMDZELWJtSlkyY2VmVS12N1E?oc=5",
+   "outlet": "Cultured Vultures",
+   "via": "Google News",
+   "published": "2026-11-30T15:00:13+00:00",
+   "seen": "2026-11-30T15:07:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 update fixes over 100 bugs and issues",
+   "title": "GTA 6 Update Fixes Over 100 Bugs and Issues",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnpNNjBTaDdidVlsZHFKX2tpTU9lNmRnTHVXWFNyY1FxREl2dFBWZ1NFejg3M1hrUTJGSlZsNVdYdTNFVk9YTXVYUnlGSkZjeUJUb05OalFiZmc1bzVhQkZudGViSENtYTVXaWh5YWhFcTloVlZCVjljaExBdzYtWTI5WjZ2c0w0MEstcg?oc=5",
+   "outlet": "VGChartz",
+   "via": "Google News",
+   "published": "2026-11-30T14:59:37+00:00",
+   "seen": "2026-11-30T15:07:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to get a karin contender in gta 6",
+   "title": "Where to get a Karin Contender in GTA 6",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-karin-contender/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-11-30T14:59:34+00:00",
+   "seen": "2026-11-30T15:07:34+00:00",
+   "summary": "The GTA 6 Karin Contender is one of the more resilient trucks in the game, so pick one up for yourself",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi becomes first game soundtrack to top album chart",
+   "title": "'GTA VI' Becomes First Game Soundtrack To Top Album Chart",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFkwUkVPaFpsaWtvb3A5bEo1b2o5VmNfV2tHQ0FIM1BIZDBkLUtSWHh3ZWttODhmYWtQb1RZZjB5T0NfdTh3N0hXb3loemtmSVlMRTVkNGU0SDgwNWQxQmV1b2UwdnA2VU01WEdacVlwaG93bTdmNUk4NUZnQjNrNGVSeE8zcGdzaW1lSVZJZHQ0RlNV?oc=5",
+   "outlet": "Stereogum",
+   "via": "Google News",
+   "published": "2026-11-30T14:59:00+00:00",
+   "seen": "2026-11-30T15:07:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "can you still play gta 6 in first person the november 30 update removed the phone glitch",
    "title": "Can you still play GTA 6 in first person? The November 30 update removed the phone glitch",
@@ -126,6 +174,18 @@
    "seen": "2026-11-30T14:57:25+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi the album debuts at no 1 on billboard 200 with 165 000 units",
+   "title": "Grand Theft Auto VI: The Album Debuts at No. 1 on Billboard 200 With 165,000 Units",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdTJFSm5NTnFWZjVhZll5UFZvUTZncWJqNkRfQUQ1NGFETFpvWTBJbFN5WFBLRG5FUlZqRnRmSnFrSGFuUERmVnJpVmotNEpFcV9kcTloS0FLRlhSYmhGRGdGU3VCV0diVkt3UGtoY3BoaExoYTBodUY2YUREUUlMRzVJMFBQLWgtUmQ2aHE3ejBnOG9LS3FjZ3h1eHV3M3NpNngtX3d2alJaMmFMbHI3Qk5STEFVTVZBUTFlZkVwTXpRVU1EeDNFQw?oc=5",
+   "outlet": "DancehallMag",
+   "via": "Google News",
+   "published": "2026-11-30T14:52:34+00:00",
+   "seen": "2026-11-30T15:07:32+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -165,6 +225,30 @@
    "record": false
   },
   {
+   "id": "gta 6 all missables in chapter 2",
+   "title": "GTA 6: All Missables In Chapter 2",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBleW9MWm5iNUN2RHB3NjBwNGtKRDFWN3VJNy1YNUQ3QmR0UHRWM2tiNWhxRERfcnlGS0hDNEk1YkZEaWxJN3ZMeW1VTEhkdWptakhHV3pTQ0RrZXBmTHY5eDVDMkVfU213ZEM1RkxQcDNSOEZQdDBnWXI5d3lGaWs?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-11-30T14:45:20+00:00",
+   "seen": "2026-11-30T15:07:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 player complains about buying lucia flowers i signed up to be a criminal",
+   "title": "GTA 6 Player Complains About Buying Lucia Flowers: ‘I Signed Up to Be a Criminal’",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb3RoT1lpVUZBQmR3dGotdkpsSVNiM3lnOXBxUVdUa2xLVmg4QmY4b1Vxdm4tZHZzczJKUElQcGNWUTFyOXRpUzk1WE1LUXRFbVpBS055cDR0RFdrbE5hUEZXMV9GQjAxZEszWHYtbTh0MVo1OExrMWthcTRJeGZsY0xKc2tQQ1JjRFpz?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-11-30T14:45:17+00:00",
+   "seen": "2026-11-30T15:07:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 player pulls off a getaway straight out of a ryan gosling movie",
    "title": "GTA 6 player pulls off a getaway straight out of a Ryan Gosling movie",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbC1hUXFHR1JrUzBHNkxvTUlEQ1RMSlpkZkl0MXByYURVZ2VvQ1FTZkRGY2J2bU52aHk3RG82RXBwaGk5ZjVneWRpN2g5Nk1XR3BlZE93OEJFS3djU0lqQVJoRzBRSXY1d09iRmN3NlNobF9TNzc2bG85Tnp2V2pvSk5WdTVOTEhZUTl4eE56dElBLXRwdk12Y0lQWHJZUllFRmw4MmxMeFpaZUpfRm5GNjRFRXY?oc=5",
@@ -184,6 +268,18 @@
    "via": "Google News",
    "published": "2026-11-30T14:42:31+00:00",
    "seen": "2026-11-30T14:47:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 developers made 3 versions of all item interactions for jason lucia",
+   "title": "GTA 6 Developers Made 3 Versions of All Item Interactions for Jason & Lucia",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb1Q3eFpvRzFTUC0xNWpLOXpJUDNwUXR5NjgybTREckVGUHpvV01FQ0gxS1lzUmREOXlLMTd0UnRXRkU4S2Z4d3p0Tkd5VGQ0S1g3OHI1NzJGck1iSHc0dmlwdzhUWUFUMTg4akhyb3JpdTBhYWtXMnA1NkpOV3Nyek93a0V6aHNCR05BZ1lEVzR6U19lUGpzbnlsbU8?oc=5",
+   "outlet": "80 Level",
+   "via": "Google News",
+   "published": "2026-11-30T14:42:31+00:00",
+   "seen": "2026-11-30T15:07:32+00:00",
    "summary": "",
    "topic": "News",
    "record": false
