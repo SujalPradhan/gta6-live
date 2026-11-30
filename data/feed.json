@@ -1,109 +1,145 @@
 {
- "updated": "2026-11-30T13:01:46+00:00",
- "started": "2026-11-30T13:01:43+00:00",
+ "updated": "2026-11-30T13:06:52+00:00",
+ "started": "2026-11-30T13:06:48+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-11-30T13:01:44+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-11-30T13:06:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T13:01:44+00:00"
+   "checked": "2026-11-30T13:06:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 52,
-   "checked": "2026-11-30T13:01:44+00:00"
+   "hits": 30,
+   "checked": "2026-11-30T13:06:49+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T13:01:45+00:00"
+   "checked": "2026-11-30T13:06:49+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T13:01:45+00:00"
+   "checked": "2026-11-30T13:06:50+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T13:01:45+00:00"
+   "checked": "2026-11-30T13:06:50+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T13:01:45+00:00"
+   "checked": "2026-11-30T13:06:50+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T13:01:45+00:00"
+   "checked": "2026-11-30T13:06:50+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T13:01:45+00:00"
+   "checked": "2026-11-30T13:06:51+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T13:01:46+00:00"
+   "checked": "2026-11-30T13:06:51+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T13:01:46+00:00"
+   "checked": "2026-11-30T13:06:52+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T13:01:46+00:00"
+   "checked": "2026-11-30T13:06:52+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T13:01:46+00:00"
+   "checked": "2026-11-30T13:06:52+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T13:01:46+00:00"
+   "checked": "2026-11-30T13:06:52+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi hits 16fps on a 4gb nvidia geforce gtx 1650 despite its lack of ray tracing hardware",
+   "title": "GTA VI hits 16fps on a 4GB Nvidia GeForce GTX 1650, despite its lack of ray tracing hardware",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11bFR1dExRMVBHOC1rR2cxWmVzXzYyQWRRaUQ2ZEZQRmdSaVhxb0dyQU5GM2FPV2Q5cWZBM2k1d0RaYUxDTW1vdFBtdmxRdTZBck4zcHVudUJlSXJ3QTJpS2VCaXgwUDhSSjB0SktR?oc=5",
+   "outlet": "Club386",
+   "via": "Google News",
+   "published": "2026-11-30T12:57:54+00:00",
+   "seen": "2026-11-30T13:06:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gamers find rick ross mansion on grand theft auto vi",
+   "title": "Gamers Find Rick Ross Mansion on ‘Grand Theft Auto VI’",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSlE4VEtTdVFlSjVxSE9QWVJ1RllMVVhVXzdENUVGdzNpYWVNVTRuVE9JRHYzNzFnRS1zZklkMnBidldyVG9tblE4V3YwQ3pNdk1IaHYtcWh3TXk4TWFjbWo5NUQ0Z2lkYldiVndXUURwOEUyVkJTZWF2Mmh5STZHbG94cmRSV2RrUG1jTERKZw?oc=5",
+   "outlet": "The Source Magazine",
+   "via": "Google News",
+   "published": "2026-11-30T12:55:39+00:00",
+   "seen": "2026-11-30T13:06:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 how long is an in game day",
+   "title": "GTA 6: How Long Is An In-Game Day?",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45Z01YeXMzVW1fRFY1SmdYSTZQbDRiN3hHWUtPMElBamQtc3VCdmRCdkdZV2xULWNYb1Z1NDFIbzJpMnpEd1NiZUZmeUJDWGtuZEpNaW5aYmM2S0VOYnRkSl9pWmpQRGYzOE5ERVdFQQ?oc=5",
+   "outlet": "Cultured Vultures",
+   "via": "Google News",
+   "published": "2026-11-30T12:52:28+00:00",
+   "seen": "2026-11-30T13:06:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "rockstar games addresses weather related issues in new gta 6 update",
    "title": "Rockstar Games Addresses ‘Weather-Related Issues’ in New GTA 6 Update",
@@ -113,6 +149,18 @@
    "published": "2026-11-30T12:52:05+00:00",
    "seen": "2026-11-30T12:56:44+00:00",
    "summary": "Rockstar Games has acknowledged more issues with GTA 6's weather system in a new update, as indicated by the patch notes. The post Rockstar Games Addresses ‘Weather-Related Issues’ in New GTA 6 Update appeared first on Insider Gaming .",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 november 30 update now rolling out patch notes and download sizes",
+   "title": "GTA 6 November 30 Update Now Rolling Out – Patch Notes and Download Sizes",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvaGV0M3Y3aXJyTlk5Y3doWUk5SFEwWV9zal9qLWplMWxkamxqSk1INWRYbE1EQlRiOGttc2ZWbU5sVENnbERJbkNBT1NuU3VxOEYwbExuZ2FKTjN0M3FKd1R0UVgtdDNQVjJVYTMwcXk1azdJMndj?oc=5",
+   "outlet": "PlayDayOne",
+   "via": "Google News",
+   "published": "2026-11-30T12:49:49+00:00",
+   "seen": "2026-11-30T13:06:48+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
@@ -460,6 +508,18 @@
    "via": "Google News",
    "published": "2026-11-30T11:57:10+00:00",
    "seen": "2026-11-30T12:01:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 feng shui mission how cal and jason redo the room",
+   "title": "GTA 6 Feng Shui Mission: How Cal and Jason Redo the Room",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MVjJWeEprclQ4R3NBZXEyMkFZSHBibUU3d2VpcElUeGVzMUk3NGFocWJXNVpUOTJDQ3dxVVBTZXFqN2p5RGp0YU5XaHoxbFVTNWp0U0ZPUnVoR19hX3R5NFFjRHZRUU96ZWZUYktrVjQwT1Fq?oc=5",
+   "outlet": "destroy all fanboys!",
+   "via": "Google News",
+   "published": "2026-11-30T11:55:23+00:00",
+   "seen": "2026-11-30T13:06:48+00:00",
    "summary": "",
    "topic": "News",
    "record": false
