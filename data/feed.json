@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T14:32:20+00:00",
- "started": "2026-11-30T14:32:16+00:00",
+ "updated": "2026-11-30T14:37:20+00:00",
+ "started": "2026-11-30T14:37:16+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T14:32:17+00:00"
+   "checked": "2026-11-30T14:37:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-11-30T14:32:17+00:00"
+   "hits": 46,
+   "checked": "2026-11-30T14:37:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-11-30T14:32:18+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 52,
+   "checked": "2026-11-30T14:37:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T14:32:18+00:00"
+   "checked": "2026-11-30T14:37:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T14:32:18+00:00"
+   "checked": "2026-11-30T14:37:18+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T14:32:18+00:00"
+   "checked": "2026-11-30T14:37:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T14:32:19+00:00"
+   "checked": "2026-11-30T14:37:18+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T14:32:19+00:00"
+   "checked": "2026-11-30T14:37:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T14:32:19+00:00"
+   "checked": "2026-11-30T14:37:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-11-30T14:32:19+00:00"
+   "hits": 6,
+   "checked": "2026-11-30T14:37:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T14:32:20+00:00"
+   "checked": "2026-11-30T14:37:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T14:32:20+00:00"
+   "checked": "2026-11-30T14:37:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T14:32:20+00:00"
+   "checked": "2026-11-30T14:37:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T14:32:20+00:00"
+   "checked": "2026-11-30T14:37:20+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s new ps5 and xbox update fixes blocked missions and crashes and rockstar says one bug needs a restart",
+   "title": "GTA 6’s new PS5 and Xbox update fixes blocked missions and crashes — and Rockstar says one bug needs a restart",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYVlzWnpPUW1jWHd4dzZPY0g3aFFrZ0VMdFZ4SlYzY01mbTdkdm5RYndTZmpaMkpXNG5FNGpIM2RUUGdPRzVoVmJFRUozbkNhSXB4bFE5YkVZNWR5UnhoRndna0FCclhQMWVaS0t3V2JnM2M5YW5yNExxcDN1Q3g2TXROTWlwemp0Mk9MZA?oc=5",
+   "outlet": "MIXED News",
+   "via": "Google News",
+   "published": "2026-11-30T14:34:08+00:00",
+   "seen": "2026-11-30T14:37:17+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "mandy s house in gta 6 how to get in",
+   "title": "Mandy's House in GTA 6: How to Get In",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZNElUREVHSURXMUdrMk45cVhHM1VsYXFsYmVua2NDbFNWeDI3V2F3RkFadEtGbTNyOUhTVEZCTm9ReU5wdEpqMkRubURBcnZlaHdJT0tMbw?oc=5",
+   "outlet": "GameByte",
+   "via": "Google News",
+   "published": "2026-11-30T14:29:59+00:00",
+   "seen": "2026-11-30T14:37:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 the album is the first video game soundtrack to top the billboard 200 on debut",
    "title": "GTA 6: The Album is The First Video Game Soundtrack to Top The Billboard 200 on Debut",
@@ -124,6 +148,54 @@
    "via": "Google News",
    "published": "2026-11-30T14:20:51+00:00",
    "seen": "2026-11-30T14:27:16+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "vikings use the best gta 6 meme to hype up crowd against the falcons",
+   "title": "Vikings use the best 'GTA 6' meme to hype up crowd against the Falcons",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmVmpSblpSSmluempTTlBBV0xpdDVDTWpra1phd3Q3dWZiOWt4QkhVWjQ1M2dfV01Sd3JpdENEOUY1ZnRmUTBkSjdzRkRPcU1RMmRySjFYc2dMOTVkcHFUc2lqT3hmUEJDbG5TeFY4RVBiZ3N0bkE?oc=5",
+   "outlet": "AOL.com",
+   "via": "Google News",
+   "published": "2026-11-30T14:20:36+00:00",
+   "seen": "2026-11-30T14:37:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "every gta 6 joysystem game reviewed",
+   "title": "Every GTA 6 JoySystem Game, Reviewed",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yNE9NaUhneGZjNnFVU2hjUVlQWXZyQTRJX1cyQUlqYTFna1lEWExwdWFNbno2X19kdlpoaFJ2ZjYzZUwxekc3bm1yRFNfOXVjUXlwbkpMNzBCblRMS3k4bUFWM1RoRlA0YlRTck15NXRDZjNwLWVqN0F3?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-11-30T14:20:31+00:00",
+   "seen": "2026-11-30T14:37:17+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "nickeh30 gta 6 row with mrbeast",
+   "title": "NickEh30 GTA 6 Row With MrBeast",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSRGxKVmltdXNPS29NZWdlTlgyMGtPdGluaEpsYjlyUEZueEoydGRjYWJJRDlDWUsxNUVEM0poamRyNkY5aHZFVm41SE5vTFhZX0k0MndVbk1mT0Zz?oc=5",
+   "outlet": "GameByte",
+   "via": "Google News",
+   "published": "2026-11-30T14:18:34+00:00",
+   "seen": "2026-11-30T14:37:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s new patch may have killed an xbox 60fps trick",
+   "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGlXbjhvNV9vRHF6Qk44eFZGV01DY2tKTlVkd0lKRExIOG4wZGVtc29TVHVDM2tHOW01VmNWSkpwX2R5Tk8xZUF5SFpUNlJEZ1djejl6TkEwMGwzZ2JOMWtvczFWc2RvdldIUjZwcjJORThMUzlsaUlXM0w3czdibmpqTHZkX2IzVzVoX1I1TQ?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-11-30T14:17:55+00:00",
+   "seen": "2026-11-30T14:37:17+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -549,6 +621,18 @@
    "record": false
   },
   {
+   "id": "gta 6 is committing grand theft battery on ps5 dualsense controllers",
+   "title": "GTA 6 Is Committing Grand Theft Battery On PS5 DualSense Controllers",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGtlSDdsaUNmQXdWVVdEOEdCQUJ6MHVNYndyUHlpbzdFS1FjUUdrTFo0N0hYUi1ZNG1TTzRwN0owTEFnQ3BpOWowaWxVd19QMjB5dXpRcjFlX1d0TW5LTnRTRWx5bDQydDBSNklwRXZ6dUJiYmdsclhsM2traklpTWh0Wm0zVXBYMU9Ha0lPNS1RV2NMQVE?oc=5",
+   "outlet": "HotHardware",
+   "via": "Google News",
+   "published": "2026-11-30T13:15:00+00:00",
+   "seen": "2026-11-30T14:37:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 patch removes first person mode glitch",
    "title": "GTA 6 Patch Removes First-Person Mode Glitch",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yUUgyejg5OERKek9sSXlPRXgzYWVqbmR4bEdfRkY1S3NuVnpnOGpseEJocWNWVzBMSXZCenhQQ2dJVDhjZnFob2huMVMzQWZHX0ZaTWdnNFIxQllOTktYUV8zMW1yMmlQMEZtQmYzQVI5UmZLYnk0MTdSckFPcDQ?oc=5",
@@ -597,6 +681,18 @@
    "record": false
   },
   {
+   "id": "gta 6 soundtrack makes billboard history becomes first video game album to top us albums chart",
+   "title": "GTA 6 soundtrack makes Billboard history, becomes first video game album to Top US albums chart",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU3VwS2ZTVWFPeTBZWDlCTU9LLWZlYl9tcUJZSzAzVS1RSTg4ejctcTZNc1FENTBPV3ZRYjlwYm1NcEVvTlFoS0phbzUzazZUeERFN2ZrVldLY2FjOHE0YXhpc25KQTROMk5DN2pFcGpnWU9ZZTduVEpBREtBNHdYV3JRMXVTSmJsUzNsU0xPVkhUMVJrT0NoTkNsZ1JlLWREWmdRMTctWkM4Y0gwcHNJX2tkdzZkSVFWZUNBX2I0Sy13TEQybUhQZV9MdDAxOVZQa1Jzdkp3NlQ0WHlpYWE4eWx4aF9pU2vSAewBQVVfeXFMTlEzejV1UjNfS1loenJWZ1ZBNEE1UjVEYUk3dlhMZk00em5BMDNqWExVUWhlXzZqMzNwM3ZtUkUwRFN0cHZWVjk3Rklmd0h6b2VvcWNtZ0hMY3RfZWoxa3J3RjFnbE50aUlaclZVZGduc0lEdzRuOTRHeEMyaDNKaGRxRmZpRnFvSW9qUDVZek5vNk4zV2sxd2lJYzZKc0wwYzNTUnhiTzZha28yV3lxVlAxbHJ4STNLSVFtbkV6aUpkaE5UM3h6NmpxeUZ6aXJhajFVbFdOeXQtcW1kR09hQ0RqUmZSMS1ubDVMM1U?oc=5",
+   "outlet": "ET Now",
+   "via": "Google News",
+   "published": "2026-11-30T13:07:05+00:00",
+   "seen": "2026-11-30T14:37:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
    "id": "digital foundry gta 6 s graphics were not downgraded",
    "title": "Digital Foundry: GTA 6’s graphics were not downgraded",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdlE2Ykx3S25fQWcyNTBXY3JpQnB3aTY2NFg3d0xKcEs3SmxSQ3FXQXJsdzl0YlZNajc0ZlNhODRsalRfMEJ6dkU1UlhNWlRqQVE5aA?oc=5",
@@ -628,6 +724,18 @@
    "via": "Google News",
    "published": "2026-11-30T13:01:00+00:00",
    "seen": "2026-11-30T13:21:52+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "joe rogan questions major change in gta 6",
+   "title": "Joe Rogan questions major change in \"GTA 6\"",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1o0dF9ad3JscGZ5bTFISmI2eFZWdHRvMkZFYzRXcU9zT3d3X1FOeHF2ekJ1VnFSelg4bTd3dEhUUEdEZTJhN1pqR2xFdGxIX0NHTjZ5Wl85UWd5bGVWVjk2WmxhTElTbl9UdnBSRXNTMkNuLUxUUHFhbVpNVHEwcmJ2cWFGTEtsa1p4ckx1X2U4dw?oc=5",
+   "outlet": "Newsweek",
+   "via": "Google News",
+   "published": "2026-11-30T13:01:00+00:00",
+   "seen": "2026-11-30T14:37:17+00:00",
    "summary": "",
    "topic": "News",
    "record": false
