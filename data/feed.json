@@ -1,109 +1,145 @@
 {
- "updated": "2026-11-30T02:08:40+00:00",
- "started": "2026-11-30T02:08:13+00:00",
+ "updated": "2026-11-30T02:13:11+00:00",
+ "started": "2026-11-30T02:13:07+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-11-30T02:08:23+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-11-30T02:13:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-11-30T02:08:29+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 43,
+   "checked": "2026-11-30T02:13:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-11-30T02:08:38+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-11-30T02:13:08+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-11-30T02:08:38+00:00"
+   "checked": "2026-11-30T02:13:09+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T02:08:38+00:00"
+   "checked": "2026-11-30T02:13:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-11-30T02:08:38+00:00"
+   "checked": "2026-11-30T02:13:09+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T02:08:39+00:00"
+   "checked": "2026-11-30T02:13:10+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T02:08:39+00:00"
+   "checked": "2026-11-30T02:13:10+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T02:08:39+00:00"
+   "checked": "2026-11-30T02:13:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T02:08:39+00:00"
+   "checked": "2026-11-30T02:13:11+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T02:08:40+00:00"
+   "checked": "2026-11-30T02:13:11+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T02:08:40+00:00"
+   "checked": "2026-11-30T02:13:11+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T02:08:40+00:00"
+   "checked": "2026-11-30T02:13:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T02:08:40+00:00"
+   "checked": "2026-11-30T02:13:11+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi actor jesse james rose reveals non binary character and inclusive on set experience",
+   "title": "GTA VI Actor Jesse James Rose Reveals Non-Binary Character And Inclusive On-Set Experience",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTURGVU1NVHluenRCVkNleGluenA0T1ZPVjg0SmVtQ3BweS1CaVdMSlFWZ29ZU2ZNdFY3S2RUSThwcGhLWl8wRmY1dElzU01lZzRsa040TG5uWHFwSmFIdUhXeWkwZVdrWE1aTEY2dkRsYTB2NXAzSHdUM3NLWDlZVWd5R1I4ZEZjQldXeDdjWUlHdU13ckF1TS1sOERsa0VLc3Q3Z1JhdXpJa3RkZGhzVmFxYWk1ZktPX2lJY2tlQUtoUQ?oc=5",
+   "outlet": "YOUR EX",
+   "via": "Google News",
+   "published": "2026-11-30T02:11:23+00:00",
+   "seen": "2026-11-30T02:13:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "dominating gta 6 ps5 player count leaks from psn still rising after release date",
+   "title": "Dominating GTA 6 PS5 player count leaks from PSN, still rising after release date",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR2g0R1JkWVdPX2U5Q0ljZFByemt0WldWcTVBVGY4eEd5MGx5TGZyYTRhdGNnVnZIZ01ibDBCZXdXWEM0d0ppOGl4NVJuTmpLcXlJUlQ2SnpGcERVdDJQZGVRVUYzdC1QaWF2WGUxSWxSRU5yQkt0eHhabU5oMXpXNzIzM1gySHpBd1ExM2lkOVNNSmxQRjNnRzVvSklwSEJuWXpEdHNtaF9WalBITlZYVDg5Q2NzOHhURW9GYThQUUlQbjA?oc=5",
+   "outlet": "Notebookcheck",
+   "via": "Google News",
+   "published": "2026-11-30T02:07:00+00:00",
+   "seen": "2026-11-30T02:13:07+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "the 6 most controversial decisions rockstar made with gta 6",
+   "title": "The 6 Most Controversial Decisions Rockstar Made With 'GTA 6'",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NYzVBMjVUYUVwY0RRbG8xdGlKblhidXlDTV80NWQ0TDBoZ2tiY2MyOUhmR1hXdWx1WS01R3FraUFKd0FaS0prSGFleEVRQ0FKeUZSWVo4Y0ZfS2ttcFdhQUpzR0NzVnc?oc=5",
+   "outlet": "MovieWeb",
+   "via": "Google News",
+   "published": "2026-11-30T02:00:00+00:00",
+   "seen": "2026-11-30T02:13:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "social security changes under new law sheriff warns parents about gta 6 nightly roundup",
    "title": "Social Security changes under new law; Sheriff warns parents about GTA 6 | Nightly Roundup",
@@ -883,6 +919,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "gta 6 debuts at no 1 on the billboard 200 ahead of olivia rodrigo",
+   "title": "GTA 6 Debuts at No. 1 on the Billboard 200 Ahead of Olivia Rodrigo",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnVuNzltNnlrdUpPUlhsSUdoUDVOTm52QzN2VVp5SzhxZ2VFX3lYbjdjdTVaQl83dzlWdEtjX3UxeF9tV05CNXF1NTNtWG5sQnN4OWRiVk53d3U3NTJPanZVRllrTEN5MTIydUhqUXJDUTR1RlRrSzJpT2s2d1NadzBFNUxBNE1fZTU5VVdtM2dwbTctNkVWUA?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-11-29T21:32:37+00:00",
+   "seen": "2026-11-30T02:13:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "sheriff sends warning to parents after his nephew showed him grand theft auto vi pay attention",
