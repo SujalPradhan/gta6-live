@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T09:25:30+00:00",
- "started": "2026-11-30T09:25:25+00:00",
+ "updated": "2026-11-30T09:30:38+00:00",
+ "started": "2026-11-30T09:30:35+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-11-30T09:25:25+00:00"
+   "hits": 97,
+   "checked": "2026-11-30T09:30:35+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-11-30T09:25:26+00:00"
+   "hits": 30,
+   "checked": "2026-11-30T09:30:36+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-11-30T09:25:26+00:00"
+   "hits": 27,
+   "checked": "2026-11-30T09:30:36+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T09:25:27+00:00"
+   "checked": "2026-11-30T09:30:36+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T09:25:27+00:00"
+   "checked": "2026-11-30T09:30:37+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-11-30T09:25:27+00:00"
+   "hits": 42,
+   "checked": "2026-11-30T09:30:37+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-11-30T09:25:28+00:00"
+   "checked": "2026-11-30T09:30:37+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T09:25:28+00:00"
+   "checked": "2026-11-30T09:30:37+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T09:25:28+00:00"
+   "checked": "2026-11-30T09:30:37+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:25:29+00:00"
+   "checked": "2026-11-30T09:30:38+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:25:29+00:00"
+   "checked": "2026-11-30T09:30:38+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T09:25:29+00:00"
+   "checked": "2026-11-30T09:30:38+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:25:30+00:00"
+   "checked": "2026-11-30T09:30:38+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T09:25:30+00:00"
+   "checked": "2026-11-30T09:30:38+00:00"
   }
  },
  "items": [
+  {
+   "id": "pc players missing out on gta 6 flock to red dead redemption 2 on steam pushing it to its highest concurrent player count ever",
+   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWVMQVZ0OHBvamhGZ1ZxMWZnS2xHN1FFS2ctd0M2aGZTSjBIX2pXaXJGM1djbmY1bElHQTQxUjV1UXdKLWltTmw0dHBuSndNOEk5LTRoWVM0OFBsazBNcUxmM0FFY3Z1RDJaRFlJcENTemZVZHpkSzR6RFJlRVMtMjFGNC1ZREN5ZTNzZXIxNDRFenVQZW9jQ2pNTQ?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-11-30T09:25:50+00:00",
+   "seen": "2026-11-30T09:30:35+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": true
+  },
+  {
+   "id": "rimowa x rockstar exclusive gta 6 ps5 case",
+   "title": "RIMOWA x Rockstar: exclusive GTA 6 PS5 case",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04Y3FnT1dxOXd2RHdWRGU2Y3RPc1J6Tm9NU3NnSi1MdzF6TlJrem5DQ0tmdnVtdWticjFoZ2FQaGlzMDROZFQxMW1sZTNXT1Z4aHI3NC1SVjJldzFYejgyUEV6SQ?oc=5",
+   "outlet": "ContentGrip",
+   "via": "Google News",
+   "published": "2026-11-30T09:25:42+00:00",
+   "seen": "2026-11-30T09:30:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "valkyrae reveals why she privately messaged nickeh30 after gta 6 controversy",
+   "title": "Valkyrae Reveals Why She Privately Messaged NickEh30 After GTA 6 Controversy",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1BPUlJJQjlKZ3FIbTJzcDFfWjdKM2NzcDhpbEdfX2d3MmVMR1pzQU04cTlDZS1kNmJmYW1sbVpRbXVTXzZUUGdyQ2dJQ2ZzajdNM2VQM1U2T3FKQTJRZU5xX0JWSDBEa0NMYjM2d3FjbmQ2ZXpJZHpWV0tPd1VoS1VoNW80VnpvbEdmTHNld3E1c0ZQNmE3RndYUU1nTndPM21nTmVvQmc4TXY0dWNiV080anFFa1pXODJtTFpfZ1d2TEU?oc=5",
+   "outlet": "NDTV Sports",
+   "via": "Google News",
+   "published": "2026-11-30T09:24:39+00:00",
+   "seen": "2026-11-30T09:30:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "red dead redemption 2 pulls off impressive first thanks to gta 6",
    "title": "Red Dead Redemption 2 Pulls Off Impressive First Thanks To GTA 6",
@@ -2058,6 +2094,18 @@
    "seen": "2026-11-29T20:51:28+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 get hot together trophy easy",
+   "title": "GTA 6 - Get HOT TOGETHER TROPHY Easy",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1TVzUwVTN1VzJwcWZfNzlhbXpRWTJJVmRLU3g4Xy11QWFJa2hxWGFIMlRmeEdsTGRraWpsUG9KS1d4UQ?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-11-29T20:47:00+00:00",
+   "seen": "2026-11-30T09:30:35+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
