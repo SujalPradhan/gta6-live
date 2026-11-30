@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T13:47:01+00:00",
- "started": "2026-11-30T13:46:58+00:00",
+ "updated": "2026-11-30T13:52:06+00:00",
+ "started": "2026-11-30T13:52:03+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-11-30T13:46:58+00:00"
+   "hits": 99,
+   "checked": "2026-11-30T13:52:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-11-30T13:46:59+00:00"
+   "hits": 42,
+   "checked": "2026-11-30T13:52:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-11-30T13:46:59+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 29,
+   "checked": "2026-11-30T13:52:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T13:46:59+00:00"
+   "checked": "2026-11-30T13:52:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T13:47:00+00:00"
+   "checked": "2026-11-30T13:52:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T13:47:00+00:00"
+   "checked": "2026-11-30T13:52:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T13:47:00+00:00"
+   "checked": "2026-11-30T13:52:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T13:47:00+00:00"
+   "checked": "2026-11-30T13:52:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T13:47:00+00:00"
+   "checked": "2026-11-30T13:52:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T13:47:00+00:00"
+   "checked": "2026-11-30T13:52:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T13:47:01+00:00"
+   "checked": "2026-11-30T13:52:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T13:47:01+00:00"
+   "checked": "2026-11-30T13:52:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T13:47:01+00:00"
+   "checked": "2026-11-30T13:52:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T13:47:01+00:00"
+   "checked": "2026-11-30T13:52:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 pushes the dualsense s battery life to its limit on ps5 and ps5 pro",
+   "title": "GTA 6 Pushes the DualSense’s Battery Life to Its Limit on PS5 and PS5 Pro",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUkRsRDZOQURycm5rQjVJN0J1TDJDbXpXXzFkbXV4TUZjQ2UwTWxUOWktVHAyTFQ0MFlEdzEzZzhWaUd3dzJfeHRCbTZVUVBnT1JmVTN2WkM4b2Y0cERJZWFzWDBoYWFlMUVtcWdfcDNCZFpLQ0hRc29xa2JYbU1kQVY3anZoeGNBLWNXNGZKM2xDb0o2SG11MlVKRQ?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-11-30T13:49:35+00:00",
+   "seen": "2026-11-30T13:52:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi new gadgets to push cyber monday sales over 15 billion data shows",
+   "title": "GTA VI, new gadgets to push Cyber Monday sales over $15 billion, data shows",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWhxMmNsbWJWSEh3UWZEWHFFckt6Vk55b3NmbzRsT21oZmFTMHdJeXFOSXlYVmJzaWYwcEdxUzNxMFg1T0U0ZGxTSDExQWhPTHR4Rm9ZRWVlZEpoSk9hTlU3QklNSVc1ckdwZmpjWjlNYTRVakcxSVUwaWlxVkM4dm9JLVloLXE2azlkNkFsN1FRdjRYSzliNkJWN0hIeWZLZnd1ZlNmTkdzcFJBbDdSajVYX2tPckR0TWtaTEx2aTZrZFFBWURVTENNNF8tT3M4UEE?oc=5",
+   "outlet": "Reuters",
+   "via": "Google News",
+   "published": "2026-11-30T13:49:34+00:00",
+   "seen": "2026-11-30T13:52:03+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 s new patch would like the weather to get moving",
+   "title": "GTA 6’s new patch would like the weather to get moving",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5TYjcwSWVLNnFhcjlDVjl0UklWSTFpTG5VNXVIendFdUltYUJORG1uS21PdzVtNEhyN0t3RDhMZXlBNG9ZVDlv?oc=5",
+   "outlet": "Digg",
+   "via": "Google News",
+   "published": "2026-11-30T13:48:44+00:00",
+   "seen": "2026-11-30T13:52:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 item interactions were animated three times over",
    "title": "GTA 6 Item Interactions Were Animated Three Times Over",
@@ -1480,6 +1516,18 @@
    "via": "Google News",
    "published": "2026-11-30T10:46:25+00:00",
    "seen": "2026-11-30T10:50:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 new update patches out xbox frame rates and first person view exploits see full patch notes",
+   "title": "GTA 6 new update patches out XBOX frame rates and first-person view exploits - see full patch notes",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VRXNZQVVCbGRqLXZFUmhHcU1sME1vX25xM0VjY2FlaWE4QXk0TlNQTVlZQkJsNW5GMk5HQXBaVktUUTZHV2x3enZxMnlFek12dkFmOG5ncmhMNEg5NGhsWGNrUGQ2QQ?oc=5",
+   "outlet": "Indy100",
+   "via": "Google News",
+   "published": "2026-11-30T10:46:25+00:00",
+   "seen": "2026-11-30T13:52:03+00:00",
    "summary": "",
    "topic": "News",
    "record": false
