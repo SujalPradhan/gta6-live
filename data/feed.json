@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T17:03:10+00:00",
- "started": "2026-11-30T17:03:07+00:00",
+ "updated": "2026-11-30T17:08:14+00:00",
+ "started": "2026-11-30T17:08:10+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T17:03:07+00:00"
+   "checked": "2026-11-30T17:08:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 55,
-   "checked": "2026-11-30T17:03:08+00:00"
+   "hits": 54,
+   "checked": "2026-11-30T17:08:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 54,
-   "checked": "2026-11-30T17:03:08+00:00"
+   "hits": 52,
+   "checked": "2026-11-30T17:08:11+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T17:03:09+00:00"
+   "checked": "2026-11-30T17:08:11+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T17:03:09+00:00"
+   "checked": "2026-11-30T17:08:12+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-11-30T17:03:09+00:00"
+   "checked": "2026-11-30T17:08:12+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T17:03:09+00:00"
+   "checked": "2026-11-30T17:08:12+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-11-30T17:03:09+00:00"
+   "checked": "2026-11-30T17:08:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T17:03:09+00:00"
+   "checked": "2026-11-30T17:08:13+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-11-30T17:03:10+00:00"
+   "hits": 5,
+   "checked": "2026-11-30T17:08:13+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T17:03:10+00:00"
+   "checked": "2026-11-30T17:08:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T17:03:10+00:00"
+   "checked": "2026-11-30T17:08:13+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T17:03:10+00:00"
+   "checked": "2026-11-30T17:08:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T17:03:10+00:00"
+   "checked": "2026-11-30T17:08:14+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 update fixes 117 bugs including some hilarious ones",
+   "title": "GTA 6 Update Fixes 117 Bugs, Including Some Hilarious Ones",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWU53RGRWOFI0YzNFNFZ0S0hBODByMDJoRmxYeDFkZGp2NldSRS1XbGhhSzF4SXhMQ0V5a2lUZVRuWk5zX29qTDNaV1JKRVM1bHdUclJ5bkxhWHd2QVFwdlNxZkotWGVvVm8xblNIM25qSldRc1NFOUZQa00tNDA1cVFUVWtGZ0xWZVVhdHQ2NFJsRnFES0tRNXdfWEpWTC1NMGRLZ1lPMGtUX0VhOUdqWU4tY0RJUGY1ZV9UZmxNZm04Zw?oc=5",
+   "outlet": "Gizmodo",
+   "via": "Google News",
+   "published": "2026-11-30T17:00:22+00:00",
+   "seen": "2026-11-30T17:08:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 livestream viewership fell 88 in nine days",
    "title": "GTA 6 Livestream Viewership Fell 88% in Nine Days",
@@ -808,6 +820,18 @@
    "via": "Google News",
    "published": "2026-11-30T15:16:00+00:00",
    "seen": "2026-11-30T15:22:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 is dominating console game time in a way nothing else ever has",
+   "title": "GTA 6 Is Dominating Console Game Time In A Way Nothing Else Ever Has",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWm1jTDVkNFhBVTFabklneHVvbEhQN3ZvbVVkSnhpYlBzNkc3TkkwSzRiSFBaQzZaVW9mVXFlSy1WVjRlMTFsMXdrTzd5NzBhMnE4QXBvamdfRXBlTnlkQVZDVVlmdTdwdURZNWhBM0xmUXpxY2N0YXV4YXp0X3NMS2hfS1BnQmtOVm9sUVhtSGxwcUM3cHB5Nw?oc=5",
+   "outlet": "Kotaku",
+   "via": "Google News",
+   "published": "2026-11-30T15:15:42+00:00",
+   "seen": "2026-11-30T17:08:10+00:00",
    "summary": "",
    "topic": "News",
    "record": true
