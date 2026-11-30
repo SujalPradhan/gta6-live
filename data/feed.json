@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T05:24:05+00:00",
- "started": "2026-11-30T05:24:01+00:00",
+ "updated": "2026-11-30T05:29:04+00:00",
+ "started": "2026-11-30T05:29:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-11-30T05:24:02+00:00"
+   "hits": 93,
+   "checked": "2026-11-30T05:29:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-11-30T05:24:02+00:00"
+   "hits": 44,
+   "checked": "2026-11-30T05:29:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 49,
-   "checked": "2026-11-30T05:24:02+00:00"
+   "checked": "2026-11-30T05:29:02+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-11-30T05:24:03+00:00"
+   "checked": "2026-11-30T05:29:02+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T05:24:03+00:00"
+   "checked": "2026-11-30T05:29:02+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-11-30T05:24:03+00:00"
+   "checked": "2026-11-30T05:29:02+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T05:24:03+00:00"
+   "checked": "2026-11-30T05:29:03+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T05:24:04+00:00"
+   "checked": "2026-11-30T05:29:03+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T05:24:04+00:00"
+   "checked": "2026-11-30T05:29:03+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T05:24:04+00:00"
+   "checked": "2026-11-30T05:29:03+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T05:24:05+00:00"
+   "checked": "2026-11-30T05:29:03+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T05:24:05+00:00"
+   "checked": "2026-11-30T05:29:03+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T05:24:05+00:00"
+   "checked": "2026-11-30T05:29:04+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T05:24:05+00:00"
+   "checked": "2026-11-30T05:29:04+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 music makes history becomes first video game album to top billboard 200",
+   "title": "GTA 6 Music Makes History, Becomes First Video Game Album To Top Billboard 200",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ0xZYnRQZmFJdG1KaHRIanl6SkduT2JxWFdkSmxERTlRdktPeWFGdmVaR1lDQ0t4X2picFljYm5hVDR0MlJEZXpLOWdEMTUyeS1aTFFES21saWR1MHVqM3k5Y2NKT3VPRXpaWXpXNDZnc1RJVHR3OEZKQWktNF9fbm9UdTN6THJlaDRoNm5TWUF1eHgyRGdleXZ0NlViQThlYXNvQS1fVkUzVHhHY3daQlVfZGNsLXFuUWN5VTdlM05IQQ?oc=5",
+   "outlet": "Gizbot",
+   "via": "Google News",
+   "published": "2026-11-30T05:19:35+00:00",
+   "seen": "2026-11-30T05:29:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "gta 6 album debuts at no 1 beating bts world s game record army takes a victory lap anyway",
    "title": "GTA 6 album debuts at No. 1, beating BTS World's Game record, ARMY takes a victory lap anyway",
@@ -151,6 +163,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "infinite money glitch in gta 6",
+   "title": "Infinite Money Glitch in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VWlctRUU3WWhmWEtSc0xUM0NEeHd6enREZW5zWTVqX2MtVU5ZcExybEhjYU95M2hCbmpCY3lld3kwMENETUpBOWJlYkZCUkxOeHZwVmN4dDhrVmhuQUVBWU5RVXM?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-11-30T04:29:15+00:00",
+   "seen": "2026-11-30T05:29:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "locked into gta 6 i found the 3 best ps5 deals to take your experience to the next level from 54",
