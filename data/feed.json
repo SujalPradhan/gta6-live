@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T13:36:59+00:00",
- "started": "2026-11-30T13:36:56+00:00",
+ "updated": "2026-11-30T13:42:02+00:00",
+ "started": "2026-11-30T13:41:57+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T13:36:56+00:00"
+   "checked": "2026-11-30T13:41:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-11-30T13:36:56+00:00"
+   "hits": 43,
+   "checked": "2026-11-30T13:41:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 52,
-   "checked": "2026-11-30T13:36:57+00:00"
+   "checked": "2026-11-30T13:41:58+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T13:36:57+00:00"
+   "checked": "2026-11-30T13:41:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T13:36:57+00:00"
+   "checked": "2026-11-30T13:41:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T13:36:57+00:00"
+   "checked": "2026-11-30T13:41:59+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T13:36:58+00:00"
+   "checked": "2026-11-30T13:42:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T13:36:58+00:00"
+   "checked": "2026-11-30T13:42:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T13:36:58+00:00"
+   "checked": "2026-11-30T13:42:00+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T13:36:58+00:00"
+   "checked": "2026-11-30T13:42:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T13:36:58+00:00"
+   "checked": "2026-11-30T13:42:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T13:36:58+00:00"
+   "checked": "2026-11-30T13:42:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T13:36:58+00:00"
+   "checked": "2026-11-30T13:42:01+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T13:36:59+00:00"
+   "checked": "2026-11-30T13:42:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi just got a gigantic update with all kinds of fixes",
+   "title": "GTA VI just got a gigantic update with all kinds of fixes",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UbUVMb01QTENVWEl3enJPcEFRYjhTOUZEeTlnaEhEQTZIeG43QmJ3ZnRYTDV2TG5MS1NrMkpwaVNsZG15RnViVXNrLUdQS3hKeGxsU2lrdExiTllPZWQ5TWk5WEZxdjlTbW9CdkhoYnVLQm5fcV80dV9nVQ?oc=5",
+   "outlet": "The Verge",
+   "via": "Google News",
+   "published": "2026-11-30T13:40:28+00:00",
+   "seen": "2026-11-30T13:41:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 pfister growler location",
+   "title": "GTA 6 Pfister Growler location",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtY2ZpMzh2ZDd3MXVZRmZZYkdsZkdXZ3FaaUJNb0RIU3VYNjlpTXhrUlpPbzBjRmhuQVBobWRpNlMwOEZEM3JydlA3TWlBcVBfYWxoR2xBYU1iMUNNX0V0Wnl6VFlIWFE?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-11-30T13:36:40+00:00",
+   "seen": "2026-11-30T13:41:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi soundtrack becomes first video game album to debut at number one on billboard 200",
    "title": "Grand Theft Auto VI soundtrack becomes first video game album to debut at Number One on Billboard 200",
@@ -129,6 +153,18 @@
    "record": false
   },
   {
+   "id": "gta 6 patch removes quick resume unlocked frame rate glitch on xbox",
+   "title": "GTA 6 Patch Removes Quick Resume Unlocked Frame-Rate Glitch on Xbox",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY2N5cGlwaXVIemk1bTVKU1QxQktoNHdoZEV6QXV0Z0dlZHFPc1lUQVlrQXdWZHRoWjdIdUVEUE9JOVpuYmZTd09XLVBIZzF1aVdtSzNLX1FuOFRxcFV3UzBTazBnQkZOTmJCbGVONjVxbzRKRExvdWJnSkFfMjdDVngwbFNvb0lXOGpQdFBMT2hrMHd2X2NmTjRHTFhVTl9IVExLd01OQi01aFZfWXhRNg?oc=5",
+   "outlet": "Digital Foundry",
+   "via": "Google News",
+   "published": "2026-11-30T13:30:00+00:00",
+   "seen": "2026-11-30T13:41:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 pc port developer admits claude is the one doing this as the port scene turns on itself",
    "title": "GTA 6 PC port developer admits 'Claude is the one doing this' as the port scene turns on itself",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQWh3TnZHR2drWlp0OXhGS01XSkk4RkJQbTBranNDb3huMXctSzZJaEl0NUFXeE1vLVlPY3F4dFkyN3hlVVQwcWRlUmpMWnFfQU5zWVpSb3M0QUc4R1J0bm5oQjl4YmJZOEJYekhaaWEzZzE1aGxtdVBkR2RGUkRnTTM4R3hBVGZFbmp1TE05SHBYV2VtZVN6dThtWnVhZUVvaXBqRWVGd0FuY0JaNzNKQmw1NjgxMFQtaTlNVEF0ZXVsS1NvQWl5bkxZTTVKS3N4UnFTTzkxQVRQdw?oc=5",
@@ -136,6 +172,18 @@
    "via": "Google News",
    "published": "2026-11-30T13:29:14+00:00",
    "seen": "2026-11-30T13:31:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is draining your ps5 controller battery twice as fast as other games tests show but you can fix it",
+   "title": "GTA 6 is draining your PS5 controller battery twice as fast as other games, tests show, but you can fix it",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMXhuZWxwQU9pNWp6alVxZGlaZExKeVBtYUo4WmVsR3o4Y1hCMHBWMWctcGhVODltdHdEYXV2RnNDYTBHZnhkc2NUTURyNkEwM2t0dmNvbDA3WUNFUG1Hbm9oazlYai10QS11YXNJaU51V3ZSUGZaVHRuUXctaVhkMFducmk1Tl9tU3poX2dDZm15MjRjZjFNOXR3dnFIQjZuenA5WHFEUklEY09lRGhGNzRDS2FoRWFxVEpoOGZKQThCRXIySFZkcU52elV1Z0U?oc=5",
+   "outlet": "PC Guide",
+   "via": "Google News",
+   "published": "2026-11-30T13:28:10+00:00",
+   "seen": "2026-11-30T13:41:58+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -163,6 +211,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "took 7 years and a star studded lineup gta 6 surpasses bts world on billboard but army only just realised how long the record stood",
+   "title": "'Took 7 years and a star-studded lineup!' GTA 6 surpasses BTS WORLD on Billboard, but ARMY only just realised how long the record stood",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMEpNTEtUTlRsRjdCS3pVZVQ5SEg4YTRwZjJITXdfdnM4WG4zR09DTWZqdW84MWFfX2dsS1ZDZ1JPMDJxeENYOTYxa3c5NnRXelItcnNsd1FsdFNTZWxOOXAwZGUwZ0I2WUl2elR6UTJablgyX2FwYzZEVko2NWtSY0NVejhZOUtwZEVCNU1adEFFZ2VfbmplYkxlMkkzVzJXc19tMVNzTG5ZRHNjaW5MVUZOVzRMVUxHbnlqM3VTYjFHNU5pbFFwNExGMWdOb3c3czBzLW10NnZVRzRiSkRLZ3Z0MkdtVFZ2OXZOVEtLTEpDM2lKdjF1RVF5ZTlIZUJLS01kVEt0UmNGNWh4ZHd6M0ExYkRpWXZsd1ZpYWdHMNIBpAJBVV95cUxORGluaXJaSEU1bF9sVi12c1d0dUppWDhtdDJKWjVaRkM1YXlicU5XTXNsRUtVbU1BWlA1M2Z1SnRfNXRYR2FtV1o1QnExWU9vWUZzd2pFVW9OeHpVZHFCdXZCUHlTVVJBZzNxamt4NUdIMVBPUjNERE1mNENYU0pLdVBPcTlIVDRpWnVmMGdYTTVDMWVzUHQ3c3JFZEM2SG5MUWRUYWpzY2dCeXJhZm9LMFNxTVg5MElUeXpOR3Y2X2pFTEg1QldBVmxCaWZIM055ZFZoLWJTaV9tdTlQaW5OZG1fMTh0LUVmcjVVOWdUSk1uNjlOWTVteGFMVmV6Yk5UMktwX1lHMWdHUFh6Z2RIWjR4NldzX1Jrd2dMd29hZVVTWV9U?oc=5",
+   "outlet": "Indiatimes",
+   "via": "Google News",
+   "published": "2026-11-30T13:20:16+00:00",
+   "seen": "2026-11-30T13:41:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta vi player count 39m ps5 players leak says 43 8m",
