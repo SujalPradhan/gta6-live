@@ -1,109 +1,133 @@
 {
- "updated": "2026-11-30T14:22:34+00:00",
- "started": "2026-11-30T14:22:12+00:00",
+ "updated": "2026-11-30T14:27:20+00:00",
+ "started": "2026-11-30T14:27:15+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-11-30T14:22:18+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-11-30T14:27:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-11-30T14:22:26+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-11-30T14:27:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-11-30T14:22:32+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 29,
+   "checked": "2026-11-30T14:27:16+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T14:22:33+00:00"
+   "checked": "2026-11-30T14:27:17+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T14:22:33+00:00"
+   "checked": "2026-11-30T14:27:17+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T14:22:33+00:00"
+   "checked": "2026-11-30T14:27:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T14:22:33+00:00"
+   "checked": "2026-11-30T14:27:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T14:22:33+00:00"
+   "checked": "2026-11-30T14:27:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-11-30T14:22:33+00:00"
+   "checked": "2026-11-30T14:27:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T14:22:34+00:00"
+   "checked": "2026-11-30T14:27:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T14:22:34+00:00"
+   "checked": "2026-11-30T14:27:20+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T14:22:34+00:00"
+   "checked": "2026-11-30T14:27:20+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T14:22:34+00:00"
+   "checked": "2026-11-30T14:27:20+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T14:22:34+00:00"
+   "checked": "2026-11-30T14:27:20+00:00"
   }
  },
  "items": [
+  {
+   "id": "this is what gta vi looks like on a 10 year old geforce gtx 1060",
+   "title": "This is what GTA VI looks like on a 10-year-old GeForce GTX 1060",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUlFySlhnamJrTE9LNDI4UEk1el9mZHF1Sl91SnAzMm9XRnVmQ2dMcEtjeG9HZ25pZTVpMXZxRXozUjdsV3A0MFJyaXo4WVlkdVN6UXRtMTJ1OWNBQW1OQktZZ0ZGeHZpS19Rc1daOUhfUzRiNXpoQXVyQW0tajNnWHRwclAzX2lfaTV3QzJVS2VPLUo0R2FN?oc=5",
+   "outlet": "VideoCardz.com",
+   "via": "Google News",
+   "published": "2026-11-30T14:20:51+00:00",
+   "seen": "2026-11-30T14:27:16+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar reveals why gta 6 s casinos can t be entered as they re already planning updates",
+   "title": "Rockstar reveals why GTA 6’s casinos can’t be entered as they’re already planning updates",
+   "link": "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6s-casinos-cant-be-entered-as-theyre-already-planning-updates-3432178/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-11-30T14:15:43+00:00",
+   "seen": "2026-11-30T14:27:19+00:00",
+   "summary": "Rockstar Games has explained why you can’t visit casinos in GTA 6, despite having two locations on the map, and has also hinted at potential updates in the future.",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 players work out how to find the unkillable terminator npc",
    "title": "GTA 6 Players Work Out How to Find the 'Unkillable' Terminator NPC",
@@ -114,6 +138,18 @@
    "seen": "2026-11-30T14:17:11+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "rockstar games has released a major patch 930 087 001 for gta 6 on ps5 and xbox series x s",
+   "title": "Rockstar Games has released a major patch 930.087.001 for GTA 6 on PS5 and Xbox Series X/S.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamUtNXBPNWQ3OVNmN2h6dkZfNkJQN2E4eWV4UElHZm1halZjcGVsSmgtMTkwT2ZXdWFBMnJsbWxCY21xS0RHMVBIbk84dDFOSW92U2lOTjBMLXY3U2ZJdjJBVGpKTVVVRDRBaVJiVU5PbVRGWGhheGEyMHNvSDMta2JTekhDRXpyOGRxaTE2WVIySkZwNTZsaENqbzJsZ2NIZUFIX1VDaE5mbUl1SnZ0NDFTWlhac1RwSVlfQVBwU1dOX21lalE?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-11-30T14:14:27+00:00",
+   "seen": "2026-11-30T14:27:16+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -520,6 +556,18 @@
    "via": "Google News",
    "published": "2026-11-30T13:08:20+00:00",
    "seen": "2026-11-30T13:16:51+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "digital foundry gta 6 s graphics were not downgraded",
+   "title": "Digital Foundry: GTA 6’s graphics were not downgraded",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdlE2Ykx3S25fQWcyNTBXY3JpQnB3aTY2NFg3d0xKcEs3SmxSQ3FXQXJsdzl0YlZNajc0ZlNhODRsalRfMEJ6dkU1UlhNWlRqQVE5aA?oc=5",
+   "outlet": "mobidevices.com",
+   "via": "Google News",
+   "published": "2026-11-30T13:02:34+00:00",
+   "seen": "2026-11-30T14:27:16+00:00",
    "summary": "",
    "topic": "News",
    "record": false
