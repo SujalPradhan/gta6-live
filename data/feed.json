@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T09:40:32+00:00",
- "started": "2026-11-30T09:40:29+00:00",
+ "updated": "2026-11-30T09:45:36+00:00",
+ "started": "2026-11-30T09:45:32+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-11-30T09:40:30+00:00"
+   "hits": 97,
+   "checked": "2026-11-30T09:45:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 31,
-   "checked": "2026-11-30T09:40:30+00:00"
+   "hits": 43,
+   "checked": "2026-11-30T09:45:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 51,
-   "checked": "2026-11-30T09:40:30+00:00"
+   "hits": 28,
+   "checked": "2026-11-30T09:45:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T09:40:31+00:00"
+   "checked": "2026-11-30T09:45:34+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T09:40:31+00:00"
+   "checked": "2026-11-30T09:45:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T09:40:31+00:00"
+   "checked": "2026-11-30T09:45:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-11-30T09:40:31+00:00"
+   "checked": "2026-11-30T09:45:35+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-11-30T09:40:31+00:00"
+   "checked": "2026-11-30T09:45:35+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T09:40:31+00:00"
+   "checked": "2026-11-30T09:45:35+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:40:32+00:00"
+   "checked": "2026-11-30T09:45:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:40:32+00:00"
+   "checked": "2026-11-30T09:45:36+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T09:40:32+00:00"
+   "checked": "2026-11-30T09:45:36+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:40:32+00:00"
+   "checked": "2026-11-30T09:45:36+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T09:40:32+00:00"
+   "checked": "2026-11-30T09:45:36+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-11-30T09:36:45+00:00",
    "seen": "2026-11-30T09:40:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "someone tried running gta 6 on android with unsurprising results",
+   "title": "Someone tried running GTA 6 on Android, with unsurprising results",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNejVXOVVSWVNjNGo0dG1CQ2RVejg2N3pBZmpFT2owYUxacTB0RFNxMTQ0ZmRiN19KLXhMRDAtOWFsdVFqZmIwS0Y5dzNHZjJMSmlIZVgzdXlOUm1oVDcyVXFsSS1GbHZSRkZId25nT1Ita0pCVHFreHJ6TS04cjhHejA1OS1aRjA?oc=5",
+   "outlet": "Android Authority",
+   "via": "Google News",
+   "published": "2026-11-30T09:36:00+00:00",
+   "seen": "2026-11-30T09:45:32+00:00",
    "summary": "",
    "topic": "News",
    "record": false
