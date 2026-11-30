@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T11:41:14+00:00",
- "started": "2026-11-30T11:41:10+00:00",
+ "updated": "2026-11-30T11:46:14+00:00",
+ "started": "2026-11-30T11:46:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T11:41:11+00:00"
+   "checked": "2026-11-30T11:46:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-11-30T11:41:11+00:00"
+   "hits": 49,
+   "checked": "2026-11-30T11:46:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 28,
-   "checked": "2026-11-30T11:41:11+00:00"
+   "checked": "2026-11-30T11:46:13+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T11:41:12+00:00"
+   "checked": "2026-11-30T11:46:13+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T11:41:12+00:00"
+   "checked": "2026-11-30T11:46:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T11:41:12+00:00"
+   "checked": "2026-11-30T11:46:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 10,
-   "checked": "2026-11-30T11:41:13+00:00"
+   "hits": 9,
+   "checked": "2026-11-30T11:46:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T11:41:13+00:00"
+   "checked": "2026-11-30T11:46:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T11:41:13+00:00"
+   "checked": "2026-11-30T11:46:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:41:14+00:00"
+   "checked": "2026-11-30T11:46:14+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:41:14+00:00"
+   "checked": "2026-11-30T11:46:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T11:41:14+00:00"
+   "checked": "2026-11-30T11:46:14+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T11:41:14+00:00"
+   "checked": "2026-11-30T11:46:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T11:41:14+00:00"
+   "checked": "2026-11-30T11:46:14+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 the album hits official billboard world first",
+   "title": "GTA 6: The Album Hits Official Billboard World First",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Md1ctTnBEQzFWdmRUOXU2U3pyTTdPSU5kVjZjOFZ5aEJ4VFhseGxRaTFnSXE5OHQxeEhpYTNUX3Ryd2dfZjllbXduV3hXQlk5dkVCXzVBV1JUNDRZVFp2bEpLMVNDYWltc1F3WlpMOFMwQQ?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-11-30T11:38:12+00:00",
+   "seen": "2026-11-30T11:46:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 update today fixes weather glitch that prevented rain and hurricanes",
    "title": "GTA 6 Update Today Fixes Weather Glitch That Prevented Rain and Hurricanes",
@@ -258,6 +270,18 @@
    "seen": "2026-11-30T11:16:04+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta vi launch triggers 15 5 drop in traffic on adult video website",
+   "title": "GTA VI launch triggers 15.5% drop in traffic on adult video website",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWXpYR3lTTzFzUWh5UnFrd1c4N1h0NHB6NnM2RlF5Nk1pQWp3eGZOVFB4cXhlVjNyV1dJaHN5XzVkXzVFZGxSb2FvN04zQ1JXR1c2dlJtc1hjN0o1dVhqQlMwYVVGbE9DS01LaWNLQkFLUC1XX3ZORFdaRGNBOGxKR1R0cVJKcndSUVVIWlg4ZEg0WnhfYkRuODJhMHNoWl9ybktSeFpiUmdGcThwU2tYaTdzdnlqRjjSAcQBQVVfeXFMUGRxWXJNeERGb2JvUUg3SXBiMW9yRndZQ1dDRE5HRjhJNjIxMTJUVkhVUGdGWDZQbm9RamRadGRVWU5LRmxmM05YWVVHbHNTMXJ0NlJWNXVjZGFBNUJNbklEQzUyWXZqeDdRZGFzVHU2aHN1OTN2MDcxUmNQZHFHNDlWZmpwTUhYWWJFUFFwZmo4TEZNYjBVdWFSNWpmWHN0enU5Q0d5d2pPaWgwS0g0bEp1aEQteWFBTVAzbU8zS1dwZFRFWg?oc=5",
+   "outlet": "IndulgExpress",
+   "via": "Google News",
+   "published": "2026-11-30T11:13:41+00:00",
+   "seen": "2026-11-30T11:46:12+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
