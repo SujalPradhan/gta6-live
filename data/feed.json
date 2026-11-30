@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T09:45:36+00:00",
- "started": "2026-11-30T09:45:32+00:00",
+ "updated": "2026-11-30T09:50:35+00:00",
+ "started": "2026-11-30T09:50:31+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-11-30T09:45:32+00:00"
+   "checked": "2026-11-30T09:50:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-11-30T09:45:33+00:00"
+   "hits": 32,
+   "checked": "2026-11-30T09:50:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 28,
-   "checked": "2026-11-30T09:45:33+00:00"
+   "checked": "2026-11-30T09:50:32+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T09:45:34+00:00"
+   "checked": "2026-11-30T09:50:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-11-30T09:45:34+00:00"
+   "checked": "2026-11-30T09:50:33+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T09:45:34+00:00"
+   "checked": "2026-11-30T09:50:33+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-11-30T09:45:35+00:00"
+   "checked": "2026-11-30T09:50:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 14,
-   "checked": "2026-11-30T09:45:35+00:00"
+   "hits": 15,
+   "checked": "2026-11-30T09:50:34+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T09:45:35+00:00"
+   "checked": "2026-11-30T09:50:34+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:45:35+00:00"
+   "checked": "2026-11-30T09:50:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:45:36+00:00"
+   "checked": "2026-11-30T09:50:35+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T09:45:36+00:00"
+   "checked": "2026-11-30T09:50:35+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T09:45:36+00:00"
+   "checked": "2026-11-30T09:50:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T09:45:36+00:00"
+   "checked": "2026-11-30T09:50:35+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 becomes first video game soundtrack to top billboard 200",
+   "title": "GTA 6 becomes first video game soundtrack to top Billboard 200",
+   "link": "https://www.dexerto.com/gta/gta-6-becomes-first-video-game-soundtrack-to-top-billboard-200-3432065/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-11-30T09:47:39+00:00",
+   "seen": "2026-11-30T09:50:34+00:00",
+   "summary": "GTA 6 has made Billboard history, becoming the first video game soundtrack to reach No. 1 on the Billboard 200 after racking up more than 80 million US streams in its opening week.",
+   "topic": "Streaming",
+   "record": true
+  },
   {
    "id": "gta vi quickly drains the dualsense s battery due to its use of adaptive triggers",
    "title": "GTA VI quickly drains the DualSense’s battery due to its use of adaptive triggers",
@@ -172,6 +184,18 @@
    "via": "Google News",
    "published": "2026-11-30T09:29:50+00:00",
    "seen": "2026-11-30T09:40:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "nickeh30 shocked as he unlocks gta 6 s worst ending after irredeemable status",
+   "title": "NickEh30 Shocked As He Unlocks GTA 6’s Worst Ending After Irredeemable Status",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNenJMb1pRY0xrYXRINURIQUNkX2VSVFZ4Y0pYa2xKVjhQa0JNZnp3d2dGT1lxeW1OdEhlRXI5VVFRNGh3SklXOTlGa0pWYWNGMzJNUUItdFZqV1dBVnZGZW9Vb2xnZ3g5RDIzOXI3M0VaQnpRdjZmM19oYlZmWWo4YlFEUGFlZE5Hb3RuVWw2Y0lHZnVqcHdZdHIwekFINjVyMWhneWFtS0IzXy1oR09USU93cmg5bFZhOVQ0a2ZWUW1zd0tP?oc=5",
+   "outlet": "NDTV Sports",
+   "via": "Google News",
+   "published": "2026-11-30T09:25:51+00:00",
+   "seen": "2026-11-30T09:50:32+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -316,6 +340,18 @@
    "via": "Google News",
    "published": "2026-11-30T08:30:00+00:00",
    "seen": "2026-11-30T09:10:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 soundtrack becomes first video game album to top billboard 200",
+   "title": "GTA 6 soundtrack becomes first video-game album to top Billboard 200",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2ZYUEZtd3lBcTFmd2YxY21WUXE2YU9NUWNKVXlrLUhWQ0RacHNQQmJYNWxMdlhYNVNwa08xUXU4ZmNQN3BoVVdOSURaMkRjMElLdmZlcDVSYUxlZWdmMHZoZkFUMERVR2hmZXJMejNVYnlTWl9yOEVCMGNIcERldg?oc=5",
+   "outlet": "Mezha.net",
+   "via": "Google News",
+   "published": "2026-11-30T08:22:58+00:00",
+   "seen": "2026-11-30T09:50:32+00:00",
    "summary": "",
    "topic": "News",
    "record": true
@@ -1961,6 +1997,18 @@
    "published": "2026-11-29T22:03:35+00:00",
    "seen": "2026-11-30T06:59:29+00:00",
    "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar made every gta 6 interaction three times so characters can use either hand",
+   "title": "Rockstar made every GTA 6 interaction three times so characters can use either hand",
+   "link": "https://www.dexerto.com/gta/rockstar-made-every-gta-6-interaction-three-times-so-characters-can-use-either-hand-3432050/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-11-29T22:01:40+00:00",
+   "seen": "2026-11-30T09:50:34+00:00",
+   "summary": "The game’s animation director said the work took months, and Lucia even got her own traversal animations.",
    "topic": "News",
    "record": false
   },
