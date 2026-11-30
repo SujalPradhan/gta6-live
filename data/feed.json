@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T19:44:17+00:00",
- "started": "2026-11-30T19:44:14+00:00",
+ "updated": "2026-11-30T19:49:20+00:00",
+ "started": "2026-11-30T19:49:16+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,149 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-11-30T19:44:14+00:00"
+   "checked": "2026-11-30T19:49:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 67,
-   "checked": "2026-11-30T19:44:15+00:00"
+   "checked": "2026-11-30T19:49:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T19:44:15+00:00"
+   "checked": "2026-11-30T19:49:17+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T19:44:15+00:00"
+   "checked": "2026-11-30T19:49:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T19:44:15+00:00"
+   "checked": "2026-11-30T19:49:18+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-11-30T19:44:15+00:00"
+   "checked": "2026-11-30T19:49:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 12,
-   "checked": "2026-11-30T19:44:16+00:00"
+   "hits": 13,
+   "checked": "2026-11-30T19:49:18+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-11-30T19:44:16+00:00"
+   "checked": "2026-11-30T19:49:18+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T19:44:16+00:00"
+   "checked": "2026-11-30T19:49:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-11-30T19:44:16+00:00"
+   "checked": "2026-11-30T19:49:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-11-30T19:44:17+00:00"
+   "checked": "2026-11-30T19:49:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T19:44:17+00:00"
+   "checked": "2026-11-30T19:49:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T19:44:17+00:00"
+   "checked": "2026-11-30T19:49:20+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T19:44:17+00:00"
+   "checked": "2026-11-30T19:49:20+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 patch notes add xbox resume fix and wider story corrections",
+   "title": "GTA 6 patch notes add Xbox resume fix and wider story corrections",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNblg2R1lpd1I5eDRnd0hNWkxDYnJicVdpZ3FZV3BoSENZMHJKRU80aHRtMzZZbFpQQ01zSGRUdFNnMGQtUk1haTZkM3dnZkdIaGNtMXBrREZoN21pVEtGZkJ2S2s5aEtEbVBiNllKZVI3TEp4X2Yzcm44dE9QQ05FQmhmZTVXN0ZXVlJ4UTE1cnBVZmZaM01DWEZ3VlFFWDkzemdtZldwZG5LYWZza0V3NlJRdzJ0eG9YaFE?oc=5",
+   "outlet": "finchannel",
+   "via": "Google News",
+   "published": "2026-11-30T19:46:09+00:00",
+   "seen": "2026-11-30T19:49:16+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "criminal uses name of gta 6 protagonist jason duval as an alias after getting caught during real life robbery",
+   "title": "Criminal Uses Name of GTA 6 Protagonist Jason Duval as an Alias After Getting Caught During Real-Life Robbery",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbGk4TnBITGNJYXF5U1VDYXRXWjBnVUhwc3RMOE8xeUFVWVBPZ3ZMV0xQcGZOQ3J1dktNU1EtdkVkN1NJYm9Yc0xkckZvQTlWSFU2dWZMZm9uOEE4SlFpbWxSRUdWbGRIVDVvc2JITzRndTA0MkdsM3NPMS14ZGU4Y3cxMHBsSTIxZUFDbnl6dG1FWmJLRU5YT01vRkJQZ3lLbkV4aGRXbVBUNFRxeEZQNEZnMW9SNXZSaVFfMW56aVQzd2dfaDA0RnJlUXhrZUxGdzkyYjNPQQ?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-11-30T19:45:02+00:00",
+   "seen": "2026-11-30T19:49:16+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 topless lucia glitch has finally been fixed",
+   "title": "GTA 6: Topless Lucia Glitch Has Finally Been Fixed",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR1lXTE1HSGFLdnNkeFB0NXZVN2NodUpUeThXMlZzYTVKTjF2MGVwTjI0OGVhVUJ2a3YzM3lPSTNzZjUyRXBCdnh5Y1ZTSGlZZDFPMGpFUUd2NUllRkhHQ1g2WDkybVFIZUVsYzFPelNsbXhBWXZlWkNGWG00V3FzUDA3ZTQ3dElCNFJ3?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-11-30T19:42:42+00:00",
+   "seen": "2026-11-30T19:49:16+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 lucia haters are just guys that don t like women and idiots says gta 5 michael actor",
+   "title": "GTA 6 Lucia haters are just \"guys that don't like women\" and \"idiots,\" says GTA 5 Michael actor",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-haters-are-just-guys-that-dont-like-women-and-idiots-says-gta-5-michael-actor-what-is-woke/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-11-30T19:40:49+00:00",
+   "seen": "2026-11-30T19:49:18+00:00",
+   "summary": "\"That girl is so badass. She's more badass than you could ever dream of being\"",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 to expand sideways with new content rockstar says",
    "title": "GTA 6 to expand 'sideways' with new content, Rockstar says",
