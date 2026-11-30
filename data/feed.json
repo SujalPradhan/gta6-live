@@ -1,109 +1,121 @@
 {
- "updated": "2026-11-30T10:40:52+00:00",
- "started": "2026-11-30T10:40:49+00:00",
+ "updated": "2026-11-30T10:45:55+00:00",
+ "started": "2026-11-30T10:45:51+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 99,
-   "checked": "2026-11-30T10:40:50+00:00"
-  },
-  "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
-   "name": "Google News",
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests",
    "hits": 0,
-   "checked": "2026-11-30T10:40:50+00:00"
+   "checked": "2026-11-30T10:45:51+00:00"
+  },
+  "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
+   "name": "Google News",
+   "ok": true,
+   "error": "",
+   "hits": 32,
+   "checked": "2026-11-30T10:45:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 27,
-   "checked": "2026-11-30T10:40:50+00:00"
+   "hits": 28,
+   "checked": "2026-11-30T10:45:52+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T10:40:51+00:00"
+   "checked": "2026-11-30T10:45:52+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-11-30T10:40:51+00:00"
+   "checked": "2026-11-30T10:45:52+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T10:40:51+00:00"
+   "checked": "2026-11-30T10:45:53+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-11-30T10:40:51+00:00"
+   "checked": "2026-11-30T10:45:53+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-30T10:40:51+00:00"
+   "checked": "2026-11-30T10:45:53+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-11-30T10:40:51+00:00"
+   "checked": "2026-11-30T10:45:53+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T10:40:51+00:00"
+   "checked": "2026-11-30T10:45:54+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T10:40:52+00:00"
+   "checked": "2026-11-30T10:45:54+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T10:40:52+00:00"
+   "checked": "2026-11-30T10:45:54+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T10:40:52+00:00"
+   "checked": "2026-11-30T10:45:54+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T10:40:52+00:00"
+   "checked": "2026-11-30T10:45:55+00:00"
   }
  },
  "items": [
+  {
+   "id": "today s gta 6 title update full patch notes and all fixes explained",
+   "title": "Today’s GTA 6 Title Update—Full Patch Notes and All Fixes, Explained",
+   "link": "https://insider-gaming.com/gta-6-patch-notes-today-update/",
+   "outlet": "Insider Gaming",
+   "via": "Insider Gaming",
+   "published": "2026-11-30T10:41:21+00:00",
+   "seen": "2026-11-30T10:45:53+00:00",
+   "summary": "The latest Grand Theft Auto 6 update is here and the patch notes are readily available for you to read through. Here's the full list! The post Today’s GTA 6 Title Update—Full Patch Notes and All Fixes, Explained appeared first on Insider Gaming .",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 ps5 patch 1 003 out now get all the details here",
    "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
@@ -125,6 +137,18 @@
    "published": "2026-11-30T10:33:53+00:00",
    "seen": "2026-11-30T10:35:48+00:00",
    "summary": "PC players are turning to Rockstar's previous game as they await news of Grand Theft Auto 6",
+   "topic": "Streaming",
+   "record": true
+  },
+  {
+   "id": "gta 6 creates another record as soundtrack tops billboard 200 with 80 million streams",
+   "title": "GTA 6 creates another record as soundtrack tops Billboard 200 with 80 million streams",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR1VzajlwWjNIbENDeHhrRmx1aDBNblozSkFFRGZXRklYWHAwXzUtUHpGeFZaWW9NVlFGVjJUb0tNRUF4cFA1VVNGQW1PRTBESzVrNVJ1dUVfQnI1UWpMUFdvM3daS2VZaXlDcklsbXg5clJSZTZ0dEZ4aGRURHFlLUFSM3kyZTUwSmNnTTlsSzU3X3RhQlk4ZXdGN1RpYThHSVdqSHhDVHVKZ3FiSUxDeUNQZFBQNkEzbjRmeFV3eDR2WDlvOEF5LWMyZ1dnVlI5Qm9XbUhzWkFMVmlD0gHiAUFVX3lxTFBYNjFKb0dRRGVRMEZJQjBIQnJJQ19qM1RfYUEzSU5ZamRwWi1wMjNYZWNZcjVtSGF4djBOYWpoeE9EUmVHSmpIN0lKLWZsYk82ZFI4dHhyTXNhVmpxVUdCaXM3RnY0RUx0enBMQmx2U3JPWHVKVHZyOWpoWXhJdElRLXhoMU1UYkphX3kzLWhycGhYQmtHYWJENTl1dnZDYlM0al85Z0ZuMi12REt3dnR6WTB6bllLNDVXT2l0SXpKS3B1RkxIM2JZMDNxNjRFWFpvRnJhTWd2MXFFd3ZwV0liSEE?oc=5",
+   "outlet": "The Statesman",
+   "via": "Google News",
+   "published": "2026-11-30T10:33:00+00:00",
+   "seen": "2026-11-30T10:45:52+00:00",
+   "summary": "",
    "topic": "Streaming",
    "record": true
   },
