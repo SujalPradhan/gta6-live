@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T11:01:03+00:00",
- "started": "2026-11-30T11:00:59+00:00",
+ "updated": "2026-11-30T11:06:02+00:00",
+ "started": "2026-11-30T11:05:58+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,149 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-11-30T11:01:00+00:00"
+   "checked": "2026-11-30T11:05:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-11-30T11:01:00+00:00"
+   "hits": 47,
+   "checked": "2026-11-30T11:05:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 51,
-   "checked": "2026-11-30T11:01:01+00:00"
+   "hits": 29,
+   "checked": "2026-11-30T11:05:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-11-30T11:01:01+00:00"
+   "checked": "2026-11-30T11:05:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-11-30T11:01:01+00:00"
+   "checked": "2026-11-30T11:05:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-11-30T11:01:01+00:00"
+   "checked": "2026-11-30T11:05:59+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-11-30T11:01:02+00:00"
+   "checked": "2026-11-30T11:06:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-11-30T11:01:02+00:00"
+   "checked": "2026-11-30T11:06:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-11-30T11:01:02+00:00"
+   "hits": 4,
+   "checked": "2026-11-30T11:06:00+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-11-30T11:01:03+00:00"
+   "checked": "2026-11-30T11:06:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-11-30T11:01:03+00:00"
+   "hits": 7,
+   "checked": "2026-11-30T11:06:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-11-30T11:01:03+00:00"
+   "checked": "2026-11-30T11:06:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-11-30T11:01:03+00:00"
+   "checked": "2026-11-30T11:06:01+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-11-30T11:01:03+00:00"
+   "checked": "2026-11-30T11:06:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 gets its biggest update so far includes fix for two big xbox glitches",
+   "title": "GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Glitches",
+   "link": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
+   "outlet": "Pure Xbox",
+   "via": "Pure Xbox",
+   "published": "2026-11-30T11:03:00+00:00",
+   "seen": "2026-11-30T11:06:01+00:00",
+   "summary": "Here are all the patch notes. Rockstar has just announced the biggest update yet for GTA 6 , releasing at some point today (November 30th) across Xbox Series X, Xbox Series S and PS5. The entire update is focused around fixes rather than adding new features. One of the highlight fixes here from an Xbox perspective is to do with the FPS glitch that unlocked the frame rate when exploiting a Quick Re",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 how to turn off the ps5 controller speaker",
+   "title": "GTA 6: How to Turn Off the PS5 Controller Speaker",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcVJ0NWZaOHdTU19aNHpON0ZnNmRib083d0hjS0tTa1J6ZXFOSHl3XzdoaDJpcWNVWXlIT2FENEhTWk41eXFLQ2lfVWsySmN5a1BpR3oxV3lTeHBpQnJuZEFmSTVCTG1ZU2h3c0xmd3owcS1zVTVWcHpvZ0VvN1lnLUhQdlY?oc=5",
+   "outlet": "Cultured Vultures",
+   "via": "Google News",
+   "published": "2026-11-30T11:00:32+00:00",
+   "seen": "2026-11-30T11:05:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto 6 s album is the first gaming soundtrack to reach no 1 on the billboard top 200",
+   "title": "Grand Theft Auto 6′ s Album Is The First Gaming Soundtrack To Reach No 1 On The Billboard Top 200",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0FieUNicUR0T0dpRWE3S3NMc0U5SV9wejhUakxWQktHVUZ1SUtBdEJzRHVhXzAySXNrZGJ0LUV2Tk9mNG8zNkIwY2FjWldjMzJ4SF9Pai1qeEJoamhFd3RtbHFEbHFPR2hTUEhsUjJxR3dQTW5jUnRDYjhLTVNjRFFuNU42SGY2SlNWazNpa29yTGc?oc=5",
+   "outlet": "Kotaku",
+   "via": "Google News",
+   "published": "2026-11-30T11:00:24+00:00",
+   "seen": "2026-11-30T11:05:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 mod menu has users playing as rockstar president sam houser",
+   "title": "GTA 6 Mod Menu Has Users Playing As Rockstar President Sam Houser",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOC1ERkhCdUJJckNzdUhrcHVub29QREFyRkdGMXl2TUs4UXFOXzZPNjJuZjcwSDZ4WURwTEtnbUhyWC1lbldOVTlBVkFfNkRXM2tWSW9ITFluSE1TWXZVZTl2d3ZlR3QzTGVHbzMwdGZzbGItWTJKZVB1UGFWSnZKbGY1Yw?oc=5",
+   "outlet": "Insider Gaming",
+   "via": "Google News",
+   "published": "2026-11-30T11:00:23+00:00",
+   "seen": "2026-11-30T11:05:58+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "how to open the evergreen cabin and get the tallaloko knife in gta 6",
    "title": "How to Open the Evergreen Cabin and Get the Tallaloko Knife in GTA 6",
