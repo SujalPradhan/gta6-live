@@ -1,109 +1,169 @@
 {
- "updated": "2026-12-01T13:45:51+00:00",
- "started": "2026-12-01T13:45:28+00:00",
+ "updated": "2026-12-01T13:50:26+00:00",
+ "started": "2026-12-01T13:50:24+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-01T13:45:36+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-01T13:50:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-01T13:45:42+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 53,
+   "checked": "2026-12-01T13:50:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-01T13:45:50+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 35,
+   "checked": "2026-12-01T13:50:25+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T13:45:50+00:00"
+   "checked": "2026-12-01T13:50:25+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-01T13:45:50+00:00"
+   "checked": "2026-12-01T13:50:25+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-01T13:45:50+00:00"
+   "checked": "2026-12-01T13:50:25+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T13:45:50+00:00"
+   "checked": "2026-12-01T13:50:25+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T13:45:50+00:00"
+   "checked": "2026-12-01T13:50:26+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-01T13:45:50+00:00"
+   "checked": "2026-12-01T13:50:26+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T13:45:50+00:00"
+   "checked": "2026-12-01T13:50:26+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T13:45:51+00:00"
+   "checked": "2026-12-01T13:50:26+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T13:45:51+00:00"
+   "checked": "2026-12-01T13:50:26+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T13:45:51+00:00"
+   "checked": "2026-12-01T13:50:26+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T13:45:51+00:00"
+   "checked": "2026-12-01T13:50:26+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 update 1 0 3 has caused performance issues on xbox series s",
+   "title": "GTA 6 update 1.0.3 has caused performance issues on Xbox Series S.",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkVZcUhZYUNxQ2dVbVBVR3NPOWEtZm9XM2dEQllOdEU5OUxsdEVUNjFadkNBcXIweFpFU01zM1k2U3VQOS1uU1l4QnZOZTdWZ0cyREt2Z1JCTkZRcVRRWUVNSS0yX2hxS0VxdWVUQWlEcEd2dGdpdFFtSkdiY0lRekpYc2VlQkc4RV9xeWQ0U0pNUm5jQU5XZzZWWnFzY3pjSHBXQ1NMY3U4cWk3MUFabDZpcUk3QQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-01T13:47:00+00:00",
+   "seen": "2026-12-01T13:50:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to sell and register cars with advanced trackers in gta 6",
+   "title": "How to sell and register cars with Advanced Trackers in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WLTNMMHZiaHkwZHZBYUcxNURfNnJKY1ZGT2lnR0xfa1Roa0xkdFZGQWR5R2Z2SV9MQVpWV1FQREZXRHlqYUZKcEp6ajRMQldUUEdjdDk3WTRGNDZ2NlE?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-01T13:43:50+00:00",
+   "seen": "2026-12-01T13:50:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 man claiming to be jason duval arrested after crime spree in washington d c",
+   "title": "GTA 6: Man Claiming to Be 'Jason Duval' Arrested After Crime Spree in Washington, D.C.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRjhMaVhNSGFJbXExYkdNLXcxS0J5NjdXRHFqNDlYc3F0Wmt3WDR3U1hzb1ZmNlltYjlfdXh4LTAxWC1aTno4aEx2bnA3cF9RWTdZMWV4ODhxdjE2OHZYMFNXYjZTRVlEWEhXdDZwaEZSMFM0Y2tuTllad0VDOWYzQ05TSnV0VWlxcEo3MlptLXdYZHVqQm5GMFlGd29IVEh3WWdqYUhOWWhZcWZtRmZkWlJiLVNKdTg?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-01T13:43:45+00:00",
+   "seen": "2026-12-01T13:50:24+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "can you sell watches in gta 6 what to do with stolen watches",
+   "title": "Can You Sell Watches in GTA 6? What to Do With Stolen Watches",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSd2Q5cV9zQnM0enNrYlBqc2lmYUszbW5ZcjF0U0RqUjhFQ1RKNnlVb1Y2WmxHRnRPYjdkZmxuUWNXT0dCZDNWcWpEbWVoWkhyZFVwWXRJQ0IwVG1lbGRKNm9fM3ozYktJT01VaG0xYw?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-01T13:42:32+00:00",
+   "seen": "2026-12-01T13:50:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 payday loan locations payouts and trophies",
+   "title": "GTA 6 Payday Loan Locations, Payouts and Trophies",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY0NwU19OZ3RKMTkzS2s5R09xai1zTnM3ank1TDM0RU9ydmdhbzNKbEMyWWdBT2c5Q1U1aFFaTVN5QnM5aEJmNkFSRzhSU05vQTF5b3pJVjAzVHM0RGhRMHpJUnN2UHp6U1h5YmhyM042RmVPczNZMTUxUG5leFc0dGJnQjV6dnFvVWVuNDRn?oc=5",
+   "outlet": "destroy all fanboys!",
+   "via": "Google News",
+   "published": "2026-12-01T13:37:34+00:00",
+   "seen": "2026-12-01T13:50:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 reportedly captured 40 of all playtime across ps5 and xbox series x s during its launch week",
    "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
@@ -174,6 +234,18 @@
    "seen": "2026-12-01T13:40:21+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "first gta vi dlss 5 showcase on pc emerges and of course it s at the beach",
+   "title": "First GTA VI DLSS 5 showcase on PC emerges, and of course it’s at the beach",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWmZkMGlWR3N2OGZxWXVTNU9aWEY2UmRYU2RkTEZtbHhUczI4NEFaMVc5ZEhONUliMDU5a2pvM2Z3allVV1NfeDNFZTJ4Q0R3RkN5bGNmdVg3aklZQV81STlwTy1qRExweEl3djR2T2Rha01KTlA5WXdyamw1a2tyUy1QN3V1ODl5RzNlRC1pSDBIajlpbmk2TnZfMXYxdS1Eay1F?oc=5",
+   "outlet": "VideoCardz.com",
+   "via": "Google News",
+   "published": "2026-12-01T13:28:55+00:00",
+   "seen": "2026-12-01T13:50:24+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -367,6 +439,18 @@
    "summary": "",
    "topic": "Sales",
    "record": true
+  },
+  {
+   "id": "gta 6 is secretly a game about emotional intelligence according to psychologist",
+   "title": "GTA 6 is “secretly a game about emotional intelligence,” according to psychologist",
+   "link": "https://www.dexerto.com/gta/gta-6-is-secretly-a-game-about-emotional-intelligence-according-to-psychologist-3432940/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-01T12:37:17+00:00",
+   "seen": "2026-12-01T13:50:26+00:00",
+   "summary": "A psychologist believes GTA 6 is a game about emotional intelligence, noting how player actions have real consequences for Jason and Lucia’s lives and those around them.",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "where to find all la perle trap house key valuables in gta 6",
