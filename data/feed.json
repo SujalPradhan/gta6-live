@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T09:08:42+00:00",
- "started": "2026-12-01T09:08:39+00:00",
+ "updated": "2026-12-01T09:13:45+00:00",
+ "started": "2026-12-01T09:13:42+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T09:08:40+00:00"
+   "checked": "2026-12-01T09:13:43+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 65,
-   "checked": "2026-12-01T09:08:40+00:00"
+   "hits": 61,
+   "checked": "2026-12-01T09:13:43+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-01T09:08:40+00:00"
+   "hits": 48,
+   "checked": "2026-12-01T09:13:43+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T09:08:40+00:00"
+   "checked": "2026-12-01T09:13:43+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-01T09:08:41+00:00"
+   "checked": "2026-12-01T09:13:44+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T09:08:41+00:00"
+   "checked": "2026-12-01T09:13:44+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T09:08:41+00:00"
+   "checked": "2026-12-01T09:13:44+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T09:08:41+00:00"
+   "checked": "2026-12-01T09:13:44+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T09:08:41+00:00"
+   "checked": "2026-12-01T09:13:44+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T09:08:41+00:00"
+   "checked": "2026-12-01T09:13:44+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T09:08:42+00:00"
+   "checked": "2026-12-01T09:13:45+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T09:08:42+00:00"
+   "checked": "2026-12-01T09:13:45+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T09:08:42+00:00"
+   "checked": "2026-12-01T09:13:45+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T09:08:42+00:00"
+   "checked": "2026-12-01T09:13:45+00:00"
   }
  },
  "items": [
+  {
+   "id": "modders have learned to run gta 6 at 60 and 120 frames per second on hacked sony consoles",
+   "title": "Modders have learned to run GTA 6 at 60 and 120 frames per second on hacked Sony consoles.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY2t6QnpjSlNONkotdGE4eklxMmdkODZ5ajRpYU9rS0J2Rm9ybWl6ZlZVb0ZzeDBxV1R6TUlkMWtNU00zMzg1d1ZxdC1sSlBlNFh1RzFnTHpmUUNiWWFHRXRCVGl2amdmR3pfQmtJaTQ3Uk9odTFvOVFvd1lsRWFmeG0xSy05NTZndEV1dVdac25MSldEeTVOQnoyQXJSTjgydVJvSE5WR1gydlNMMGg3M0phb3dUMV9hQjNiWGtQdFQ2RE5MUUE?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-01T09:08:32+00:00",
+   "seen": "2026-12-01T09:13:43+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi soundtrack hits number 1 on the billboard 200 a first for a video game album",
+   "title": "Grand Theft Auto VI Soundtrack Hits Number 1 on the Billboard 200, a First for a Video Game Album",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHl6NFVJVHY2X1lzVlQ0c2pyOHFCQWU5cnhIVjFNSTBrVmtfS0ZxTWJmLXFOUDRoanN1YzNqMTBTRV9PQ3Azbk1JaEFDNHZyVEhURjBRYjdzb0JaODdkUXJVZDN5NEFlVjVvUHNxWnJpUUVkLWFPU3AxTVNkbUJiOGxaNjFLNEJqdE1EUGN0RkoyaG5EMEVfM0dhZ0tUdnB1cEVCbzBHU3hGeEJnbmEtS0d2d3BadmVQR2pWOGFqLVVKUnM?oc=5",
+   "outlet": "GamerBraves",
+   "via": "Google News",
+   "published": "2026-12-01T09:07:00+00:00",
+   "seen": "2026-12-01T09:13:43+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "games and numbers november 19 december 1 2026 gta vi edition gamedev reports is powered by mellow",
    "title": "Games and Numbers (November 19 — December 1, 2026) - GTA VI edition | GameDev Reports is powered by Mellow",
@@ -232,6 +256,18 @@
    "via": "Google News",
    "published": "2026-12-01T07:24:52+00:00",
    "seen": "2026-12-01T08:13:23+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "ps5 consoles massively overheat and fail after launching gta vi repair services are overwhelmed",
+   "title": "PS5 consoles massively overheat and fail after launching GTA VI – repair services are overwhelmed",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGdqUDJmR2VOdHlWdHE2dHlxekJDVHVGVVYtMlFLaUtCak9BVHh6c212dUhWUXVWUTNJb3JQOXNhUkpOS0FlRTl4eWd1X1hBNUFaTkFyTnIwY2ZIdUVrZ3VmZXA3MjlXRktDSDF1UnRtaXJxVG9oTlZQREpBcndZeGduYlFFclhtU2dEYkhvbFVuY2NBZXNKYUwzc2xmZzJaVFZpb083bDlOZHFzUkZVcE9yV19VU2tkRGtOUUh5S05Pd3h4Zmo0WVZEUFdjWWRfalU1ONIB2gFBVV95cUxPZFBXZHROTWlkaXV4cGRaQkwydXJCdTM2aGpiXzFHa0FBRkJ2X1BjMk5BME1FMUpJbVdpTl9vTUxwSlJRc0tzSVpWaXZYZEVZajAwT00xMGg5a2ZobTNHczRaVXFRZ1F1a0hZUEJhWktLZ2tZaDlQYk43TzhtZWRPOTY2SzAzdEt2d1V3ZHYzRVA1NFF1clE1VjdkWlF0VWVSbjlUenl5SjNiX2toY2s3ZXVxeGVVLVRoWkh3VzdNcVlFVzdGRnBFaHJEZk1oc2Z5bURGWHJZankwdw?oc=5",
+   "outlet": "iXBT.games",
+   "via": "Google News",
+   "published": "2026-12-01T07:17:00+00:00",
+   "seen": "2026-12-01T09:13:43+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -702,6 +738,18 @@
    "seen": "2026-12-01T07:23:07+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 where to find the nudist pool party",
+   "title": "GTA 6: Where to Find the Nudist Pool Party",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GNk45cXRkVVJRLTJNU3gzdVlVZ2FlYWR2Z1BJajhsS2xaSUg1QUxfNEJVRy1jX19YS3ItN1Q4R0tZTzhWd0V5Y2FQWGlrUGh0V3g2N01KVmVqTGdESVh6ZlRoYw?oc=5",
+   "outlet": "DualShockers",
+   "via": "Google News",
+   "published": "2026-12-01T03:50:34+00:00",
+   "seen": "2026-12-01T09:13:43+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
