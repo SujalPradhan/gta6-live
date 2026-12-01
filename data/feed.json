@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T21:03:10+00:00",
- "started": "2026-12-01T21:03:06+00:00",
+ "updated": "2026-12-01T21:08:15+00:00",
+ "started": "2026-12-01T21:08:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-01T21:03:06+00:00"
+   "hits": 98,
+   "checked": "2026-12-01T21:08:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-01T21:03:07+00:00"
+   "checked": "2026-12-01T21:08:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 53,
-   "checked": "2026-12-01T21:03:07+00:00"
+   "checked": "2026-12-01T21:08:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T21:03:07+00:00"
+   "checked": "2026-12-01T21:08:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T21:03:08+00:00"
+   "checked": "2026-12-01T21:08:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-01T21:03:08+00:00"
+   "checked": "2026-12-01T21:08:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-01T21:03:08+00:00"
+   "checked": "2026-12-01T21:08:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T21:03:08+00:00"
+   "checked": "2026-12-01T21:08:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-01T21:03:08+00:00"
+   "checked": "2026-12-01T21:08:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T21:03:09+00:00"
+   "checked": "2026-12-01T21:08:14+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T21:03:10+00:00"
+   "checked": "2026-12-01T21:08:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T21:03:10+00:00"
+   "checked": "2026-12-01T21:08:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T21:03:10+00:00"
+   "checked": "2026-12-01T21:08:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T21:03:10+00:00"
+   "checked": "2026-12-01T21:08:15+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 sales reach an estimated 57 million representing a staggering 43 attach rate",
+   "title": "GTA 6 sales reach an estimated 57 million, representing a staggering 43% attach rate",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcWtoamU4MlU2Ykk1Qk03OWJ3enBoU1BWSDZkemtnTFI3Q1czWjJhSnNvWVUtWlB5M2loR0t6YkxibEhzbXk3c2RJcFFVdXdZT0FlX0hHdG1zV3pQa2podEZyWGxfTUxuWWNuc1NRRmZkbV9oeGxycFM3dzNWTi1fVXVycXJEZ2dqUHhSWktsSWE5ODlqTFBwQmRXbFhrQWFMQ2llVG5GX2NwcGFvbm9fdWdGV3Z6S29Gbld2UGxlbHRid19icDNmRXp3TWMyWFcwUVh1WDhR?oc=5",
+   "outlet": "TweakTown",
+   "via": "Google News",
+   "published": "2026-12-01T21:03:11+00:00",
+   "seen": "2026-12-01T21:08:12+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "gta 6 s game within a game tenebrae lux has a hilarious piss themed easter egg in its final puzzle",
    "title": "GTA 6's Game-Within-A-Game Tenebrae Lux Has A Hilarious, Piss-Themed Easter Egg In Its Final Puzzle",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-01T21:00:51+00:00",
    "seen": "2026-12-01T21:03:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is pushing older ps5 consoles hard and heat is only part of the story",
+   "title": "GTA 6 is pushing older PS5 consoles hard, and heat is only part of the story",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObGRya1NSclQxV2REeDllREN3bDk5dDNQQjV4X1c4WG84TUs2dTEySU5NQVZyTVVna2V0WVJ2MFJrY3RuSlNzVDFHX1lXZU9Jc3kwNXVpSjg2bFFMclcycXRPUWJQU0VpWWZtM1dPbS1jVWlIaW5LUzBMQ3gwRUpwQWZpTEZwSHMyTEVQOHZyNF8xcEhlbDVB?oc=5",
+   "outlet": "MakeUseOf",
+   "via": "Google News",
+   "published": "2026-12-01T21:00:16+00:00",
+   "seen": "2026-12-01T21:08:12+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -136,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-01T20:54:29+00:00",
    "seen": "2026-12-01T20:58:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why the most surprising feature of gta vi isn t the violence",
+   "title": "Why the Most Surprising Feature of GTA VI Isn't the Violence",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdXdObzRHNkwzUGNvbnQyS2tXcFE0aE1pSmRRVTZiaktJeVRhRGRzaDFpTFdJV1RDVE1pYWdNNHl6aFZTd2J1RUdoeHMxWE1QTjAtQlZnQ0dPOG04LThxUDdHLXdLZXpHd2hMX29USFhkUWM4SmRJSjhKMTFVN0lOV0RvNXJEc3VhOU9KZEUxaDEtekxIVlk3T3E4c04xTEZHLW5fbDVocmdoZllxZ1Mxbk1XUk5xNlJ6QlQ4ajFZWV8weEZjV0syRmx4VjY?oc=5",
+   "outlet": "Psychology Today",
+   "via": "Google News",
+   "published": "2026-12-01T20:53:48+00:00",
+   "seen": "2026-12-01T21:08:12+00:00",
    "summary": "",
    "topic": "News",
    "record": false
