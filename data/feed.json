@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T11:09:26+00:00",
- "started": "2026-12-01T11:09:22+00:00",
+ "updated": "2026-12-01T11:14:30+00:00",
+ "started": "2026-12-01T11:14:26+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T11:09:22+00:00"
+   "checked": "2026-12-01T11:14:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 58,
-   "checked": "2026-12-01T11:09:23+00:00"
+   "hits": 59,
+   "checked": "2026-12-01T11:14:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T11:09:23+00:00"
+   "checked": "2026-12-01T11:14:27+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T11:09:24+00:00"
+   "checked": "2026-12-01T11:14:27+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-01T11:09:24+00:00"
+   "checked": "2026-12-01T11:14:27+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T11:09:24+00:00"
+   "checked": "2026-12-01T11:14:28+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T11:09:24+00:00"
+   "checked": "2026-12-01T11:14:28+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T11:09:25+00:00"
+   "checked": "2026-12-01T11:14:28+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T11:09:25+00:00"
+   "checked": "2026-12-01T11:14:29+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T11:09:25+00:00"
+   "checked": "2026-12-01T11:14:29+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T11:09:26+00:00"
+   "checked": "2026-12-01T11:14:30+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T11:09:26+00:00"
+   "checked": "2026-12-01T11:14:30+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T11:09:26+00:00"
+   "checked": "2026-12-01T11:14:30+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T11:09:26+00:00"
+   "checked": "2026-12-01T11:14:30+00:00"
   }
  },
  "items": [
@@ -141,6 +141,18 @@
    "record": false
   },
   {
+   "id": "fort lauderdale mayor criticizes grand theft auto vi after deadly carjacking",
+   "title": "Fort Lauderdale mayor criticizes Grand Theft Auto VI after deadly carjacking",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FN04zc19YSDAyTGY2VWNKWldWR3pJUldhYUhzSnlPaUVXTGhKb001dFFBX1RvTkNKMGlGeXJpX1ktZDktOGJzTmh5OUpWYUlKUEpERnp5SElmNnZ5N3l6aklZa3dPNGllaTZUTkZUQmlnNHRv0gF0QVVfeXFMTTJMeFhyYjJGMUwwOGp1aHhkVjRLc2FXRUxJVE9CSENibGxjdEpZVnF6ckxXamowdHZCb1VxX1BocHVqaU95WFBQZzNfNVhNcUtfM3pkbXpEY0t6Mzh0a3p2bk1DcDNTd1ZoLUNzcGxhNlhkaHA?oc=5",
+   "outlet": "Miami Herald",
+   "via": "Google News",
+   "published": "2026-12-01T11:01:27+00:00",
+   "seen": "2026-12-01T11:14:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 parental controls how to restrict access on ps5 and xbox",
    "title": "GTA 6 Parental Controls: How to Restrict Access on PS5 and Xbox",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFBKMnUtU0FkeW5hSVhieENabXkwNjFDYVpUcE82bGJCRnk5bGVPcXBqTGhjaXdRZVBfWFBaUk9yQVUyRjVRdktfc2JZT2lRQ2JBUHROLTY5UFctTlRfM09vWTNoVmJTdm43eDVFR01WelM4a2xDX1ZqaEFzQ0RMXzlPRHQ0OUp1am1sWW9sV0xmWFlNTjJz?oc=5",
@@ -160,6 +172,18 @@
    "via": "Google News",
    "published": "2026-12-01T11:00:04+00:00",
    "seen": "2026-12-01T11:04:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "man goes on real life grand theft auto vi crime spree claims to be game s main character",
+   "title": "Man Goes on Real-Life Grand Theft Auto VI Crime Spree, Claims to Be Game’s Main Character",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdERMak9KRng5bjk4WGQtTjZFSEZhS0dMQ29SclFRc0diMGhOVnV5TE1SLUFvR2J4NlVvM3J5X1JlMXdPX0ViYWpNY3JUWDZLYTFYZUtLQ2J3c1M4NlZHU2lTelhzaDdWR1RXSDVOcVNkR2FfdWlKcHRsaUdlX196MVRtT28?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-12-01T11:00:01+00:00",
+   "seen": "2026-12-01T11:14:26+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -835,6 +859,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 sales record rockstar games rakes in 4 7 billion in week one hi tech ua",
+   "title": "GTA 6 Sales Record: Rockstar Games Rakes in $4.7 Billion in Week One - hi-Tech.ua",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY3B1OG1zX1lOemlCaGhMV1kwQW9WUHZSMnY2OXBvRjNYbmZJZHJ1Q0ExYXBhc2ZXRFhrTndKamdfalVnLTh5Rk5DSzAtbHVFS2M1anBCUlgwek5JNjVfREVlNW11aFV5ek4zcDJJYjAtQ0FvLXJBbWNEYXZ1b256dGpoS2wtTndXbEc0dkpmeGNfMTg?oc=5",
+   "outlet": "hi-Tech.ua",
+   "via": "Google News",
+   "published": "2026-12-01T05:10:00+00:00",
+   "seen": "2026-12-01T11:14:27+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
   },
   {
    "id": "is asmongold in gta 6 freeway flasher billboard prompts easter egg theories among twitch community",
