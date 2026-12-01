@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-01T02:11:32+00:00",
- "started": "2026-12-01T02:11:29+00:00",
+ "updated": "2026-12-01T02:16:32+00:00",
+ "started": "2026-12-01T02:16:27+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-01T02:11:29+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-01T02:16:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-01T02:11:29+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 64,
+   "checked": "2026-12-01T02:16:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 52,
-   "checked": "2026-12-01T02:11:30+00:00"
+   "checked": "2026-12-01T02:16:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T02:11:30+00:00"
+   "checked": "2026-12-01T02:16:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-01T02:11:30+00:00"
+   "checked": "2026-12-01T02:16:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T02:11:30+00:00"
+   "checked": "2026-12-01T02:16:30+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T02:11:31+00:00"
+   "checked": "2026-12-01T02:16:31+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T02:11:31+00:00"
+   "checked": "2026-12-01T02:16:31+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T02:11:31+00:00"
+   "checked": "2026-12-01T02:16:31+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T02:11:31+00:00"
+   "checked": "2026-12-01T02:16:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T02:11:32+00:00"
+   "checked": "2026-12-01T02:16:31+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T02:11:32+00:00"
+   "checked": "2026-12-01T02:16:31+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T02:11:32+00:00"
+   "checked": "2026-12-01T02:16:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T02:11:32+00:00"
+   "checked": "2026-12-01T02:16:32+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi has a gator rocking a purple hat and the people deserve answers who put that hat on him writer marie",
+   "title": "GTA VI has a gator rocking a purple hat, and the people deserve answers… WHO PUT THAT HAT ON HIM?! 🐊 Writer: Marie",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoUlZsaUt0V2owdFg5VjZaT1FhTThmeEY5Nkw3Wl81YkNhRTRKSnltTHlvc0lXSFRjdFlobVZYRjd6a3lWU3RHRWhiNVYtWXFsVktTMldzaEtPQXBjNzM0dnVKWXNyTF9nRTlHeQ?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-01T02:15:40+00:00",
+   "seen": "2026-12-01T02:16:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi album debuts at no 1 on billboard 200 chart",
+   "title": "GTA VI album debuts at No. 1 on Billboard 200 chart",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXprVjdwSTNyajMyel9RU1JvQ1FnQlZpblVHVVBWZmlBNzdZLUl4bFJmNkVVX1E5NDhGc3Z6OGRxbGgxMi1JWWI3ekUzVVpQbkhpQVh3Z28xYmZoVjh0RURsQnNEY1VRbllhX29BRThZX01CNUpxRjNCUzVzcmhZbnVITjdBeThNclY2eHM2NTFXdTAxajZjT3NFMFdQUnNUX0E?oc=5",
+   "outlet": "NBC News",
+   "via": "Google News",
+   "published": "2026-12-01T02:09:07+00:00",
+   "seen": "2026-12-01T02:16:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "rockstar says gta 6 s map is built for the long game",
    "title": "Rockstar says GTA 6’s map is built for the long game",
