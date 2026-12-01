@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T14:15:38+00:00",
- "started": "2026-12-01T14:15:34+00:00",
+ "updated": "2026-12-01T14:20:37+00:00",
+ "started": "2026-12-01T14:20:34+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,161 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T14:15:34+00:00"
+   "checked": "2026-12-01T14:20:35+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-01T14:15:34+00:00"
+   "hits": 49,
+   "checked": "2026-12-01T14:20:35+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-01T14:15:35+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 53,
+   "checked": "2026-12-01T14:20:35+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T14:15:35+00:00"
+   "checked": "2026-12-01T14:20:36+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T14:15:35+00:00"
+   "checked": "2026-12-01T14:20:36+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-01T14:15:35+00:00"
+   "checked": "2026-12-01T14:20:36+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T14:15:36+00:00"
+   "checked": "2026-12-01T14:20:36+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T14:15:36+00:00"
+   "checked": "2026-12-01T14:20:36+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T14:15:36+00:00"
+   "checked": "2026-12-01T14:20:36+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T14:15:37+00:00"
+   "checked": "2026-12-01T14:20:37+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T14:15:37+00:00"
+   "checked": "2026-12-01T14:20:37+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T14:15:37+00:00"
+   "checked": "2026-12-01T14:20:37+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-12-01T14:15:37+00:00"
+   "hits": 3,
+   "checked": "2026-12-01T14:20:37+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T14:15:38+00:00"
+   "checked": "2026-12-01T14:20:37+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s breakfast run mission and its dire straits needle drop",
+   "title": "GTA 6’s Breakfast Run mission and its Dire Straits needle drop",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcDlOLV93MG10OXhvSmlDMjRGaVYtQ1FkbVdTZm05VVI2VEY5VGFhakxOaHZhRjRxWXA0cldKS0FWaXdERU9jU1NTbjR2Q1NrNXA1VkttS0xZQ01yTnpFZlNBUEJJb2QtYnc4RHdTcHhXQ1VYRVF5R0xiRHE3VzRxLVdhR0NvVFIz?oc=5",
+   "outlet": "eGamers.io",
+   "via": "Google News",
+   "published": "2026-12-01T14:15:26+00:00",
+   "seen": "2026-12-01T14:20:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the next update for gta 6 will be released on ps5 and xbox series on december 7",
+   "title": "The next update for GTA 6 will be released on PS5 and Xbox Series on December 7.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPanZmaG9DMExDT2VJOWxFTEVOTHYwZHNncmR1cEtiU3E1bEFfem9UYXczNndsdEhudi14YU1sQUp1UUlIc3RjbVI2aENaYTJjUkhRQnd3cTZkbTI2Z25IUkNkMTVqdGhyNU1pcTBEVmtkWGc2Y2RId2I4dUpCZkVyc05IYV9hZVl5a1Z4czUySmM5cHprMUhQMi1NdWIzWGNQMHZjM3gwRE9TeWM?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-01T14:15:11+00:00",
+   "seen": "2026-12-01T14:20:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players are already pulling off ridiculously stylish heists that even rockstar probably never saw coming",
+   "title": "GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists That Even Rockstar Probably Never Saw Coming",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYktLRlZMcW5FZWRycnRjaVRfMUZ4U2Q5NjBnWENQZGtZN3AyRnJwT1A5X2tJR0ZJRUcyeEhrVXV0QWYwQ29tWTlyWVNHTlZkT05qaTlYZEFqWmZjRHBidUlDWEppRWZfNW1tMGYyRGs5UGJ5M0lBTjJUczFqWmNKMUxGQjJqRlFFb3haUmtINWV3dVdNdVNpSnNQRjNQdXZ0QlFwekJFd1ZDamg3RXEzM1lTN2MzUWI3X3BmeUNBdGZiTDVldmF5TllSNjVESHo5aFhVeWZ2Y19oYnZocjFsVHZZa1liX3dVenNMS0ZlTEI?oc=5",
+   "outlet": "IGN Pakistan",
+   "via": "Google News",
+   "published": "2026-12-01T14:15:05+00:00",
+   "seen": "2026-12-01T14:20:35+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta vi is so big that i keep discovering new things even after beating it",
+   "title": "GTA VI is so big that I keep discovering new things even after beating it",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pS1I1VUtoZE5veXViWjd2dFBvQllDQzJacmtTQ01HZ1N6NU9VbGlmZWJMaElxVlVydTYyM1dHS0l2WjNqQWtMcjhUaVZLV2ZwZVFjV1RtMTBQTVNycjV1QU44SGtLc2t3S0JsSUc4TGlWdUk?oc=5",
+   "outlet": "The Verge",
+   "via": "Google News",
+   "published": "2026-12-01T14:15:00+00:00",
+   "seen": "2026-12-01T14:20:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "pc gamers unable to play gta 6 flock to red dead redemption 2",
+   "title": "PC Gamers Unable to Play GTA 6 Flock to Red Dead Redemption 2",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQVg4YVY1MXF4WXdITi1rOXhsSHJqVC1pRHFhQXliQmVGN3RDMHh2WDk1VXo5SmVBYWZSU0ZubmpFSkVyVGpnUUlBT0ZIVWNUaEJiaWU2Zzg1TjVUa0VlQ3lZTjYtM3pSWm1BWlAwaFVIT2kwbXRuV3FPWE9yWHp6M29nMktmTzhBZTBTdVVUWWlYUXF1LVlmUGNfOHBCSGZ3STFuVkJ4cw?oc=5",
+   "outlet": "Inven Global",
+   "via": "Google News",
+   "published": "2026-12-01T14:09:49+00:00",
+   "seen": "2026-12-01T14:20:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "untitled halo on memes meditation and gta 6",
    "title": "untitled (halo) on Memes, Meditation, and GTA 6",
@@ -474,6 +534,18 @@
    "seen": "2026-12-01T13:20:13+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "hackers trick gta vi players into installing fake game app that can steal passwords and crypto data",
+   "title": "Hackers Trick GTA VI Players Into Installing Fake Game App That Can Steal Passwords and Crypto Data",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wWUIwVzVQazA2ajQ1Z0hqWGN0ZnNzX1Y2dGFDODZmMzVDTVJZMHNLQnpyMWU5WWVqdU01c3ctaXV1OVpiNWpJUFktVmVUYVk0bEh1MlIwLVAwMmFIY1ZzWDJmd3d4LXdRLVZN0gFwQVVfeXFMUGlkZGpZOTRDX3M3X3dUSy1IVjB6Y0YwVnpBak0tN29wUmlJa1JEOHNMcHBqa2l6R1RNOVc0WkhBQ1dSR3Z0WnhsbjB3UU5tSDdGb1hRLW8zOUNkZjRyR0U1eWdSUDhURjhyYXYzaVJaYw?oc=5",
+   "outlet": "CyberSecurityNews",
+   "via": "Google News",
+   "published": "2026-12-01T13:08:59+00:00",
+   "seen": "2026-12-01T14:20:35+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -953,6 +1025,18 @@
    "published": "2026-12-01T11:01:29+00:00",
    "seen": "2026-12-01T11:04:26+00:00",
    "summary": "Could content updates be on the way?",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 map is built for the long term with areas that give us options in the future rockstar teases",
+   "title": "GTA 6 map is \"built for the long term\" with areas that \"give us options in the future,\" Rockstar teases",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQklvSnRLQ2J1RUhhYnJPUFc0RmV0djRLWDRpMVgzTmd3VTV1TGs1Y29zMzNlUm9KUzBxdUtUQmVfeTVRa0ZodGpOR2xtUlhtX1pIckdyOTJNRi1DcWtQenJiRF90MlE2Y0NoU2NjTkhsVXZacEYzdlEwZUZlSkE2Nk9fZWxLa2pnbmN3M094cndpUVZpdl9FdTlwRGF2UlM1MG50bXpOMXVMUEhUNW9RRlJjZFE5RTJVMDRYZmZBclhiZXRTb2gtY1NSNzBObFhWMXp1TVpPelVxM19KZTlrZnhJQQ?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-01T11:01:29+00:00",
+   "seen": "2026-12-01T14:20:35+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
@@ -6294,6 +6378,18 @@
    "seen": "2026-11-30T16:17:56+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "valkyrae and qtcinderella criticize nickeh30 over violent gta 6 streams",
+   "title": "Valkyrae and QTCinderella Criticize NickEh30 Over Violent GTA 6 Streams",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkdvTTJ6VFRudlFNUnhlaEhXWDVzSW4wX1BVMjBGZFZtWm9UNW5QWXFzczZYOHJfMEtLSmlJbFp4TFY5UWNSQ085VFpzZk80TmtpaUVwX3Z1dk5PbHFDbDRuWmEtVENTd3RqT2JkYzVCb3JGdUVVUlV2ZWtOUE1fYzVoUFpjcENzQ3lGZjg5MkJTWUJ6WWQwN2lnZkdldnRhalE?oc=5",
+   "outlet": "Enduins",
+   "via": "Google News",
+   "published": "2026-11-30T15:10:39+00:00",
+   "seen": "2026-12-01T14:20:35+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
