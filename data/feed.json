@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T00:21:01+00:00",
- "started": "2026-12-01T00:20:57+00:00",
+ "updated": "2026-12-01T00:26:01+00:00",
+ "started": "2026-12-01T00:25:57+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-01T00:20:58+00:00"
+   "checked": "2026-12-01T00:25:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 71,
-   "checked": "2026-12-01T00:20:58+00:00"
+   "hits": 64,
+   "checked": "2026-12-01T00:25:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-12-01T00:20:59+00:00"
+   "hits": 38,
+   "checked": "2026-12-01T00:25:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:20:59+00:00"
+   "checked": "2026-12-01T00:25:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-01T00:20:59+00:00"
+   "checked": "2026-12-01T00:25:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T00:20:59+00:00"
+   "checked": "2026-12-01T00:25:59+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T00:21:00+00:00"
+   "checked": "2026-12-01T00:26:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T00:21:00+00:00"
+   "checked": "2026-12-01T00:26:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:21:00+00:00"
+   "checked": "2026-12-01T00:26:00+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:21:00+00:00"
+   "checked": "2026-12-01T00:26:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T00:21:01+00:00"
+   "checked": "2026-12-01T00:26:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T00:21:01+00:00"
+   "checked": "2026-12-01T00:26:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T00:21:01+00:00"
+   "checked": "2026-12-01T00:26:01+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T00:21:01+00:00"
+   "checked": "2026-12-01T00:26:01+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 heavy lifting walkthrough",
+   "title": "GTA 6 Heavy Lifting walkthrough",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-heavy-lifting-walkthrough/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-12-01T00:21:38+00:00",
+   "seen": "2026-12-01T00:25:59+00:00",
+   "summary": "Chapter 4's Heavy Lifting kicks off Lucia's gym rat storyline",
+   "topic": "Streaming",
+   "record": false
+  },
   {
    "id": "fort lauderdale mayor criticizes grand theft auto vi makers after deadly las olas carjacking",
    "title": "Fort Lauderdale mayor criticizes \"Grand Theft Auto VI\" makers after deadly Las Olas carjacking",
@@ -354,6 +366,18 @@
    "seen": "2026-11-30T23:25:28+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "delivery day full quest gta 6",
+   "title": "Delivery Day FULL QUEST GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5YeFhveEgzbF95RzhkYk5RSnU0ZmM0MENRN2dnYTdhZ1k1MnVDdmM1ZmtJTUFrd2FHSU5uX1l5VWZJdw?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-11-30T23:16:39+00:00",
+   "seen": "2026-12-01T00:25:58+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
@@ -702,6 +726,18 @@
    "seen": "2026-11-30T22:15:04+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players discover heartbreaking detail that happens if dog owners are killed in the game",
+   "title": "GTA 6 Players Discover Heartbreaking Detail That Happens if Dog Owners Are Killed in the Game",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNnk2YXJJVFpwamRMYnBHcTB2cE1vcHVfckZtTURLR0lXOTNDckYtNmV3ZjY3UjE1Xy0xdkxiQ0ZvT2o0TkowM01pbm5jcnk0dnRtV2FybTdWUWNsRkVxSGE0SENnSktBTzM1cFYzRFVGTXFSUGtkZk1VZ2o1aVlQY0JCNWJZV2h4TFdJX0RsRGMzN05qdlhvQzBpQllab1E4VHVGZXByeHYwOFUx?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-11-30T22:04:16+00:00",
+   "seen": "2026-12-01T00:25:58+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
