@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T15:56:14+00:00",
- "started": "2026-12-01T15:56:10+00:00",
+ "updated": "2026-12-01T16:01:15+00:00",
+ "started": "2026-12-01T16:01:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T15:56:11+00:00"
+   "checked": "2026-12-01T16:01:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 45,
-   "checked": "2026-12-01T15:56:11+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-01T16:01:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 53,
-   "checked": "2026-12-01T15:56:11+00:00"
+   "hits": 54,
+   "checked": "2026-12-01T16:01:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T15:56:12+00:00"
+   "checked": "2026-12-01T16:01:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T15:56:12+00:00"
+   "checked": "2026-12-01T16:01:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T15:56:12+00:00"
+   "checked": "2026-12-01T16:01:14+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-01T15:56:13+00:00"
+   "checked": "2026-12-01T16:01:14+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T15:56:13+00:00"
+   "checked": "2026-12-01T16:01:14+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T15:56:13+00:00"
+   "checked": "2026-12-01T16:01:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T15:56:13+00:00"
+   "checked": "2026-12-01T16:01:15+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T15:56:14+00:00"
+   "checked": "2026-12-01T16:01:15+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T15:56:14+00:00"
+   "checked": "2026-12-01T16:01:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T15:56:14+00:00"
+   "checked": "2026-12-01T16:01:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T15:56:14+00:00"
+   "checked": "2026-12-01T16:01:15+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 is apparently creating a whole new category of relationship problems gta widows women are complaining about losing their partners to l",
+   "title": "GTA 6 is apparently creating a whole new category of relationship problems: “GTA widows.” Women are complaining about losing their partners to Lucia, the game's female protagonist. One says her boyfriend won't wash the dishes because Lucia needs to fin",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZaV9WcVNtYVlkUzczRVp3LS1OMmJnU252ZWllNEpPak85RlFmWHlNdDE1eEY1cFh4UzZNalZWdEpOZTJpVlR3eFdfN2toWUVvV1ZmMFZhdkVpTEtQZFB3UXowcUlvdG0tZjNyTw?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-01T16:00:01+00:00",
+   "seen": "2026-12-01T16:01:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi briefly gives man thing in common with other men",
+   "title": "‘GTA VI’ Briefly Gives Man Thing In Common With Other Men",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT0JBeHFCeXQyMWNUdWZaa05ES2JnTlBQTndlRnVKaUxKbVJyOGRQTnNIbjZVOVZ3a19Bc3VLRUpTVUlKQUdEaWZnN1V1akpQUnFmTWU2UnRDQ0lHUVQ0VHZZM3pyOVhreklOMWNSOXdxTDJMQWhFS2k5aVNZNGwzMWdscw?oc=5",
+   "outlet": "The Onion",
+   "via": "Google News",
+   "published": "2026-12-01T15:57:59+00:00",
+   "seen": "2026-12-01T16:01:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 quit your job sell your house papa audacity help papa audacity walkthrough",
+   "title": "GTA 6: Quit Your Job, Sell Your House (Papa Audacity - Help Papa Audacity) Walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeFJ4ZlViVHB1UlhfanJMTFNocHo4WnUzY3lqM0lfUUo0dmFxbHpmNEZoZWNzSUxwR0tqTUNzVksxdDJ2OTBqNW84d2NzOVN1UXVJTzVJRV9wT2x3OU1XUFFnY2JlLU5LZGhLeHpCV0Y1OWtmMUFTTVRNYlVxTDBxcEpjTGQtR2RoaU1hcWNHWlRTdWtkU0JoVXJLRGttUDBVOFA0M0ZNRVpLNHJnSE5iQ1RMSjE?oc=5",
+   "outlet": "Push Square",
+   "via": "Google News",
+   "published": "2026-12-01T15:46:52+00:00",
+   "seen": "2026-12-01T16:01:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 pc port hits a snag after dev admits they ve burned their company s weekly ai limit",
    "title": "GTA 6 PC port hits a snag after dev admits they've \"burned\" their company's weekly AI limit",
@@ -1924,6 +1960,18 @@
    "via": "Google News",
    "published": "2026-12-01T08:12:19+00:00",
    "seen": "2026-12-01T08:43:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "hasan piker qtcinderella and austin show take aim at nickeh30 s family friendly image over gta 6 violence",
+   "title": "Hasan Piker, QTCinderella And Austin Show Take Aim At NickEh30's Family-Friendly Image Over GTA 6 Violence",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWGNTQ2N3cTVYODYtVm93aHc0blhtaGVSTVZHNzU5VXM4dGtLdmdmQjRRUGl5RHRMNC0zeFp0ZUNSbG55WEFDbWtXdHdYVE9JX1piMGFxTUt3ZXBWMmJZbHlvYkdlSmxZMktubnJ4M0FYbWdDY1dfeUhDTndaQlA5c1NlQ1hyNEJfZlBZcm03N1ZwMHcwTWdIQXR6b1BOM2t3R2xkc2lGa00xTHhhbl9HVXJJY0JqTVY3aTNnSXdmaThzQjFiRUZrWGdWZWJUTjB2S0RzU3ZrZUJ6US14SThfNWpvRVNadTl0?oc=5",
+   "outlet": "NDTV Sports",
+   "via": "Google News",
+   "published": "2026-12-01T08:11:16+00:00",
+   "seen": "2026-12-01T16:01:14+00:00",
    "summary": "",
    "topic": "News",
    "record": false
