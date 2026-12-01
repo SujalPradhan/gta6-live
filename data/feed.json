@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T00:31:12+00:00",
- "started": "2026-12-01T00:31:08+00:00",
+ "updated": "2026-12-01T00:36:04+00:00",
+ "started": "2026-12-01T00:35:59+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,161 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T00:31:09+00:00"
+   "checked": "2026-12-01T00:36:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-01T00:31:09+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 71,
+   "checked": "2026-12-01T00:36:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-01T00:31:09+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 38,
+   "checked": "2026-12-01T00:36:01+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:31:10+00:00"
+   "checked": "2026-12-01T00:36:01+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-01T00:31:10+00:00"
+   "checked": "2026-12-01T00:36:01+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T00:31:10+00:00"
+   "checked": "2026-12-01T00:36:02+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 13,
-   "checked": "2026-12-01T00:31:10+00:00"
+   "hits": 14,
+   "checked": "2026-12-01T00:36:02+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T00:31:10+00:00"
+   "checked": "2026-12-01T00:36:02+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:31:11+00:00"
+   "checked": "2026-12-01T00:36:03+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:31:11+00:00"
+   "checked": "2026-12-01T00:36:03+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T00:31:11+00:00"
+   "checked": "2026-12-01T00:36:04+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T00:31:12+00:00"
+   "checked": "2026-12-01T00:36:04+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T00:31:12+00:00"
+   "checked": "2026-12-01T00:36:04+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T00:31:12+00:00"
+   "checked": "2026-12-01T00:36:04+00:00"
   }
  },
  "items": [
+  {
+   "id": "during d c home invasion man gave the name of gta vi character police say",
+   "title": "During D.C. home invasion, man gave the name of GTA VI character, police say",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjJvZTZXbjlfYlJGYnpXOUFMSllvNEhUQjZvQ0dpajJybVRVeWpWamtvMy0ya1RhZHdjZ3pFb0t5bDFHNkZQQ1piSGRZQjkxbU45V0ExN1Uxc0l4YmFvcHcxcHJpM21lUGVwY3R2Z3V0WXYtTEtUZHVhS3pZNVZIMEpjTGUwaVExaFliUkdOSzRfM19iV0NDN09JOTVpYjZMaDBobDBpTFVuZzJtWlBha3pHR3NJZw?oc=5",
+   "outlet": "The Washington Post",
+   "via": "Google News",
+   "published": "2026-12-01T00:32:43+00:00",
+   "seen": "2026-12-01T00:36:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 fans made an entire website for players to show off their outfits",
+   "title": "GTA 6 Fans Made an Entire Website For Players to Show Off Their Outfits",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTlZULV9XZXhDMmtPcWtYakRfdVFKM2YzU0dScmtVTzNMZlhDbkJTdEhfT0FIOUx5WW9ZZ21YUERUeksxTHV3YWlzb0NoSVVDU0tmY2drajA4akNxbTBXUGc2Q0N1YW9CVFgxcWk4UXplQVhILUo2MDdLa3BHM3hSSmoyZGkwVHA2YS1fd0dISVNyc1FWeHA0UkZEbE5jMGVOcVZSbDZsbndPSEs3Rllv?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-01T00:31:00+00:00",
+   "seen": "2026-12-01T00:36:00+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 nutria where to hunt the giant river rats",
+   "title": "GTA 6 Nutria: Where to hunt the giant river rats",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yWVRkbFBVa1JrbllYODJrbjltM0Q0UzVicWFqcm52TlE1NlBtNXV1ZjBmMmRnQUFrRmwtZWpUZklYWG5QbGZpUUZad1hLSVhCQXo0QWxwU281UjdRUkdQdjdObkp2a0dmU2JCd3RWSlNJaVJwWEJEdDhOdkI?oc=5",
+   "outlet": "PC Gamer",
+   "via": "Google News",
+   "published": "2026-12-01T00:30:08+00:00",
+   "seen": "2026-12-01T00:36:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar boss sam houser found it frustrating that movies got away with so much more than games",
+   "title": "Rockstar boss Sam Houser found it \"frustrating\" that \"movies got away with so much more than games\"",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-sam-houser-found-it-frustrating-that-movies-got-away-with-so-much-more-than-games-former-grand-theft-auto-lead-says/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-01T00:25:27+00:00",
+   "seen": "2026-12-01T00:36:02+00:00",
+   "summary": "\"If you look at GTA 3, that was such an outcry\"",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "naked man yelled about grand theft auto vi after shooting that killed 2 affidavit says",
+   "title": "Naked man yelled about Grand Theft Auto VI after shooting that killed 2, affidavit says",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTm41dndYUFdSaWZ0bERXMFNBTzdCVm9vUFFVY2FFY2ZHRzM3M0ZYV01XbS04Y3RhcnBNS2FRVHBnR2s4dHFVVFJBZmpaY2loM2VMUzZCaTdBMHNxV2xPNmhvX1JMd19FZkc1elRUZ1Bqd096Qm01QjRtdVozS3ZidFVma0ZHSHA2b21FQ0hEZFlNbUxjUW5POHNPdTA2aU9kVnEwS1JFM3Q5SXBlYlRFU1FTbUJDSXNQdmJZa0EtVWFRWUZadHljcdIB3AFBVV95cUxONFZwVFRFdXpTS1hrd0poeXBjQXUtbTd4dFFxM2xmRnMwVUc1dFBKRlZqQlc2eElYcVJIczZiRWVtZjJkTThaUEhJTlJiTVkxb05FS3dldUsxb1VzTmh5TWo0a1pwdXNaN0hKTDJWZVFWUEZTZjlRYTR0UW1zVFY5NWotN1NHczNoWXhuVmZCQW5uN3ZvZk5NbTZLaExhb3JsdUZHMHlkMV9DYVk1dmxJSmVuR3k5ME9LRE43SHFnSzgyMXNpWVVHTXFkYTJoR3pRREdkVl9pc2xfdXhI?oc=5",
+   "outlet": "Valley News Live",
+   "via": "Google News",
+   "published": "2026-12-01T00:25:00+00:00",
+   "seen": "2026-12-01T00:36:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 heavy lifting walkthrough",
    "title": "GTA 6 Heavy Lifting walkthrough",
@@ -393,6 +453,18 @@
    "record": false
   },
   {
+   "id": "all carter mining boathouse robbery key valuables locations gta 6",
+   "title": "All Carter Mining Boathouse Robbery Key Valuables Locations - GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNak5Rbzk4WmlNbW1uV3dodkEybnd3SkZaVjVtc283QzZCUGd5ckhMRXktb1JZMG5jWm80aUFfZVpJeFpEak5JRkNzM3c1YlYyZGN6RDZTZFdyTkgwMTlHTnlpTC1JUjhGTE1CdXB4VmZSYnBRZGFtOWp4Y09sMnIxZEFBZGJPSjBfdEVSQ253Nno4UQ?oc=5",
+   "outlet": "Mobalytics",
+   "via": "Google News",
+   "published": "2026-11-30T23:07:52+00:00",
+   "seen": "2026-12-01T00:36:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "rockstar plans to use gta 6 s foundation to make games much faster compares future to gta s fast ps2 dev cycle",
    "title": "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYlVHMmtFNkJyVUpNOXNxQVJwT0xpaTJBeDVQc1Jtc01CMXdPTHFPNWxfSXlXb2tsOVVXV1hKdy1hcTl6UmFMUVNEVmduSWMtWlFqeno5UFdWSGRSNXpDTkdKc3FlQnQwOWFiNGR4NllVRVVNbzFsaFBCMVh4QWZnbGhULTVOTTBuLWtNVndtTHc4Mk5pYzQ1LUFhWGdHVTlMeW1oaGdub19rRzFtT0xnOWFJdVYxMVk1TkRZbHhuVFVQTUliUU9ZQkgweWV2eGRhQ2d5LXpkUjZseDJIeC12aTRGV3o?oc=5",
@@ -558,6 +630,18 @@
    "seen": "2026-11-30T22:50:23+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 5 is 63 off plus 5 more deals for gamers playing gta 6",
+   "title": "'GTA 5' is 63% off, plus 5 more deals for gamers playing 'GTA 6'",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFNTT1lPNUhObV9TWDZGcWdmNHo4Z2RWUEt0Ry1OOFdTVVZFSXFyaVk4cXdwSmoyaHo4RnVJMDRiUk1kN2Z3RXpiYmExdjNBXzZybDN5anEyeEQ2VXlUYzlUM0ZtN3Z1OUNYaGFsYU9JSkRwX1RVNUNBVENIVnc0ek5YVDBDSVlqcDR1WlN5V1Y?oc=5",
+   "outlet": "Mashable",
+   "via": "Google News",
+   "published": "2026-11-30T22:33:14+00:00",
+   "seen": "2026-12-01T00:36:00+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
