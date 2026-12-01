@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T05:52:45+00:00",
- "started": "2026-12-01T05:52:42+00:00",
+ "updated": "2026-12-01T05:57:42+00:00",
+ "started": "2026-12-01T05:57:38+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T05:52:43+00:00"
+   "checked": "2026-12-01T05:57:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 67,
-   "checked": "2026-12-01T05:52:43+00:00"
+   "hits": 65,
+   "checked": "2026-12-01T05:57:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-12-01T05:52:43+00:00"
+   "hits": 42,
+   "checked": "2026-12-01T05:57:40+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T05:52:44+00:00"
+   "checked": "2026-12-01T05:57:40+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-01T05:52:44+00:00"
+   "checked": "2026-12-01T05:57:40+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T05:52:44+00:00"
+   "checked": "2026-12-01T05:57:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T05:52:44+00:00"
+   "checked": "2026-12-01T05:57:41+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T05:52:44+00:00"
+   "checked": "2026-12-01T05:57:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T05:52:44+00:00"
+   "checked": "2026-12-01T05:57:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T05:52:45+00:00"
+   "checked": "2026-12-01T05:57:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T05:52:45+00:00"
+   "checked": "2026-12-01T05:57:41+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T05:52:45+00:00"
+   "checked": "2026-12-01T05:57:41+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T05:52:45+00:00"
+   "checked": "2026-12-01T05:57:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T05:52:45+00:00"
+   "checked": "2026-12-01T05:57:42+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 officially makes stealing high end cars even harder",
+   "title": "GTA 6 Officially Makes Stealing High-End Cars Even Harder",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tdnEtOVlQUEgxMEhCaXlqM21veWFfbDdvNm5PZDUwN2d5VVZzREpFQ3FqTmlha3JrcjYyMm54Tm1PMUpINXZpZC1sX2NxNU9WdmxrYlVfc1BGRXpwZzdpYjgxUV81dw?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-01T05:51:21+00:00",
+   "seen": "2026-12-01T05:57:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "exploring grand theft auto vi motorbikes and locations",
+   "title": "Exploring Grand Theft Auto VI: Motorbikes and Locations",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHpjbHFKeGtlVUx6MzR0eWJLWUc1emk5X0c5SEtMNW91dEtJZ3B6VGpROWhoUWpBTjRCRk9yd3hOVkZGcHY3RWptQnlpQ2FTWHdWSXlQd0xWdWhRVGIta0JjTnNFRmMxVUFqUFd1MHlMNVFaNHNfNm95MXpCUGNiVlBjTlNFdlY0RGN3Y1lzTXRmX1hLVkhQUkJDTQ?oc=5",
+   "outlet": "India News Network",
+   "via": "Google News",
+   "published": "2026-12-01T05:50:51+00:00",
+   "seen": "2026-12-01T05:57:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 playtime 40 of ps5 and xbox series hours",
+   "title": "GTA 6 Playtime: 40%+ of PS5 and Xbox Series Hours",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLVZPaE1OS2VCZGYtd3RsUlY2aGg4eVZLZGJBZ0hjRW9Db2RZNFZNNUtWdTZyT2VkaGdTMHVQWTRsdnVMXzlkN3FEYnhZdnc4X29QV1lDZmozOXZXcE5kd1BIZEZKak1hbVJobk1QNDVZZ1ZrbjZvNDBxOTRFR2x3RmctV3VkeXp1ZkhGTw?oc=5",
+   "outlet": "shattered.io",
+   "via": "Google News",
+   "published": "2026-12-01T05:50:28+00:00",
+   "seen": "2026-12-01T05:57:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "gta 6 wanted level and crime system explained",
    "title": "GTA 6 Wanted Level and Crime System Explained",
