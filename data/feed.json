@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T12:55:09+00:00",
- "started": "2026-12-01T12:55:04+00:00",
+ "updated": "2026-12-01T13:00:11+00:00",
+ "started": "2026-12-01T13:00:07+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,162 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-12-01T12:55:05+00:00"
+   "hits": 99,
+   "checked": "2026-12-01T13:00:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-01T12:55:05+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 53,
+   "checked": "2026-12-01T13:00:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 52,
-   "checked": "2026-12-01T12:55:06+00:00"
+   "hits": 36,
+   "checked": "2026-12-01T13:00:08+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T12:55:06+00:00"
+   "checked": "2026-12-01T13:00:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-01T12:55:06+00:00"
+   "checked": "2026-12-01T13:00:08+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-01T12:55:07+00:00"
+   "checked": "2026-12-01T13:00:09+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 13,
-   "checked": "2026-12-01T12:55:07+00:00"
+   "hits": 14,
+   "checked": "2026-12-01T13:00:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T12:55:07+00:00"
+   "checked": "2026-12-01T13:00:10+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-01T12:55:08+00:00"
+   "checked": "2026-12-01T13:00:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T12:55:08+00:00"
+   "checked": "2026-12-01T13:00:10+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T12:55:08+00:00"
+   "checked": "2026-12-01T13:00:11+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T12:55:09+00:00"
+   "checked": "2026-12-01T13:00:11+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T12:55:09+00:00"
+   "checked": "2026-12-01T13:00:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T12:55:09+00:00"
+   "checked": "2026-12-01T13:00:11+00:00"
   }
  },
  "items": [
+  {
+   "id": "viper gta vi",
+   "title": "▶️ Viper- GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GYWQtWEtQME5obVRKVVhJTGxEUmlITlVVWnNmdmRUVmpkdWhoRk9mMXRSaHhVazFmdzdILUpONElWUmthaFdIYjVjb1B1bVBR?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-01T12:58:58+00:00",
+   "seen": "2026-12-01T13:00:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "sony is handing out refunds on gta 6 here s how to get yours",
+   "title": "Sony is handing out refunds on GTA 6 – here’s how to get yours",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV2NxdlljTWlQRHNvbndwYnZ2cGRPX1dxR281WE1TZjBjS1djT3VJR2RpbGZUQXNxV3RMdmc4bE1QYWZtZjRXWElUZW5LMzdDdWZhTURfbnFCdFJNTEJmUW9BZ2VHLWs4WVVxNWpXaERqS3JWdVA2WndOR1duT0pZdXJJOE53MnlYN24zSDB4a1NXM3F6eVNoNFV2eWhmYXR5TC1BTWtDNENIU1l1Sld4ZTZpc2pFOG5lLXV4Y1ZMNHc?oc=5",
+   "outlet": "The Independent",
+   "via": "Google News",
+   "published": "2026-12-01T12:54:00+00:00",
+   "seen": "2026-12-01T13:00:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto 6 the album is first video game soundtrack to top us billboard chart",
+   "title": "‘Grand Theft Auto 6: The Album’ is first video game soundtrack to top US Billboard chart",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUnl2YlpDRkxaTUtPVHNHZEFYNmNOWkV6WUdYTUhBbDZqVS13aVJDN1l5OFZ5ZElfSEtueDZienltQ3B1b3hVdFFHYUZYNThhaW9vVi1EaTJCcUt1R05JWHJ1cGc2RmVWUTVaNC1nVE8zc1dUZllXMTdnejFJRjZQbGxQVlhPcWtEelVvS2YySWZaNm1yZEZ2WUQ4NERVRTJYZTcxbDVGQTZXbnlYVlE?oc=5",
+   "outlet": "NME",
+   "via": "Google News",
+   "published": "2026-12-01T12:53:24+00:00",
+   "seen": "2026-12-01T13:00:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "best standout vehicles to find in gta 6",
+   "title": "Best Standout Vehicles To Find In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1seWhudk9GYkFmODJRSkhkY3JoOHdCeE9USjJ0RXRkcm5MYzFsbGxvSlFSUkNTcF9VTjBYV1J0Y2x3Yk5Dd0JWV29sQ0Frc0RNWTVpbF9pVEZBQ3lJejE5SmFWWm43SllFaGRHck9HRlJlenBrenM2Zl9RelgwLXc?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-01T12:53:01+00:00",
+   "seen": "2026-12-01T13:00:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "15 things gta 6 doesn t tell you can do with your car",
+   "title": "15 things GTA 6 doesn't tell you can do with your car",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-01T12:52:06+00:00",
+   "seen": "2026-12-01T13:00:09+00:00",
+   "summary": "When you spend so much time on the road, make sure you know all the car secrets in GTA 6",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how to find all girlypop vehicles in gta 6",
    "title": "How To Find All Girlypop Vehicles In GTA 6",
