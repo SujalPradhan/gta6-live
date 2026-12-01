@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T22:08:28+00:00",
- "started": "2026-12-01T22:08:24+00:00",
+ "updated": "2026-12-01T22:13:34+00:00",
+ "started": "2026-12-01T22:13:30+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-01T22:08:25+00:00"
+   "hits": 99,
+   "checked": "2026-12-01T22:13:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 52,
-   "checked": "2026-12-01T22:08:25+00:00"
+   "checked": "2026-12-01T22:13:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 53,
-   "checked": "2026-12-01T22:08:26+00:00"
+   "hits": 31,
+   "checked": "2026-12-01T22:13:31+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-01T22:08:26+00:00"
+   "hits": 4,
+   "checked": "2026-12-01T22:13:32+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T22:08:26+00:00"
+   "checked": "2026-12-01T22:13:32+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-01T22:08:26+00:00"
+   "checked": "2026-12-01T22:13:32+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-01T22:08:27+00:00"
+   "checked": "2026-12-01T22:13:32+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T22:08:27+00:00"
+   "checked": "2026-12-01T22:13:33+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T22:08:27+00:00"
+   "checked": "2026-12-01T22:13:33+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T22:08:27+00:00"
+   "checked": "2026-12-01T22:13:33+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T22:08:27+00:00"
+   "checked": "2026-12-01T22:13:34+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T22:08:27+00:00"
+   "checked": "2026-12-01T22:13:34+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T22:08:27+00:00"
+   "checked": "2026-12-01T22:13:34+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T22:08:28+00:00"
+   "checked": "2026-12-01T22:13:34+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 attracted 43 8 million unique players on ps5 in a week",
+   "title": "GTA 6 attracted 43,8 million unique players on PS5 in a week.",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVjBhek94SnRvZ2U0UFEzTHdUc1ZCQlNEUHJMR3RkTmhMSlVuS2M3Qzc0WTFsSjJTVG9Eb2RqT0w0dkRMdmI1V2ZNc1U1X0VCb2g0OHNKcGI4NGZwR3ZfLXpaeEg1R3lJUkc2ZnQ4RTlxZzdybE9OQmZkNHNBMndHZTVZanZaUlk5ZXN2UmRaXzZUX0tiejdn?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-01T22:05:14+00:00",
+   "seen": "2026-12-01T22:13:30+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 player counts how many enterable buildings there are and it s a staggering amount compared to gta 5",
    "title": "GTA 6 player counts how many enterable buildings there are, and it's a staggering amount compared to GTA 5",
@@ -2956,6 +2968,18 @@
    "via": "Google News",
    "published": "2026-12-01T13:15:23+00:00",
    "seen": "2026-12-01T13:20:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "498 276 civilians killed nickeh30 gets one of the worst endings of gta 6 after pushing jason s criminal profile to irredeemable",
+   "title": "'498,276 civilians killed': NickEh30 gets one of the worst endings of GTA 6 after pushing Jason's Criminal Profile to 'Irredeemable",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZ2Y3OUF3dXVtUW1ob1N5QUtsNHd6MEtfQ0ZiX0hqSVVYNDY2NmRuMGEyVFFvYjc0cmsteE03dlAtTkZLVkR5RVVKaUhSS1l2a0U2U2hZQTFZQTFNbXVuVjVadDBMZlBlYjlBRkhmMExLOUlJTGI1M1k1UW5iSkE5ejduUTdCNVR5WklFU19GY3dMdTRWSFJ1MHE5d0NmbUNSMVd5TzQ5cnV0aC05V3pmZW9IMzFWd0h6SUxSTU5ZRndKei0yZksyNGJGMVZKMEI2UFpPVFk4TWJDUC1uQnMzYUlMcnlscGxRQkQ0dEZTSDF3ekk5?oc=5",
+   "outlet": "primetimer.com",
+   "via": "Google News",
+   "published": "2026-12-01T13:12:00+00:00",
+   "seen": "2026-12-01T22:13:31+00:00",
    "summary": "",
    "topic": "News",
    "record": false
