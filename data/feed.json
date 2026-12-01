@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T16:31:26+00:00",
- "started": "2026-12-01T16:31:22+00:00",
+ "updated": "2026-12-01T16:36:29+00:00",
+ "started": "2026-12-01T16:36:25+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T16:31:23+00:00"
+   "checked": "2026-12-01T16:36:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-01T16:31:23+00:00"
+   "hits": 55,
+   "checked": "2026-12-01T16:36:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-01T16:31:24+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 53,
+   "checked": "2026-12-01T16:36:26+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T16:31:24+00:00"
+   "checked": "2026-12-01T16:36:27+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T16:31:24+00:00"
+   "checked": "2026-12-01T16:36:27+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-01T16:31:24+00:00"
+   "checked": "2026-12-01T16:36:27+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 11,
-   "checked": "2026-12-01T16:31:25+00:00"
+   "hits": 10,
+   "checked": "2026-12-01T16:36:28+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T16:31:25+00:00"
+   "checked": "2026-12-01T16:36:28+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T16:31:25+00:00"
+   "checked": "2026-12-01T16:36:28+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T16:31:25+00:00"
+   "checked": "2026-12-01T16:36:28+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T16:31:26+00:00"
+   "checked": "2026-12-01T16:36:29+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T16:31:26+00:00"
+   "checked": "2026-12-01T16:36:29+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T16:31:26+00:00"
+   "checked": "2026-12-01T16:36:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T16:31:26+00:00"
+   "checked": "2026-12-01T16:36:29+00:00"
   }
  },
  "items": [
@@ -1833,6 +1833,18 @@
    "record": false
   },
   {
+   "id": "gta 6 s burned man bribe stop for the crash then decide",
+   "title": "GTA 6’s Burned Man Bribe: Stop for the Crash, Then Decide",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjl5VkZtdFNDbjdSdzVLcVBJb3NhMUlfVk5vd3NDT0lTaWZ0SFgwMkxRUTF1Rm5IOWl5MjhlVDlPc2hJYnJMbTExOXI2bi1paHhFQlNBc3BrV2s1SEJGd0NaNWIzZmhlN0p2Y0ZfZFRjRGtwcGhfVWQtdDM1UEk3QmtDbGpEOFdROWtCTlo3Z0VlZXc?oc=5",
+   "outlet": "www.explosion.com",
+   "via": "Google News",
+   "published": "2026-12-01T10:13:56+00:00",
+   "seen": "2026-12-01T16:36:26+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
    "id": "the best gta 6 easter eggs secrets and hidden quests you probably missed",
    "title": "The Best GTA 6 Easter Eggs, Secrets and Hidden Quests You Probably Missed",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSbWN0SDZseFZBZUdwYjlCQVVZZVlwVFQ5ZGJoS09UdlY5RXNtWkxLWkVwTDgwaXNsaS10ZEVCYUlqU1hFZmxrR3RXeFhaSkJyeGlUUjJVdGJTQ3lwWWd1M3hQWENCX1d5LTl0X21aZ1o4aEJrT1VKV3ZENA?oc=5",
@@ -2839,6 +2851,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 made history again this time on the music charts",
+   "title": "GTA 6 made history again. This time on the music charts",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rRllDLVBwLU5MZjdlZEswbHdpYnctajZuYWcxWERuVmpaa2VfQWt2RGVDSTRKTzA2NFJuVVptWWQwZUl6NTlZakh5bkpldVlBdE43X1FSNDlwTU1tb2JKQWN1ZmJBOGZxejNwUUR6RjlGaHMyZXlWXzdR?oc=5",
+   "outlet": "lnt.ma",
+   "via": "Google News",
+   "published": "2026-12-01T03:25:37+00:00",
+   "seen": "2026-12-01T16:36:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta 6 time jackers rewind game guide",
@@ -4209,6 +4233,18 @@
    "record": false
   },
   {
+   "id": "gta vi album tops billboard 200 as soundtrack hits uk charts",
+   "title": "GTA VI Album Tops Billboard 200 as Soundtrack Hits UK Charts",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwY0xpSkt0QXU4ZTdJeWxIcDZjbGN0cTlKczBDYzdIYUlYb1p1QUhmOEhna1lheUNFajBKa3BjenVHUngxTTFFeFBtaFRMMU5NTXZKVUltMG5oRlNYZUN5UU9CSXJDSUpfcUE?oc=5",
+   "outlet": "cwibc.co.id",
+   "via": "Google News",
+   "published": "2026-11-30T22:13:00+00:00",
+   "seen": "2026-12-01T16:36:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
    "id": "gta vi s soundtrack album just hit no 1 on the billboard 200 here s what it means for take two investors",
    "title": "GTA VI's Soundtrack Album Just Hit No. 1 on the Billboard 200. Here's What It Means for Take-Two Investors.",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa3RQNi1PVElMaVFrd21WdjVyNExFUUo5QkVDZG1zOW1OQW92Wm9ZaWZEM1Y4NFVaQm5VaDJkcldQVmNNMzVNLU0wbU5Xc0Nfc3NCUXJ6NTJ4MktBUm1QSnp1Y3M5UVZaci1IMHVXY2RuS0lxbmRzUkZnQnZmY1NLZkhZdUNnRk5MUy1jQ3hEbEl5UW5tbzVQdG1rUW5CZWVKWncwN2I0OHdjN2R1eDk1THhlZzlKYXJRTnVlb1FaU2U1ejNpS3R1RVlld0twN3h5R0FKcEFGY1R4UQ?oc=5",
@@ -4819,6 +4855,18 @@
    "summary": "",
    "topic": "Streaming",
    "record": false
+  },
+  {
+   "id": "gta 6 hype officially pushes an 8 year old rockstar game to a new peak on steam",
+   "title": "GTA 6 Hype Officially Pushes an 8-Year-Old Rockstar Game to a New Peak on Steam",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5RllqY0sySVpJOHE0d1YyaUlIdGR2WnZDUFBOb0x5Q0YzU2x6M0RmOS1VMmNxYjhGWG14bmtnbFRKMy1pb2NFRjA4ZldzcVN5aXpvcU5yT1BVYk9pS3h0RHVRcVNGSmVPaHZnN010Qk5jSlhFVjlpb1NPVQ?oc=5",
+   "outlet": "FandomWire",
+   "via": "Google News",
+   "published": "2026-11-30T20:23:02+00:00",
+   "seen": "2026-12-01T16:36:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "grand theft auto vi s best feature is frisson and carly rae jepsen proves it",
@@ -5538,6 +5586,18 @@
    "seen": "2026-11-30T20:44:34+00:00",
    "summary": "",
    "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "gta 6 multiplayer surfaces on pc but the build is private",
+   "title": "GTA 6 multiplayer surfaces on PC, but the build is private",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNXc1WndMUTdvT2hRYi16XzFCR20wUG82ZVVkRW5uODJzRGZwNHZXM0xEYTJ1V0RpYmhTUDBtVW1NbFc2Yko1bkFfRG8xNUJtcU9UcHI3NnRKWHl0V0JBZEd6cVdnaXZtTU9PLUh6VnlhR3NoMmRHenM4dXF4VGo3ZGZDeUZVcTFYUWFZX2V3LWZQcllk?oc=5",
+   "outlet": "Pasquale Pillitteri",
+   "via": "Google News",
+   "published": "2026-11-30T18:52:12+00:00",
+   "seen": "2026-12-01T16:36:26+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
