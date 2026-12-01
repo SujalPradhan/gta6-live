@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T23:18:57+00:00",
- "started": "2026-12-01T23:18:54+00:00",
+ "updated": "2026-12-01T23:24:01+00:00",
+ "started": "2026-12-01T23:23:57+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 96,
-   "checked": "2026-12-01T23:18:55+00:00"
+   "hits": 97,
+   "checked": "2026-12-01T23:23:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 28,
-   "checked": "2026-12-01T23:18:55+00:00"
+   "hits": 51,
+   "checked": "2026-12-01T23:23:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 31,
-   "checked": "2026-12-01T23:18:56+00:00"
+   "hits": 32,
+   "checked": "2026-12-01T23:23:58+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T23:18:56+00:00"
+   "checked": "2026-12-01T23:23:58+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T23:18:56+00:00"
+   "checked": "2026-12-01T23:23:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-01T23:18:56+00:00"
+   "checked": "2026-12-01T23:23:59+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-01T23:18:56+00:00"
+   "checked": "2026-12-01T23:23:59+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T23:18:56+00:00"
+   "checked": "2026-12-01T23:23:59+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T23:18:57+00:00"
+   "checked": "2026-12-01T23:23:59+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T23:18:57+00:00"
+   "checked": "2026-12-01T23:24:00+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T23:18:57+00:00"
+   "checked": "2026-12-01T23:24:00+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T23:18:57+00:00"
+   "checked": "2026-12-01T23:24:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T23:18:57+00:00"
+   "checked": "2026-12-01T23:24:01+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T23:18:57+00:00"
+   "checked": "2026-12-01T23:24:01+00:00"
   }
  },
  "items": [
@@ -321,6 +321,18 @@
    "record": false
   },
   {
+   "id": "gta vi brings back a classic gta iii banshee easter egg",
+   "title": "GTA VI Brings Back a Classic GTA III Banshee Easter Egg",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjlYM1ItVGlqZ1ktUkFYVVdDb041eGw0N1BNd1N4Z0NTRWYzTngxYmxKM241a0NmQy1GeTNNMkJuYzVHOWp0eFhxblNHT2s1UVJ4bzdIUWltbm1VZjFxVmRlNWRxaFlYcUF4cXBmMGI1bWxSc1EzMTJKdVBJajloUmJ6bXFPdjF5aVE?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-01T22:20:13+00:00",
+   "seen": "2026-12-01T23:23:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "polish repair shop stops taking ps5 and xbox consoles until 2027 after failures surge following gta 6 launch",
    "title": "Polish repair shop stops taking PS5 and Xbox consoles until 2027 after failures surge following GTA 6 launch",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTDJSWmJNYVIzMVNXMWcyWVpfdmpNQVR2aW9ITldFRG1PSWpXVXFUanFHcUVMYnVmdTZNSmlJVUR0OWNHR3IxSDB6S0hVMmJZM01iSk92b1QyX1MxRGp0U1dSMG5JaDRndmlNZktLeWI4SFNJUkZueHl6R3VOSkw3RHRNVkNXd2sxNW9ON3Fpb0pWOVR6ZmhiUG9xa3RlSFRfSkpJYmh1U3lSYUJFdVc0bnlEOURsblJFTGh1ejFhZUR3OE1UNjZlNjJRRHNxNkUyOG1KRXQwdkUtRHcycDlMUmNYTGd5cllkRmU5WlN3?oc=5",
@@ -390,6 +402,18 @@
    "seen": "2026-12-01T22:13:30+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 door codes all locked doors and lockers",
+   "title": "GTA 6 door codes: All locked doors and lockers",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YUGNOUlJnZ0ZUbzhoNHB6WWVLUEZhQkoyZHpPYW1BNHZHRkZEX1d0cXc5S2Y2S0w5N2JrNXp4bjJzUmNDUDJ4c3NKSy1GalRldTdiNkphNjVsU2x2Q3o2QUREVnBWUjNSWFNzZTduMXpZbGVUc2c?oc=5",
+   "outlet": "Radio Times",
+   "via": "Google News",
+   "published": "2026-12-01T22:00:58+00:00",
+   "seen": "2026-12-01T23:23:58+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
