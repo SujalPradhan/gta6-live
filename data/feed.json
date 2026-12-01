@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T13:50:26+00:00",
- "started": "2026-12-01T13:50:24+00:00",
+ "updated": "2026-12-01T13:55:31+00:00",
+ "started": "2026-12-01T13:55:27+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T13:50:24+00:00"
+   "checked": "2026-12-01T13:55:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 53,
-   "checked": "2026-12-01T13:50:24+00:00"
+   "hits": 50,
+   "checked": "2026-12-01T13:55:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 35,
-   "checked": "2026-12-01T13:50:25+00:00"
+   "hits": 34,
+   "checked": "2026-12-01T13:55:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T13:50:25+00:00"
+   "checked": "2026-12-01T13:55:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-01T13:50:25+00:00"
+   "checked": "2026-12-01T13:55:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-01T13:50:25+00:00"
+   "checked": "2026-12-01T13:55:29+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T13:50:25+00:00"
+   "checked": "2026-12-01T13:55:30+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T13:50:26+00:00"
+   "checked": "2026-12-01T13:55:30+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-01T13:50:26+00:00"
+   "checked": "2026-12-01T13:55:30+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T13:50:26+00:00"
+   "checked": "2026-12-01T13:55:30+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T13:50:26+00:00"
+   "checked": "2026-12-01T13:55:31+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T13:50:26+00:00"
+   "checked": "2026-12-01T13:55:31+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T13:50:26+00:00"
+   "checked": "2026-12-01T13:55:31+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T13:50:26+00:00"
+   "checked": "2026-12-01T13:55:31+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 accounted for 40 of gaming time on ps5 and xbox series",
+   "title": "GTA 6 accounted for 40% of gaming time on PS5 and Xbox Series",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vbEZkejRTNzFxRFhPTFlQbDJhQzRONGRmRzY4b2hWM1VmTUY1X2FPWWoxSHlzX29iOFEyOUwxc3Rab2F4RG9kSzNoekNNMkU1MUl3Z1dLYV9iU2xFa2dpYUNsQQ?oc=5",
+   "outlet": "mobidevices.com",
+   "via": "Google News",
+   "published": "2026-12-01T13:48:42+00:00",
+   "seen": "2026-12-01T13:55:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to unlock a hurricane in gta 6",
+   "title": "How to unlock a Hurricane in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82eHlDaWpzdnY2MzFXSzBWQkVrVFNoVlBLZmVnWmZ4bDdYRWRYOWZyLTJTYm5rNkFaMm5IMjlGN2Mtd3EzelB4NHFtWXhkSHFSUDBmdw?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-01T13:48:40+00:00",
+   "seen": "2026-12-01T13:55:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 update 1 0 3 has caused performance issues on xbox series s",
    "title": "GTA 6 update 1.0.3 has caused performance issues on Xbox Series S.",
@@ -114,6 +138,30 @@
    "seen": "2026-12-01T13:50:24+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find the pegassi toros in gta 6",
+   "title": "Where to Find the Pegassi Toros in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54M2E0YzZxMDV5OVRYN0lVTm94dHF5cHg5TGlvNUh0WS10cTdHZmgtR053ZE1VYTRvQzRBOFB2ckluNUJzOHhvYnVvalZnWkFhMmZDSVdQWnJBN1dicGJXU0dEUWltVkdkeGNJSjln?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-01T13:45:50+00:00",
+   "seen": "2026-12-01T13:55:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "abs cbn news the new game grand theft auto vi is already influencing music streams and sparking discussions about its portrayal of american ",
+   "title": "ABS-CBN News. . The new game Grand Theft Auto VI is already influencing music streams and sparking discussions about its portrayal of American culture.",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeWwxUU1ERlpkaHBiX0h5TTFONTN2dVdkaTZiZHFGT0JsV09TZFhjcFBXUzdjT0VFaWdKaktZaFl5V0lYcW0zZ2Fqc044SzVScnJGRDhtNHFqSDB2SjY3YXpCd3A0YmpzVDBqZmFsNGRZdkU0WEVLeUpfM3U1RjVsblMwLUNQN1oxX1JJOHhmRm1sUUY0X3RUQmNmb2pPdXVIaGRXX3hGZHpLXzlwN2RITmFuVnN6b3ZNRFZaUlJIeXoxeERIRHRUbU8yNVNWTTNPSXNUMWhCckU?oc=5",
+   "outlet": "Facebook",
+   "via": "Google News",
+   "published": "2026-12-01T13:45:41+00:00",
+   "seen": "2026-12-01T13:55:28+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
@@ -174,6 +222,18 @@
    "seen": "2026-12-01T13:40:24+00:00",
    "summary": "Everyone knows Grand Theft Auto 6 sold incredibly well at launch - it shifted over 32.5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus on the highly anticipated game. Read more",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "anna paulina luna laughs off her gta vi lookalike i ll take the free press",
+   "title": "Anna Paulina Luna Laughs Off Her GTA VI Lookalike: “I’ll Take the Free Press”",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVTF4QTNlQWhMbFg1ZGkxX19kLUVYWHpTOFMwMTBBek9tNzdNdmNvbER2TFZwWGhiT3RlT1IxVVB3ZnVSUWk4SmVfNWI5RmtDYTV2Zzc3d0xQREJfRExReXNjUlVIcnVKUU40azZlNlRSdTllUmZ4WDNEM2o3RlZkeDdteDY3T2d4MWZrT0dBdXQ0dWw4cHJoaXlsNHFyVmhoNmpqNkx3dnJNVThHdmc?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-12-01T13:33:00+00:00",
+   "seen": "2026-12-01T13:55:28+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
