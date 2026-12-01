@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T17:01:36+00:00",
- "started": "2026-12-01T17:01:33+00:00",
+ "updated": "2026-12-01T17:06:42+00:00",
+ "started": "2026-12-01T17:06:37+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T17:01:33+00:00"
+   "checked": "2026-12-01T17:06:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-01T17:01:34+00:00"
+   "hits": 53,
+   "checked": "2026-12-01T17:06:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 27,
-   "checked": "2026-12-01T17:01:34+00:00"
+   "hits": 53,
+   "checked": "2026-12-01T17:06:38+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T17:01:34+00:00"
+   "checked": "2026-12-01T17:06:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T17:01:34+00:00"
+   "checked": "2026-12-01T17:06:39+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-01T17:01:34+00:00"
+   "checked": "2026-12-01T17:06:39+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-01T17:01:35+00:00"
+   "checked": "2026-12-01T17:06:40+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T17:01:35+00:00"
+   "checked": "2026-12-01T17:06:40+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-01T17:01:35+00:00"
+   "hits": 2,
+   "checked": "2026-12-01T17:06:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T17:01:35+00:00"
+   "checked": "2026-12-01T17:06:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T17:01:35+00:00"
+   "checked": "2026-12-01T17:06:41+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T17:01:36+00:00"
+   "checked": "2026-12-01T17:06:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-12-01T17:01:36+00:00"
+   "hits": 3,
+   "checked": "2026-12-01T17:06:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T17:01:36+00:00"
+   "checked": "2026-12-01T17:06:42+00:00"
   }
  },
  "items": [
@@ -150,6 +150,30 @@
    "seen": "2026-12-01T16:46:38+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 players find new first person mode glitch after recent patch",
+   "title": "GTA 6: Players find new first-person mode glitch after recent patch",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EY09rVWlXUU83LTR3SU1qbS1rLVhPdjJoV0M1VVJWNEZGblRjd2RFN2pMT1VfOENGc2VzWnRfczlpV2drbm1aTEtiWjFwQXVuUXdjTUluZ3g4RGk0ejlkVnZiYXU?oc=5",
+   "outlet": "Indy100",
+   "via": "Google News",
+   "published": "2026-12-01T16:30:29+00:00",
+   "seen": "2026-12-01T17:06:37+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "police say suspects in north carolina killings and dc crime spree referenced grand theft auto vi",
+   "title": "Police say suspects in North Carolina killings and DC crime spree referenced Grand Theft Auto VI",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM2pNUHVIZ0VjbnBHVjNxUEtuOERSV050UGdELTllYkwtanNnZmpnOWRPRTJYRzZ2d2xoMUgxYjVzaG16Q0hobGl4aV83Z2dITEhENHFmellVYmljR1ZBUE9oVmM3eTMxQ1ByV0lWRTY2eHBzRUVfRGJlT3F5amtyZXRKdEk?oc=5",
+   "outlet": "Mezha.net",
+   "via": "Google News",
+   "published": "2026-12-01T16:30:05+00:00",
+   "seen": "2026-12-01T17:06:37+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
