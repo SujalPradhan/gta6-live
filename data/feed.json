@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T15:20:59+00:00",
- "started": "2026-12-01T15:20:56+00:00",
+ "updated": "2026-12-01T15:26:03+00:00",
+ "started": "2026-12-01T15:25:59+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T15:20:57+00:00"
+   "checked": "2026-12-01T15:25:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 54,
-   "checked": "2026-12-01T15:20:57+00:00"
+   "hits": 46,
+   "checked": "2026-12-01T15:26:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 31,
-   "checked": "2026-12-01T15:20:57+00:00"
+   "hits": 54,
+   "checked": "2026-12-01T15:26:00+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T15:20:58+00:00"
+   "checked": "2026-12-01T15:26:01+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T15:20:58+00:00"
+   "checked": "2026-12-01T15:26:01+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T15:20:58+00:00"
+   "checked": "2026-12-01T15:26:01+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T15:20:58+00:00"
+   "checked": "2026-12-01T15:26:02+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T15:20:58+00:00"
+   "checked": "2026-12-01T15:26:02+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T15:20:58+00:00"
+   "checked": "2026-12-01T15:26:02+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T15:20:59+00:00"
+   "checked": "2026-12-01T15:26:02+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T15:20:59+00:00"
+   "checked": "2026-12-01T15:26:03+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T15:20:59+00:00"
+   "checked": "2026-12-01T15:26:03+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T15:20:59+00:00"
+   "checked": "2026-12-01T15:26:03+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T15:20:59+00:00"
+   "checked": "2026-12-01T15:26:03+00:00"
   }
  },
  "items": [
+  {
+   "id": "how close are we to a gta vi pc port this site is keeping track",
+   "title": "How Close Are We to a GTA VI PC Port? This Site Is Keeping Track",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWWgwcU5JQXdCd1I4bUFGeXliaTFtSzJVZ2JZZXZ2TWs1el9FLU1neFdBRzBUNlA3S0hJVjNMUGJhSzZnN3lBSXUyTTFvd3ZKOGNBajhTd3RHMnJ4WEt4ZEIyc043ejFmVElVS1hnM2E1U29MekFKVW45WGhYd0FfbUV2UWlDcTVndzY1LXFob3dQV0JTdzdUa2R3?oc=5",
+   "outlet": "Gizmodo",
+   "via": "Google News",
+   "published": "2026-12-01T15:20:56+00:00",
+   "seen": "2026-12-01T15:25:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "just hours after rockstar patched out a first person glitch in gta 6 intrepid players have found another one",
    "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
@@ -568,6 +580,18 @@
    "via": "Google News",
    "published": "2026-12-01T13:49:19+00:00",
    "seen": "2026-12-01T14:05:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi s latest update includes 2 secret gameplay improvements",
+   "title": "GTA VI’s Latest Update Includes 2 Secret Gameplay Improvements",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYl9UXzhUZmFFSW1GWjk1dEZRRkM2LUxxZTJSR0pXQUpmVWE5RDExUGszNnU5UUFzZWhYNlJ1c3FJNFV4YjU1RXhlZlkwaWtkbll0OEc5UVFCa1J1Y3A1MHByc0RoNGZRWnNoR0dCU1Z4QUsySElrc21NcEgxRGRXaC1vc3BFbzJBckpHUTM1cHdwdw?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-01T13:49:19+00:00",
+   "seen": "2026-12-01T15:25:59+00:00",
    "summary": "",
    "topic": "News",
    "record": false
