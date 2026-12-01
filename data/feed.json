@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T16:36:29+00:00",
- "started": "2026-12-01T16:36:25+00:00",
+ "updated": "2026-12-01T16:41:37+00:00",
+ "started": "2026-12-01T16:41:34+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T16:36:26+00:00"
+   "checked": "2026-12-01T16:41:34+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 55,
-   "checked": "2026-12-01T16:36:26+00:00"
+   "hits": 54,
+   "checked": "2026-12-01T16:41:35+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 53,
-   "checked": "2026-12-01T16:36:26+00:00"
+   "hits": 28,
+   "checked": "2026-12-01T16:41:35+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T16:36:27+00:00"
+   "checked": "2026-12-01T16:41:35+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T16:36:27+00:00"
+   "checked": "2026-12-01T16:41:35+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-01T16:36:27+00:00"
+   "checked": "2026-12-01T16:41:36+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-01T16:36:28+00:00"
+   "checked": "2026-12-01T16:41:36+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T16:36:28+00:00"
+   "checked": "2026-12-01T16:41:36+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T16:36:28+00:00"
+   "checked": "2026-12-01T16:41:36+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T16:36:28+00:00"
+   "checked": "2026-12-01T16:41:36+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T16:36:29+00:00"
+   "checked": "2026-12-01T16:41:37+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T16:36:29+00:00"
+   "checked": "2026-12-01T16:41:37+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T16:36:29+00:00"
+   "checked": "2026-12-01T16:41:37+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T16:36:29+00:00"
+   "checked": "2026-12-01T16:41:37+00:00"
   }
  },
  "items": [
@@ -136,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-01T16:15:00+00:00",
    "seen": "2026-12-01T16:26:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi referenced by suspects in north carolina double murder and dc crime spree police say",
+   "title": "Grand Theft Auto VI referenced by suspects in North Carolina double murder and DC crime spree, police say",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaDdFWTR4OXdwOTF5Zy1kWDkzR1RFc1ZiTGpFR2c0bmhaTnBUWVY5ZE9QSTVvZ2R3NjhZNjZ0MkpYSk9JaEdyTHY3ZWZITm56TEtlclBqc0FFQkdINmN5MWlvTFd0NDlfVWhPTHlyN0pKSGlLdFlPdXBGQ2ZrOEVmdTRLY29NZmd3cWt1V3lITEVOLV9hQWtyb18xUnJQQ0Q2REExdVRzUGJZY2xUTmlYNkFaNnBQT250TnNBQlZn0gHDAUFVX3lxTFBnVS1RVVl5dEgtTjdMNVlyNHRiUlZ5YWlxeTNwWFhqbWtnOWx0SXpNeHVRbk8yTks1MUg3SlNldkk4UmF2eXprbV9nS3laZkVOcVR0VHpQblV2Qm94YksyQXJqSjZXcEd3TXNsb1Z2S3JyMG9YWXVuamVUUW0xQ0lSSThhOVo1dHRaWmhmbXJGR0ZlSHJpczRwcGhpbm5fVUhtVnQ5ZTZ0X0VpZVpoMGdoYWU0TkxobF8zVEpVQ2Z1cEotUQ?oc=5",
+   "outlet": "Fox News",
+   "via": "Google News",
+   "published": "2026-12-01T16:13:58+00:00",
+   "seen": "2026-12-01T16:41:34+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -3340,6 +3352,18 @@
    "via": "Google News",
    "published": "2026-12-01T01:00:00+00:00",
    "seen": "2026-12-01T01:11:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "red dead redemption 2 sets new steam record 7 years after release amid gta vi console release",
+   "title": "Red Dead Redemption 2 Sets New Steam Record 7 Years After Release Amid GTA VI Console Release",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVRuVlB2ZUlTalozUGcyV2dzcEVNOTVnZkFnV3FnRWNSeXVUTE0tdG1CckhTdGNnZmlpUk9SRzJTZG1vTmFMM05zZDJOVE5CZnhFQU1iM2lGR2tvZjZSTzZsWlVvUHRIMDNidWdTbFJXbUFlME9GOWMyYlEtZjY3dkg3V0RST2ttbHhQUVdsWFNCSnZhRllYWW5fbktGU3pibHlOamo1QlViR3pfcEN3QUNlV2tPME9YMDlN?oc=5",
+   "outlet": "se7en.ws",
+   "via": "Google News",
+   "published": "2026-12-01T00:56:22+00:00",
+   "seen": "2026-12-01T16:41:35+00:00",
    "summary": "",
    "topic": "News",
    "record": true
