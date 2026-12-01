@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T08:38:34+00:00",
- "started": "2026-12-01T08:38:30+00:00",
+ "updated": "2026-12-01T08:43:34+00:00",
+ "started": "2026-12-01T08:43:31+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T08:38:31+00:00"
+   "checked": "2026-12-01T08:43:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 65,
-   "checked": "2026-12-01T08:38:31+00:00"
+   "checked": "2026-12-01T08:43:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-01T08:38:31+00:00"
+   "hits": 40,
+   "checked": "2026-12-01T08:43:32+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T08:38:32+00:00"
+   "checked": "2026-12-01T08:43:32+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-01T08:38:32+00:00"
+   "checked": "2026-12-01T08:43:33+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T08:38:32+00:00"
+   "checked": "2026-12-01T08:43:33+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T08:38:33+00:00"
+   "checked": "2026-12-01T08:43:33+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T08:38:33+00:00"
+   "checked": "2026-12-01T08:43:33+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T08:38:33+00:00"
+   "checked": "2026-12-01T08:43:33+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T08:38:33+00:00"
+   "checked": "2026-12-01T08:43:33+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T08:38:34+00:00"
+   "checked": "2026-12-01T08:43:33+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T08:38:34+00:00"
+   "checked": "2026-12-01T08:43:34+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T08:38:34+00:00"
+   "checked": "2026-12-01T08:43:34+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T08:38:34+00:00"
+   "checked": "2026-12-01T08:43:34+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-01T08:30:33+00:00",
    "seen": "2026-12-01T08:33:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi s album achieves a first for a videogame soundtrack",
+   "title": "GTA VI’s album achieves a first for a videogame soundtrack",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTXBwQU44bGxxZk8zTVpOREp5ZzhQalRFZ0R6anVtS0d1elBOU1VEclJPQjRJUUNod244U05YYV9yM3oxdUdtdE1jdklIZ01XYnNwdVBLR3BuQjJjdDU5TXc1ckp4cU9UUHhvQWpfMHc0NV9zTHFLRDFGdVlLM1A0NDRzelo4WGtqbTFVWmRn?oc=5",
+   "outlet": "htxt.africa",
+   "via": "Google News",
+   "published": "2026-12-01T08:12:19+00:00",
+   "seen": "2026-12-01T08:43:31+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -162,6 +174,18 @@
    "seen": "2026-12-01T08:13:23+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "key facts ttwo fy27 bookings 8b 8 2b gta vi 3 79b targets rise",
+   "title": "Key facts: TTWO FY27 Bookings $8B–$8.2B; GTA VI $3.79B; Targets Rise",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMDNPbFlfdFIyRFRIM0p6bXFSdm83LWgxa2M2V3A3Yk9IYWRYQ3VlT3g4RHVpNGNZQV90bTM4WWgwZHJ5c0lHVXUzMnhVNWJyZDBTNkVjTF9VN0pMQzluQnpkaUlrSnBiV3RlV1FFVWc0bkh0YjA2MHdab2Z6OHUwQ1d3SzhfQ3p6eGx0cTNuWGx6ZDJkbnoybFpRTUctMXZqS2Vwa2wtRndockZzM2EtNE5FSDRIc0pTTU5mdENJWkVsUQ?oc=5",
+   "outlet": "TradingView",
+   "via": "Google News",
+   "published": "2026-12-01T08:00:00+00:00",
+   "seen": "2026-12-01T08:43:31+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -294,6 +318,18 @@
    "seen": "2026-12-01T07:53:18+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "nickeh30 s gta 6 streams spark backlash over violent clips",
+   "title": "NickEh30's GTA 6 Streams Spark Backlash Over Violent Clips",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOS2tvSGF1Q003V2UtdDFFVmdhLXl0Sm8wZExRQUxwblNNS2RMZ2pKekpfRmo1bkNkZ2JQMVJqWlpzYVdma0hmNVBoS256eVQ5NU1jbnM1WQ?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-01T06:13:49+00:00",
+   "seen": "2026-12-01T08:43:31+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
