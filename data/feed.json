@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T00:15:59+00:00",
- "started": "2026-12-01T00:15:55+00:00",
+ "updated": "2026-12-01T00:21:01+00:00",
+ "started": "2026-12-01T00:20:57+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-01T00:15:56+00:00"
+   "checked": "2026-12-01T00:20:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 70,
-   "checked": "2026-12-01T00:15:56+00:00"
+   "hits": 71,
+   "checked": "2026-12-01T00:20:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 51,
-   "checked": "2026-12-01T00:15:57+00:00"
+   "hits": 50,
+   "checked": "2026-12-01T00:20:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:15:57+00:00"
+   "checked": "2026-12-01T00:20:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-01T00:15:57+00:00"
+   "checked": "2026-12-01T00:20:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T00:15:57+00:00"
+   "checked": "2026-12-01T00:20:59+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T00:15:58+00:00"
+   "checked": "2026-12-01T00:21:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T00:15:58+00:00"
+   "checked": "2026-12-01T00:21:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:15:58+00:00"
+   "checked": "2026-12-01T00:21:00+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:15:59+00:00"
+   "checked": "2026-12-01T00:21:00+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T00:15:59+00:00"
+   "checked": "2026-12-01T00:21:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T00:15:59+00:00"
+   "checked": "2026-12-01T00:21:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T00:15:59+00:00"
+   "checked": "2026-12-01T00:21:01+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T00:15:59+00:00"
+   "checked": "2026-12-01T00:21:01+00:00"
   }
  },
  "items": [
+  {
+   "id": "fort lauderdale mayor criticizes grand theft auto vi makers after deadly las olas carjacking",
+   "title": "Fort Lauderdale mayor criticizes \"Grand Theft Auto VI\" makers after deadly Las Olas carjacking",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1ZDbVdPTUYzU2tCb08wUjlwd3BGV28weGpmWDAtaHB6Rm9SUXZxUHliX0JHeDU4Vjl2a2RaVDdIWmZTZGxyRlFGc1EyXy1Mb0JfXzU0RnIxTURmd3hhcE5FQ0lFTkJzcEpqVElsenV2Rkp3Q3RiSVJPUEZvSWpCcjZqYnZPUld4MmF0eW5lVmY3LWFseTZ1VnNYN2dYeXkyVFNxZkQ5dVN5WHk5RzQ3X3NoT1RqOUhoTHRFNnN3RXllZWpvX0pR?oc=5",
+   "outlet": "CBS News",
+   "via": "Google News",
+   "published": "2026-12-01T00:14:41+00:00",
+   "seen": "2026-12-01T00:20:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "la noire 2 theories catch fire following gta 6 credits discovery",
+   "title": "LA Noire 2 Theories Catch Fire Following GTA 6 Credits Discovery",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcGt2SUh4akZiYi1GU1NuR3B5bkNzXzR3UDVXbmhYT2x3UjNmcER3TXozbGxHTG1lUnVJWkV5YjBSTzk1MEJZU1hpVUJVci1SYUp3QnlSWGdYN0w1djZiRWNITW5LZk9JeUFMSEdJS0N6bzhkMGdwWlFEUm5vLVRMcl9GOWstTUVTMjFQNTJNcHFMTkJY?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-01T00:14:00+00:00",
+   "seen": "2026-12-01T00:20:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "schreier says rockstar plans to build future games on gta 6 foundation",
    "title": "Schreier Says Rockstar Plans to Build Future Games on GTA 6 Foundation",
@@ -328,6 +352,18 @@
    "via": "Google News",
    "published": "2026-11-30T23:16:41+00:00",
    "seen": "2026-11-30T23:25:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi s first big patch fixes character switch bugs stuck missions and an xbox frame rate glitch",
+   "title": "GTA VI’s first big patch fixes character-switch bugs, stuck missions and an Xbox frame rate glitch",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVjNudHNDYWJRci1kanlWLXQ0UmtwWHpva3lxSURaX1BmLWJRWVk1WnRPZ0tEQ1p2OU5yejBQWDF5RlozVGt5UU1DbHdWekFxcXFSTDJZUGZFbXR0aUIxTkFpT2pfMUNaazFWaWlldENweWdFR2xnSl9qaFQ4WHU0Z213?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-11-30T23:15:29+00:00",
+   "seen": "2026-12-01T00:20:58+00:00",
    "summary": "",
    "topic": "News",
    "record": false
