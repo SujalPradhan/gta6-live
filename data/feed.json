@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T15:31:03+00:00",
- "started": "2026-12-01T15:30:59+00:00",
+ "updated": "2026-12-01T15:36:05+00:00",
+ "started": "2026-12-01T15:36:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T15:31:00+00:00"
+   "checked": "2026-12-01T15:36:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 55,
-   "checked": "2026-12-01T15:31:00+00:00"
+   "hits": 46,
+   "checked": "2026-12-01T15:36:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-01T15:31:01+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 31,
+   "checked": "2026-12-01T15:36:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T15:31:01+00:00"
+   "checked": "2026-12-01T15:36:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T15:31:01+00:00"
+   "checked": "2026-12-01T15:36:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T15:31:01+00:00"
+   "checked": "2026-12-01T15:36:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 13,
-   "checked": "2026-12-01T15:31:01+00:00"
+   "hits": 12,
+   "checked": "2026-12-01T15:36:03+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T15:31:01+00:00"
+   "checked": "2026-12-01T15:36:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T15:31:02+00:00"
+   "checked": "2026-12-01T15:36:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
-   "hits": 4,
-   "checked": "2026-12-01T15:31:02+00:00"
+   "hits": 3,
+   "checked": "2026-12-01T15:36:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T15:31:02+00:00"
+   "checked": "2026-12-01T15:36:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T15:31:02+00:00"
+   "checked": "2026-12-01T15:36:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T15:31:02+00:00"
+   "checked": "2026-12-01T15:36:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T15:31:03+00:00"
+   "checked": "2026-12-01T15:36:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s first person glitch has returned and it s easier to activate",
+   "title": "GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUjZLT0N2MW5CT2NrQlljNE9OUTQzaWtHUndWallic3psWUxfOEJJbFY3aVJGYlNvWHVpaWlhSUJIRm16eER2N1NiMUp2bnUwd2RYdzlZWU1CeHYyTVI0VEtvbjRRcDUxbnBod29lYnBtd3VlUTBLVjhFMUNnaFV0QlI2Tnd6dXhiTVBTR3luTnRyZFktT2xKSEJ5cW51TkpVbExF?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-01T15:30:27+00:00",
+   "seen": "2026-12-01T15:36:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how close are we to a gta vi pc port this site is keeping track",
    "title": "How Close Are We to a GTA VI PC Port? This Site Is Keeping Track",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-01T15:20:56+00:00",
    "seen": "2026-12-01T15:25:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "here s where to steal the grotti itali rsx for randy in gta 6",
+   "title": "Here's where to steal the Grotti Itali RSX for Randy in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVg3bHZ5SlZGemUyZVVTNUx3Qm1rYUJvcmtGUHNPWk02azRHdW9aYXZQMDg2SlExUHR5VFpFaWdTcTZYc3VwTHRDTXpfSFNoRmM4bEstRHVwbDVlQlVWY3JaRThLNm1tM0dVQXBremlSTXp1OXk3V0F1NkRBVFRSTXdQaG1aQQ?oc=5",
+   "outlet": "PC Gamer",
+   "via": "Google News",
+   "published": "2026-12-01T15:19:04+00:00",
+   "seen": "2026-12-01T15:36:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -258,6 +282,18 @@
    "seen": "2026-12-01T15:10:52+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players convinced jason and lucia actors are dating in real life",
+   "title": "GTA 6 players convinced Jason and Lucia actors are dating in real life",
+   "link": "https://www.dexerto.com/gta/gta-6-players-convinced-jason-and-lucia-actors-are-dating-in-real-life-3433011/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-01T14:56:07+00:00",
+   "seen": "2026-12-01T15:36:04+00:00",
+   "summary": "GTA 6 fans are convinced that Dylan Rourke and Manni L. Perez, the actors behind Jason and Lucia, are dating in real life.",
+   "topic": "Players",
    "record": false
   },
   {
