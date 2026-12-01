@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T01:01:11+00:00",
- "started": "2026-12-01T01:01:08+00:00",
+ "updated": "2026-12-01T01:06:11+00:00",
+ "started": "2026-12-01T01:06:07+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T01:01:08+00:00"
+   "checked": "2026-12-01T01:06:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 70,
-   "checked": "2026-12-01T01:01:09+00:00"
+   "hits": 65,
+   "checked": "2026-12-01T01:06:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-01T01:01:09+00:00"
+   "hits": 51,
+   "checked": "2026-12-01T01:06:09+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T01:01:09+00:00"
+   "checked": "2026-12-01T01:06:09+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-01T01:01:09+00:00"
+   "checked": "2026-12-01T01:06:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T01:01:10+00:00"
+   "checked": "2026-12-01T01:06:10+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T01:01:10+00:00"
+   "checked": "2026-12-01T01:06:10+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T01:01:10+00:00"
+   "checked": "2026-12-01T01:06:10+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T01:01:10+00:00"
+   "checked": "2026-12-01T01:06:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T01:01:11+00:00"
+   "checked": "2026-12-01T01:06:11+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T01:01:11+00:00"
+   "checked": "2026-12-01T01:06:11+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T01:01:11+00:00"
+   "checked": "2026-12-01T01:06:11+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T01:01:11+00:00"
+   "checked": "2026-12-01T01:06:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T01:01:11+00:00"
+   "checked": "2026-12-01T01:06:11+00:00"
   }
  },
  "items": [
@@ -113,6 +113,30 @@
    "published": "2026-12-01T01:00:00+00:00",
    "seen": "2026-12-01T01:01:11+00:00",
    "summary": "\"I hear there are some good tunes\". Carly Rae Jepsen’s underrated ‘ Run Away with Me ’ is back in the charts over a decade after it first released, and it’s all thanks to GTA 6 . Now the ‘ Call Me Maybe ’ singer has bought a PS5 to see what all the fuss is about. Read the full article on pushsquare.com",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "all 8 gta 6 endings ranked from worst to best",
+   "title": "All 8 'GTA 6' Endings, Ranked From Worst To Best",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MQ25KVHVtNWZwbHgxNnlfdTFadnN4QmpuelZQNU9SMmlPcVM5MTJ2aDZWYTBMR1lUNk41RFhGNlNvckVEX04waVFUVkVQUUtndHNfUw?oc=5",
+   "outlet": "MovieWeb",
+   "via": "Google News",
+   "published": "2026-12-01T01:00:00+00:00",
+   "seen": "2026-12-01T01:06:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi really does get creative when killing npcs writer marie",
+   "title": "🎮 GTA VI really does get creative when killing NPCs🦈 Writer: Marie",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BNlFBOURZc1J2ZmxNejdRRHYxVlVpWlVjb0pKMTBIeG9ZbFZQNGUtaUtKM0EtMUpuTlpnUXNyTkxDMGZNUkZZanVnY3A5dXpSbmV5ZGh1Q2d1MEgzV3V6elBIbS1uckl2RHRtZw?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-01T00:56:09+00:00",
+   "seen": "2026-12-01T01:06:08+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
