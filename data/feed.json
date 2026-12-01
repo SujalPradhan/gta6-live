@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T04:57:18+00:00",
- "started": "2026-12-01T04:57:14+00:00",
+ "updated": "2026-12-01T05:02:21+00:00",
+ "started": "2026-12-01T05:02:16+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T04:57:15+00:00"
+   "checked": "2026-12-01T05:02:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 72,
-   "checked": "2026-12-01T04:57:15+00:00"
+   "hits": 67,
+   "checked": "2026-12-01T05:02:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-12-01T04:57:16+00:00"
+   "hits": 43,
+   "checked": "2026-12-01T05:02:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T04:57:16+00:00"
+   "checked": "2026-12-01T05:02:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-01T04:57:16+00:00"
+   "checked": "2026-12-01T05:02:18+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T04:57:16+00:00"
+   "checked": "2026-12-01T05:02:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T04:57:17+00:00"
+   "checked": "2026-12-01T05:02:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T04:57:17+00:00"
+   "checked": "2026-12-01T05:02:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T04:57:17+00:00"
+   "checked": "2026-12-01T05:02:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T04:57:17+00:00"
+   "checked": "2026-12-01T05:02:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T04:57:18+00:00"
+   "checked": "2026-12-01T05:02:21+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T04:57:18+00:00"
+   "checked": "2026-12-01T05:02:21+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T04:57:18+00:00"
+   "checked": "2026-12-01T05:02:21+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T04:57:18+00:00"
+   "checked": "2026-12-01T05:02:21+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 runs on a decade old gtx 1060 and looks like a ps2 game",
+   "title": "GTA 6 'runs' on a decade-old GTX 1060 and looks like a PS2 game",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUE3UUN2WmxDWFlnaHhrVVdTbXA3ZmJXbXlkMU85RlFERGVWZUtERTV3aUtfV3Vqb2tfRVlnVUczUFRYQ0lRV0dRMjFfSlpPQWhoWkZnMTlnVW8xRzdCc1NUX0Rjb3BEcjNFcmtIOVRJY19IUVdZWnloSGhHeGI3VHRTY2Q0OVRNd1J3TGswTnZEcXYtQ0x4RXQ0TWVRQmxMMUd5UENlOFlLdFIzNVJF?oc=5",
+   "outlet": "TweakTown",
+   "via": "Google News",
+   "published": "2026-12-01T04:59:13+00:00",
+   "seen": "2026-12-01T05:02:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 has officially ended gaming forever",
    "title": "GTA 6 Has Officially Ended Gaming Forever",
@@ -126,6 +138,18 @@
    "seen": "2026-12-01T04:42:12+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 soundtrack debuts at no 1 on billboard 200 with 165 000 units the sentinel",
+   "title": "GTA 6 Soundtrack Debuts at No. 1 on Billboard 200 with 165,000 Units - The Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWlM0bWMtTHdzY0dnR1drcERGT09MWWRRdnc4MGtFc3BxU3ZMNmM2cTZUMWZYQ2VBUUo2UVpmLWwxVTlVNVFaTjBUNWhUTGhLaVIwX005Nm1vT25mRFVPNXVySkI3b3pBSm1OWUV5dmM0T2FHLS02emxfQTNpQzd1RTByWWlBa1hhN3NFWlZrMmhTUnZHaHZVNFJtV3VNTEJnZVNpWnZNbmwtSjJDTzBCeHduRXlHdDhreUhQR9IBygFBVV95cUxNTHp6SnU2MVdyeWo3M2V3LXNrcFVES2JPSVl0LUNQUWlEZmc4OEgzN0kwS0N1a2g2TnZVSlhpN1dwTzk5V2VaSUtJOXZkV3dUaGsteWNLS2dMX05mNnhLUWs2SWhRdEpma0loQmVOUW5Ia3htbGVETjkyT1RyRmJzR01wVlVac1BPSXc5RWpqRk9QQ2R1cmpSNzB4em1UWkQ4TGZRTk91Qm5MZ29DcWZaUlF6YzlteENDamFxWWkwejE2Tk5nUTBackpR?oc=5",
+   "outlet": "of this Land, for its People",
+   "via": "Google News",
+   "published": "2026-12-01T04:27:45+00:00",
+   "seen": "2026-12-01T05:02:17+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
