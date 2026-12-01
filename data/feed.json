@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T17:17:02+00:00",
- "started": "2026-12-01T17:16:58+00:00",
+ "updated": "2026-12-01T17:21:55+00:00",
+ "started": "2026-12-01T17:21:49+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T17:16:58+00:00"
+   "checked": "2026-12-01T17:21:50+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 53,
-   "checked": "2026-12-01T17:16:59+00:00"
+   "hits": 0,
+   "checked": "2026-12-01T17:21:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 28,
-   "checked": "2026-12-01T17:16:59+00:00"
+   "checked": "2026-12-01T17:21:51+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T17:16:59+00:00"
+   "checked": "2026-12-01T17:21:52+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T17:16:59+00:00"
+   "checked": "2026-12-01T17:21:52+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-01T17:17:00+00:00"
+   "checked": "2026-12-01T17:21:53+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-01T17:17:00+00:00"
+   "checked": "2026-12-01T17:21:53+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T17:17:00+00:00"
+   "checked": "2026-12-01T17:21:54+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T17:17:01+00:00"
+   "checked": "2026-12-01T17:21:54+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T17:17:01+00:00"
+   "checked": "2026-12-01T17:21:54+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T17:17:02+00:00"
+   "checked": "2026-12-01T17:21:54+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T17:17:02+00:00"
+   "checked": "2026-12-01T17:21:55+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T17:17:02+00:00"
+   "checked": "2026-12-01T17:21:55+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T17:17:02+00:00"
+   "checked": "2026-12-01T17:21:55+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 challenging tank trophy guide how to steal a rhino tank",
+   "title": "GTA 6 Challenging Tank trophy guide: How to steal a Rhino tank",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-challenging-tank-trophy-guide-how-to-steal-a-rhino-tank/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-12-01T17:21:12+00:00",
+   "seen": "2026-12-01T17:21:52+00:00",
+   "summary": "How to unlock Challenging Tank in GTA 6",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "you may not see tim powers in gta 6 or tv ads but you ve probably heard him",
+   "title": "You may not see Tim Powers in GTA 6 or TV ads, but you’ve probably heard him",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLb1dGUEhBNDJmUjZKRjR1WTJvQmNjYzhNcjBSQzdKV2hJNVh1OHBjaHlsdTluOUlHS191dVZkR3gxNVZYWktjZ3B4SFVtVmlMRFo2aTZQNWY5Vy01SW45RGphQlpXVzdRSzRvVVRuZGU0ejYwWHZVRg?oc=5",
+   "outlet": "Rochester Business Journal",
+   "via": "Google News",
+   "published": "2026-12-01T17:15:00+00:00",
+   "seen": "2026-12-01T17:21:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "there is no gta 6 graphics downgrade tech experts say it s just cloudy",
    "title": "There Is No GTA 6 Graphics Downgrade, Tech Experts Say — It's Just Cloudy",
@@ -126,6 +150,42 @@
    "seen": "2026-12-01T17:01:35+00:00",
    "summary": "Running for nothing",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "bad bunny s second gta 6 role explained who is mario",
+   "title": "Bad Bunny's Second GTA 6 Role Explained: Who Is Mario?",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PcEVTOVhYam4yeTVvZEFUT1YyMENjR3B0MWphVlJKSnR5aW95OWdXcWxlZmdrLWxkM2dRTE1mcXlMdV9SWjA1bmd5UzJkU3JoWWRyLUltZENGbzFMTi1oYUtyS29VVlJqOU4zeDA3YW1vRnozVEE3ZV9sT0o?oc=5",
+   "outlet": "SVG",
+   "via": "Google News",
+   "published": "2026-12-01T17:00:00+00:00",
+   "seen": "2026-12-01T17:21:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "man claiming to be gta vi character arrested following d c crime spree",
+   "title": "Man claiming to be ‘GTA VI’ character arrested following D.C. crime spree",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM2NBMGNzaFAyUEUtcXNjSWh4aXJMSVcyVHlkb2JTYTktSXdYMGszVFluazNka1dvZHozRG9oWDhCZGM5bV9GQlVrTVZSNVRCNHdvajZfbHF1eS1heXVBVUM0cnVEcDFlS3ltY2ZOdmFBSXJYU2l6aUZOYndVU2ttcnJ4Q0IyNHI4MmRQS3Q3RXBXdFJJRkVwUzJJMkc?oc=5",
+   "outlet": "Global News",
+   "via": "Google News",
+   "published": "2026-12-01T16:55:37+00:00",
+   "seen": "2026-12-01T17:21:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find satan in gta 6",
+   "title": "Where to find Satan in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43WkVGLWU0WUZJTkY1aWRLMFp6Z1VDTFZJaV9sQnEySjdJbGU2aU5RR3NoTktXVXJkcHRmNVBDVVN3SVdURWp2NGdESi1JTDIyM1V4VUpEU1pwcTZpOUFiOEdKTEdXT21pa2c?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-01T16:49:30+00:00",
+   "seen": "2026-12-01T17:21:50+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
