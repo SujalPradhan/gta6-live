@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T15:15:58+00:00",
- "started": "2026-12-01T15:15:54+00:00",
+ "updated": "2026-12-01T15:20:59+00:00",
+ "started": "2026-12-01T15:20:56+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T15:15:54+00:00"
+   "checked": "2026-12-01T15:20:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-01T15:15:55+00:00"
+   "hits": 54,
+   "checked": "2026-12-01T15:20:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 32,
-   "checked": "2026-12-01T15:15:55+00:00"
+   "hits": 31,
+   "checked": "2026-12-01T15:20:57+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T15:15:55+00:00"
+   "checked": "2026-12-01T15:20:58+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T15:15:56+00:00"
+   "checked": "2026-12-01T15:20:58+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-12-01T15:15:56+00:00"
+   "hits": 37,
+   "checked": "2026-12-01T15:20:58+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T15:15:56+00:00"
+   "checked": "2026-12-01T15:20:58+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T15:15:56+00:00"
+   "checked": "2026-12-01T15:20:58+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T15:15:56+00:00"
+   "checked": "2026-12-01T15:20:58+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T15:15:57+00:00"
+   "checked": "2026-12-01T15:20:59+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T15:15:57+00:00"
+   "checked": "2026-12-01T15:20:59+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T15:15:57+00:00"
+   "checked": "2026-12-01T15:20:59+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T15:15:57+00:00"
+   "checked": "2026-12-01T15:20:59+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T15:15:58+00:00"
+   "checked": "2026-12-01T15:20:59+00:00"
   }
  },
  "items": [
+  {
+   "id": "just hours after rockstar patched out a first person glitch in gta 6 intrepid players have found another one",
+   "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+   "link": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+   "outlet": "Eurogamer",
+   "via": "Eurogamer",
+   "published": "2026-12-01T15:18:20+00:00",
+   "seen": "2026-12-01T15:20:58+00:00",
+   "summary": "Yesterday, Rockstar pushed out GTA 6's biggest update yet . The patch addressed many issues - including a glitch that sort-of let you play the game in 60FPS mode on Xbox Series X/S - but the most headline-catching fix related to a sneaky first-person mode players had managed to activate via using their in-game phones. Read more",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 s lucia actor dealt blackjack in gta online s casino before her starring role",
+   "title": "GTA 6’s Lucia actor dealt blackjack in GTA Online’s casino before her starring role",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXFOeVVsako3YUpyMjgwQTdvWUgybnB2WDQ3SUJFYUV2MWNBNjFvemVSV1RYbThuZFZrcURfNEVkZTRLWkxHNTEyOXlSZno3c3I2VnZ5SkNYdmxpNkRLWEc1OHlONGQ3WUR5WEVUdjY5RGlhYnFqTXUwMW11WjJxVUhVdDdnTjNqTjdBWnkzZWR5cWpqN1VsdXg5RG5sRjJjbnh3?oc=5",
+   "outlet": "eGamers.io",
+   "via": "Google News",
+   "published": "2026-12-01T15:15:24+00:00",
+   "seen": "2026-12-01T15:20:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "rockstar teases future gta 6 map expansions",
    "title": "Rockstar Teases Future GTA 6 Map Expansions",
