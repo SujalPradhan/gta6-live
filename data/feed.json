@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T13:35:22+00:00",
- "started": "2026-12-01T13:35:19+00:00",
+ "updated": "2026-12-01T13:40:26+00:00",
+ "started": "2026-12-01T13:40:21+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-12-01T13:35:20+00:00"
+   "hits": 99,
+   "checked": "2026-12-01T13:40:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 52,
-   "checked": "2026-12-01T13:35:20+00:00"
+   "hits": 54,
+   "checked": "2026-12-01T13:40:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-12-01T13:35:20+00:00"
+   "hits": 51,
+   "checked": "2026-12-01T13:40:23+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T13:35:21+00:00"
+   "checked": "2026-12-01T13:40:24+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-01T13:35:21+00:00"
+   "checked": "2026-12-01T13:40:24+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-01T13:35:21+00:00"
+   "checked": "2026-12-01T13:40:24+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T13:35:21+00:00"
+   "checked": "2026-12-01T13:40:25+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T13:35:21+00:00"
+   "checked": "2026-12-01T13:40:25+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-01T13:35:21+00:00"
+   "checked": "2026-12-01T13:40:25+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T13:35:22+00:00"
+   "checked": "2026-12-01T13:40:25+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T13:35:22+00:00"
+   "checked": "2026-12-01T13:40:26+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T13:35:22+00:00"
+   "checked": "2026-12-01T13:40:26+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T13:35:22+00:00"
+   "checked": "2026-12-01T13:40:26+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T13:35:22+00:00"
+   "checked": "2026-12-01T13:40:26+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 reportedly captured 40 of all playtime across ps5 and xbox series x s during its launch week",
+   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
+   "link": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+   "outlet": "Eurogamer",
+   "via": "Eurogamer",
+   "published": "2026-12-01T13:37:20+00:00",
+   "seen": "2026-12-01T13:40:24+00:00",
+   "summary": "Everyone knows Grand Theft Auto 6 sold incredibly well at launch - it shifted over 32.5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus on the highly anticipated game. Read more",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "turtle beach launches 25 000 palm hunt contest inspired by grand theft auto vi",
+   "title": "Turtle Beach Launches $25,000 Palm Hunt Contest Inspired by Grand Theft Auto VI",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT2lFMy1WeFlRREIwUTBqZ0x4NHBHVE1raXFuVU1uVks4Wm9EaGhJLTdNT2RqclVzY25obW1VWlZLZnp5VHdUZ0s3dnlucDdJdXpWeVpoUWtWNGJHWWVrLWlhdEl4TzF2UjFSTFU2and6ZVhORGE0ck9xUmxfaTNrTjluWDAwakxoMTR0U2dpZWZvYzJ1RHAwUzlpckgyS2Fic2xpdHNRekRXVy1HS3J6Rg?oc=5",
+   "outlet": "COGconnected",
+   "via": "Google News",
+   "published": "2026-12-01T13:32:21+00:00",
+   "seen": "2026-12-01T13:40:21+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "should you buy eddy acosta s crypto in gta 6 choice and consequence explained",
    "title": "Should you buy Eddy Acosta's crypto in GTA 6? Choice and consequence explained",
@@ -112,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-01T13:32:18+00:00",
    "seen": "2026-12-01T13:35:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find the karin contender in gta 6",
+   "title": "Where to Find the Karin Contender in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fNjYwR0w2eGpUZndmX2pVX3VUOF9Dc0NXVmZVcWVBaWZWWXREanNQV1dxZGFKZTNWbjlzeXJPZ0d5aU1zMThqQ3VYYk4wdFBRZGExZ2k2aTUwSVA1TzJSNG5HUlg?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-01T13:31:10+00:00",
+   "seen": "2026-12-01T13:40:21+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -126,6 +162,18 @@
    "seen": "2026-12-01T13:35:22+00:00",
    "summary": "Comparisons to GTA's speedy PS2-era development. Rockstar Games plans to use Grand Theft Auto VI as a foundation to build new content at a faster pace. There's also the possibility of a \"sideways\" expansion being on the cards, rather than just the next iteration of GTA Online. This scoop comes from Bloomberg 's Jason Schreier, who discussed the all things GTA 6 on the Pablo Torre Finds Out podcast",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players discover new first person glitch after rockstar s latest patch",
+   "title": "GTA 6 Players Discover New First-Person Glitch After Rockstar's Latest Patch",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTk5Q2Q0Nk1fNHN1a01PdXV3VTFBU1VrMF9TR1htQm9MMTE3bE5OcnpyXzNxUGpDRnlVOUZSZUhpR3A1Y2lyTE55YVRTSGEyNzRlbVBGMjRFTklmZXNxaXlxWGdFeGhrckxiU1ZMQWQwNlVpNVRhekRnQXBqcldTbW9qQ21Ua2VNenFMSGxnZ3VKLVNZZEV4Z2ZNSjNGRTBnWVRrTmlFZw?oc=5",
+   "outlet": "GameWatcher",
+   "via": "Google News",
+   "published": "2026-12-01T13:30:00+00:00",
+   "seen": "2026-12-01T13:40:21+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
