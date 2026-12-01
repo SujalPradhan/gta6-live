@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T17:57:05+00:00",
- "started": "2026-12-01T17:57:00+00:00",
+ "updated": "2026-12-01T18:02:05+00:00",
+ "started": "2026-12-01T18:02:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T17:57:01+00:00"
+   "checked": "2026-12-01T18:02:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 54,
-   "checked": "2026-12-01T17:57:01+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-01T18:02:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 53,
-   "checked": "2026-12-01T17:57:02+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-01T18:02:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T17:57:02+00:00"
+   "checked": "2026-12-01T18:02:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T17:57:02+00:00"
+   "checked": "2026-12-01T18:02:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-01T17:57:02+00:00"
+   "checked": "2026-12-01T18:02:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 9,
-   "checked": "2026-12-01T17:57:03+00:00"
+   "hits": 8,
+   "checked": "2026-12-01T18:02:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T17:57:03+00:00"
+   "checked": "2026-12-01T18:02:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T17:57:03+00:00"
+   "checked": "2026-12-01T18:02:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T17:57:04+00:00"
+   "checked": "2026-12-01T18:02:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T17:57:04+00:00"
+   "checked": "2026-12-01T18:02:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T17:57:04+00:00"
+   "checked": "2026-12-01T18:02:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T17:57:05+00:00"
+   "checked": "2026-12-01T18:02:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T17:57:05+00:00"
+   "checked": "2026-12-01T18:02:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "pxplay is my favorite remote play alternative to play gta 6 on my android phone",
+   "title": "PXPlay is my favorite Remote Play alternative to play GTA 6 on my Android phone",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RMURJYUNub3hEV2VzOGF4TU1yV1VtRjd3aDJzWTJkN1lESXlVcXp5X1FlX25YYUpxcTJmWk1ERlRaRTBncEx3TFp2dkdDbFdDYktEbGNRdGZHQUpPOTl5QnBmcXd0WXhMVzdB?oc=5",
+   "outlet": "Android Police",
+   "via": "Google News",
+   "published": "2026-12-01T18:00:11+00:00",
+   "seen": "2026-12-01T18:02:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "suspect in dc thanksgiving crime spree ids himself as grand theft auto vi protagonist",
+   "title": "Suspect in DC Thanksgiving crime spree IDs himself as Grand Theft Auto VI protagonist",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdk9KbVd4YTNqZmdzQjlXT2R2OEx2SVNBcGZOUUFxekpxVWR2VGpLbWRkQTVUM05qamNWbDZTcHBNN1cxU1h0dTRpa1UtT2hPQmQ0LVp1aFd4NGRsQXAyLThLSjdjMnotbFVGZWtYbVNQcUpmejRiN0x6NjV5RzFfOEg0clZJTEE3c2NkMDJVX0ZYSlFVb1E?oc=5",
+   "outlet": "The Guardian",
+   "via": "Google News",
+   "published": "2026-12-01T17:59:00+00:00",
+   "seen": "2026-12-01T18:02:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 shows why single player games will always matter",
    "title": "GTA 6 Shows Why Single-Player Games Will Always Matter",
@@ -124,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-01T17:47:46+00:00",
    "seen": "2026-12-01T17:52:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 can you gamble at the casino",
+   "title": "GTA 6: Can You Gamble At The Casino?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UWjRaNW14eklCRVNKNm5fSmNTSHg0RWUtU0JIMFI0eEU5bnpuNGIwLWxxbEQwX0Z0Y3hJZmw0RVN1NUNCcWZDSnhMQ0o1cEdjb1JNOXd3aU1TS0d5R08xRDM5aVF6dTl4Smc?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-01T17:46:42+00:00",
+   "seen": "2026-12-01T18:02:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
