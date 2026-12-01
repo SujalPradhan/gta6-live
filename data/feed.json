@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T16:11:23+00:00",
- "started": "2026-12-01T16:11:18+00:00",
+ "updated": "2026-12-01T16:16:23+00:00",
+ "started": "2026-12-01T16:16:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T16:11:19+00:00"
+   "checked": "2026-12-01T16:16:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-01T16:11:19+00:00"
+   "hits": 53,
+   "checked": "2026-12-01T16:16:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 54,
-   "checked": "2026-12-01T16:11:20+00:00"
+   "hits": 30,
+   "checked": "2026-12-01T16:16:20+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T16:11:20+00:00"
+   "checked": "2026-12-01T16:16:20+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T16:11:21+00:00"
+   "checked": "2026-12-01T16:16:20+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2026-12-01T16:11:21+00:00"
+   "hits": 36,
+   "checked": "2026-12-01T16:16:20+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-01T16:11:22+00:00"
+   "checked": "2026-12-01T16:16:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T16:11:22+00:00"
+   "checked": "2026-12-01T16:16:21+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T16:11:22+00:00"
+   "checked": "2026-12-01T16:16:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T16:11:22+00:00"
+   "checked": "2026-12-01T16:16:22+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T16:11:23+00:00"
+   "checked": "2026-12-01T16:16:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T16:11:23+00:00"
+   "checked": "2026-12-01T16:16:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T16:11:23+00:00"
+   "checked": "2026-12-01T16:16:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T16:11:23+00:00"
+   "checked": "2026-12-01T16:16:23+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 update made changes not mentioned in the patch notes",
+   "title": "GTA 6 Update Made Changes Not Mentioned in the Patch Notes",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVRkV3U2eWJvTWx4OE5zTHZ0Snh5aTAxZml3QW1BNVZhc0p2MWtpTkRsbVFJM0V1NEVkdlp2SzBCemFqbXVuX3FWb2xtQ00tOFc4enBGcHdxd29zbmdNNl9jdk9fS3hUU3ZEcG5rOTNoM2NUTl9mUGVLQURzZ1BRQ3JPb3prTzdoTzdmTlVLZG14R3MxSzI4?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-01T16:12:43+00:00",
+   "seen": "2026-12-01T16:16:19+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "i watched gta vi s version of fox news so you don t have to",
    "title": "I Watched ‘GTA VI’s’ Version of Fox News So You Don’t Have To",
@@ -114,6 +126,18 @@
    "seen": "2026-12-01T16:11:19+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "analysts send clear message on ttwo stock after gta vi launch",
+   "title": "Analysts Send Clear Message on TTWO Stock After GTA VI Launch",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0RVeElGZTJ5T20zSzdfcHVYZGhsMG5yRTl5RHNScExlX1FXLWIzUHFEd1NzbnUwUzdNbUkxRnc0Vi11WWxqSHRKQ2lxWUQwMWl2aUdJSTRXeVNSaWppb2VmR0VrN01sV1dzMFJYNll0SVFwcm5udl90NGRWUVJBc05mTEt6clpxSms4RHE4S0NoSDh2MklZckpMQ0c1QThhMTdlM1ZwNHk?oc=5",
+   "outlet": "Barchart.com",
+   "via": "Google News",
+   "published": "2026-12-01T16:04:28+00:00",
+   "seen": "2026-12-01T16:16:19+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
