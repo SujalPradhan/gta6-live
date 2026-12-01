@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T00:05:44+00:00",
- "started": "2026-12-01T00:05:40+00:00",
+ "updated": "2026-12-01T00:11:02+00:00",
+ "started": "2026-12-01T00:10:58+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-01T00:05:40+00:00"
+   "hits": 99,
+   "checked": "2026-12-01T00:10:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 71,
-   "checked": "2026-12-01T00:05:41+00:00"
+   "hits": 70,
+   "checked": "2026-12-01T00:10:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-01T00:05:41+00:00"
+   "hits": 51,
+   "checked": "2026-12-01T00:10:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:05:42+00:00"
+   "checked": "2026-12-01T00:11:00+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-01T00:05:42+00:00"
+   "checked": "2026-12-01T00:11:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T00:05:42+00:00"
+   "checked": "2026-12-01T00:11:00+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-01T00:05:43+00:00"
+   "checked": "2026-12-01T00:11:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T00:05:43+00:00"
+   "checked": "2026-12-01T00:11:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:05:43+00:00"
+   "checked": "2026-12-01T00:11:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T00:05:43+00:00"
+   "checked": "2026-12-01T00:11:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T00:05:44+00:00"
+   "checked": "2026-12-01T00:11:02+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T00:05:44+00:00"
+   "checked": "2026-12-01T00:11:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T00:05:44+00:00"
+   "checked": "2026-12-01T00:11:02+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T00:05:44+00:00"
+   "checked": "2026-12-01T00:11:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "schreier says rockstar plans to build future games on gta 6 foundation",
+   "title": "Schreier Says Rockstar Plans to Build Future Games on GTA 6 Foundation",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUNzTVBvLTh0WGZOd2lQRlZfZjRkM3h6VHFxUmFYcnFmWEpPYTBHdDhfMHJPd3BvN0FZV05STGdvZW9oQm0wVmdGVktYRmVTYjhzblMtQmc3Y0Y2TzJ6LVlibVpyMmdnTS1pSE8wcmljSlllUUtBZGNWUzZBU1QwWjAxTktkN3hM?oc=5",
+   "outlet": "Mezha.net",
+   "via": "Google News",
+   "published": "2026-12-01T00:07:12+00:00",
+   "seen": "2026-12-01T00:10:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi s first nonbinary character can t be killed",
+   "title": "Grand Theft Auto VI’s First Nonbinary Character Can’t Be Killed",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOTNtZ2pBSTV6amozdFpLMFFXV2hYY0xCQ1hldWFZVXlJNXU3NmhHdXhpSU1FM1pTeWdVTlRrOTBVbFFkcTBvbkNxTFNQWXFONzh6VUd3S0ZkS1VJeEU0c3o5Z3lsRWFKaDRROTFNdTA2cVl6SWNEOThTNGhuajBjRzBuQ1NYcG9tUjlB?oc=5",
+   "outlet": "Metro Weekly",
+   "via": "Google News",
+   "published": "2026-12-01T00:04:01+00:00",
+   "seen": "2026-12-01T00:10:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi soundtrack tops the billboard album charts",
+   "title": "‘Grand Theft Auto VI’ soundtrack tops the Billboard album charts",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjdaTmJHc0NXTEpScExEa1R4anVMX3UzZjZObkpHTWNhS3NnUnFad2d0Uk4tX29PM3p5eGZSdUtEdW1pODlBR21UY3J5T2tMZW1wMVVNdndNVkZQLVhSM05ueVExajBrRW1laFYwQkEtSW9fVlNyREZhYUFycXh0UFAzQklQdkZIVWhxcFdrbXc4emt0TjUtUk9xLUY1NDFFWVA5bjhmWF9PN2VSNXJZSTNhbGFXMmRDeklINE84OExQUQ?oc=5",
+   "outlet": "Los Angeles Times",
+   "via": "Google News",
+   "published": "2026-12-01T00:04:00+00:00",
+   "seen": "2026-12-01T00:10:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "gta 6 biker hideout illegal operation walkthrough all key valuables",
    "title": "GTA 6: Biker Hideout | Illegal Operation Walkthrough & All Key Valuables",
