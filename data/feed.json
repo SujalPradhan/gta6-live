@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T01:31:24+00:00",
- "started": "2026-12-01T01:31:21+00:00",
+ "updated": "2026-12-01T01:36:23+00:00",
+ "started": "2026-12-01T01:36:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-01T01:31:21+00:00"
+   "checked": "2026-12-01T01:36:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 62,
-   "checked": "2026-12-01T01:31:21+00:00"
+   "hits": 66,
+   "checked": "2026-12-01T01:36:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-01T01:31:22+00:00"
+   "hits": 52,
+   "checked": "2026-12-01T01:36:20+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T01:31:22+00:00"
+   "checked": "2026-12-01T01:36:20+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-01T01:31:22+00:00"
+   "checked": "2026-12-01T01:36:20+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-01T01:31:22+00:00"
+   "checked": "2026-12-01T01:36:21+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-01T01:31:23+00:00"
+   "checked": "2026-12-01T01:36:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-01T01:31:23+00:00"
+   "checked": "2026-12-01T01:36:21+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-01T01:31:23+00:00"
+   "checked": "2026-12-01T01:36:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-01T01:31:23+00:00"
+   "checked": "2026-12-01T01:36:22+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-01T01:31:24+00:00"
+   "checked": "2026-12-01T01:36:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-01T01:31:24+00:00"
+   "checked": "2026-12-01T01:36:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-01T01:31:24+00:00"
+   "checked": "2026-12-01T01:36:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-01T01:31:24+00:00"
+   "checked": "2026-12-01T01:36:23+00:00"
   }
  },
  "items": [
@@ -5274,6 +5274,18 @@
    "seen": "2026-11-30T12:21:32+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "mrbeast asks if nickeh30 s gta 6 clips are edited after streamer tells critics something s wrong with you",
+   "title": "MrBeast Asks if NICKEH30's 'GTA 6' Clips Are Edited After Streamer Tells Critics 'Something's Wrong With You'",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSmtPMDB2S29tNlRnYmQ2LVdKYWozdXQ1MUVSa3NoQ0t0Y05wS2FLV094VzBwcEZIY1VWZHAtTlNFb2hrTFpEUjJ5VzZmRnZ4Ump5WEZSTGJCc0tZWVNGaHprVG9rWDhsR2hNZ2liNkF5THBrcThncWFqc3Z0U3FjdF9ySHdJYnBUMC1LejlOT0g2d1FDTjlXQTdqa0FiMGtyRWJWQVMzQ1BRdkppanQ4UktVVEZEZk40X2FfQUFNcU9TZXBETVl6aw?oc=5",
+   "outlet": "inkl",
+   "via": "Google News",
+   "published": "2026-11-30T12:14:02+00:00",
+   "seen": "2026-12-01T01:36:20+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
