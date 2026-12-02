@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T19:56:18+00:00",
- "started": "2026-12-02T19:56:16+00:00",
+ "updated": "2026-12-02T20:01:23+00:00",
+ "started": "2026-12-02T20:01:19+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-02T19:56:16+00:00"
+   "checked": "2026-12-02T20:01:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 23,
-   "checked": "2026-12-02T19:56:17+00:00"
+   "hits": 45,
+   "checked": "2026-12-02T20:01:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-02T19:56:17+00:00"
+   "hits": 41,
+   "checked": "2026-12-02T20:01:21+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T19:56:17+00:00"
+   "checked": "2026-12-02T20:01:21+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T19:56:17+00:00"
+   "checked": "2026-12-02T20:01:21+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-02T19:56:17+00:00"
+   "checked": "2026-12-02T20:01:21+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T19:56:18+00:00"
+   "checked": "2026-12-02T20:01:22+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-02T19:56:18+00:00"
+   "checked": "2026-12-02T20:01:22+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T19:56:18+00:00"
+   "checked": "2026-12-02T20:01:22+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T19:56:18+00:00"
+   "checked": "2026-12-02T20:01:22+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T19:56:18+00:00"
+   "checked": "2026-12-02T20:01:23+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T19:56:18+00:00"
+   "checked": "2026-12-02T20:01:23+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T19:56:18+00:00"
+   "checked": "2026-12-02T20:01:23+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T19:56:18+00:00"
+   "checked": "2026-12-02T20:01:23+00:00"
   }
  },
  "items": [
@@ -508,6 +508,18 @@
    "via": "Google News",
    "published": "2026-12-02T17:58:06+00:00",
    "seen": "2026-12-02T18:05:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 thanksgiving radio ad hints at calendar based content",
+   "title": "GTA 6 Thanksgiving radio ad hints at calendar-based content",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJUUM1dXhfZUZBRlctVzdCSkd3bXcwWWJtMkZfU3lpZGd3Z3h4alJpcFlrcVc4T1ZyTks2TnJrRC1qdndHb3BnTW5GWURybm9GZTNIbGlnM250TGFTWklTbGo2LV9sTHJuYmM5VUtvaTVVdw?oc=5",
+   "outlet": "games.gg",
+   "via": "Google News",
+   "published": "2026-12-02T17:57:19+00:00",
+   "seen": "2026-12-02T20:01:20+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -3547,6 +3559,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 album makes history on the billboard top albums chart",
+   "title": "‘GTA 6’ Album Makes History On The Billboard Top Albums Chart",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQy1EemYwNHctOHpxV1h4SXVyTlN3Y0wyM0d5elk1WEpwSWpnVVQ2UjRjTUNNTUQ4eEktM1piV3lya2VCWmEweHlEc3UtY2pVZi0zd2ZZUnFUaUttV0RGUUtGNE91azRUS1ZTaTZOeTU2dlctRUdHcmZENGc0V0k0UnRPamh5Mkp2bEF0V0FNZHdlYlhMT2IzaS1YbW0tNG5mUDA3Mm1SdF85WGxlT3hrZjRCTHpMRWpQdmU4OTN4d3pfQ29wYjFXbUJhRl9qYml3TWVsOGlFTklval9mdVE?oc=5",
+   "outlet": "Forbes",
+   "via": "Google News",
+   "published": "2026-12-02T06:19:59+00:00",
+   "seen": "2026-12-02T20:01:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "the gta 6 album is no 1 in america no game soundtrack had even cracked the billboard top 20",
