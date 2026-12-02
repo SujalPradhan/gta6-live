@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T21:26:51+00:00",
- "started": "2026-12-02T21:26:48+00:00",
+ "updated": "2026-12-02T21:31:56+00:00",
+ "started": "2026-12-02T21:31:52+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-02T21:26:48+00:00"
+   "checked": "2026-12-02T21:31:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 49,
-   "checked": "2026-12-02T21:26:49+00:00"
+   "checked": "2026-12-02T21:31:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 21,
-   "checked": "2026-12-02T21:26:49+00:00"
+   "hits": 40,
+   "checked": "2026-12-02T21:31:53+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T21:26:49+00:00"
+   "checked": "2026-12-02T21:31:53+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T21:26:49+00:00"
+   "checked": "2026-12-02T21:31:54+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-02T21:26:50+00:00"
+   "checked": "2026-12-02T21:31:54+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T21:26:50+00:00"
+   "checked": "2026-12-02T21:31:54+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-02T21:26:50+00:00"
+   "checked": "2026-12-02T21:31:54+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T21:26:50+00:00"
+   "checked": "2026-12-02T21:31:54+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T21:26:50+00:00"
+   "checked": "2026-12-02T21:31:55+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T21:26:51+00:00"
+   "checked": "2026-12-02T21:31:55+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T21:26:51+00:00"
+   "checked": "2026-12-02T21:31:56+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T21:26:51+00:00"
+   "checked": "2026-12-02T21:31:56+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T21:26:51+00:00"
+   "checked": "2026-12-02T21:31:56+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s music licensing costs have reportedly leaked rockstar estimated to have spent as much as 16 million on songs",
+   "title": "GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million On Songs",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWGhlcjNTNnlYb2VIdGpOSVNNbEFRVEVkbW9HWU4zUUJ6WVFOQVFpRDZ5MHhsR29YWUs1Tjh4Z1RPYXhLYXdteHhSTGdZUWhEclZtUGZ2ekZjRmJfdjdFNGcxaGdzNDVZOGhkNko2c2tkdWZYa1Z4cTVscUw2ZldYdlo0alVfeE9XRmUxUGgzMlYyUXRTYkRUeFl0QWdTYW5mSFliNmNDTl9LdWN6bkhCeURIZmRjNlFyVGVXZUoxY0dvallTbnY4eGZUeEp5WnRmeExQYnIyMGdXSWVWWGs1YjgxTExPUWRZSF9YNDNWY0hCUQ?oc=5",
+   "outlet": "IGN Pakistan",
+   "via": "Google News",
+   "published": "2026-12-02T21:30:35+00:00",
+   "seen": "2026-12-02T21:31:52+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "rockstar reportedly shelled out tens of millions for gta 6 s music according to leaked licensing details",
    "title": "Rockstar Reportedly Shelled Out Tens of Millions for GTA 6's Music, According to Leaked Licensing Details",
@@ -136,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-02T21:12:12+00:00",
    "seen": "2026-12-02T21:16:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "these six grand theft auto vi songs are racing up billboard s latin charts",
+   "title": "These Six ‘Grand Theft Auto VI’ Songs Are Racing Up Billboard’s Latin Charts",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGxCaFVJQ1VEeWZ2bnp0eXdmYWNhallqb2tnWVBSdko5SzVORmRwRUZmdVE1cnZTcnBjM0hsWHZXYmtOTTVucGZ3aTZwY3EzX0tqYzZTRzZTTkNtVW92YVdtem5ILUxWakRKREJTTHo5WF9ab1hPVUdyeVVkT0lOYU8waktnMlhHelJoZEdMQXliRDU0clBpNFkzZ3V4RHFoV2c?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-12-02T21:11:49+00:00",
+   "seen": "2026-12-02T21:31:52+00:00",
    "summary": "",
    "topic": "News",
    "record": false
