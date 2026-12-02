@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T15:39:43+00:00",
- "started": "2026-12-02T15:39:39+00:00",
+ "updated": "2026-12-02T15:44:54+00:00",
+ "started": "2026-12-02T15:44:48+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-12-02T15:39:39+00:00"
+   "hits": 96,
+   "checked": "2026-12-02T15:44:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-02T15:39:40+00:00"
+   "hits": 22,
+   "checked": "2026-12-02T15:44:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-02T15:39:40+00:00"
+   "hits": 25,
+   "checked": "2026-12-02T15:44:49+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T15:39:40+00:00"
+   "checked": "2026-12-02T15:44:49+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T15:39:41+00:00"
+   "checked": "2026-12-02T15:44:50+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T15:39:41+00:00"
+   "checked": "2026-12-02T15:44:52+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T15:39:41+00:00"
+   "checked": "2026-12-02T15:44:52+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-02T15:39:41+00:00"
+   "checked": "2026-12-02T15:44:53+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T15:39:41+00:00"
+   "checked": "2026-12-02T15:44:53+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T15:39:42+00:00"
+   "checked": "2026-12-02T15:44:53+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T15:39:43+00:00"
+   "checked": "2026-12-02T15:44:53+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T15:39:43+00:00"
+   "checked": "2026-12-02T15:44:54+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T15:39:43+00:00"
+   "checked": "2026-12-02T15:44:54+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T15:39:43+00:00"
+   "checked": "2026-12-02T15:44:54+00:00"
   }
  },
  "items": [
+  {
+   "id": "enthusiasts have overclocked the unofficial port of gta 6 to 60 frames with frame generation on rtx 4090",
+   "title": "Enthusiasts have overclocked the unofficial port of GTA 6 to 60 frames with frame generation on RTX 4090",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZGpvX1BPRDhJanZNRDlISVNydUJYcmh3MVNwS3lhMUd1NGxXalRzd2JvT056aWI4bGNpdG53SDZuenFJd2Z3b1MyWlZxX18tZmItMG5UN3FLSjVuVHBaVnpOOGJRdGRkMDFNNkZxUXdTLVRkSGNmMWJnVHJYQ1AyaHhTRGlCXzdQM1M4X2pfUzV5TFdoeWVTYWpUeVoyM01oM2ZLM05XSlBlSGlrYmJ6NjVtVDRZWXZwTDdLZGZBMVB6Zw?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-02T15:41:29+00:00",
+   "seen": "2026-12-02T15:44:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "all north vice city standout vehicles in gta 6",
    "title": "All north Vice City standout vehicles in GTA 6",
@@ -280,6 +292,18 @@
    "via": "Google News",
    "published": "2026-12-02T14:41:00+00:00",
    "seen": "2026-12-02T14:49:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 visuals draw backlash after rockstar s update patch notes expose the culprit",
+   "title": "GTA 6 Visuals Draw Backlash After Rockstar's Update, Patch Notes Expose The Culprit",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92N0lUcGZyRDNxbDQ4cDVmc0dnY21RanBlLVQ4MVdfeDI3c3F0LTUzZGlXUnlYQlBhZk91U0ctbFo1MVVqQkwzTXgzb1BlaUl0OFZSV2NSTk4zQjdwZTA0TVF1YlIzNjh4MTBZOUV3?oc=5",
+   "outlet": "HotHardware",
+   "via": "Google News",
+   "published": "2026-12-02T14:40:00+00:00",
+   "seen": "2026-12-02T15:44:48+00:00",
    "summary": "",
    "topic": "News",
    "record": false
