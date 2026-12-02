@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T10:27:58+00:00",
- "started": "2026-12-02T10:27:54+00:00",
+ "updated": "2026-12-02T10:32:53+00:00",
+ "started": "2026-12-02T10:32:49+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-02T10:27:54+00:00"
+   "checked": "2026-12-02T10:32:50+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-02T10:27:55+00:00"
+   "hits": 50,
+   "checked": "2026-12-02T10:32:50+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-02T10:27:55+00:00"
+   "hits": 46,
+   "checked": "2026-12-02T10:32:51+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T10:27:55+00:00"
+   "checked": "2026-12-02T10:32:51+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T10:27:56+00:00"
+   "checked": "2026-12-02T10:32:51+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 34,
-   "checked": "2026-12-02T10:27:56+00:00"
+   "hits": 35,
+   "checked": "2026-12-02T10:32:51+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-02T10:27:56+00:00"
+   "checked": "2026-12-02T10:32:52+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-02T10:27:56+00:00"
+   "checked": "2026-12-02T10:32:52+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-02T10:27:56+00:00"
+   "checked": "2026-12-02T10:32:52+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T10:27:57+00:00"
+   "checked": "2026-12-02T10:32:52+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T10:27:57+00:00"
+   "checked": "2026-12-02T10:32:52+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T10:27:58+00:00"
+   "checked": "2026-12-02T10:32:53+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T10:27:58+00:00"
+   "checked": "2026-12-02T10:32:53+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T10:27:58+00:00"
+   "checked": "2026-12-02T10:32:53+00:00"
   }
  },
  "items": [
+  {
+   "id": "steam has just recorded its first ever november revenue drop and it looks like gta 6 is to blame",
+   "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
+   "link": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+   "outlet": "Eurogamer",
+   "via": "Eurogamer",
+   "published": "2026-12-02T10:29:50+00:00",
+   "seen": "2026-12-02T10:32:51+00:00",
+   "summary": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year window, Alinea Analytics has reported . The virtual storefront had an estimated income of $1.59 billion last month, which is 2.7 percent less than the $1.63 billion it took in November 2025. That's a dip of about $40 million. Given that November ",
+   "topic": "Sales",
+   "record": true
+  },
+  {
+   "id": "data football tops gta vi in the battle for bandwidth",
+   "title": "Data: Football tops GTA VI in the battle for bandwidth",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTBDSDlxVXh2b0ZnT3ZocnhING5NOC1BZnRCMWJUc19aOG80Z3djTUFleUhaQjF0MGhoUjJrdjVDTkRHRHhVb2drQVJWdE9EOVFyeU1KTm1iWm5TYm5qLTBmS3dOQkhmR1p6SFpoX0w1TVZZeXQ3VUpFV052NnV3RDVJOG1EQXpSNmFlekhmY2oybUVjMDJvLS1MQVFzWDhCU0hn?oc=5",
+   "outlet": "Advanced Television",
+   "via": "Google News",
+   "published": "2026-12-02T10:28:02+00:00",
+   "seen": "2026-12-02T10:32:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "gta 6 the 47 best easter eggs and secrets found so far in leonida",
    "title": "GTA 6: The 47 best Easter eggs and secrets found so far in Leonida",
@@ -138,6 +162,18 @@
    "seen": "2026-12-02T10:22:45+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 streaming viewership crashes 88 but fewer than 1 of tracked players have finished the game",
+   "title": "GTA 6 Streaming Viewership Crashes 88%, But Fewer Than 1% of Tracked Players Have Finished the Game",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1N2SmpodktOeWNRWHFDYmg1cnZHWW9JYVhXVFJINHhpNFBXaDF2MlJuU05tNXZWR3FZalRHRXFhTmhnSWFwTlRESmJMemxqUnRLUkdqcl9FMUNZTmd4YTM1X0NzY19TUmRnSjNYVjhJeGx5NnZpZ2VKQWJ1SWJERHNlbzl3WW9JZ01jWTZfc0E?oc=5",
+   "outlet": "www.techtimes.co.uk",
+   "via": "Google News",
+   "published": "2026-12-02T10:19:52+00:00",
+   "seen": "2026-12-02T10:32:50+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
