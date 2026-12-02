@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T16:50:16+00:00",
- "started": "2026-12-02T16:50:13+00:00",
+ "updated": "2026-12-02T16:55:17+00:00",
+ "started": "2026-12-02T16:55:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-12-02T16:50:14+00:00"
+   "hits": 98,
+   "checked": "2026-12-02T16:55:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 22,
-   "checked": "2026-12-02T16:50:14+00:00"
+   "checked": "2026-12-02T16:55:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-02T16:50:14+00:00"
+   "hits": 45,
+   "checked": "2026-12-02T16:55:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T16:50:15+00:00"
+   "checked": "2026-12-02T16:55:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T16:50:15+00:00"
+   "checked": "2026-12-02T16:55:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-02T16:50:15+00:00"
+   "checked": "2026-12-02T16:55:15+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T16:50:15+00:00"
+   "checked": "2026-12-02T16:55:15+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-02T16:50:15+00:00"
+   "checked": "2026-12-02T16:55:15+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T16:50:16+00:00"
+   "checked": "2026-12-02T16:55:16+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T16:50:16+00:00"
+   "checked": "2026-12-02T16:55:16+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T16:50:16+00:00"
+   "checked": "2026-12-02T16:55:17+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T16:50:16+00:00"
+   "checked": "2026-12-02T16:55:17+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T16:50:16+00:00"
+   "checked": "2026-12-02T16:55:17+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T16:50:16+00:00"
+   "checked": "2026-12-02T16:55:17+00:00"
   }
  },
  "items": [
@@ -235,6 +235,18 @@
    "summary": "\"Enough people are buying them so we're going to see more and more,\" analyst Mat Piscatella says",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 didn t need a disc to be the best selling physical game of the year and the biggest us release since zelda tears of the kingdom",
+   "title": "GTA 6 didn't need a disc to be the best-selling physical game of the year, and the biggest US release since Zelda: Tears of the Kingdom",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUkl2U3ZUMVlqNlJOWUl3Q0lTdHRHMkN5SW5xRmJoMXF6NDloWDRJNkdVbXNTdVNmUUhwYThPZ244ZjJKMTNPVXJ3LTB6V0lDVjFQWDg4ZnY4ZF9TMG1yR3FQcmdmQlEtZ0hINzBxSm9SRmNmTktRSHZFRmZSdFVFekxBb0pXU2dJak9mODdxM04xYTJqOEJhRlVwRm5NU0I5NkpDM1BQUFZaX0hzLW5YdXFBOFV6RkpYZF9fSXUxZXhOLVUxQXE2WTJneFg5blhORExNdWpCeUtHcERMT2tKVDdhd1ZkZG1iQ25wOUpUeGtIVmwzQ2hEMldicWhhSG9aYl9WbVdyTGlBSzVWNEpaTA?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-02T16:33:17+00:00",
+   "seen": "2026-12-02T16:55:14+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "how long is gta 6 here are its story completion rates so far",
