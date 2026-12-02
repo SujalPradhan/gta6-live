@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T18:15:59+00:00",
- "started": "2026-12-02T18:15:55+00:00",
+ "updated": "2026-12-02T18:21:00+00:00",
+ "started": "2026-12-02T18:20:56+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,161 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-02T18:15:56+00:00"
+   "checked": "2026-12-02T18:20:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 23,
-   "checked": "2026-12-02T18:15:56+00:00"
+   "hits": 48,
+   "checked": "2026-12-02T18:20:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-02T18:15:56+00:00"
+   "hits": 44,
+   "checked": "2026-12-02T18:20:58+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T18:15:57+00:00"
+   "checked": "2026-12-02T18:20:58+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T18:15:57+00:00"
+   "checked": "2026-12-02T18:20:58+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-02T18:15:57+00:00"
+   "checked": "2026-12-02T18:20:58+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T18:15:57+00:00"
+   "checked": "2026-12-02T18:20:59+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T18:15:57+00:00"
+   "checked": "2026-12-02T18:20:59+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T18:15:58+00:00"
+   "checked": "2026-12-02T18:20:59+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
-   "hits": 5,
-   "checked": "2026-12-02T18:15:58+00:00"
+   "hits": 6,
+   "checked": "2026-12-02T18:21:00+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T18:15:58+00:00"
+   "checked": "2026-12-02T18:21:00+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T18:15:58+00:00"
+   "checked": "2026-12-02T18:21:00+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T18:15:59+00:00"
+   "checked": "2026-12-02T18:21:00+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T18:15:59+00:00"
+   "checked": "2026-12-02T18:21:00+00:00"
   }
  },
  "items": [
+  {
+   "id": "video memory usage in the gta vi port has increased from 4 2 to 6 5 gb",
+   "title": "Video memory usage in the GTA VI port has increased from 4,2 to 6,5 GB.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQjBEX1lkakRQTkl4bkR6anJqZm5GSDdlVEtDTXEzMmNsd0NxMXlSYVJnRGpZUlZWM0NqMG5VcEdjYnJWVGtuRWpHaVdUc2FpVVl6WTN3eGRTeHV4cmFBMFZCYUdPOW5HT2FodEI3QnRLR2ZJZXFYdzV1Rm54R1NKRVRHSEtlSFVWNDJrcHp1ZUF3MkppVm5YV25yQjh1UQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-02T18:16:52+00:00",
+   "seen": "2026-12-02T18:20:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 how to get jason s car back after chapter 1",
+   "title": "GTA 6: How to Get Jason's Car Back After Chapter 1",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjJTd2x3WWdIR29Na1RscUFVc2lmT0xDWWZpcXRJWlR3MjhGX3N3WG8xZmpKZUg4VEVjQVBDc0p1cUx2LUJPcnREWS1STklnZVM2NmNCV1VKTFJiWUVCSHFzMDc1QnRvRDBsSmlLbjg1ZTdrOFZzclpXMFZON084Uk1KblJnaWJwOVE?oc=5",
+   "outlet": "Push Square",
+   "via": "Google News",
+   "published": "2026-12-02T18:15:00+00:00",
+   "seen": "2026-12-02T18:20:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "clothing store locations and options in gta 6",
+   "title": "Clothing store locations and options in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yRGlycXc3bnZlYVRYSElXbXBrTDBKSmo5RXRPV21COXo3alJ5V213aEZFM0hfMHhXWVBqY3V3QzdhZjhMVjhoRDNnSXpzSURqWHlRYXdqTHZPVGN2VUZMZ3puUVA1N1BTYUViUWxn?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-12-02T18:13:37+00:00",
+   "seen": "2026-12-02T18:20:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "interview rockstar s rob nelson on grand theft auto vi and satire in a post satire world",
+   "title": "Interview: Rockstar’s Rob Nelson on ‘Grand Theft Auto VI’ and Satire in a Post-Satire World",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeUVfSUNmVTZyUmN3NmxTd3FEQkNpZEhrMUNMNXFLSnBEbDg4X1BZQWJpOXU2R184OVVwUXlsQktJLV85ZTBuOXItWXd1LW1sd1pDUml3QldMUFFZWlBzbEpqMU1wYXU0Y1ZHUDZrS0VZRkl4TWwzZHBnRFY3Z1hueXhVQklzaW8?oc=5",
+   "outlet": "Slant Magazine",
+   "via": "Google News",
+   "published": "2026-12-02T18:12:05+00:00",
+   "seen": "2026-12-02T18:20:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi tops billboard 200 albums",
+   "title": "'Grand Theft Auto VI\" tops Billboard 200 albums",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWlrT3ZUY3lVQm5OSEpELUVaTkpKQmQ4R19QOGo0aVVINndiRjcyTTd4U1JVdGw5QWx6Y0JTZFpLN2RkTzhmdGw4WXRiUGdENnhCZlV0MVN3WHhwY2NMUnFNTmNNX1J0S0xIZ19mZ1U0Ui04a1hnT05vRGpxRWg1RWU0Zm9pZUhEQnk5Mw?oc=5",
+   "outlet": "KCBD",
+   "via": "Google News",
+   "published": "2026-12-02T18:09:00+00:00",
+   "seen": "2026-12-02T18:20:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "how to find the buckingham gold scarab windsor in gta 6 blinged up vehicle locations",
    "title": "How to Find the Buckingham Gold Scarab Windsor in GTA 6—Blinged Up Vehicle Locations",
