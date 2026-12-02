@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:00:22+00:00",
- "started": "2026-12-02T17:00:18+00:00",
+ "updated": "2026-12-02T17:05:19+00:00",
+ "started": "2026-12-02T17:05:16+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,149 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-02T17:00:19+00:00"
+   "checked": "2026-12-02T17:05:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-02T17:00:19+00:00"
+   "checked": "2026-12-02T17:05:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-02T17:00:20+00:00"
+   "hits": 26,
+   "checked": "2026-12-02T17:05:17+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T17:00:20+00:00"
+   "checked": "2026-12-02T17:05:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T17:00:20+00:00"
+   "checked": "2026-12-02T17:05:18+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-02T17:00:20+00:00"
+   "checked": "2026-12-02T17:05:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T17:00:21+00:00"
+   "checked": "2026-12-02T17:05:18+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T17:00:21+00:00"
+   "checked": "2026-12-02T17:05:18+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T17:00:21+00:00"
+   "checked": "2026-12-02T17:05:18+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T17:00:21+00:00"
+   "checked": "2026-12-02T17:05:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-02T17:00:22+00:00"
+   "hits": 4,
+   "checked": "2026-12-02T17:05:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T17:00:22+00:00"
+   "checked": "2026-12-02T17:05:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T17:00:22+00:00"
+   "checked": "2026-12-02T17:05:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T17:00:22+00:00"
+   "checked": "2026-12-02T17:05:19+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 player blocked a highway for over 1 hour here s what happened",
+   "title": "GTA 6 Player Blocked a Highway for Over 1 Hour, Here's What Happened",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3ZoVWFFS2J0UWtsOUoyRGJCLUdUQmVNbkFteFdHbDgzYzNveHgtT0hsaGRWejI2M3dTcWFhYmQtVy1SZ09ZV1M1bEdabEk3NkR5R2hXckUtRnlVd19RTnVmZlhoRHIwRjFWUFZCR1A5T0p5Z3F0NS11VVJ3LTBORHhhTmI4enRqT1VWWDJpXzNoSnY0Z2xTZmtjYzNjU25Cb2c?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-02T17:03:47+00:00",
+   "seen": "2026-12-02T17:05:17+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "is this key largo home straight out of grand theft auto vi",
+   "title": "Is this Key Largo home straight out of Grand Theft Auto VI?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTN3WG90dVpYYnpPamlMNm1BYmdqRTdJVExMU01UYW1ZVW04bEJsa1AybXMxelNqYTFXWXJYNWN4RXdFdTRyLU96b0dhQjdZaHkwTHRwWFZQQVRKTEhKSTdiLXBUaWdrUmEwQjM4UWdhaHVwcld1c05NSzBOQkhwWUNFRno2WVMzU0FnNll0WTZZMTVHUDkyNW9CN2w0RmItVkNXMzhn?oc=5",
+   "outlet": "Miami New Times",
+   "via": "Google News",
+   "published": "2026-12-02T17:00:02+00:00",
+   "seen": "2026-12-02T17:05:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 secret stash hides jason s 70 ganado from chapter 1 here s how to find it",
+   "title": "GTA 6 secret stash hides Jason's ‘70 Ganado from Chapter 1 - Here's how to find it",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZF9IZXRIZzR3SEtZNVJfMjJkS09fM0dPZU1CN2hIUDkybkxYYnhtazdtZGVmQktkVXN3TmJBVExYWHFXWnk5NldicDBrSEVHaFZaeE5kOEpTWDhZVkZoMnJKeDVGdzEyM0JPRExtOTlsVVdRZ0N2MkJ4czZWWFZEckV1TnpqdFg4MnFDZzMteU01NFFOaUE?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-02T17:00:00+00:00",
+   "seen": "2026-12-02T17:05:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is influencing loads of games to climb the xbox charts right now",
+   "title": "GTA 6 Is Influencing Loads Of Games To Climb The Xbox Charts Right Now",
+   "link": "https://www.purexbox.com/news/2026/12/gta-6-is-influencing-loads-of-games-to-climb-the-xbox-charts-right-now",
+   "outlet": "Pure Xbox",
+   "via": "Pure Xbox",
+   "published": "2026-12-02T17:00:00+00:00",
+   "seen": "2026-12-02T17:05:19+00:00",
+   "summary": "There's been a big spike in GTA and Red Dead interest. We're still very much in full swing when it comes to GTA 6 hype right now, and it's evidenced by a latest glance at the \"Top Paid\" Xbox charts which show the game occupying the top two spots for Xbox Series X and Xbox Series S. These charts often aren't fully up to date, but they at least give us an idea of how well games have been selling in ",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi made the wait worth it",
    "title": "Grand Theft Auto VI made the wait worth it",
@@ -376,6 +424,18 @@
    "via": "Google News",
    "published": "2026-12-02T16:13:16+00:00",
    "seen": "2026-12-02T16:20:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 all collectibles and their locations",
+   "title": "GTA 6: All Collectibles and Their Locations",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRlFvbDV3MnFJZXdMYmxXWHhzeXI5cUJsNVVzRkh3Mi1Dc21veEVhRndWMmVYeVktdHVQU2VLRl9telFvMVJ2a1poTkRwbHdTb29RbDdhVk5nZjJObnZZcmluQlhHaHVxOGEtWTlrcFlWcEFqR2tRMzZ2T2RNS0NVZVBkdlhzczZQOXNwQTFZLTZUQUh5RHVBSEZfbWFpRlJyMnJnTUlZNmY4QnlHTlNMbmNNTFJoTVlG?oc=5",
+   "outlet": "Sortir à Paris",
+   "via": "Google News",
+   "published": "2026-12-02T16:07:36+00:00",
+   "seen": "2026-12-02T17:05:17+00:00",
    "summary": "",
    "topic": "News",
    "record": false
