@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T22:52:27+00:00",
- "started": "2026-12-02T22:52:23+00:00",
+ "updated": "2026-12-02T22:57:30+00:00",
+ "started": "2026-12-02T22:57:26+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-12-02T22:52:24+00:00"
+   "hits": 95,
+   "checked": "2026-12-02T22:57:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 23,
-   "checked": "2026-12-02T22:52:24+00:00"
+   "hits": 47,
+   "checked": "2026-12-02T22:57:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 20,
-   "checked": "2026-12-02T22:52:24+00:00"
+   "hits": 37,
+   "checked": "2026-12-02T22:57:27+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T22:52:25+00:00"
+   "checked": "2026-12-02T22:57:27+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T22:52:25+00:00"
+   "checked": "2026-12-02T22:57:28+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-02T22:52:25+00:00"
+   "checked": "2026-12-02T22:57:28+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-02T22:52:25+00:00"
+   "checked": "2026-12-02T22:57:28+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-02T22:52:25+00:00"
+   "checked": "2026-12-02T22:57:29+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T22:52:26+00:00"
+   "checked": "2026-12-02T22:57:29+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T22:52:26+00:00"
+   "checked": "2026-12-02T22:57:29+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T22:52:26+00:00"
+   "checked": "2026-12-02T22:57:30+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T22:52:27+00:00"
+   "checked": "2026-12-02T22:57:30+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T22:52:27+00:00"
+   "checked": "2026-12-02T22:57:30+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T22:52:27+00:00"
+   "checked": "2026-12-02T22:57:30+00:00"
   }
  },
  "items": [
+  {
+   "id": "how grand theft auto vi became a 3 79b marketing masterclass without traditional ads",
+   "title": "How ‘Grand Theft Auto VI’ Became a $3.79B Marketing Masterclass Without Traditional Ads",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNWhGODMtb0w5djhlcVZELW5ZcEFZd3RoZmxoZWdpX2pfODBlRDlnR0k5bC1WT2R3WDZKd1Q1N1FnRlB1MHBnaldjOEVZZFU3bXZTbXZEWDkyX0FScnFqT1F5UmhpT3luejN4c09FZnVuMk0yYTdSSFBGMmNsU0Zoc21nUVNMQWJUOWtXcGxmNV80ajR3ejVUc2t1VGMwWktG?oc=5",
+   "outlet": "Inc.com",
+   "via": "Google News",
+   "published": "2026-12-02T22:53:45+00:00",
+   "seen": "2026-12-02T22:57:26+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "a 21 year old virginia man told burglary victims he was gta 6 character jason duval after a hit and run",
    "title": "A 21-year-old Virginia man told burglary victims he was GTA 6 character Jason Duval after a hit-and-run,",
@@ -293,6 +305,18 @@
    "published": "2026-12-02T21:53:55+00:00",
    "seen": "2026-12-02T22:02:10+00:00",
    "summary": "Several factors built to the landslide vote against union recognition",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar devs reportedly feared their gta 6 bonuses would be at risk if union vote succeeded many saw this as a choice between union recogni",
+   "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded: \"Many saw this as a choice between union recognition and individual bonuses\"",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNck9YYTNDX1BOTzFaWnRVTHVBLTRqcjlOYVlRcDBpLXQ1ZDl4MFh4aFJKVy1fMmJveU41alhoY2owc1lDNnBRSEJOZWVldmxlMG1jeVltV3RiSXFBel9nYXl1NWptVnotY2dINUp1a2l1SHc2dFJka3Z3VkFSRFE4ZEpLM2xDMEtCRXVIbktCaG1kVFJLUDkzWlM0aEhHUHEwSHh3b203NFBaY1ExUkR1aVZtT0JCaHR6dU1iYnlTUGV0V2RwTnpWYS1xUy1wUGp6MFZBMENWcFFMOTdaWjUxUFNmQS0zRzdHY3c3R1Zna3JOSDlBWEdGMVNHckVqdm9CZkpEMkxRQ1M5dEluUnpxdEROcWNwVk5PN0xqaG1idmdReGc5SEExRTR3YTlpOXVTejlyVEo1ZldzaldLXzhF?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-02T21:53:55+00:00",
+   "seen": "2026-12-02T22:57:26+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
@@ -582,6 +606,18 @@
    "seen": "2026-12-02T19:51:15+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "take two takes down unofficial grand theft auto 6 pc projects",
+   "title": "Take-Two takes down unofficial Grand Theft Auto 6 PC projects",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SUnU0U0xqbGR3TTg5SVV3SkN0ak5SWWo1X3BSd011LTM1a3ItSzRVZEJQZTl4QXA0X1pkMlMwWnZGTnZaa3d6cXBEVnZseXNLU2I1U0x3Yjl3ZmpjUmpIUExXVG1kWE9ORHN5ZURra1ZNZE56VWhCLVFR?oc=5",
+   "outlet": "games.gg",
+   "via": "Google News",
+   "published": "2026-12-02T19:44:16+00:00",
+   "seen": "2026-12-02T22:57:27+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
