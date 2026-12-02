@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T14:24:14+00:00",
- "started": "2026-12-02T14:24:10+00:00",
+ "updated": "2026-12-02T14:29:14+00:00",
+ "started": "2026-12-02T14:29:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-02T14:24:11+00:00"
+   "checked": "2026-12-02T14:29:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-02T14:24:11+00:00"
+   "hits": 24,
+   "checked": "2026-12-02T14:29:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-02T14:24:12+00:00"
+   "hits": 26,
+   "checked": "2026-12-02T14:29:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T14:24:12+00:00"
+   "checked": "2026-12-02T14:29:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T14:24:12+00:00"
+   "checked": "2026-12-02T14:29:12+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T14:24:12+00:00"
+   "checked": "2026-12-02T14:29:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-02T14:24:13+00:00"
+   "checked": "2026-12-02T14:29:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-02T14:24:13+00:00"
+   "checked": "2026-12-02T14:29:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T14:24:13+00:00"
+   "checked": "2026-12-02T14:29:13+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T14:24:14+00:00"
+   "checked": "2026-12-02T14:29:13+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T14:24:14+00:00"
+   "checked": "2026-12-02T14:29:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T14:24:14+00:00"
+   "checked": "2026-12-02T14:29:14+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T14:24:14+00:00"
+   "checked": "2026-12-02T14:29:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T14:24:14+00:00"
+   "checked": "2026-12-02T14:29:14+00:00"
   }
  },
  "items": [
+  {
+   "id": "robbery calls cut in half after gta 6 launch us police all smiles",
+   "title": "Robbery Calls Cut in Half After GTA 6 Launch, US Police All Smiles",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDFHM1JZMDBWNmhQblZ6eFVZZTdscWcwem9jUlNOT2Fnak9CMFN1MWNvTVptR1NZX1REVEpTUnBQM0YtS3N4YmZnUzUxY1F6U0tzR3UzM0JLVTByRnpYVndtdVRqbmFtVVhoVTRjYnRmY0NBaE5JeEZIemtxXzVLOW5NQXVscTVIcWRxMFJiZUExYi1DWVhBZ0NBMHlONExLMWxxWU5jVFFBYmw0?oc=5",
+   "outlet": "Inven Global",
+   "via": "Google News",
+   "published": "2026-12-02T14:24:46+00:00",
+   "seen": "2026-12-02T14:29:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 sync shot the hidden takedown",
+   "title": "GTA 6 Sync Shot: The Hidden Takedown",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SeF93QzBTS2YzR1FaaTJ0SWdFTllfcGN2ZVF4TGpzUVFPWkpKaWpic1lMdnFoVHh4ZjI3VHJ1SnhHaGhpNnN5dFV4UEpVNlp2bnNJ?oc=5",
+   "outlet": "GameByte",
+   "via": "Google News",
+   "published": "2026-12-02T14:22:00+00:00",
+   "seen": "2026-12-02T14:29:11+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
   {
    "id": "how to find scuba gear after chapter 1 in gta 6 key lento vice city locations",
    "title": "How to Find Scuba Gear After Chapter 1 in GTA 6—Key Lento & Vice City Locations",
