@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T14:29:14+00:00",
- "started": "2026-12-02T14:29:11+00:00",
+ "updated": "2026-12-02T14:34:16+00:00",
+ "started": "2026-12-02T14:34:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-02T14:29:11+00:00"
+   "checked": "2026-12-02T14:34:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-02T14:29:12+00:00"
+   "hits": 48,
+   "checked": "2026-12-02T14:34:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 26,
-   "checked": "2026-12-02T14:29:12+00:00"
+   "hits": 44,
+   "checked": "2026-12-02T14:34:13+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T14:29:12+00:00"
+   "checked": "2026-12-02T14:34:13+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T14:29:12+00:00"
+   "checked": "2026-12-02T14:34:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T14:29:13+00:00"
+   "checked": "2026-12-02T14:34:14+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-02T14:29:13+00:00"
+   "checked": "2026-12-02T14:34:14+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-02T14:29:13+00:00"
+   "checked": "2026-12-02T14:34:14+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T14:29:13+00:00"
+   "checked": "2026-12-02T14:34:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T14:29:13+00:00"
+   "checked": "2026-12-02T14:34:15+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T14:29:14+00:00"
+   "checked": "2026-12-02T14:34:15+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T14:29:14+00:00"
+   "checked": "2026-12-02T14:34:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T14:29:14+00:00"
+   "checked": "2026-12-02T14:34:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T14:29:14+00:00"
+   "checked": "2026-12-02T14:34:16+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 pc port purge intensifies as take two forces 7 900 github repositories offline",
+   "title": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2xiV0V0emdQanltV2ZnZVVlSnRHZXZuWVBiY216cUpFM2lyc3JZWFpaVTZPczA4OFNmQ1Q2dkNzOGxVeWVDYmM3ZEllS2hfcGxWR0pLRGRGQmZId0I5b0h6VlVHbl94VmZTamVHNGswQ3FZZ0lTbVNwOFlMc0lVdEotNGZGMnlCYVR2MXZ3QWI3OG9rREJBdk5WRkktM3ZKNmxITEZLMFJKOVZIQ2xlWHZzN2ZmamxMRHNmODY2d0JYb3lBUXlEZlJmUkxRWHh2bTJKTnItalp4b0E?oc=5",
+   "outlet": "IGN Pakistan",
+   "via": "Google News",
+   "published": "2026-12-02T14:30:07+00:00",
+   "seen": "2026-12-02T14:34:12+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "robbery calls cut in half after gta 6 launch us police all smiles",
    "title": "Robbery Calls Cut in Half After GTA 6 Launch, US Police All Smiles",
@@ -117,6 +129,18 @@
    "record": false
   },
   {
+   "id": "gta 6 seemingly pokes fun at asmongold with freeway flasher wanted billboard",
+   "title": "GTA 6 Seemingly Pokes Fun At Asmongold With “Freeway Flasher” Wanted Billboard",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkU3YTl2SnI5emotMTl2dm8xcHRVVU9MUmIzREktUjV0NVFFaXhQTXc4TEpERFh2eDlCSEktMXhGNjF1SU1aaU5pYk5nM1dkSjdOSVVBX1gtckdGZkg0Y0dEaFMyNm5rRjVoNVRZSzdJZFE3eERFRnRvcTNuNFA4TU1zU01QWjdkNTYyMmszZ3BCVzlLWjVfMWd5SDVOSW1MRkZRTnVoNk1nNDE1bUJN?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-02T14:23:29+00:00",
+   "seen": "2026-12-02T14:34:12+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
    "id": "gta 6 sync shot the hidden takedown",
    "title": "GTA 6 Sync Shot: The Hidden Takedown",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SeF93QzBTS2YzR1FaaTJ0SWdFTllfcGN2ZVF4TGpzUVFPWkpKaWpic1lMdnFoVHh4ZjI3VHJ1SnhHaGhpNnN5dFV4UEpVNlp2bnNJ?oc=5",
@@ -126,6 +150,18 @@
    "seen": "2026-12-02T14:29:11+00:00",
    "summary": "",
    "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "gta vi looks even more beautiful in hyperlapse videos shot using the in game phone",
+   "title": "GTA VI looks even more beautiful in hyperlapse videos shot using the in-game phone.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM01WTjk3VGszeUlQMGdjZ0NNeGVnd2x6by1mWW9DckhnTWxvVTBaRUJzUDVNWWdpNEN3MjUxUDJGZi1iLXdVdFVFUjBuc1RKZjJlaXp0elgxdUpvVWFUejV4UUpyUFg2MTVvUG1RT3VTOWJxVFV1ZGlNcGlZbEFLaFVpcEQtdXhlYmpsR0Jn?oc=5",
+   "outlet": "The Verge",
+   "via": "Google News",
+   "published": "2026-12-02T14:20:47+00:00",
+   "seen": "2026-12-02T14:34:12+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -153,6 +189,18 @@
    "record": false
   },
   {
+   "id": "how to get a rhino tank in gta 6",
+   "title": "How to get a Rhino Tank in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HVHNkNC1QSmpnRlJMLVpVaE9qUnhRMFdvcjY3c1JBWW5QQThpdl9oZWpXbUk0YUhORHBfaDc1UTRIR1VIeVo3VHN3YkJlRFhyQ2lONDhoSnBHc3laRU5YNEFNWQ?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-02T14:17:00+00:00",
+   "seen": "2026-12-02T14:34:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "what is the longest chapter in gta 6 all five chapters ranked by mission count",
    "title": "What Is the Longest Chapter in GTA 6? All Five Chapters Ranked by Mission Count",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FdnltYWRkRS1zaXJJdkRHemhiZURNWWRUVVpaWkRvdGdKMzdvYVdoYUpNMXZIaEo4RllBR1huUkZPUkhRN0lHcFlNMXJmVFRva080dm1MWW1nNlNrazNoY2w1VTE1T3Z0?oc=5",
@@ -174,6 +222,18 @@
    "seen": "2026-12-02T14:19:13+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "skillibeng and skippa take dancehall into the grand theft auto universe on gta vi",
+   "title": "Skillibeng and Skippa Take Dancehall Into the Grand Theft Auto Universe on ‘GTA VI’",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEVsMUZXMHN4c1ZxbnZXMGV2Wm5sRVM0eTlGSGV2QWN4WjI0MF81WEZSRWl0SEJzTGNvb3J4R0hOd2Z6NjV4Q2txQlJ4TlRRNXhHejRCS1RHTGUyXzhubTNGTmdiaEl2R19Qdmh3ZFpOYjJEckllYlhNSHVSakhMaHZHS2hCSGlIV3JFd3ZNcFh1YjVUb2NZWV9oUWY5WS00SVJnSmw0M3pkN1AtNmt6clQ4bjdpRFQzSTY0UXpHQ1Q1VGtNZnRFUlRxQQ?oc=5",
+   "outlet": "DancehallMag",
+   "via": "Google News",
+   "published": "2026-12-02T14:13:58+00:00",
+   "seen": "2026-12-02T14:34:12+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
