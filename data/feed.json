@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:18:29+00:00",
- "started": "2026-12-02T12:18:25+00:00",
+ "updated": "2026-12-02T12:23:29+00:00",
+ "started": "2026-12-02T12:23:26+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-02T12:18:25+00:00"
+   "checked": "2026-12-02T12:23:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-02T12:18:26+00:00"
+   "hits": 50,
+   "checked": "2026-12-02T12:23:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-02T12:18:26+00:00"
+   "hits": 45,
+   "checked": "2026-12-02T12:23:27+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T12:18:26+00:00"
+   "checked": "2026-12-02T12:23:27+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T12:18:27+00:00"
+   "checked": "2026-12-02T12:23:27+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T12:18:27+00:00"
+   "checked": "2026-12-02T12:23:28+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-02T12:18:27+00:00"
+   "checked": "2026-12-02T12:23:28+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-02T12:18:27+00:00"
+   "checked": "2026-12-02T12:23:28+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-02T12:18:27+00:00"
+   "hits": 4,
+   "checked": "2026-12-02T12:23:28+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T12:18:28+00:00"
+   "checked": "2026-12-02T12:23:28+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T12:18:28+00:00"
+   "checked": "2026-12-02T12:23:28+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T12:18:28+00:00"
+   "checked": "2026-12-02T12:23:29+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T12:18:28+00:00"
+   "checked": "2026-12-02T12:23:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T12:18:29+00:00"
+   "checked": "2026-12-02T12:23:29+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 party hard mission walkthrough",
+   "title": "GTA 6 Party Hard mission walkthrough",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-party-hard-mission-walkthrough/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-12-02T12:19:12+00:00",
+   "seen": "2026-12-02T12:23:27+00:00",
+   "summary": "How to rescue Andrés at Megamundo HQ during Party Hard",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 looks like a movie so i asked an expert why",
+   "title": "GTA 6 looks like a movie, so I asked an expert why",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFM5aWhybmlYWXVQZzJZc1JkbzlYNTM1cGFWX2I0RGxkWS1NNmZCbnB1Z3FzdHFFX29wczJVTk5FaEpsakFjTDZfODFxMmVoaHBidGRtM1lJaHV6dFZ5VUpZTGFMUDdZdi1Kci1XV2Z6MVlPeWJ0ZmJrZHRzbnd6RXN5RUxHS0NEdEY5d2tBcUdRZUwwRWdxQ0QtZENmZjlrNHFtSQ?oc=5",
+   "outlet": "Creative Bloq",
+   "via": "Google News",
+   "published": "2026-12-02T12:18:15+00:00",
+   "seen": "2026-12-02T12:23:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi appears to have caused a slight decline in steam s revenue this november",
+   "title": "GTA VI appears to have caused a slight decline in Steam's revenue this November",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWHVRV0F4eWFDV1pVUmlOVnJMRWx3YzlWd2RneHB2aTFxdkJOOFR1MWsya0NjaTlXaHRsaEppQmlraEhXR21ydEF0NWlKTGp6b0p0N0F3QTV5eHZHUFNROF9YVzFEbTZkaU9nYjlpM1A2bk9MSGNLd3Vad2g1Vl84S3h3TzNxQUtjRTlIeHVhazY3R0lRVzRLei1ib3hhWjZYYjBMLXBIZ2Myanp2N1lhNWhaMThOWEFRWEFtZDFlWW9Vcy1BYUwxVw?oc=5",
+   "outlet": "Instant Gaming News",
+   "via": "Google News",
+   "published": "2026-12-02T12:16:31+00:00",
+   "seen": "2026-12-02T12:23:26+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "aliena analytics shows the grand theft auto vi game has reached 57 million sales",
    "title": "Aliena Analytics Shows the Grand Theft Auto VI Game Has Reached 57 Million Sales",
