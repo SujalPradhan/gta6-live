@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T13:44:05+00:00",
- "started": "2026-12-02T13:44:02+00:00",
+ "updated": "2026-12-02T13:49:02+00:00",
+ "started": "2026-12-02T13:48:59+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-02T13:44:02+00:00"
+   "checked": "2026-12-02T13:48:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-02T13:44:03+00:00"
+   "hits": 49,
+   "checked": "2026-12-02T13:49:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-02T13:44:03+00:00"
+   "hits": 43,
+   "checked": "2026-12-02T13:49:00+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T13:44:03+00:00"
+   "checked": "2026-12-02T13:49:00+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T13:44:03+00:00"
+   "checked": "2026-12-02T13:49:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T13:44:03+00:00"
+   "checked": "2026-12-02T13:49:01+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-02T13:44:04+00:00"
+   "checked": "2026-12-02T13:49:01+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-02T13:44:04+00:00"
+   "checked": "2026-12-02T13:49:01+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T13:44:04+00:00"
+   "checked": "2026-12-02T13:49:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T13:44:04+00:00"
+   "checked": "2026-12-02T13:49:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T13:44:05+00:00"
+   "checked": "2026-12-02T13:49:02+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T13:44:05+00:00"
+   "checked": "2026-12-02T13:49:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T13:44:05+00:00"
+   "checked": "2026-12-02T13:49:02+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T13:44:05+00:00"
+   "checked": "2026-12-02T13:49:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 gives peta a reason to rebrand",
+   "title": "GTA 6 Gives PETA a Reason to Rebrand",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQX3Q1VFIxRTMtZ1NXVDlzdEpaYklVY2loT0NvWTJCT2RGb0RrMmxMMFJsa1B1RV9xWFlheGhJSDIwTE9rYVo2MDNBblhkMlNEU2NOUC1PMHk4ZU01T2ZlYUF3NFhYWFI2M3pwQmVSSnVjQ0RaOW9LUXVB?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-02T13:42:43+00:00",
+   "seen": "2026-12-02T13:48:59+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "gta 6 will probably win game of the year and the backlash is already writing itself",
    "title": "GTA 6 Will Probably Win Game of the Year, and the Backlash Is Already Writing Itself",
@@ -282,6 +294,18 @@
    "seen": "2026-12-02T12:53:37+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "taboola research bond edges gta 6 for reader attention driving brand interest",
+   "title": "Taboola Research: Bond Edges GTA 6 for Reader Attention Driving Brand Interest",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUlhwcnAzQWsxRG55Zi1pWjZ4U1JSSTZObHEtX0tRT2hYbDdsYjY2OWFlSDRCaWZpMnVVV1pGQUtZSEt2U0xZelRkODA4bS1VYWcySi1CT3BHRFRsWHhEZnVfOEVEZF8ySkNtalh2cjJrQ2h3Sm05SUw0M2xLZFVLNEg4VzIxZk5HTjBBTVpJUVplbUpPU0lBdERTekRwMnlXQklSdjNnQi1zUmphQzZhMUhTektrSHBaUl9QcjJIMHl5N1Z1bVE?oc=5",
+   "outlet": "www.exchangewire.com",
+   "via": "Google News",
+   "published": "2026-12-02T12:38:47+00:00",
+   "seen": "2026-12-02T13:48:59+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
