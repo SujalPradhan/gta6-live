@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T15:24:35+00:00",
- "started": "2026-12-02T15:24:32+00:00",
+ "updated": "2026-12-02T15:29:43+00:00",
+ "started": "2026-12-02T15:29:39+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-02T15:24:33+00:00"
+   "hits": 98,
+   "checked": "2026-12-02T15:29:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 23,
-   "checked": "2026-12-02T15:24:33+00:00"
+   "hits": 48,
+   "checked": "2026-12-02T15:29:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-02T15:24:33+00:00"
+   "hits": 26,
+   "checked": "2026-12-02T15:29:41+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T15:24:34+00:00"
+   "checked": "2026-12-02T15:29:42+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T15:24:34+00:00"
+   "checked": "2026-12-02T15:29:42+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T15:24:34+00:00"
+   "checked": "2026-12-02T15:29:42+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T15:24:34+00:00"
+   "checked": "2026-12-02T15:29:42+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-02T15:24:34+00:00"
+   "checked": "2026-12-02T15:29:42+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T15:24:34+00:00"
+   "checked": "2026-12-02T15:29:42+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T15:24:35+00:00"
+   "checked": "2026-12-02T15:29:42+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T15:24:35+00:00"
+   "checked": "2026-12-02T15:29:43+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T15:24:35+00:00"
+   "checked": "2026-12-02T15:29:43+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T15:24:35+00:00"
+   "checked": "2026-12-02T15:29:43+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T15:24:35+00:00"
+   "checked": "2026-12-02T15:29:43+00:00"
   }
  },
  "items": [
@@ -138,6 +138,18 @@
    "seen": "2026-12-02T15:04:27+00:00",
    "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds. But there are arguably just as many thrills in seeing how Rockstar's peerlessly detailed game world, with its many overlapping systems, reacts to you. Read more",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi lucia actor manni l perez shares thanksgiving message to fans",
+   "title": "'GTA VI' Lucia Actor Manni L. Perez Shares Thanksgiving Message to Fans",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDdFdjF2UGFRVS1BSDdVMTViR3hHMmFoeFM5aUJxS3lXZEI3T3k2dG9lU3RhelFjNUlWS3JsTEpDNG9LeHV3R1JXUjFUMXJGU3FNSUNLQlVoV1ZOX3l6eWpGUVlScVU3bk85RTl1Z2dJMkRoXzgxemNmWUJqZG9qSTE5dFdMeDQ5YmRPdE51M2FhMVJ1YVNzNTJ4R0tBS3YyeFhQWVh6MVo?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-12-02T14:56:32+00:00",
+   "seen": "2026-12-02T15:29:40+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -186,6 +198,18 @@
    "seen": "2026-12-02T14:44:20+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "north carolina police department says crime has dropped since release of gta 6 fox 9 minneapolis st paul",
+   "title": "North Carolina police department says crime has dropped since release of GTA 6 - FOX 9 Minneapolis-St. Paul",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFZlLXZmSkhhMHBOdzh4bUtwb2xsbXFTSGFCSHRxTjAxWTNhZl8zNWozNWxuUVBoamFNSmc0WnR4TGRIZlV3MEtGbmJsbGhFWlc2eE83RldlSERhR3hNei1UUzAzNVN6SlduOUNxZ0o4dEdqbjRIOUdKZGNoX1lTREZvc0gxS3IzcHJKTS1mN3ktdzVmX1RoMS1FRzh2ekhhZ3Zz?oc=5",
+   "outlet": "FOX 9 Minneapolis-St. Paul",
+   "via": "Google News",
+   "published": "2026-12-02T14:42:00+00:00",
+   "seen": "2026-12-02T15:29:40+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
