@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T18:05:39+00:00",
- "started": "2026-12-02T18:05:36+00:00",
+ "updated": "2026-12-02T18:10:42+00:00",
+ "started": "2026-12-02T18:10:39+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-02T18:05:36+00:00"
+   "checked": "2026-12-02T18:10:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 49,
-   "checked": "2026-12-02T18:05:37+00:00"
+   "checked": "2026-12-02T18:10:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 23,
-   "checked": "2026-12-02T18:05:37+00:00"
+   "hits": 45,
+   "checked": "2026-12-02T18:10:40+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T18:05:37+00:00"
+   "checked": "2026-12-02T18:10:41+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T18:05:37+00:00"
+   "checked": "2026-12-02T18:10:41+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-02T18:05:38+00:00"
+   "checked": "2026-12-02T18:10:41+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T18:05:38+00:00"
+   "checked": "2026-12-02T18:10:41+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T18:05:38+00:00"
+   "checked": "2026-12-02T18:10:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T18:05:38+00:00"
+   "checked": "2026-12-02T18:10:42+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T18:05:38+00:00"
+   "checked": "2026-12-02T18:10:42+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T18:05:39+00:00"
+   "checked": "2026-12-02T18:10:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T18:05:39+00:00"
+   "checked": "2026-12-02T18:10:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T18:05:39+00:00"
+   "checked": "2026-12-02T18:10:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T18:05:39+00:00"
+   "checked": "2026-12-02T18:10:42+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 marks biggest us physical game launch since 2023 in unit sales and revenue says veteran gaming industry analyst mat piscatella",
+   "title": "GTA 6 Marks Biggest US Physical Game Launch Since 2023 In Unit Sales And Revenue, Says Veteran Gaming Industry Analyst Mat Piscatella",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNlFGWFF2SFBWeWZfSVdrUkVCMWZTbFFmWG1aSlVtTm1IR19HUkdseGQ1UEdhTGhMTk1EWnl6LThYc2tfbXgyRDRnS3ZpbXNEMmJ3dmtZUzhfdlF2NHNycHJGdXh6b1dQdkRUa3JURklUWFlSLUhvTzdTRThOMlNPUy14akxaU2V2dmZBREs3cEhMSGExUkYwa3dzQVI5dXVSX3lxSG52Z0wzUW5HOWIwME04VVpPanNSR3UzeWNfSHNJSTNMSEpjUy1rb3NidFJ6dWFVbQ?oc=5",
+   "outlet": "Stocktwits",
+   "via": "Google News",
+   "published": "2026-12-02T18:07:32+00:00",
+   "seen": "2026-12-02T18:10:40+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
+  },
+  {
+   "id": "the best fake tv shows in grand theft auto vi",
+   "title": "The Best Fake TV Shows in ‘Grand Theft Auto VI’",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1BsN29zMjBabmZrSHFnWGdpcHB2SDhod3hRM1VOdG5aSXBjMW9ES1BIY1V5bS0yZFY0M0ctM2VDTmU2c2J1VHdnb041X3JFMXcwN0N3UkVKY0JCRXU5N2dBQXlqNFJrOTFPb0dCVEpGc3FsX3lKTF9BVW9rWXpOZW83dzBYVkF6STNLSFlBSEdPNlloaFFHaU5vcU8?oc=5",
+   "outlet": "The Hollywood Reporter",
+   "via": "Google News",
+   "published": "2026-12-02T18:02:24+00:00",
+   "seen": "2026-12-02T18:10:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "virginia man charged with thanksgiving carjacking allegedly used gta 6 protagonist jason duval s name",
    "title": "Virginia man charged with Thanksgiving carjacking allegedly used GTA 6 protagonist Jason Duval's name",
@@ -115,6 +139,30 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 repeats one of red dead redemption 2 s biggest mistakes",
+   "title": "GTA 6 Repeats One Of Red Dead Redemption 2's Biggest Mistakes",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZanR0Mk9YNlltQ3drZG5NczdZS19xa0dXZE45cjRZM25FbW0wLUpXbmZ0Wk5Pa2Y1T3N6cjd5SHRWVVhBOEl1akxCTnlncEJiOEwwaW5hdExLZjVmZ2szQk90Z0xaaGg5VGRUUHhhbHc?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-02T18:00:19+00:00",
+   "seen": "2026-12-02T18:10:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 already tops 2026 us physical game sales without a disc",
+   "title": "GTA 6 already tops 2026 US physical game sales—without a disc",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnVhVUNueTRMQVgyRVhiS3dNd1VOZDA4MFRpTER5T2xPenZJWXhCS1lpQUlJTjVsdGdqMDRvYUQtaWRzZnZrZUFacmd1aUEzLVpZQ013eWE4OWtGanJxcFRsWFhCeHVqSlA5SDFzWFF5SlNWODJTMWxpYWVMLUJLblVaNTFoSUE0QXNtU19yNXhwQW1qT0dRelhn?oc=5",
+   "outlet": "Softonic",
+   "via": "Google News",
+   "published": "2026-12-02T18:00:00+00:00",
+   "seen": "2026-12-02T18:10:40+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
   },
   {
    "id": "gta 6 may have just put the nail in the coffin for physical games",
