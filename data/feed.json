@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T18:00:44+00:00",
- "started": "2026-12-02T18:00:41+00:00",
+ "updated": "2026-12-02T18:05:39+00:00",
+ "started": "2026-12-02T18:05:36+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-02T18:00:41+00:00"
+   "checked": "2026-12-02T18:05:36+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 23,
-   "checked": "2026-12-02T18:00:41+00:00"
+   "hits": 49,
+   "checked": "2026-12-02T18:05:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-02T18:00:42+00:00"
+   "hits": 23,
+   "checked": "2026-12-02T18:05:37+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T18:00:42+00:00"
+   "checked": "2026-12-02T18:05:37+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T18:00:42+00:00"
+   "checked": "2026-12-02T18:05:37+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-02T18:00:43+00:00"
+   "checked": "2026-12-02T18:05:38+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T18:00:43+00:00"
+   "checked": "2026-12-02T18:05:38+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T18:00:43+00:00"
+   "checked": "2026-12-02T18:05:38+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T18:00:43+00:00"
+   "checked": "2026-12-02T18:05:38+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T18:00:43+00:00"
+   "checked": "2026-12-02T18:05:38+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T18:00:44+00:00"
+   "checked": "2026-12-02T18:05:39+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T18:00:44+00:00"
+   "checked": "2026-12-02T18:05:39+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T18:00:44+00:00"
+   "checked": "2026-12-02T18:05:39+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T18:00:44+00:00"
+   "checked": "2026-12-02T18:05:39+00:00"
   }
  },
  "items": [
+  {
+   "id": "virginia man charged with thanksgiving carjacking allegedly used gta 6 protagonist jason duval s name",
+   "title": "Virginia man charged with Thanksgiving carjacking allegedly used GTA 6 protagonist Jason Duval's name",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQajFpMUtVR0NMYkhWVnJYeEEtSUZubmV3dWFSS2lETmdQVVcxUWxQVW9WYW9sLTFmNWpDOTNJV0R3alhueU54UUFhWERZbnZnNGtVekt6Sm9QT05rMGVfV0ZBNXEtdGZYUHpfRy1ZQllySUk1YmpNR0l1WFlNcEtRSkhVVEpCTDhzNlBOblgxMnpmYW9JaFVmcHBqdW5GUXhxY2tja2lMa01WVXE0aWdTS0RTbXV0NzE0V1lEVnl4a2xjZW5CSFFvOUd0TVJUd0F6TXc5Smt1VmtRajFlbGt4WkhqQQ?oc=5",
+   "outlet": "TweakTown",
+   "via": "Google News",
+   "published": "2026-12-02T18:02:15+00:00",
+   "seen": "2026-12-02T18:05:36+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 may have just put the nail in the coffin for physical games",
+   "title": "GTA 6 May Have Just Put the Nail in the Coffin for Physical Games",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzlCWkd0RUhPVFhLc0x3U2tiZklveUdEWG85Umk5STdiYVhrM3lLZXY2RDUzZUk4YmhpWXlUQjFYUDhCUC1iMFNBanFEbVh5cDk0S0RqeWcxZjRYbkxKel9rVmNGZndwMlFTSHdWdXpQc2hqVGEzWXd3OEY0QkFTUGliRnNXMXlwNjJVVzMxMlVxVnJoeGlzUEt6eEY0dGVjZ3c?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-02T17:58:06+00:00",
+   "seen": "2026-12-02T18:05:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 how to complete the find cars for wyman mission",
    "title": "GTA 6: How to complete the ‘Find Cars for Wyman’ mission",
@@ -640,6 +664,18 @@
    "via": "Google News",
    "published": "2026-12-02T16:28:09+00:00",
    "seen": "2026-12-02T16:35:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "here s why you shouldn t try and claim gta 6 as a tax free expense",
+   "title": "Here’s why you shouldn’t try and claim GTA 6 as a tax-free expense",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaHE5dXllRnlNazNMNF8xeXlia1JHOHFrcG5zekNqXzFsQklvNFBJWG5INmdOVlVrUWVvXzZabjNkczRGbVp3RVNLZVdWNUZVNkVJS3FNTXg0MXczaGJWMWhHam1LNWV2S1lZbnYta3ljbFV5SkVFOVpTc0Z2N1h1ZnYyX0pHa2dTSmd6emxyekxrXzl1?oc=5",
+   "outlet": "The Independent",
+   "via": "Google News",
+   "published": "2026-12-02T16:28:00+00:00",
+   "seen": "2026-12-02T18:05:37+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1469,6 +1505,18 @@
    "published": "2026-12-02T14:00:00+00:00",
    "seen": "2026-12-02T14:04:03+00:00",
    "summary": "How my very first GTA game turned me into a reformed hater",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar games co founder and former gta head writer dan houser signs deal for aaa open world satirical action adventure",
+   "title": "Rockstar Games Co-Founder and Former GTA Head Writer Dan Houser Signs Deal for AAA Open-World 'Satirical' Action Adventure",
+   "link": "https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure",
+   "outlet": "IGN",
+   "via": "IGN",
+   "published": "2026-12-02T14:00:00+00:00",
+   "seen": "2026-12-02T18:05:37+00:00",
+   "summary": "Rockstar Games co-founder Dan Houser has signed a publishing deal for an untitled AAA open-world “satirical” action adventure.",
    "topic": "News",
    "record": false
   },
