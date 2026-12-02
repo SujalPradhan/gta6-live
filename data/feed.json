@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T14:44:22+00:00",
- "started": "2026-12-02T14:44:19+00:00",
+ "updated": "2026-12-02T14:49:22+00:00",
+ "started": "2026-12-02T14:49:19+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-02T14:44:20+00:00"
+   "checked": "2026-12-02T14:49:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-02T14:44:20+00:00"
+   "hits": 24,
+   "checked": "2026-12-02T14:49:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-02T14:44:21+00:00"
+   "checked": "2026-12-02T14:49:20+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T14:44:21+00:00"
+   "checked": "2026-12-02T14:49:20+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T14:44:21+00:00"
+   "checked": "2026-12-02T14:49:20+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T14:44:21+00:00"
+   "checked": "2026-12-02T14:49:20+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 9,
-   "checked": "2026-12-02T14:44:21+00:00"
+   "hits": 10,
+   "checked": "2026-12-02T14:49:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-02T14:44:21+00:00"
+   "checked": "2026-12-02T14:49:21+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-12-02T14:44:21+00:00"
+   "hits": 1,
+   "checked": "2026-12-02T14:49:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T14:44:22+00:00"
+   "checked": "2026-12-02T14:49:21+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T14:44:22+00:00"
+   "checked": "2026-12-02T14:49:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T14:44:22+00:00"
+   "checked": "2026-12-02T14:49:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T14:44:22+00:00"
+   "checked": "2026-12-02T14:49:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T14:44:22+00:00"
+   "checked": "2026-12-02T14:49:22+00:00"
   }
  },
  "items": [
@@ -114,6 +114,30 @@
    "seen": "2026-12-02T14:44:20+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "where to find the 1010 murals in gta 6 to unlock a unique grotti cheetah and free garage",
+   "title": "Where to find the 1010 Murals in GTA 6 to unlock a unique Grotti Cheetah and free garage",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-02T14:41:11+00:00",
+   "seen": "2026-12-02T14:49:21+00:00",
+   "summary": "A Snapmatic post challenges you to find five GTA 6 1010 Murals, with a Ferrari Testarossa-esque car and garage as the prize",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "fort lauderdale mayor condemns gta vi after uber driver killed in carjacking",
+   "title": "Fort Lauderdale mayor condemns GTA VI after Uber driver killed in carjacking",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVXFQc1J2VmVxUWtNVktvX2dWVG5LMFlaN29WNHo1ZHpJVTU4TXVROHZwNjBaWmdRMnRvXzNQNUhfa2VBWi1NYW1HbnNtR1JWWmdTRVZza2dHR3RKSEdDNHpnRXUxSXJoZ2FDY2RxM2NwaHR4b1U3dUdSaUJRQlJNM1pzOHBlZWhHcnRvSzQ5cG94eVZiZWZ3SGxvU080SUZFVHdEczNLRGRUeXRqWU02dE1WbUEwNng3cW40?oc=5",
+   "outlet": "The Independent",
+   "via": "Google News",
+   "published": "2026-12-02T14:41:00+00:00",
+   "seen": "2026-12-02T14:49:19+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -174,6 +198,18 @@
    "seen": "2026-12-02T14:34:12+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 seems to be secretly sprinkling in new holiday content",
+   "title": "GTA 6 Seems to Be Secretly Sprinkling in New Holiday Content",
+   "link": "https://www.pushsquare.com/news/2026/12/gta-6-seems-to-be-secretly-sprinkling-in-new-holiday-content",
+   "outlet": "Push Square",
+   "via": "Push Square",
+   "published": "2026-12-02T14:30:00+00:00",
+   "seen": "2026-12-02T14:49:21+00:00",
+   "summary": "Thanksgiving referenced in new radio ads. GTA 6 seems to be quietly adding new content to reflect the season, potentially hinting at future unexpected updates. Game Informer noticed new ads had been added to the game’s radio stations this week, referencing real-life holiday Thanksgiving. It’s unclear whether this was included in the newest patch , or content already in the game triggered by the PS",
+   "topic": "News",
    "record": false
   },
   {
