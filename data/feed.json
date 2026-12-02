@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T15:19:45+00:00",
- "started": "2026-12-02T15:19:42+00:00",
+ "updated": "2026-12-02T15:24:35+00:00",
+ "started": "2026-12-02T15:24:32+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-02T15:19:42+00:00"
+   "checked": "2026-12-02T15:24:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-02T15:19:42+00:00"
+   "hits": 23,
+   "checked": "2026-12-02T15:24:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-02T15:19:43+00:00"
+   "hits": 41,
+   "checked": "2026-12-02T15:24:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T15:19:43+00:00"
+   "checked": "2026-12-02T15:24:34+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T15:19:43+00:00"
+   "checked": "2026-12-02T15:24:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T15:19:43+00:00"
+   "checked": "2026-12-02T15:24:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T15:19:44+00:00"
+   "checked": "2026-12-02T15:24:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-02T15:19:44+00:00"
+   "checked": "2026-12-02T15:24:34+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T15:19:44+00:00"
+   "checked": "2026-12-02T15:24:34+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T15:19:44+00:00"
+   "checked": "2026-12-02T15:24:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T15:19:45+00:00"
+   "checked": "2026-12-02T15:24:35+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T15:19:45+00:00"
+   "checked": "2026-12-02T15:24:35+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T15:19:45+00:00"
+   "checked": "2026-12-02T15:24:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T15:19:45+00:00"
+   "checked": "2026-12-02T15:24:35+00:00"
   }
  },
  "items": [
@@ -247,6 +247,18 @@
    "summary": "",
    "topic": "Sales",
    "record": false
+  },
+  {
+   "id": "gta vi brings back vice city s top fun with a new trophy challenge",
+   "title": "GTA VI Brings Back Vice City’s Top Fun With a New Trophy Challenge",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRXgxc3lSMFdrYnBnQnZUMkNRcWpocVhaS2RaWjhVamlJMXJRVlFGRGlURVVGRWpzU01Rb2NTWTcta3lJdW8tcUZJSVNsblhwazlQMlVaYTRGaW9QSDJyZ1lOLU91T25JT19hbERVQ1p6T1gyMThVSWVkRjB6cFJ2V3ZwSDJrM3hSbVl4cjJESlFNVXZwRWEw?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-02T14:31:14+00:00",
+   "seen": "2026-12-02T15:24:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "how many gta vi units will take two report sold before 2027",
@@ -402,6 +414,18 @@
    "seen": "2026-12-02T14:19:13+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta vi s online release speculation fuelled by paused updates to gta v",
+   "title": "GTA VI’s Online Release Speculation Fuelled By Paused Updates To GTA V",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSGpjR215OFh5ZTNoV0JEX3ZwTUpJSVRvS3IwY1J5UmhhRnFleTlRUHNTZEkyNUx4UFVPaFAtX2UyOG1qTUFzTGRxMVB3SmF6ZWJoT1JQSDNaN3I5Z096YjRzbmZFVUhfeTN2T2JVVHZ4dDlrSzFCTVFQMktLUUthTEZpYWVqQWFLeXA4M0FKZkhkRTVEMnI4d3lvMHg?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-02T14:14:08+00:00",
+   "seen": "2026-12-02T15:24:33+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
