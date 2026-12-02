@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T13:38:58+00:00",
- "started": "2026-12-02T13:38:55+00:00",
+ "updated": "2026-12-02T13:44:05+00:00",
+ "started": "2026-12-02T13:44:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-02T13:38:55+00:00"
+   "checked": "2026-12-02T13:44:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-02T13:38:55+00:00"
+   "checked": "2026-12-02T13:44:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-02T13:38:56+00:00"
+   "hits": 25,
+   "checked": "2026-12-02T13:44:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T13:38:56+00:00"
+   "checked": "2026-12-02T13:44:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-02T13:38:56+00:00"
+   "checked": "2026-12-02T13:44:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T13:38:56+00:00"
+   "checked": "2026-12-02T13:44:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-02T13:38:57+00:00"
+   "checked": "2026-12-02T13:44:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-02T13:38:57+00:00"
+   "checked": "2026-12-02T13:44:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T13:38:57+00:00"
+   "checked": "2026-12-02T13:44:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T13:38:57+00:00"
+   "checked": "2026-12-02T13:44:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T13:38:58+00:00"
+   "checked": "2026-12-02T13:44:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T13:38:58+00:00"
+   "checked": "2026-12-02T13:44:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T13:38:58+00:00"
+   "checked": "2026-12-02T13:44:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T13:38:58+00:00"
+   "checked": "2026-12-02T13:44:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 will probably win game of the year and the backlash is already writing itself",
+   "title": "GTA 6 Will Probably Win Game of the Year, and the Backlash Is Already Writing Itself",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnSHdYQ1JKVzlsS0dxcnJBX1B6VlNqUzhLSWlBbHJ5Y0llZDVlUE1Yam9wX0VsUkRGYkRoUjFKQzN3SVJGM2s2S1g3ZC1pRzZrX2xhNHU4T3Zib2xjbXNNck9UY0toR2RIWjE2OUVR?oc=5",
+   "outlet": "GameRant",
+   "via": "Google News",
+   "published": "2026-12-02T13:37:24+00:00",
+   "seen": "2026-12-02T13:44:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 sales reach 57 million copies as real life robberies fall by half",
    "title": "GTA 6 sales reach 57 million copies as real-life robberies fall by half",
@@ -172,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-02T13:17:56+00:00",
    "seen": "2026-12-02T13:23:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 should you help mattia or refuse in vc baby",
+   "title": "GTA 6: Should You Help Mattia Or Refuse In \"VC Baby\"?",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ySU1mbDE3SG5seEhueGZ5d0NvVlJVX2pzV2NIMEE5dWNwSnl3eFlDRzBUc2RPcVNKb2xTWjI3M2lwelJVbzNTQ0E1ekNwZ3JWTG9qalZ4eGlEWGtqTGVxSFZtcHZIV0E?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-02T13:17:20+00:00",
+   "seen": "2026-12-02T13:44:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1243,6 +1267,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 online 0 official dates 2027 unconfirmed",
+   "title": "GTA 6 Online: 0 Official Dates, 2027 Unconfirmed",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTHVPQy1kRjRQSHozMVVwNHl3cnZldmxNMHcyQm96OUp3MEUwVEpGVWZKQ2Nmc1dyOXkwUDBQRzNJbU1rSFF6MGhOWUk0WFRKZHU0dERrMUs3dU1SM2F3SzVFRTdCbjNacnZLUk9qSkxvZkxXUEVhcW1KdjMzWFJyODVWWVFFSEVlNUt4NG1VNzdQTmg0?oc=5",
+   "outlet": "shattered.io",
+   "via": "Google News",
+   "published": "2026-12-02T08:10:36+00:00",
+   "seen": "2026-12-02T13:44:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "grand theft auto vi makes history as first video game soundtrack to top the billboard 200",
