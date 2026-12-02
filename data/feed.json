@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T06:26:24+00:00",
- "started": "2026-12-02T06:26:20+00:00",
+ "updated": "2026-12-02T06:31:20+00:00",
+ "started": "2026-12-02T06:31:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests",
    "hits": 0,
-   "checked": "2026-12-02T06:26:20+00:00"
+   "checked": "2026-12-02T06:31:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 29,
-   "checked": "2026-12-02T06:26:20+00:00"
+   "hits": 51,
+   "checked": "2026-12-02T06:31:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-02T06:26:21+00:00"
+   "hits": 27,
+   "checked": "2026-12-02T06:31:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T06:26:21+00:00"
+   "checked": "2026-12-02T06:31:19+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T06:26:21+00:00"
+   "checked": "2026-12-02T06:31:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T06:26:21+00:00"
+   "checked": "2026-12-02T06:31:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-02T06:26:22+00:00"
+   "checked": "2026-12-02T06:31:20+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-02T06:26:22+00:00"
+   "checked": "2026-12-02T06:31:20+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-02T06:26:22+00:00"
+   "checked": "2026-12-02T06:31:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T06:26:23+00:00"
+   "checked": "2026-12-02T06:31:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T06:26:23+00:00"
+   "checked": "2026-12-02T06:31:20+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T06:26:23+00:00"
+   "checked": "2026-12-02T06:31:20+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T06:26:23+00:00"
+   "checked": "2026-12-02T06:31:20+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T06:26:24+00:00"
+   "checked": "2026-12-02T06:31:20+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 album becomes first game soundtrack to hit no 1",
+   "title": "GTA 6 Album Becomes First Game Soundtrack to Hit No. 1",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQy1EemYwNHctOHpxV1h4SXVyTlN3Y0wyM0d5elk1WEpwSWpnVVQ2UjRjTUNNTUQ4eEktM1piV3lya2VCWmEweHlEc3UtY2pVZi0zd2ZZUnFUaUttV0RGUUtGNE91azRUS1ZTaTZOeTU2dlctRUdHcmZENGc0V0k0UnRPamh5Mkp2bEF0V0FNZHdlYlhMT2IzaS1YbW0tNG5mUDA3Mm1SdF85WGxlT3hrZjRCTHpMRWpQdmU4OTN4d3pfQ29wYjFXbUJhRl9qYml3TWVsOGlFTklval9mdVE?oc=5",
+   "outlet": "Forbes",
+   "via": "Google News",
+   "published": "2026-12-02T06:19:59+00:00",
+   "seen": "2026-12-02T06:31:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "panini x rockstar gta vi trading cards",
    "title": "Panini x Rockstar: GTA VI trading cards",
@@ -126,6 +138,18 @@
    "seen": "2026-12-02T06:11:11+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta vi took over 40 of all ps5 and xbox playtime in its launch week circana data shows",
+   "title": "GTA VI Took Over 40% of All PS5 and Xbox Playtime in Its Launch Week, Circana Data Shows",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHoxakZQa2YweW40dG5wenVXQUFELWhUVTd0STZYQU5CQ21teGpIS2h3a0NwZ1c2X0tqUm9CT2JEX1c3c19wajdlLVd6eVl0VVpyc3JjQ2tKX3RiNFVianF1aTVaMnFfZTF2NFFTRnBSUzhWdUdaX3hOZ2N2cnNDeGFLeV9NWm1tWHZxLUFIR1gyZw?oc=5",
+   "outlet": "TalkEsport",
+   "via": "Google News",
+   "published": "2026-12-02T05:58:00+00:00",
+   "seen": "2026-12-02T06:31:18+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
