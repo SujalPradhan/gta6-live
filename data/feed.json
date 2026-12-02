@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:53:21+00:00",
- "started": "2026-12-02T11:53:17+00:00",
+ "updated": "2026-12-02T11:58:20+00:00",
+ "started": "2026-12-02T11:58:17+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-02T11:53:17+00:00"
+   "checked": "2026-12-02T11:58:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-12-02T11:53:18+00:00"
+   "hits": 49,
+   "checked": "2026-12-02T11:58:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-02T11:53:18+00:00"
+   "hits": 46,
+   "checked": "2026-12-02T11:58:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T11:53:18+00:00"
+   "checked": "2026-12-02T11:58:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 4,
-   "checked": "2026-12-02T11:53:19+00:00"
+   "hits": 5,
+   "checked": "2026-12-02T11:58:18+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T11:53:19+00:00"
+   "checked": "2026-12-02T11:58:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-02T11:53:19+00:00"
+   "checked": "2026-12-02T11:58:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-02T11:53:20+00:00"
+   "checked": "2026-12-02T11:58:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-02T11:53:20+00:00"
+   "checked": "2026-12-02T11:58:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T11:53:20+00:00"
+   "checked": "2026-12-02T11:58:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T11:53:20+00:00"
+   "checked": "2026-12-02T11:58:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T11:53:21+00:00"
+   "checked": "2026-12-02T11:58:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T11:53:21+00:00"
+   "checked": "2026-12-02T11:58:20+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T11:53:21+00:00"
+   "checked": "2026-12-02T11:58:20+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 company cars walkthrough how to get free cars for jason and lucia",
+   "title": "GTA 6 Company Cars walkthrough: How to get free cars for Jason and Lucia",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-12-02T11:56:10+00:00",
+   "seen": "2026-12-02T11:58:18+00:00",
+   "summary": "Get free supercars for Jason and Lucia",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 lawyer up mission walkthrough",
    "title": "GTA 6 Lawyer Up mission walkthrough",
@@ -126,6 +138,18 @@
    "seen": "2026-12-02T11:43:18+00:00",
    "summary": "Something unusual is happening in Grand Theft Auto 6 . Either Rockstar has secretly added some new things to the game - perhaps in some of the recently released patches - or the developer has intentionally hidden time-specific events that are only now starting to unlock. Read more",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "reggie cries over gta 6 players and streamers rushing through story mode",
+   "title": "Reggie Cries Over GTA 6 Players And Streamers Rushing Through Story Mode",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeUJjRnpnejd2V19fTnpIUnRIZVItcUd3VVNFS1RkSEwzNUNQNnF0dHR0WEJ3OFppWG5EaTBOSGw1dTRFMmtYeXZoTGQ0REs3UC1odDBMRU9weVJFRkJHS3N3cEdKVmdOSGZheWFkZVNOMm5KNzdPSU1FZ1A0emxVcnRtSU9RSy1oVFByREFJcFQ2OVZ1RS1RMEdpRV93ZjR4bWtkTHE0Vk1lTnp4NmpXU2JKV1NncE1hQUtYRm1XZGR4ck9DWV9lOVhmREVRX0N3anMtd1VBaDlHZDg0RkpSWXhHTXA?oc=5",
+   "outlet": "NDTV Sports",
+   "via": "Google News",
+   "published": "2026-12-02T11:33:59+00:00",
+   "seen": "2026-12-02T11:58:17+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
@@ -904,6 +928,18 @@
    "via": "Google News",
    "published": "2026-12-02T07:17:01+00:00",
    "seen": "2026-12-02T07:26:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "can you get special vehicles back in gta 6 after selling them",
+   "title": "Can you get special vehicles back in GTA 6 after selling them?",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcDFEWjZ2RkFsSlNtUUZrRkJuYllXWExCR05NbC1OYjdIZHBMUVprYmgxQlM3MUxDZTQ4Vk1UOW1aMDdBVWR0QXJYVXBpWHN2aUtvYkZFaHhINXh0YWRoQUhsb19FbjNNNkFSY09PV01SUFVSb3JRUUg0dVEtM29ubTNwR0FOUFE?oc=5",
+   "outlet": "Sportskeeda",
+   "via": "Google News",
+   "published": "2026-12-02T07:16:00+00:00",
+   "seen": "2026-12-02T11:58:18+00:00",
    "summary": "",
    "topic": "News",
    "record": false
