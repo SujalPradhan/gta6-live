@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T09:42:26+00:00",
- "started": "2026-12-02T09:42:23+00:00",
+ "updated": "2026-12-02T09:47:28+00:00",
+ "started": "2026-12-02T09:47:24+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-02T09:42:23+00:00"
+   "checked": "2026-12-02T09:47:25+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-12-02T09:42:24+00:00"
+   "hits": 25,
+   "checked": "2026-12-02T09:47:25+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-02T09:42:24+00:00"
+   "hits": 24,
+   "checked": "2026-12-02T09:47:25+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-02T09:42:24+00:00"
+   "hits": 4,
+   "checked": "2026-12-02T09:47:26+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T09:42:25+00:00"
+   "checked": "2026-12-02T09:47:26+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 34,
-   "checked": "2026-12-02T09:42:25+00:00"
+   "checked": "2026-12-02T09:47:26+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-02T09:42:25+00:00"
+   "checked": "2026-12-02T09:47:27+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-02T09:42:25+00:00"
+   "checked": "2026-12-02T09:47:27+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-02T09:42:25+00:00"
+   "checked": "2026-12-02T09:47:27+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T09:42:25+00:00"
+   "checked": "2026-12-02T09:47:27+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T09:42:26+00:00"
+   "checked": "2026-12-02T09:47:28+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T09:42:26+00:00"
+   "checked": "2026-12-02T09:47:28+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T09:42:26+00:00"
+   "checked": "2026-12-02T09:47:28+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T09:42:26+00:00"
+   "checked": "2026-12-02T09:47:28+00:00"
   }
  },
  "items": [
+  {
+   "id": "an unofficial gta vi port for pc achieved 18 fps in 4k on a ryzen 9 9950x3d and rtx 5080",
+   "title": "An unofficial GTA VI port for PC achieved 18 FPS in 4K on a Ryzen 9 9950X3D and RTX 5080.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVY1NlVEaGtRMnNQUkRiMEhmV0RTd0Y3bGVDNXZJaEI1M25ic0RUN0pNcG13MDlxSTNodHJZMWQ3S1hpZ0tVVWJIcVl2d0Z2d1JmYWxGQ2dya0ItZHdxY1BkY1pOZFVUNHo1M01kd2VrUnNrTS0xckZzSGgzX0otaW5kTUFRQlcxWmIzWkc5blAzMUthRnZ3cFpIcmdSRVV0MVJYaDRfbkxsOUpZMGxzVmVlNkVKSUk?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-02T09:42:02+00:00",
+   "seen": "2026-12-02T09:47:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 outfits for jason and lucia let you cosplay as other characters",
    "title": "GTA 6 Outfits For Jason And Lucia Let You Cosplay As Other Characters",
@@ -139,6 +151,18 @@
    "summary": "",
    "topic": "Reviews",
    "record": true
+  },
+  {
+   "id": "all gta 6 collectible cards in mariana county",
+   "title": "All GTA 6 Collectible Cards In Mariana County",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFcFEzTWZBeThPc1hobTl3VGxJSFpndi1uNi1ROVJyclBpdEcyZzllcTM0bFFUTnNrMjNiUDd0MWh2c2xjUnNYREwzbU5VQW9YY1VzSkRUQUczUkVLdXFVbzJBUEN4eFdYdzRuejdOR2FBWWY4eVl1RXVTM294Zw?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-02T09:32:06+00:00",
+   "seen": "2026-12-02T09:47:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "where to find the bravado banshee or dodge viper in gta 6",
