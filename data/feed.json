@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T04:25:32+00:00",
- "started": "2026-12-02T04:25:29+00:00",
+ "updated": "2026-12-02T04:30:34+00:00",
+ "started": "2026-12-02T04:30:30+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-02T04:25:29+00:00"
+   "checked": "2026-12-02T04:30:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 30,
-   "checked": "2026-12-02T04:25:29+00:00"
+   "hits": 29,
+   "checked": "2026-12-02T04:30:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 27,
-   "checked": "2026-12-02T04:25:30+00:00"
+   "hits": 51,
+   "checked": "2026-12-02T04:30:32+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T04:25:30+00:00"
+   "checked": "2026-12-02T04:30:32+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T04:25:30+00:00"
+   "checked": "2026-12-02T04:30:32+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-02T04:25:30+00:00"
+   "checked": "2026-12-02T04:30:32+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-02T04:25:31+00:00"
+   "checked": "2026-12-02T04:30:33+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-02T04:25:31+00:00"
+   "checked": "2026-12-02T04:30:33+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-02T04:25:31+00:00"
+   "checked": "2026-12-02T04:30:33+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T04:25:31+00:00"
+   "checked": "2026-12-02T04:30:33+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T04:25:31+00:00"
+   "checked": "2026-12-02T04:30:33+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T04:25:31+00:00"
+   "checked": "2026-12-02T04:30:33+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T04:25:32+00:00"
+   "checked": "2026-12-02T04:30:34+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T04:25:32+00:00"
+   "checked": "2026-12-02T04:30:34+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 online leak claims level 250 cap pets and a hunt 1v1 mode",
+   "title": "GTA 6 Online Leak Claims Level 250 Cap, Pets And A Hunt 1v1 Mode",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52UGRId1EtXzJUWl9OTTg0WXBZTjVJQ1dfZWZaM2NOSy1sd3BQcVNaejNuNENUV2JZMTFNR3ExSmNtU01yRmpKY3FaTWZiQWtjU0sw?oc=5",
+   "outlet": "Cosmic Book News",
+   "via": "Google News",
+   "published": "2026-12-02T04:23:08+00:00",
+   "seen": "2026-12-02T04:30:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 new patch fixes weather progression crashes and more",
+   "title": "GTA 6 New Patch Fixes Weather, Progression, Crashes And More",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLTdreDlLTWkzdHJsRU0xOFJoTFRGSjB3Z1hpRmRZSV9YRl9ybEtOZU5YaFhRaElsa2QwdFUzV0ZFUlhtUWlxVVZocGotamx6UWZBZXJkU2FkSDFrODVselFVVWZvMVRSVG9jUWdSZGc0Wm5HNHVuM1RIS0RnUDd5T3RuXzlYcXdlRmMyOXJlbE1rNlZyMzhGUTAxSlJpRk1ZSUJhYnZRbjR6SE51dV8yOEJXd0U?oc=5",
+   "outlet": "Press Start Australia",
+   "via": "Google News",
+   "published": "2026-12-02T04:14:18+00:00",
+   "seen": "2026-12-02T04:30:31+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
   {
    "id": "all vespucci mansion robbery key valuables locations gta 6",
    "title": "All Vespucci Mansion Robbery Key Valuables Locations - GTA 6",
@@ -150,6 +174,18 @@
    "seen": "2026-12-02T04:15:26+00:00",
    "summary": "",
    "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "getting arrested on purpose in gta 6",
+   "title": "Getting Arrested On Purpose In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWktGUmRhVENaMnJDV1pjVmlOMHRpX01LOWcwQlc5ZEY3a3BVZzl0UE1mc0ZkcWo3dHZhUDBLaXU5eTFxYllTekVTcnpDMS1ZT3BGbjRxVEVSZng4OEtUZ1k3YVVmNEV5ano0WENDNEs?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-02T03:41:54+00:00",
+   "seen": "2026-12-02T04:30:31+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -306,6 +342,18 @@
    "seen": "2026-12-02T02:29:56+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s lucia and jason are up for the same playstation award and sony is giving players just one vote between them",
+   "title": "GTA 6’s Lucia and Jason are up for the same PlayStation award, and Sony is giving players just one vote between them",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTG1IN29CM3JOTVE3UFlhV0stZXcySnBSaUN4MzVoNzl1SE10NjYtVHNSMHFqM29JZFZYYlotQ0FxSVowQkVBZDZ5bXVaeVBDNXFVWWwzNEljemJnekVKOHpjSjJ5UjM5dUpVWERnLUlobEtKS3d4dTBXS0J5eGt2djVVbUo4bGNEWng0?oc=5",
+   "outlet": "MIXED News",
+   "via": "Google News",
+   "published": "2026-12-02T02:13:48+00:00",
+   "seen": "2026-12-02T04:30:31+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
