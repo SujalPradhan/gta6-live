@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T15:54:48+00:00",
- "started": "2026-12-02T15:54:44+00:00",
+ "updated": "2026-12-02T15:59:47+00:00",
+ "started": "2026-12-02T15:59:44+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-02T15:54:44+00:00"
+   "checked": "2026-12-02T15:59:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-02T15:54:45+00:00"
+   "hits": 23,
+   "checked": "2026-12-02T15:59:45+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 26,
-   "checked": "2026-12-02T15:54:45+00:00"
+   "hits": 41,
+   "checked": "2026-12-02T15:59:45+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T15:54:45+00:00"
+   "checked": "2026-12-02T15:59:45+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-02T15:54:46+00:00"
+   "checked": "2026-12-02T15:59:45+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 35,
-   "checked": "2026-12-02T15:54:46+00:00"
+   "hits": 34,
+   "checked": "2026-12-02T15:59:46+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-02T15:54:47+00:00"
+   "checked": "2026-12-02T15:59:46+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-02T15:54:47+00:00"
+   "checked": "2026-12-02T15:59:46+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-02T15:54:47+00:00"
+   "checked": "2026-12-02T15:59:46+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-02T15:54:47+00:00"
+   "checked": "2026-12-02T15:59:46+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-02T15:54:48+00:00"
+   "checked": "2026-12-02T15:59:47+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-02T15:54:48+00:00"
+   "checked": "2026-12-02T15:59:47+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-02T15:54:48+00:00"
+   "checked": "2026-12-02T15:59:47+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-02T15:54:48+00:00"
+   "checked": "2026-12-02T15:59:47+00:00"
   }
  },
  "items": [
@@ -114,6 +114,18 @@
    "seen": "2026-12-02T15:54:47+00:00",
    "summary": "Vaults in Banks can't be opened in GTA 6 until Yasmani gives you key information",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "police say robbery calls fell 50 after gta 6 launch",
+   "title": "Police say robbery calls fell 50% after GTA 6 launch",
+   "link": "https://www.dexerto.com/gta/police-say-robbery-calls-fell-50-after-gta-6-launch-3433402/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-02T15:47:40+00:00",
+   "seen": "2026-12-02T15:59:46+00:00",
+   "summary": "A police department in the United States has seen a drop in crime-related calls following the release of GTA 6.",
+   "topic": "News",
    "record": false
   },
   {
@@ -244,6 +256,18 @@
    "via": "Google News",
    "published": "2026-12-02T15:28:19+00:00",
    "seen": "2026-12-02T15:34:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 guides tips and walkthroughs to make the most of your adventure in leonida",
+   "title": "GTA 6: Guides, Tips and Walkthroughs to Make the Most of Your Adventure in Leonida",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOW9XaFBmX0huVXVabUZqREtCZUJTUkZmTG1rOW8xc05ST3dmcjc1U3FzV0Y3RktDVEJuWTVHbFJqOGZobmdyb0lZTmNNc0tTZC1BQ09jUEgxWHFENDhWV20zWjFPcUJtTEI4V2xKVGxoRUpTdGxqZm9zUC13Uks1cHRNcndQc0tVYkt6dHFFNDZwV08tdDMteDdYLXVRX2ZxQlU1c2tpN0tmVWVqZm1OTzlwUnA3cWx6Vk9LeVQ2ajAxNXdhNFJiQUVYaVB0MzdfT3dObkdTTGdxSnJ0X20tUkVKeElCZld1d3RXcg?oc=5",
+   "outlet": "Sortir à Paris",
+   "via": "Google News",
+   "published": "2026-12-02T15:27:24+00:00",
+   "seen": "2026-12-02T15:59:44+00:00",
    "summary": "",
    "topic": "News",
    "record": false
