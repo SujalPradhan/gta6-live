@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T14:02:44+00:00",
- "started": "2026-12-03T14:02:40+00:00",
+ "updated": "2026-12-03T14:07:46+00:00",
+ "started": "2026-12-03T14:07:41+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-03T14:02:40+00:00"
+   "checked": "2026-12-03T14:07:42+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 17,
-   "checked": "2026-12-03T14:02:41+00:00"
+   "hits": 35,
+   "checked": "2026-12-03T14:07:42+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-03T14:02:41+00:00"
+   "hits": 24,
+   "checked": "2026-12-03T14:07:42+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T14:02:41+00:00"
+   "checked": "2026-12-03T14:07:43+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T14:02:42+00:00"
+   "checked": "2026-12-03T14:07:43+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-03T14:02:42+00:00"
+   "checked": "2026-12-03T14:07:43+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-03T14:02:42+00:00"
+   "checked": "2026-12-03T14:07:44+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T14:02:42+00:00"
+   "checked": "2026-12-03T14:07:44+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T14:02:42+00:00"
+   "checked": "2026-12-03T14:07:44+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T14:02:43+00:00"
+   "checked": "2026-12-03T14:07:45+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-03T14:02:43+00:00"
+   "checked": "2026-12-03T14:07:45+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T14:02:43+00:00"
+   "checked": "2026-12-03T14:07:46+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T14:02:44+00:00"
+   "checked": "2026-12-03T14:07:46+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T14:02:44+00:00"
+   "checked": "2026-12-03T14:07:46+00:00"
   }
  },
  "items": [
+  {
+   "id": "leonid legacy the creator of the fan made pc port of gta 6 has been arrested by german police",
+   "title": "Leonid Legacy, the creator of the fan-made PC port of GTA 6, has been arrested by German police.",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUE4bFRUNk1mMl9iU3c1WEZjV2NQRWNlYmNhU2FEbzdYTE10emE2eDJfd1lPMVZqQ1ZuWU5nSWZRVVh4RTZjc3FzbWdTSGd6WlVYODJXWVJ0S2UzbDhCb3p4OGcyWVc3ZVdjNmJ4WUhrUVo4cFBtb25qc3NEbU4tMjBaaldCWF9oU1JVMUljYnkwUFN1ZXREZ0dXaVNoLTVkNDVhQ0x5aEluUTdmVGx2V1lvdE0?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-03T14:03:27+00:00",
+   "seen": "2026-12-03T14:07:42+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi split the american right into moralisers v manosphere but neither wants women along for the joyride",
    "title": "Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women along for the joyride",
@@ -112,6 +124,30 @@
    "via": "Google News",
    "published": "2026-12-03T14:00:00+00:00",
    "seen": "2026-12-03T14:02:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why take two maker of grand theft auto vi should consider selling now",
+   "title": "Why Take-Two, Maker of Grand Theft Auto VI, Should Consider Selling Now",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ1dYQlhySGZNU3ZZak9VZ0Z6OG90eEFIRDdMdGRCRzFzMHhpNkVOem5TbHRDOUlDMl90RF9vc0FBb2M1TXNScmxYV0hCY2VQdGRJRlVtSlJCYzhCYzdxdkVPd2hxU3RKVDZib2xjeVJCbHF2RGVlNy1qMEhaZ2JxWW1uNVg2czVzcWlmcGFBYVJodm9pMDZ3S2FiSQ?oc=5",
+   "outlet": "The Information",
+   "via": "Google News",
+   "published": "2026-12-03T14:00:00+00:00",
+   "seen": "2026-12-03T14:07:42+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "how to buy more garages in gta 6",
+   "title": "How to Buy More Garages in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aSlI1RDhMYnVFT0h4aEpmbzNpUll0djZDZ2ZnNFJ0d0Z4N3JiMUdGTHFWbUlJZnZ2SThDcEVwSnpBRGFzTkszRlVib2g0Wl9LRDE4bnRRMi1tejhUMmxUeHViTjExdUEzSXc4Qw?oc=5",
+   "outlet": "GameTyrant",
+   "via": "Google News",
+   "published": "2026-12-03T14:00:00+00:00",
+   "seen": "2026-12-03T14:07:42+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -174,6 +210,18 @@
    "seen": "2026-12-03T13:57:40+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "15 songs like justice s pusher from gta 6 for dark electronic music fans",
+   "title": "15 Songs Like Justice’s “Pusher” From GTA 6 for Dark Electronic Music Fans",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHhXNEdoN3VhSUJzWENHNVNkNUFvZWtUbGxxSXluYlJnOHJuT0U5dFJrUExHRnFVQWNOM0dPdk82NjFqMnpLYTRQWW9TUjBBQk45Q0RXZEcxUjEwQUdCTXNzSURObVI1aUwzdXEteXNJWGZkb1F0VWhyeDJpaGk1NlV1SGlCYWdkRDJDMUxxdXlLZy1xR1kzNHNyejFhRXVvMWc?oc=5",
+   "outlet": "RouteNote",
+   "via": "Google News",
+   "published": "2026-12-03T13:51:00+00:00",
+   "seen": "2026-12-03T14:07:42+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
