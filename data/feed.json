@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T16:43:50+00:00",
- "started": "2026-12-03T16:43:47+00:00",
+ "updated": "2026-12-03T16:48:48+00:00",
+ "started": "2026-12-03T16:48:45+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-03T16:43:48+00:00"
+   "checked": "2026-12-03T16:48:46+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-03T16:43:48+00:00"
+   "checked": "2026-12-03T16:48:46+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 22,
-   "checked": "2026-12-03T16:43:48+00:00"
+   "checked": "2026-12-03T16:48:46+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T16:43:48+00:00"
+   "checked": "2026-12-03T16:48:46+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T16:43:49+00:00"
+   "checked": "2026-12-03T16:48:47+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-03T16:43:49+00:00"
+   "checked": "2026-12-03T16:48:47+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T16:43:49+00:00"
+   "checked": "2026-12-03T16:48:47+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T16:43:49+00:00"
+   "checked": "2026-12-03T16:48:47+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T16:43:49+00:00"
+   "checked": "2026-12-03T16:48:47+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T16:43:49+00:00"
+   "checked": "2026-12-03T16:48:47+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-03T16:43:49+00:00"
+   "checked": "2026-12-03T16:48:47+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T16:43:49+00:00"
+   "checked": "2026-12-03T16:48:48+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T16:43:49+00:00"
+   "checked": "2026-12-03T16:48:48+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T16:43:50+00:00"
+   "checked": "2026-12-03T16:48:48+00:00"
   }
  },
  "items": [
@@ -196,6 +196,18 @@
    "via": "Google News",
    "published": "2026-12-03T16:28:00+00:00",
    "seen": "2026-12-03T16:33:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 nutria location where to hunt nutria",
+   "title": "GTA 6 Nutria location: Where to hunt Nutria",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVU1BSTHpqbDJlSzZGdzlCUV9KZTJXaDFpeUROUkttVVlsOVdDM1ZUcHIyTjNHRHhCRFBYVmpSejhzR1dNVXpRSkVBTG9NbDEzb21GbTY2aGQzdDN4TlZFLWptNXUwWkRpdnBOR3N3?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-03T16:24:20+00:00",
+   "seen": "2026-12-03T16:48:46+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -369,6 +381,18 @@
    "record": false
   },
   {
+   "id": "gta 6 15 things rockstar needs to fix",
+   "title": "GTA 6: 15 Things Rockstar Needs To Fix",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUwyNWN2MzRMeHR0RkRZbnI1Z2ZMd1R0RjZfUV9lQ203TkpnSE5tUDNheVp0ckprbUJPcW5oVWVEVDFhUGVXYjRqcjhJc1RZWE9vY3d2TFFuU2E0ajZQSTFRTVdLSWpCMGZpTm1YWlBZN0VleTVQa2NXa1o5bWVtSEU2SEg?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-03T15:54:12+00:00",
+   "seen": "2026-12-03T16:48:46+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "every confirmed gta 6 ending explained",
    "title": "Every Confirmed GTA 6 Ending Explained",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EQ0lrbmRSYTFoQzlQWTFJYjBUSzNQajJid2RfcmRPZ2ZtRVVoR3czSVA2amw0MlF0OFZ5a0dCd25fZ0I2c3RkWnB6V19pVWxOOHJka1E4a0VIdTdCT2hBN0hn?oc=5",
@@ -378,6 +402,18 @@
    "seen": "2026-12-03T15:58:29+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the real reason why gta 6 players can t enter leonida s casinos",
+   "title": "The real reason why GTA 6 players can’t enter Leonida’s casinos",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMS1NTFp3Mkk1a09BaXBMTmxCR0x4blc4eTllVTJTQnVzSnl0N09tc1NDN2hwQ01kTERFWVQ1X0phS25YMmFwWWJoSkhfcjdyd2JCdFpxREV6ZWJMWHY5Ym5vWnhnSWtjWnpzajlhU0pzTjRwYmU1VVB5a3J3Q012MElHdXJOazNxaUxSZXJEbkpycHhmTjc4d21BYnpqUWV6WF82Sk9NQWozR2s?oc=5",
+   "outlet": "The Independent",
+   "via": "Google News",
+   "published": "2026-12-03T15:49:00+00:00",
+   "seen": "2026-12-03T16:48:46+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
