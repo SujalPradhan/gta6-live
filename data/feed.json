@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T01:43:27+00:00",
- "started": "2026-12-03T01:43:24+00:00",
+ "updated": "2026-12-03T01:48:23+00:00",
+ "started": "2026-12-03T01:48:19+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-03T01:43:24+00:00"
+   "checked": "2026-12-03T01:48:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-03T01:43:24+00:00"
+   "hits": 44,
+   "checked": "2026-12-03T01:48:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 21,
-   "checked": "2026-12-03T01:43:25+00:00"
+   "hits": 38,
+   "checked": "2026-12-03T01:48:20+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T01:43:25+00:00"
+   "checked": "2026-12-03T01:48:21+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T01:43:25+00:00"
+   "checked": "2026-12-03T01:48:21+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-03T01:43:25+00:00"
+   "checked": "2026-12-03T01:48:21+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-03T01:43:26+00:00"
+   "checked": "2026-12-03T01:48:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-03T01:43:26+00:00"
+   "checked": "2026-12-03T01:48:22+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T01:43:26+00:00"
+   "checked": "2026-12-03T01:48:22+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T01:43:26+00:00"
+   "checked": "2026-12-03T01:48:22+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T01:43:27+00:00"
+   "checked": "2026-12-03T01:48:23+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T01:43:27+00:00"
+   "checked": "2026-12-03T01:48:23+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T01:43:27+00:00"
+   "checked": "2026-12-03T01:48:23+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T01:43:27+00:00"
+   "checked": "2026-12-03T01:48:23+00:00"
   }
  },
  "items": [
@@ -162,6 +162,18 @@
    "seen": "2026-12-03T01:38:18+00:00",
    "summary": "Open the Nova Auto Junkyard safe with this guide",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s ridiculous soundtrack cost 16 million to license",
+   "title": "GTA 6's Ridiculous Soundtrack Cost $16 Million to License",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTlFaeTREZUtGNG00bTNwTldSTFI1c2hJeWs4ck1yM3drRmh6cXRVNHR3RVlXMmFyYnVlTmJpeXByY0xlbWVHYldra185aWNqZGFCNHlhNnh6X0tLRDd3NzRnOWxYOEZxeUhzQ21iRGtmMkFhRlJINVJ2RTF1T213Ym44VXNjOXA0R0RoQWdlMW83X2RoRUdyTmlaRXl6bk0?oc=5",
+   "outlet": "Push Square",
+   "via": "Google News",
+   "published": "2026-12-03T01:30:00+00:00",
+   "seen": "2026-12-03T01:48:20+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -424,6 +436,18 @@
    "via": "Google News",
    "published": "2026-12-02T23:54:38+00:00",
    "seen": "2026-12-03T00:02:46+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "things you can do first gta 6 guide",
+   "title": "Things You Can Do First - GTA 6 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLdXNEc3JWdHRORjVHMkhGSFByal9ZVVRMU1c1ZC1kZm9Ocm9pSnowb3NNMjV2MzRnVHZSZF9MUDZFUXhIVTZ6UE01cUJ0UmtWcHliQkdsVlIzT3VxbFQxQ0VHVXRHdw?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-02T23:49:07+00:00",
+   "seen": "2026-12-03T01:48:20+00:00",
    "summary": "",
    "topic": "News",
    "record": false
