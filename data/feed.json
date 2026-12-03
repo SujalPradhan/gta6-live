@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T09:11:03+00:00",
- "started": "2026-12-03T09:10:59+00:00",
+ "updated": "2026-12-03T09:16:14+00:00",
+ "started": "2026-12-03T09:16:10+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-03T09:10:59+00:00"
+   "checked": "2026-12-03T09:16:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 35,
-   "checked": "2026-12-03T09:11:00+00:00"
+   "hits": 21,
+   "checked": "2026-12-03T09:16:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-03T09:11:00+00:00"
+   "checked": "2026-12-03T09:16:11+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T09:11:00+00:00"
+   "checked": "2026-12-03T09:16:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T09:11:01+00:00"
+   "checked": "2026-12-03T09:16:12+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-03T09:11:01+00:00"
+   "checked": "2026-12-03T09:16:12+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-03T09:11:01+00:00"
+   "checked": "2026-12-03T09:16:12+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-03T09:11:01+00:00"
+   "checked": "2026-12-03T09:16:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T09:11:01+00:00"
+   "checked": "2026-12-03T09:16:13+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T09:11:02+00:00"
+   "checked": "2026-12-03T09:16:13+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T09:11:02+00:00"
+   "checked": "2026-12-03T09:16:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T09:11:02+00:00"
+   "checked": "2026-12-03T09:16:14+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T09:11:03+00:00"
+   "checked": "2026-12-03T09:16:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T09:11:03+00:00"
+   "checked": "2026-12-03T09:16:14+00:00"
   }
  },
  "items": [
+  {
+   "id": "playstation 4 was able to run gta 6 in 760p resolution with 20 fps",
+   "title": "PlayStation 4 was able to run GTA 6 in 760p resolution with 20 FPS",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakNNXzZrRWVUUjVkSm8wZ2NMLWxSVE15Qkw3c1o0QXh0Rkpkck9wTXZ5aEFfM0F2ZVg5b2tZUkdwZHJPSHZQdDJyZWZINGxaTTVTTG8wRVBXcUo2ek41bmRhbG1Qbnpoc2g3RFVETzhpdDN0UFZvZlJEa3JZUDI5QmlTUFhHOEZUOWJEWlFXQzFtUGRPYmd5ckVzNlY?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-03T09:09:03+00:00",
+   "seen": "2026-12-03T09:16:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "if you want to join a biker gang in gta 6 it s best to learn how to ride properly first writer ian",
+   "title": "If you want to join a biker gang in GTA 6, it's best to learn how to ride properly first Writer: Ian",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLc0pNVFJDNzFvNE9ic2JFSXRFTS1hNWpudnVwV3hJc0hvS1h3c3NhZ1NpQ0lPbUtndm5hVldmUzgwTTJoLVZ5MkJyNUVubGxIUFBtOUdCZTRtYmFyaU5aNkstUmdFclFNS2NjQg?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-03T09:05:00+00:00",
+   "seen": "2026-12-03T09:16:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "the fan port of gta vi received dlss 4 5 support and optimization for 8 gb video cards",
    "title": "The fan port of GTA VI received DLSS 4.5 support and optimization for 8 GB video cards.",
@@ -222,6 +246,18 @@
    "seen": "2026-12-03T08:05:31+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "watch gta 6 viral video streamer takes gta 6 to the streets of miami in a truck is this the most insane real life gameplay livestream yet",
+   "title": "Watch GTA 6 Viral Video: Streamer Takes GTA 6 to the Streets of Miami in a Truck – Is This the Most Insane Real-Life Gameplay Livestream Yet?",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWnotRUJONG13aEtTVGlBdEMzVDM2US1zU0RKN1pFYjNlU0NRaExnRTJuUlZHLTh1djFRTWpvZ3ROb25IeTQ2WHhKTVphRjBVempxTFBwekt3VTFmWFhmNERlZ1Z4V3UtbXpTbGpnQ2xuRmxvcDBoWVhoRXVXc1Yzb2QwY0lZTzNudzhwZ3FHWnp4SVVHOElIRkVWUHJkOHdsdDRjaHdnTDBQeUxCaVJjZHU1QUYwWDBDejUxVDNBZVR1eFNWV0FoTFZMT0I2OHpWTF9idklCMjk0ekc2ZUN4TW50MHRyQk90cEpoSWJVV01jTGFuNW42ODNHOEx0RGV4aGQ4ckdpSU95cldycFp0LWhKMNIBmAJBVV95cUxNazJ6M2o5ejVnZzBabjloUjd0dGFhbXJJcG9xbGN4VXExYkYzVzEwNkRxdjhZRzJvZ3lreEUzTDhtWmk0eVl0Um1nUmxWclZYWFBGVEZjVV81VGhtUVlSLWhNaXd6dmpicmkyOHhLOWZRVTl5MXdpQVhwbEhra09PdF9aa3JKQUYyWVhxRkVmblc3YjNORHpXaUQwams5MDR2NWRVcG9Na2pnWXlWN2t5S2E5TkxrNnhtWThWNER0ZkpVbm50dEtFODNGQU0wWDJ0eldjZXJCMXpWb1hacUlxZ081dnNJQ25jaGNJYTZob3hhNjBEYnpCenp0Q3QzWGtqQVQtVGEzQmtFUTF4d2R2STFDSm51TmpC?oc=5",
+   "outlet": "The Sunday Guardian",
+   "via": "Google News",
+   "published": "2026-12-03T07:55:02+00:00",
+   "seen": "2026-12-03T09:16:11+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
