@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T09:51:16+00:00",
- "started": "2026-12-03T09:51:13+00:00",
+ "updated": "2026-12-03T09:56:16+00:00",
+ "started": "2026-12-03T09:56:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-03T09:51:13+00:00"
+   "checked": "2026-12-03T09:56:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-03T09:51:14+00:00"
+   "checked": "2026-12-03T09:56:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2026-12-03T09:51:14+00:00"
+   "hits": 23,
+   "checked": "2026-12-03T09:56:13+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T09:51:14+00:00"
+   "checked": "2026-12-03T09:56:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T09:51:14+00:00"
+   "checked": "2026-12-03T09:56:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-03T09:51:15+00:00"
+   "checked": "2026-12-03T09:56:14+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T09:51:15+00:00"
+   "checked": "2026-12-03T09:56:14+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-03T09:51:15+00:00"
+   "checked": "2026-12-03T09:56:15+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T09:51:15+00:00"
+   "checked": "2026-12-03T09:56:15+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T09:51:15+00:00"
+   "checked": "2026-12-03T09:56:15+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T09:51:16+00:00"
+   "checked": "2026-12-03T09:56:15+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T09:51:16+00:00"
+   "checked": "2026-12-03T09:56:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T09:51:16+00:00"
+   "checked": "2026-12-03T09:56:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T09:51:16+00:00"
+   "checked": "2026-12-03T09:56:16+00:00"
   }
  },
  "items": [
@@ -124,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-03T09:45:00+00:00",
    "seen": "2026-12-03T09:51:14+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "did gta 6 reduce crime north carolina police report 50 drop in robbery calls after launch",
+   "title": "Did GTA 6 reduce crime? North Carolina police report 50% drop in robbery calls after launch",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOWUU0T1B2TXdKVVN3MFVxUjduTm9xZWlmaWZhWFdDaUdCclpxVG8waVdOanViOEd1a0I2ZDdwNk11MlNLM0x1LUxZa0FUQURweV9DV3VfYmI0VEJSRVVETTBSaWtHZlVwVkZSX18zOHJFbDFKXzUyY0pCRW1EZmhlVnpQYzdTa201eDZqVmtzcVRnX014NC1lOUhaY3pwV1Z6WVR5c3BLdi1TNkkzTjBrZzQ4OEV4LVJScnFTR2ZIOGY5eEJDNmJBVTRnSExNM0JaeTdJVFRlTFhWUmE1THRRY0VPbVQycU1TSVh5Mmw2R19fdzViZ21hQTFlRFZuN05pX1RsUkJTR1Z1bFBsVWV6TTRGRzc0emF1eXh3NmM3czJBYlhuRWRFRkNpSmlGdTBQMDlsWjJfRnBHTWp6N1BVdW53Y0pTSHFMMzhWSXdQRdIBhAJBVV95cUxNZE9RRnRGbDNNeV9WUXhRdC1JOWhWalFwSWI0b3gwXzhQUldPRTBjLVJab0tDT3dsemVhNUxfaGFTcUx0ZVN3dTFZMUpwRVdfLTRFZzZqeWZnbTFBNGlSV3NqcVZWcFFPWk5QTThNR3VQYm1WMnI5YVkzTHdWUlNxN0ctUXNuOE9oc2hielE2RDUyT1ZqWDZnMlZPNldLNm5pV1UwUUw0S1Z1NG5lR3JSaTRhR0czcmZyaU1Ea2kxYlZmeGVJX1ZDT3g4dzFjb2lNdVp2R1g2RmZ6c2NzdXo0d3Q1VnAzSzk4ampwTGRWeXU2c0Z6MW92RFd6NzhPWm0zTDE5UQ?oc=5",
+   "outlet": "The Times of India",
+   "via": "Google News",
+   "published": "2026-12-03T09:41:00+00:00",
+   "seen": "2026-12-03T09:56:13+00:00",
    "summary": "",
    "topic": "News",
    "record": false
