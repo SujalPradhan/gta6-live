@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-03T11:36:48+00:00",
- "started": "2026-12-03T11:36:45+00:00",
+ "updated": "2026-12-03T11:41:50+00:00",
+ "started": "2026-12-03T11:41:47+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-03T11:36:46+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-03T11:41:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2026-12-03T11:36:46+00:00"
+   "hits": 36,
+   "checked": "2026-12-03T11:41:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-03T11:36:46+00:00"
+   "checked": "2026-12-03T11:41:48+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T11:36:46+00:00"
+   "checked": "2026-12-03T11:41:48+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T11:36:47+00:00"
+   "checked": "2026-12-03T11:41:48+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-03T11:36:47+00:00"
+   "checked": "2026-12-03T11:41:49+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T11:36:47+00:00"
+   "checked": "2026-12-03T11:41:49+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-03T11:36:47+00:00"
+   "checked": "2026-12-03T11:41:49+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-03T11:36:47+00:00"
+   "hits": 4,
+   "checked": "2026-12-03T11:41:49+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T11:36:47+00:00"
+   "checked": "2026-12-03T11:41:49+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-03T11:36:48+00:00"
+   "checked": "2026-12-03T11:41:50+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T11:36:48+00:00"
+   "checked": "2026-12-03T11:41:50+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T11:36:48+00:00"
+   "checked": "2026-12-03T11:41:50+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T11:36:48+00:00"
+   "checked": "2026-12-03T11:41:50+00:00"
   }
  },
  "items": [
+  {
+   "id": "how to get sticky bombs in gta 6 unlock location and more",
+   "title": "How to Get Sticky Bombs in GTA 6—Unlock, Location, and More",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxbjB6SUxFN2w1Rko4RnpUTXByNmNCaFBhNnB6bzhkWFBHU0pxX21UVmNEYnZ0VktFRE8zWDcwUTJMemNTeHJZT1I1UDRXZU9LSWlpLXdfdFBYd2drbTZ2cEdMRTR5SUhMc0tjOVAtVQ?oc=5",
+   "outlet": "Insider Gaming",
+   "via": "Google News",
+   "published": "2026-12-03T11:36:41+00:00",
+   "seen": "2026-12-03T11:41:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 criticism is completely wrong here s why",
    "title": "GTA 6 criticism is completely wrong - here's why",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-03T11:29:52+00:00",
    "seen": "2026-12-03T11:31:46+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "concern over gta 6 bonuses reportedly factored into rockstar staff voting against union recognition as did scepticism over the iwgb s abilit",
+   "title": "Concern over GTA 6 bonuses reportedly factored into Rockstar staff voting against union recognition, as did scepticism over the IWGB's abilities and messaging",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTDJ1MGtPOHU3WkxUOWQ4UG5sV2lIUC15NEtUMG8yQWZVc1NDNjNfelhUZnhxVWxPTHNTaGFFQXppSFljSnlUMjdYdzBUZzhEVGlaMGp3MjdQVFRqbU1WY0RCVktsUTNwenNsbWdtZFhrMk5qejczcGcxemtsVGFOSGthNm1TUUlDQkl3LTVSSF9Vb1h2VkZHWjZLT056TkQ3cUVaNTdteXlYQjJZNF9La2R6WVJxaVc5WndLclBUOS1MSUFlZWEzbWJkdGtZeHptWDFVdF9uY2gxTHROeThZaU9nVUFWRGE4b19BR0JqSTk0QlcyQ1NVVXF3T2pBS2F3RjhobzB2YzB3dVJibVV5VFVJeEhEc1dX?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-03T11:27:30+00:00",
+   "seen": "2026-12-03T11:41:47+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -172,6 +196,18 @@
    "via": "Google News",
    "published": "2026-12-03T11:17:03+00:00",
    "seen": "2026-12-03T11:21:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the hardest choices that shaped gta vi explained by its creators",
+   "title": "The hardest choices that shaped ‘GTA VI,’ explained by its creators",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcGRuUW5mRXdWNUY5RUV5OG5KUGU5THd3d3B1NkdTZWVZR2w0Wi0xOWpza25FbnU4YU9NeERLUzdOa19teUhpS0ZoVEVPV2tXWmY2U0ROYUNLMjEzZDRINDFsQTdxYmJTQV9pOHFsT01Mc2tyalcyR2JFNy14dVFzcXZaSld0VVRCMjN5aVBmVGdDREJIQTVzTlM5d2FEWWpaX3B5OHB0bHRWblNVeDUweVlQRS1adzZqb1pBcFBwUlFSdw?oc=5",
+   "outlet": "The Washington Post",
+   "via": "Google News",
+   "published": "2026-12-03T11:07:58+00:00",
+   "seen": "2026-12-03T11:41:47+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -594,6 +630,18 @@
    "seen": "2026-12-03T09:36:06+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "call of duty lost 56 percent of playstation players due to gta 6 launch analyst claims",
+   "title": "Call Of Duty Lost 56 Percent Of PlayStation Players Due To GTA 6 Launch, Analyst Claims",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3huLTBZaTBobzFqZTd1VWJLWGx4MGRBdHBuc2F3TGNBdlpzekloTk12VFc4UTRyZlFtbUJRVkR5bjFJT2h1VEhyQ3VCWXRUZWRuTTNfaGVOV0x2T1BJQ2lGd2o1XzlzVzNRV09sSXBYYms2aXR2U0tTWEpvNDZLRXp0SHI5RzFiR0VrUWd1VTJ5bjQ1a2hQbzhHamhzSEwwZ19ERkNQUGE4bzZwN3UxMTNhTk9xeUozdFhUZg?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-03T09:20:49+00:00",
+   "seen": "2026-12-03T11:41:47+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
