@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T14:07:46+00:00",
- "started": "2026-12-03T14:07:41+00:00",
+ "updated": "2026-12-03T14:12:48+00:00",
+ "started": "2026-12-03T14:12:44+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-03T14:07:42+00:00"
+   "checked": "2026-12-03T14:12:45+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 35,
-   "checked": "2026-12-03T14:07:42+00:00"
+   "hits": 34,
+   "checked": "2026-12-03T14:12:45+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-03T14:07:42+00:00"
+   "hits": 43,
+   "checked": "2026-12-03T14:12:46+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T14:07:43+00:00"
+   "checked": "2026-12-03T14:12:46+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T14:07:43+00:00"
+   "checked": "2026-12-03T14:12:46+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-03T14:07:43+00:00"
+   "checked": "2026-12-03T14:12:46+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-03T14:07:44+00:00"
+   "checked": "2026-12-03T14:12:47+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-03T14:07:44+00:00"
+   "hits": 8,
+   "checked": "2026-12-03T14:12:47+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T14:07:44+00:00"
+   "checked": "2026-12-03T14:12:47+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T14:07:45+00:00"
+   "checked": "2026-12-03T14:12:47+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-03T14:07:45+00:00"
+   "checked": "2026-12-03T14:12:47+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T14:07:46+00:00"
+   "checked": "2026-12-03T14:12:47+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T14:07:46+00:00"
+   "checked": "2026-12-03T14:12:47+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T14:07:46+00:00"
+   "checked": "2026-12-03T14:12:48+00:00"
   }
  },
  "items": [
+  {
+   "id": "murder suspect in east charlotte references gta vi according to court documents",
+   "title": "Murder suspect in East Charlotte references GTA VI according to court documents",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb044N3FiUjlfa0VKR2x6TzJSZ2dCeUJHTk1odk9yUm45cFFmOUU1enU5c21MV3FUN201VUJjaTZSZDBXbi0wUUloQzdRTEpzaDZYUHpHUVdydmdQa09OSktkRXowdHRSbEFjTG5HdUtsVEM4QkY3RXZnMGpBeXlVM1RTa3lrOXlnLVdVX0c2a19LQkQ2QzJrX0dlTENpaEkxQzJaMGlqRjBWUmlTQ3ViLUtJb3k?oc=5",
+   "outlet": "kyma.com",
+   "via": "Google News",
+   "published": "2026-12-03T14:07:43+00:00",
+   "seen": "2026-12-03T14:12:45+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "a new video from gta vi featuring dlss 5 neural rendering has sparked controversy among online users",
+   "title": "A new video from GTA VI featuring DLSS 5 neural rendering has sparked controversy among online users.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaURRR3pUZU5fR3lLbGJLTzlmRWhfVm42LXAwTTlkN1NrSXBrS0xMb2RSQlFrRjNBMkNMVEZ4TFhrS1VpZ3VMZTJYXzMzVXZjRGVRWmZ6NUtySC00ZUlVbmZISF9LbUhpWHk4TW9TZlktZDhFbGI0M2lnUjlUVXR5Nkl0eW55MndnN3Nna3Flc2Z6OHJLbWQ4U1ljc3BVQVI0UE9nODFFYnNXYXlRLUxsZGNYanRiZGxUd3c?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-03T14:05:01+00:00",
+   "seen": "2026-12-03T14:12:45+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "leonid legacy the creator of the fan made pc port of gta 6 has been arrested by german police",
    "title": "Leonid Legacy, the creator of the fan-made PC port of GTA 6, has been arrested by German police.",
@@ -114,6 +138,30 @@
    "seen": "2026-12-03T14:07:42+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 should you kill mendez or take the deal in protective custody",
+   "title": "GTA 6: Should You Kill Mendez Or Take The Deal In \"Protective Custody\"?",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CbktmS2JYVUQxRXdtVEZKSWNFUXJqZDRBU0I1SFJ2dElvMnNxR084REw3Vk1LZ1I0VG00X3d5d1VSUWtERldmcms1UEZ0eEpXY0twN3dMb1ZTS05iSnZzT1ZDWmFIQ3BaY1VlVzB4MHJES0U?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-03T14:00:55+00:00",
+   "seen": "2026-12-03T14:12:45+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "drake bieber and gta vi what canadians watched on youtube in 2026",
+   "title": "Drake, Bieber And GTA VI: What Canadians Watched On YouTube In 2026",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWpNUWE0ZUwwaG1vS0c0Ql84M29iblVWc05yVERBUUY4bGVxTG9OTzhIeEZVMERFVEF4S3JJTTRkUXkxMXVoZjBwRW5uQlV0OU5odk9sbWRPc2FLaktWQ3pRWmE2UjRqX3M3SlRXZmtWRi1JTWlkeUtVeHNVWkhoRFV3NDRiWjlBUHE3Z2l1akQtOC12Q1E?oc=5",
+   "outlet": "Complex",
+   "via": "Google News",
+   "published": "2026-12-03T14:00:04+00:00",
+   "seen": "2026-12-03T14:12:45+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
@@ -161,6 +209,18 @@
    "published": "2026-12-03T13:57:49+00:00",
    "seen": "2026-12-03T14:02:40+00:00",
    "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 soundtrack cost revealed as 17 leaked songs were cut",
+   "title": "GTA 6 soundtrack cost revealed as 17 leaked songs were cut",
+   "link": "https://www.dexerto.com/gta/gta-6-soundtrack-cost-revealed-as-17-leaked-songs-were-cut-3433673/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-03T13:56:04+00:00",
+   "seen": "2026-12-03T14:12:47+00:00",
+   "summary": "A new report has revealed the estimated cost of the Grand Theft Auto 6 soundtrack, but at least 15 songs didn’t make the final cut.",
    "topic": "News",
    "record": false
   },
@@ -895,6 +955,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "ps5 pro restock retailers where to buy the best console for gta 6",
+   "title": "PS5 Pro restock retailers: Where to buy the best console for GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81UUpXUERVa3d1NlpfWk92OUtkSzAxNjZpWUJmbFRPbGdJQlpKYmRoNm9wLXlNR3B5dTNpS2ZMTThHNVRSRUdUQm1SRkU5NW9oS3lmRlVVUnlsY3JjcGZ3R0d2YlJqYlEtcDAyczhoXzd5S25fZDBKX0E5T1Y?oc=5",
+   "outlet": "Mashable",
+   "via": "Google News",
+   "published": "2026-12-03T11:42:04+00:00",
+   "seen": "2026-12-03T14:12:45+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
   },
   {
    "id": "gta 6 this unusual trick makes winning races easier",
