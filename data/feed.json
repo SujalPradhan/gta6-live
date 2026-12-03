@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T10:11:22+00:00",
- "started": "2026-12-03T10:11:18+00:00",
+ "updated": "2026-12-03T10:16:25+00:00",
+ "started": "2026-12-03T10:16:21+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-03T10:11:18+00:00"
+   "checked": "2026-12-03T10:16:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 17,
-   "checked": "2026-12-03T10:11:19+00:00"
+   "hits": 39,
+   "checked": "2026-12-03T10:16:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 22,
-   "checked": "2026-12-03T10:11:19+00:00"
+   "hits": 38,
+   "checked": "2026-12-03T10:16:22+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T10:11:19+00:00"
+   "checked": "2026-12-03T10:16:23+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T10:11:20+00:00"
+   "checked": "2026-12-03T10:16:23+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-03T10:11:20+00:00"
+   "checked": "2026-12-03T10:16:23+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T10:11:20+00:00"
+   "checked": "2026-12-03T10:16:23+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-03T10:11:21+00:00"
+   "checked": "2026-12-03T10:16:23+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T10:11:21+00:00"
+   "checked": "2026-12-03T10:16:23+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T10:11:21+00:00"
+   "checked": "2026-12-03T10:16:24+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T10:11:22+00:00"
+   "checked": "2026-12-03T10:16:24+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T10:11:22+00:00"
+   "checked": "2026-12-03T10:16:25+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T10:11:22+00:00"
+   "checked": "2026-12-03T10:16:25+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T10:11:22+00:00"
+   "checked": "2026-12-03T10:16:25+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s critical acclaim is now official",
+   "title": "GTA 6's Critical Acclaim Is Now Official",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QVlZ1YzAyNUlrYWZpSmlMMzYzMjlMQklsd2FUeE9CNzVKNU9FWlZsTTVQNTVrSzZKZzRBSXlXdHFkYkdOclV1Z3lnUXd1dDU1RDZZZnM0YXVWaHByeG9SczFEZ0FoSWM4UFZBNk5TVjhja3JOS2UtTTByR00yQQ?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-03T10:10:49+00:00",
+   "seen": "2026-12-03T10:16:22+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 the game changer transforming the gaming world",
+   "title": "GTA 6: The Game Changer Transforming the Gaming World",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRWxqTG0zSXlwWXdFRmd0UmQ2ZjA4bl81ZHZTdXRSWS04aUxseFlPTmw3eE1lNnBSc1dDVGVtREZMSEZOUDV3NUNxMk1rQk42eWo4bl9LVDRMTjFHSlBGYTFqa0k2aTl6el9WaU1haTRRZmgtSnQ2TE5HcXNMMk1zZ1BTeUhpWk5VNUVuZUxERHJhUm1vWFFoZ3R3?oc=5",
+   "outlet": "Sakshi Post",
+   "via": "Google News",
+   "published": "2026-12-03T10:08:17+00:00",
+   "seen": "2026-12-03T10:16:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "where to sell jewellery in gta 6 explained",
    "title": "Where to sell jewellery in GTA 6 explained",
@@ -318,6 +342,18 @@
    "seen": "2026-12-03T08:35:36+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 reportedly spent up to 16 million on its soundtrack",
+   "title": "GTA 6 Reportedly Spent Up to $16 Million on Its Soundtrack",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGpsWDR4bXZQVVFCb0JBSHFiYkRPcWNYQ2IzUVh5R0VMR1NmWTM1MHZtanV6Q2hhTWMyYjF5VXBjQmFiTUtjekRMZlVBZzNMdnM5MmVxMDRCUWhYbVFEVG93WHZtS0xQdVdTTU1aS3hnYl9KQ1JSWjhPeWhPN0hOQUZJTEYtOTR4NTJRZG5BSURxTFhOZ19IQWtfdVRHZGZoelpZUHM4TQ?oc=5",
+   "outlet": "Unboxholics",
+   "via": "Google News",
+   "published": "2026-12-03T08:28:00+00:00",
+   "seen": "2026-12-03T10:16:22+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
