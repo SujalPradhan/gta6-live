@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T15:23:20+00:00",
- "started": "2026-12-03T15:23:17+00:00",
+ "updated": "2026-12-03T15:28:22+00:00",
+ "started": "2026-12-03T15:28:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-12-03T15:23:18+00:00"
+   "hits": 99,
+   "checked": "2026-12-03T15:28:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 18,
-   "checked": "2026-12-03T15:23:18+00:00"
+   "hits": 34,
+   "checked": "2026-12-03T15:28:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-03T15:23:18+00:00"
+   "hits": 43,
+   "checked": "2026-12-03T15:28:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T15:23:19+00:00"
+   "checked": "2026-12-03T15:28:19+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T15:23:19+00:00"
+   "checked": "2026-12-03T15:28:20+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-03T15:23:19+00:00"
+   "checked": "2026-12-03T15:28:20+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T15:23:19+00:00"
+   "checked": "2026-12-03T15:28:20+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T15:23:19+00:00"
+   "checked": "2026-12-03T15:28:20+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T15:23:19+00:00"
+   "checked": "2026-12-03T15:28:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T15:23:20+00:00"
+   "checked": "2026-12-03T15:28:21+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-03T15:23:20+00:00"
+   "checked": "2026-12-03T15:28:21+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T15:23:20+00:00"
+   "checked": "2026-12-03T15:28:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T15:23:20+00:00"
+   "checked": "2026-12-03T15:28:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T15:23:20+00:00"
+   "checked": "2026-12-03T15:28:22+00:00"
   }
  },
  "items": [
+  {
+   "id": "an unofficial gta 6 pc port just ended in the most gta way possible",
+   "title": "An Unofficial GTA 6 PC Port Just Ended In The Most GTA Way Possible",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXNzc0w4YVZQU2NsS0NGUy1rOWlRamZmR01YZ2hvR1BWdTJWdnJGNWZPY3RyNFB6ZzMzOG5JWWNsdm83clBRNDdIdmN4SEFfcE1raEhXbVYtTWdkT2toT3pKSGpiUG5lTFloaFdqUk1vWnBPRmFLb24yVXlJQVlSVk0xR1VwUGR2cGJVb0ZOanpWdEhNS28yRG8xZElfZw?oc=5",
+   "outlet": "DualShockers",
+   "via": "Google News",
+   "published": "2026-12-03T15:21:00+00:00",
+   "seen": "2026-12-03T15:28:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 chatfield storage logistics illegal operation walkthrough all key valuables",
+   "title": "GTA 6: Chatfield Storage & Logistics | Illegal Operation Walkthrough & All Key Valuables",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZXp0NFRnUWdXM3BtQ2NGczk2a281MFNIb3VfUDdjNjB6SVpTbnRGeGJEQXZQTEplQ0tXLTdERW9sNU5JRFgzaFJMeTV1QjFoZXdfa3dGWjhGbkM3MHdZS0tWUGVnd0hZQ0tOekpzVkFBazA5QnlHdDA4bEh1bWRTTThzUEhjZnhabjRvdFRFcXRKTXNUUkt1UWJvaTR0dmRMLXNLTDJoVkgxeHVh?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-03T15:18:28+00:00",
+   "seen": "2026-12-03T15:28:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi pc when fans can do the pros work",
+   "title": "GTA VI PC: When fans can do the pros’ work",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OcGU4cHVDUXRZLVZMX19IbkQ5Mk43cFRSZEtFU1hYQ2ZSNHA2TjI5cUpmeVhHVWlERmcxeXdiVzFsMVlkTVA0VDdyLXlhdHFQbEJ2dlowM2RMeDVmUkFXdzZJMzhna2Y0N3ZmRGhPalg?oc=5",
+   "outlet": "GamesBeat",
+   "via": "Google News",
+   "published": "2026-12-03T15:18:11+00:00",
+   "seen": "2026-12-03T15:28:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "g shock s most iconic watch gets an eye catching gta 6 coded reissue",
    "title": "G-Shock’s Most Iconic Watch Gets an Eye-Catching GTA 6-Coded Reissue",
@@ -112,6 +148,30 @@
    "via": "Google News",
    "published": "2026-12-03T15:17:25+00:00",
    "seen": "2026-12-03T15:23:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 vespucci mansion illegal operation walkthrough all key valuables",
+   "title": "GTA 6: Vespucci Mansion | Illegal Operation Walkthrough & All Key Valuables",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUkNJSjVIZFZaSUFVbEJYVk9QQm1kcjZHRkxVdW1SNkFPSUlQWmJONkZIRXZKajNUX1BldHZBak1kNmkxUHJsak4zbTNTLTU5YkgyOEFJSW5zblVqbUlGOERucTgtb3RLTTBsQjdGVWNsMnJHZk5PdmpySm1lV21pUFlaT0YwRm5BcjdNbDJxdnVCdEdnMVU1YmpnclMyUQ?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-03T15:16:43+00:00",
+   "seen": "2026-12-03T15:28:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 slator towing inc illegal operation walkthrough all key valuables",
+   "title": "GTA 6: Slator Towing Inc | Illegal Operation Walkthrough & All Key Valuables",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclRBdTZBaTdOREtXNWxjN2dDbjBjbE16cjExZUhQeTJqSURsaUFLQ2xVbzl1U1JtSWdoU001VW5yR1U4bjdlSXNaYzNaWnJTLTZBRWV4dG1zUDU4MjdtLURTMEJoN3Z1WFBLVmZNYVhQVEZtcTdZVTI3YmhnUU9pRjNKbS1jVG1pd1ZBYks5X2hWOHVjdk5uSzBqd2FRM3M?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-03T15:15:56+00:00",
+   "seen": "2026-12-03T15:28:18+00:00",
    "summary": "",
    "topic": "News",
    "record": false
