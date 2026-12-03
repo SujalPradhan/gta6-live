@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T23:31:08+00:00",
- "started": "2026-12-03T23:31:04+00:00",
+ "updated": "2026-12-03T23:36:10+00:00",
+ "started": "2026-12-03T23:36:06+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-03T23:31:05+00:00"
+   "checked": "2026-12-03T23:36:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 23,
-   "checked": "2026-12-03T23:31:05+00:00"
+   "hits": 22,
+   "checked": "2026-12-03T23:36:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-03T23:31:06+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-03T23:36:08+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T23:31:06+00:00"
+   "checked": "2026-12-03T23:36:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T23:31:06+00:00"
+   "checked": "2026-12-03T23:36:08+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-03T23:31:06+00:00"
+   "checked": "2026-12-03T23:36:08+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T23:31:07+00:00"
+   "checked": "2026-12-03T23:36:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T23:31:07+00:00"
+   "checked": "2026-12-03T23:36:09+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T23:31:07+00:00"
+   "checked": "2026-12-03T23:36:09+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T23:31:08+00:00"
+   "checked": "2026-12-03T23:36:09+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T23:31:08+00:00"
+   "checked": "2026-12-03T23:36:10+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T23:31:08+00:00"
+   "checked": "2026-12-03T23:36:10+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T23:31:08+00:00"
+   "checked": "2026-12-03T23:36:10+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T23:31:08+00:00"
+   "checked": "2026-12-03T23:36:10+00:00"
   }
  },
  "items": [
+  {
+   "id": "justice bring grand theft auto vi to life with two new tracks from their massive electronic score",
+   "title": "Justice Bring ‘Grand Theft Auto VI’ to Life With Two New Tracks From Their Massive Electronic Score",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQU3FHbGtsVDl5TUhfZnJzalR5LTZBZDk0M1ZfUWZxQjYwbFA3Q3dra3lZaWNhS0RId2V1LU1BcXVYYzBnQ1ctdTV6ZGxTc1d4TWQ2V2dwM3o2T0hEUV9TTXk5SXVOMVpJa255YktBN285Z1Y5YlRvaXBpVUh2TXdvM2tudXlLNnB4WEM0djYxdEFraWl6aGd2SzljbTNBWGQyVnZPSkk5dVNvdTFhSEpFWE9lb09DRDg1VjFtbGF1MUg4WHZrS3BVdnBTS2xQdnczaG1fcDB3?oc=5",
+   "outlet": "That Eric Alper",
+   "via": "Google News",
+   "published": "2026-12-03T23:26:07+00:00",
+   "seen": "2026-12-03T23:36:07+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "while issuing takedowns against thousands of unofficial gta 6 port projects online take two casually confirmed its own commercial release of",
    "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
@@ -153,6 +165,18 @@
    "record": false
   },
   {
+   "id": "gta 6 and the stocks fighting for your time",
+   "title": "GTA 6 and the stocks fighting for your time",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tMTZvUzJSVlBVYXZEMVF4YkV4WlA3REU1a050Z2FDd3ZtTVpRM2Q1N3Zfcm5ZZUI2LUpSVDNVbFZwN2lTdzNRQnAyR0U0RHZyaXhVTUx6T0dmWGczbWIwYjNvMThiTFJmZEN5QWtaU3QxTzViajg0b0w2NGVjdw?oc=5",
+   "outlet": "Simply Wall St",
+   "via": "Google News",
+   "published": "2026-12-03T23:00:00+00:00",
+   "seen": "2026-12-03T23:36:08+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
    "id": "here s why gta 6 s casinos are locked and prohibit you from gambling",
    "title": "Here's Why GTA 6's Casinos Are Locked and Prohibit You From Gambling",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmVJeXBFVk1TUWtMU0VxeDZxMGQ3bDgxcVFXSGpyVHR4MEx5a1dZUE01ZWVWS0Exb3RKa1pTMmNJREhFRGo0azA5RnhCSlBiaVl6Um9WX2t0TEhMNVhOUW5ieDBFX2h1YXpQMlctN29jLWprWU1DM0hTZ2hfdlJXVmRLS0ZKNkVYTFg3V1EyWWxsOUYzbFdTNzkzZXFTYW4yN0dF?oc=5",
@@ -160,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-03T22:57:51+00:00",
    "seen": "2026-12-03T23:01:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "all radio station songs in gta 6",
+   "title": "All Radio Station Songs In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6QjJmaVktT25RbWFoSm85TlVjM0MxNDBfMzB0eGpnSEJkZXVaWUFuMTVVRDEtUE1YWVBEOWZ4dTEwdnVFUlZvc3BoVExzNmEzTmFEcWpxWUZ3elozdjE4S2pvbUZRTzQ?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-03T22:48:17+00:00",
+   "seen": "2026-12-03T23:36:07+00:00",
    "summary": "",
    "topic": "News",
    "record": false
