@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T22:20:44+00:00",
- "started": "2026-12-03T22:20:41+00:00",
+ "updated": "2026-12-03T22:25:49+00:00",
+ "started": "2026-12-03T22:25:45+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-03T22:20:42+00:00"
+   "checked": "2026-12-03T22:25:46+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-03T22:20:42+00:00"
+   "checked": "2026-12-03T22:25:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-03T22:20:42+00:00"
+   "hits": 45,
+   "checked": "2026-12-03T22:25:47+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T22:20:43+00:00"
+   "checked": "2026-12-03T22:25:47+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T22:20:43+00:00"
+   "checked": "2026-12-03T22:25:47+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-03T22:20:43+00:00"
+   "checked": "2026-12-03T22:25:48+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T22:20:43+00:00"
+   "checked": "2026-12-03T22:25:48+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T22:20:43+00:00"
+   "checked": "2026-12-03T22:25:48+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T22:20:43+00:00"
+   "checked": "2026-12-03T22:25:48+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T22:20:44+00:00"
+   "checked": "2026-12-03T22:25:49+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T22:20:44+00:00"
+   "checked": "2026-12-03T22:25:49+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T22:20:44+00:00"
+   "checked": "2026-12-03T22:25:49+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T22:20:44+00:00"
+   "checked": "2026-12-03T22:25:49+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T22:20:44+00:00"
+   "checked": "2026-12-03T22:25:49+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 tops famitsu japan sales chart for a second week",
+   "title": "GTA 6 Tops Famitsu Japan Sales Chart for a Second Week",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1VU5vX3pBeWRNZ2JnYXJoUllaYjFXRW90dF9OdW1YWVZUWUI1SzFucHhlNHljZnhGM2tQbGFnSnZkdzBoOGFKWWRuN2VUM1lWNnBtV0xDRXlQYk8zVE1VbXFyY25SaXFYUEhvNk1MSGVvd1U?oc=5",
+   "outlet": "Insider Gaming",
+   "via": "Google News",
+   "published": "2026-12-03T22:23:15+00:00",
+   "seen": "2026-12-03T22:25:47+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
+  },
+  {
+   "id": "gta 6 cut call of duty and cyberpunk players in half",
+   "title": "‘GTA 6’ Cut ‘Call of Duty’ and ‘Cyberpunk’ Players in Half",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV0JVV0Rta0xkZGI1elNSeUdDUW96OWpQZy1IX2U0RlFzMFR5MmZidHh5dHdqMkJQS2hRNGdLZTllRXY5bHQ0cmo5c1YwWk0tMENWWnZmSE9wS2pQVk5jMFVZVGpUYlJZb0JULXVSRVlnU3RtUUZDeGxIamczYzNhMzRjMUFINkh1TjZPcVY3VEJ0V0l3NWk3U3NCSXhxaVJTS3kzaHo3RVJ2NmVEdVZSWnNTYnA3Sm1CMVlMSWl3QWRaQ3VmbHgyNHZ3NWp2ZW5tWncxeW1n?oc=5",
+   "outlet": "Forbes",
+   "via": "Google News",
+   "published": "2026-12-03T22:16:22+00:00",
+   "seen": "2026-12-03T22:25:46+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "your neighbor was in gta vi",
    "title": "Your neighbor was in GTA VI",
