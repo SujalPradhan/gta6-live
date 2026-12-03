@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T11:16:47+00:00",
- "started": "2026-12-03T11:16:45+00:00",
+ "updated": "2026-12-03T11:21:56+00:00",
+ "started": "2026-12-03T11:21:53+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-03T11:16:45+00:00"
+   "checked": "2026-12-03T11:21:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 34,
-   "checked": "2026-12-03T11:16:46+00:00"
+   "checked": "2026-12-03T11:21:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 23,
-   "checked": "2026-12-03T11:16:46+00:00"
+   "hits": 40,
+   "checked": "2026-12-03T11:21:54+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T11:16:46+00:00"
+   "checked": "2026-12-03T11:21:54+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T11:16:46+00:00"
+   "checked": "2026-12-03T11:21:55+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-03T11:16:46+00:00"
+   "checked": "2026-12-03T11:21:55+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T11:16:46+00:00"
+   "checked": "2026-12-03T11:21:55+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-03T11:16:46+00:00"
+   "checked": "2026-12-03T11:21:55+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T11:16:46+00:00"
+   "checked": "2026-12-03T11:21:55+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T11:16:47+00:00"
+   "checked": "2026-12-03T11:21:55+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-03T11:16:47+00:00"
+   "checked": "2026-12-03T11:21:56+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T11:16:47+00:00"
+   "checked": "2026-12-03T11:21:56+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T11:16:47+00:00"
+   "checked": "2026-12-03T11:21:56+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T11:16:47+00:00"
+   "checked": "2026-12-03T11:21:56+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 is the best selling physical title in the us for 2026 despite no disc",
+   "title": "GTA 6 is the Best-Selling Physical Title in the US for 2026, Despite No Disc",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdEYwSTd6bUFzcXk5TmUwTV8zQU1ZZ2hhOXlIZ29SZUVCSjF1dk1UVmc2R0pKWUpMcWQwbEZKeEw0UDM0WVJCaTJlN3ZpXy1reXBYdzBVamVBWDJRSWJYd2Y4OENZSHhwVnJHT3NrQ1RxYWx2eExZX1RkT1dkdHBXclBxTEM5UENjRGh4dnM1alY3cldxUVl0cjgzMW92U0k?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-03T11:17:03+00:00",
+   "seen": "2026-12-03T11:21:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "why is the gta 6 casino locked rockstar reveals reason",
    "title": "Why is the GTA 6 casino locked? Rockstar reveals reason",
@@ -148,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-03T11:00:45+00:00",
    "seen": "2026-12-03T11:06:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "playstation 5 native frame generation enhances grand theft auto vi on jailbroken systems with on the fly 40 to 120 30 to 60 fps switch and r",
+   "title": "PlayStation 5 Native Frame Generation Enhances Grand Theft Auto VI On Jailbroken Systems With On-the-Fly 40 to 120, 30 to 60 FPS Switch And Resolution Options",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOREktTTM2Qm1LMGw2eElPZ2NOT0xiRV8yZVRMbGVMMFp0THlGSE81S0tWSFN3bjFQN0xuOE9hNGJaVUNVZFI3R184VGpiazM3cVpiZzB2LVpoQ2xqNVg5TkZHQkVjOEQ5YzBZSEViM0VaTmhUREktNDNhSzRPdkRCdWp1aWhlZmd6MXd5ZzlIYllwaDk0T1VtTk8yWHZ3bzNZbHg00gGoAUFVX3lxTFBYeUJUMndqdUQzVEMwTzhkbnBuU2xfTURpNEZVUjQ4NlFNRjhmUXJWUmhxcUt1SUkta09acElueUZFZHlWcXBKTkw4djlTb01OMElRVUFzdzIzRXJyTGJLamFTWWl0OHc3NjRMTkVVaHItWnNWdVJGY3Fic2lYNTlFVm1PYnRWNnFYUFdVUTZFWVZjRWRFbE9pSVhtQ25KWHlia1M5UEVLeg?oc=5",
+   "outlet": "Wccftech",
+   "via": "Google News",
+   "published": "2026-12-03T11:00:16+00:00",
+   "seen": "2026-12-03T11:21:53+00:00",
    "summary": "",
    "topic": "News",
    "record": false
