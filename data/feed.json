@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T11:26:45+00:00",
- "started": "2026-12-03T11:26:42+00:00",
+ "updated": "2026-12-03T11:31:49+00:00",
+ "started": "2026-12-03T11:31:46+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-03T11:26:42+00:00"
+   "checked": "2026-12-03T11:31:46+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 16,
-   "checked": "2026-12-03T11:26:43+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-03T11:31:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 26,
-   "checked": "2026-12-03T11:26:43+00:00"
+   "hits": 41,
+   "checked": "2026-12-03T11:31:47+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T11:26:43+00:00"
+   "checked": "2026-12-03T11:31:47+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T11:26:43+00:00"
+   "checked": "2026-12-03T11:31:47+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-03T11:26:44+00:00"
+   "checked": "2026-12-03T11:31:47+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T11:26:44+00:00"
+   "checked": "2026-12-03T11:31:48+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-03T11:26:44+00:00"
+   "checked": "2026-12-03T11:31:48+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 4,
-   "checked": "2026-12-03T11:26:44+00:00"
+   "hits": 3,
+   "checked": "2026-12-03T11:31:48+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T11:26:44+00:00"
+   "checked": "2026-12-03T11:31:48+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-03T11:26:44+00:00"
+   "checked": "2026-12-03T11:31:48+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T11:26:45+00:00"
+   "checked": "2026-12-03T11:31:48+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T11:26:45+00:00"
+   "checked": "2026-12-03T11:31:49+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T11:26:45+00:00"
+   "checked": "2026-12-03T11:31:49+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 criticism is completely wrong here s why",
+   "title": "GTA 6 criticism is completely wrong - here's why",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80S1B5SFhCTWFsdHFINXV2YVV5TDJLRkc4TExyVVV0ZWpWUTM5RkdLa3BLQ0ZiTEJpUmhOQ2ZZdnVNTEprWDRodkpPZ1lKc09VWTJwYy1TNHRwbGU0Rkdod3R5Vmx4LUphTkQ5dFhYU0hmdw?oc=5",
+   "outlet": "Indy100",
+   "via": "Google News",
+   "published": "2026-12-03T11:29:52+00:00",
+   "seen": "2026-12-03T11:31:46+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "what is the safe code for la cascara motel lieutenant room in gta 6",
+   "title": "What is the safe code for La Cascara Motel Lieutenant Room in GTA 6?",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-03T11:22:51+00:00",
+   "seen": "2026-12-03T11:31:48+00:00",
+   "summary": "La Cascara Motel has a safe on the top floor, in the Lieutenant Room",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 s abandoned research base hides a secret weapon and a terrifying surprise",
    "title": "GTA 6's abandoned research base hides a secret weapon and a terrifying surprise",
@@ -124,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-03T11:21:10+00:00",
    "seen": "2026-12-03T11:26:42+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 ascot paragon location",
+   "title": "GTA 6 Ascot Paragon location",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGTEdTVEpjX0ppVHJyeFVrYmpfN1A5dEZrMC05QVBQYmdFQXA2ZkI3SWY0d0dlVml2NzQ4dDNfc0JQd3BaSHdMb1h4M19YSzBlWXd1a21HRldqOXN6WVhMZjc4U0M?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-03T11:20:00+00:00",
+   "seen": "2026-12-03T11:31:46+00:00",
    "summary": "",
    "topic": "News",
    "record": false
