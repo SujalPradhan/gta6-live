@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T20:55:16+00:00",
- "started": "2026-12-03T20:55:13+00:00",
+ "updated": "2026-12-03T21:00:19+00:00",
+ "started": "2026-12-03T21:00:15+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-03T20:55:13+00:00"
+   "checked": "2026-12-03T21:00:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 33,
-   "checked": "2026-12-03T20:55:13+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-03T21:00:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-03T20:55:14+00:00"
+   "hits": 45,
+   "checked": "2026-12-03T21:00:16+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T20:55:14+00:00"
+   "checked": "2026-12-03T21:00:17+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T20:55:14+00:00"
+   "checked": "2026-12-03T21:00:17+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-03T20:55:14+00:00"
+   "checked": "2026-12-03T21:00:17+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T20:55:15+00:00"
+   "checked": "2026-12-03T21:00:17+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T20:55:15+00:00"
+   "checked": "2026-12-03T21:00:18+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T20:55:15+00:00"
+   "checked": "2026-12-03T21:00:18+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T20:55:15+00:00"
+   "checked": "2026-12-03T21:00:18+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T20:55:16+00:00"
+   "checked": "2026-12-03T21:00:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T20:55:16+00:00"
+   "checked": "2026-12-03T21:00:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T20:55:16+00:00"
+   "checked": "2026-12-03T21:00:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T20:55:16+00:00"
+   "checked": "2026-12-03T21:00:19+00:00"
   }
  },
  "items": [
+  {
+   "id": "how to get the good ending in gta 6",
+   "title": "How to get the good ending in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSC1lSEFBWWNGOUtTN2Y2dEg3Xy1OenlMTFNFTWlsSWx1eGRWNkpjUDZBb0JfV20tTUpJWkhlQXNFYlN2OUliTWxaaHdFakdzMnFONFFVb2JURXE3VlFQMUhTdHlGWnV2cHljOE9vLWhHR3kwc3BsSnNscEk2VUlhUWZTOA?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-12-03T20:54:41+00:00",
+   "seen": "2026-12-03T21:00:16+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 how to get jason s vapid ganado back",
    "title": "GTA 6: How to Get Jason's Vapid Ganado Back",
@@ -304,6 +316,18 @@
    "via": "Google News",
    "published": "2026-12-03T19:46:51+00:00",
    "seen": "2026-12-03T20:30:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why can t you enter casinos in gta 6 rockstar explains why the doors are locked",
+   "title": "Why can’t you enter casinos in GTA 6? Rockstar explains why the doors are locked",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQnQtYlJWLS1YbkctSnVkbXVpdjRFa25fdjA0WE10cW1uSHNCODJWekFEdENuRi03NzEtVGg5VHl4MmhRTFdOaEdfM3QtMlpfUllMakRkQ1VYZG4zSkJ0c2dwUlBPMkhJbmJxR1l4ODJqSmFRcHRDTXhISDEtcDgxa09kTWhuMnZ6WjFSdEFSUzRrUjNUWk5rVW5LcjNSYUloN2tIejlvTldHNFlNVV9SM21tMldBZzA1Uno4LUtNVVhpVWVwRmpsT0JhSdIBywFBVV95cUxQQnQtYlJWLS1YbkctSnVkbXVpdjRFa25fdjA0WE10cW1uSHNCODJWekFEdENuRi03NzEtVGg5VHl4MmhRTFdOaEdfM3QtMlpfUllMakRkQ1VYZG4zSkJ0c2dwUlBPMkhJbmJxR1l4ODJqSmFRcHRDTXhISDEtcDgxa09kTWhuMnZ6WjFSdEFSUzRrUjNUWk5rVW5LcjNSYUloN2tIejlvTldHNFlNVV9SM21tMldBZzA1Uno4LUtNVVhpVWVwRmpsT0JhSQ?oc=5",
+   "outlet": "Clarin.com",
+   "via": "Google News",
+   "published": "2026-12-03T19:33:48+00:00",
+   "seen": "2026-12-03T21:00:16+00:00",
    "summary": "",
    "topic": "News",
    "record": false
