@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T07:45:23+00:00",
- "started": "2026-12-03T07:45:19+00:00",
+ "updated": "2026-12-03T07:50:32+00:00",
+ "started": "2026-12-03T07:50:29+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-03T07:45:20+00:00"
+   "checked": "2026-12-03T07:50:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 22,
-   "checked": "2026-12-03T07:45:20+00:00"
+   "hits": 21,
+   "checked": "2026-12-03T07:50:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2026-12-03T07:45:20+00:00"
+   "hits": 23,
+   "checked": "2026-12-03T07:50:30+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T07:45:21+00:00"
+   "checked": "2026-12-03T07:50:30+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T07:45:21+00:00"
+   "checked": "2026-12-03T07:50:31+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-03T07:45:21+00:00"
+   "checked": "2026-12-03T07:50:31+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-03T07:45:22+00:00"
+   "checked": "2026-12-03T07:50:31+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-03T07:45:22+00:00"
+   "checked": "2026-12-03T07:50:31+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T07:45:22+00:00"
+   "checked": "2026-12-03T07:50:31+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T07:45:22+00:00"
+   "checked": "2026-12-03T07:50:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T07:45:23+00:00"
+   "checked": "2026-12-03T07:50:32+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T07:45:23+00:00"
+   "checked": "2026-12-03T07:50:32+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T07:45:23+00:00"
+   "checked": "2026-12-03T07:50:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T07:45:23+00:00"
+   "checked": "2026-12-03T07:50:32+00:00"
   }
  },
  "items": [
+  {
+   "id": "bond news draws nearly 1 15m uk page views edging gta vi s 930 000",
+   "title": "Bond news draws nearly 1.15m UK page views, edging GTA VI's 930,000",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWnpTSEZ1aGx1Q09fbVJnaEljNXV3WEt0YjVBX1BZWVdsMFl2aTZhOGRtYWg5cHVUUXpfd0lBZUlnWXB2TWdjYXQxV0N6dUNGTTN3Ym9OOXZ6OElkMUw4SDNlYnhab0VEd253anhrTEoyS3o1U3Z4YUhUX2NrWFlSV19TUW9WQ2Q5a1g4?oc=5",
+   "outlet": "PPC Land",
+   "via": "Google News",
+   "published": "2026-12-03T07:43:33+00:00",
+   "seen": "2026-12-03T07:50:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi beats zelda s 2023 us physical launch 0 totals",
    "title": "GTA VI Beats Zelda’s 2023 US Physical Launch, 0 Totals",
