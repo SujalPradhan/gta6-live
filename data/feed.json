@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T16:28:41+00:00",
- "started": "2026-12-03T16:28:37+00:00",
+ "updated": "2026-12-03T16:33:44+00:00",
+ "started": "2026-12-03T16:33:40+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,149 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-03T16:28:38+00:00"
+   "checked": "2026-12-03T16:33:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 17,
-   "checked": "2026-12-03T16:28:38+00:00"
+   "hits": 33,
+   "checked": "2026-12-03T16:33:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-03T16:28:39+00:00"
+   "hits": 23,
+   "checked": "2026-12-03T16:33:41+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T16:28:39+00:00"
+   "checked": "2026-12-03T16:33:41+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T16:28:39+00:00"
+   "checked": "2026-12-03T16:33:41+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-03T16:28:39+00:00"
+   "checked": "2026-12-03T16:33:42+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-03T16:28:40+00:00"
+   "checked": "2026-12-03T16:33:42+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T16:28:40+00:00"
+   "checked": "2026-12-03T16:33:42+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T16:28:40+00:00"
+   "checked": "2026-12-03T16:33:42+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T16:28:40+00:00"
+   "checked": "2026-12-03T16:33:43+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-03T16:28:40+00:00"
+   "checked": "2026-12-03T16:33:43+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T16:28:40+00:00"
+   "checked": "2026-12-03T16:33:43+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
-   "hits": 0,
-   "checked": "2026-12-03T16:28:40+00:00"
+   "hits": 1,
+   "checked": "2026-12-03T16:33:44+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T16:28:40+00:00"
+   "checked": "2026-12-03T16:33:44+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi didn t empty the office but video games are changing how gen z sees work",
+   "title": "GTA VI Didn’t Empty the Office. But Video Games Are Changing How Gen Z Sees Work",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUnBaY0JRX0pNVXFKM1FNcFdQV1JpMW82R2pUOWR2Wk5OSGNOcVVPemlZRERQc1BfZ0JQR0FIMm1sRFNleUlidHd3STJ1N0NVN0x4U3ZQa0ZhR3JwNlFsa3NuLXlWM0JkV1VYQ2xXYkFpOUNOVXdwRHZGdGNhTG9oN0hBQS0yNWxMaW9MM2dJQ0Q3c01LOFZqdGVlSjFoaFRWYWFMWHZidGVzRlVLZDhDZHRJSXprQ3ZMcXNyZnp3?oc=5",
+   "outlet": "www.inc.com",
+   "via": "Google News",
+   "published": "2026-12-03T16:31:57+00:00",
+   "seen": "2026-12-03T16:33:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find the buckingham windsor drop in gta 6 explained",
+   "title": "Where to find the Buckingham Windsor Drop in GTA 6 explained",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTDQyTzVVN0IxRlZWUDlidEg5UzRYZEM5UVpQbEdYRDhZanRTbXFsZllTY2tqa1FWMXJGUWxsamZwNVVXS2FTVWR0VUlyN2loLVdETGZhNmQtOWpfbDFYemJCQ2gzT3I3TTd0emoxSFBTUHhlVzBOZ0FINGxmbTBMU0lpeEFuSkRWWUlJLQ?oc=5",
+   "outlet": "Radio Times",
+   "via": "Google News",
+   "published": "2026-12-03T16:31:24+00:00",
+   "seen": "2026-12-03T16:33:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s biggest secret was staring us in the face the whole time",
+   "title": "GTA 6’s Biggest Secret Was Staring Us In The Face The Whole Time",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY2pLTFB2TnZuT0dZYkhWVlhxT1ZOaFNMMXQ5dGVaT3BzODBWdXRMbnk5UGlNd2VmaFJwSG5aOFBhVGZJZHRyYnV0SmR2bnRhcmMxY2RkdUF6cjJxdl9XemNCc0h3S0RYSm1iN1dqZVk2bTViaU50eWFsQkYxOU1XdVM3T3g1bjJkUV9vaUFDcGw?oc=5",
+   "outlet": "Kotaku",
+   "via": "Google News",
+   "published": "2026-12-03T16:30:08+00:00",
+   "seen": "2026-12-03T16:33:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 unique npc count revealed and it s insane",
+   "title": "GTA 6 unique NPC count revealed, and it’s insane!",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOEloX3hwbU04RC0yZWNsS3JqZUdTaVI3XzA5eVFUSFU2UkV4dWVQUjdmTlZfSTM5cWE1TWJvWmpXaTMtSjRFaTVWOTJBY2xjai16MXdFTlB1XzBHOFRWZm9CY3Q4UWloV0hvdDVHaXdzX181ZGZmeWxXb0YzZW9Ld1NUZTJWdTBCczBQQXREOS1qaHAycGZR?oc=5",
+   "outlet": "Notebookcheck",
+   "via": "Google News",
+   "published": "2026-12-03T16:28:00+00:00",
+   "seen": "2026-12-03T16:33:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "jealous of gta 6 s lucia freeloading brother drama savage father in law showdown",
    "title": "Jealous of GTA 6's Lucia, Freeloading Brother Drama & Savage Father-in-Law Showdown!",
