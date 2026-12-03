@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T10:31:27+00:00",
- "started": "2026-12-03T10:31:23+00:00",
+ "updated": "2026-12-03T10:36:27+00:00",
+ "started": "2026-12-03T10:36:24+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,149 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-03T10:31:23+00:00"
+   "checked": "2026-12-03T10:36:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-03T10:31:24+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 37,
+   "checked": "2026-12-03T10:36:25+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-03T10:31:24+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 39,
+   "checked": "2026-12-03T10:36:25+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T10:31:25+00:00"
+   "checked": "2026-12-03T10:36:25+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T10:31:25+00:00"
+   "checked": "2026-12-03T10:36:26+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-03T10:31:25+00:00"
+   "checked": "2026-12-03T10:36:26+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T10:31:26+00:00"
+   "checked": "2026-12-03T10:36:26+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-03T10:31:26+00:00"
+   "checked": "2026-12-03T10:36:26+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T10:31:26+00:00"
+   "checked": "2026-12-03T10:36:26+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T10:31:26+00:00"
+   "checked": "2026-12-03T10:36:27+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T10:31:27+00:00"
+   "checked": "2026-12-03T10:36:27+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T10:31:27+00:00"
+   "checked": "2026-12-03T10:36:27+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T10:31:27+00:00"
+   "checked": "2026-12-03T10:36:27+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T10:31:27+00:00"
+   "checked": "2026-12-03T10:36:27+00:00"
   }
  },
  "items": [
+  {
+   "id": "a gta vi port dev has been arrested for exploiting a vulnerability in claude opus 5 5",
+   "title": "A GTA VI port dev has been arrested for exploiting a vulnerability in Claude Opus 5.5",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUxZMmpybFNJcHFuMHc5dTc5NjY4bjlxRkR2eVNCT0x5eHVqVlU4MUZrUmJ3RFBoNmFJY19vcFRSTzRjaE9nalFnTUFIRzgtTEpnVjI4UUI1QnZnb2ptWGpuUTRpQ1M1bnFrSGZBZ2ZqSV9IOGtjWEN1MlhMTGJVNzhlOElSX19ZTHlESUtSbEduVVUyWWZDa0hpYUh6d2lzUEI4aW1QNU0tMVVyTmszRHJxTWZqLTVmVS1WdTN4MGhhZ3Z5NXRVdEI4b2NPdzJu?oc=5",
+   "outlet": "Instant Gaming News",
+   "via": "Google News",
+   "published": "2026-12-03T10:33:11+00:00",
+   "seen": "2026-12-03T10:36:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 boosted gta 5 steam players by 70 red dead redemption 2 players by 100",
+   "title": "GTA 6 boosted GTA 5 Steam players by +70%, Red Dead Redemption 2 players by +100%",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNXzh4OTF5a1o5T2tSMU9iRzF3VUhFdDA4OW5CQ3hudXZHU1VwOGpxa1R1QmI3dUZzV1liYzhVb3JXYWdyRFhzYVdPMklOVlZiUHZxajhRQmlUN3NCLU5PSmNBTmxfMEJxWVB0UnlWZC0yUU4xeWVxSlluWU94QnJEWUVFLUcxMTNxOWlaX3RvTnVhRkFoS3c3VzNrVUhmUGExanF1UkNHNnFhdVJ3WDUzTGlUREV4VU9CUU5CNUNiTklPQU1KXzZTVEFtZUhXWDhScFRmU2dBRS1ZdFZGNWFuM2dWRFJWdw?oc=5",
+   "outlet": "TweakTown",
+   "via": "Google News",
+   "published": "2026-12-03T10:29:03+00:00",
+   "seen": "2026-12-03T10:36:24+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 scores biggest us boxed launch since zelda but has no disc",
+   "title": "GTA 6 scores biggest US boxed launch since Zelda—but has no disc",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUVYyRjY4RXhrSXR3WUZlZ2hRTm9NejBBeEV0NlhMU1BkUnRTYnBWVldhLUJuRndnY3gyaER6WTZ1NFVBQjFaNkZZQUNkSWlSZW9TazdDQzhqRUdWcndLQ0hSbXF3SkRfZURtalg4eUZtY0tfcFdtUEJxanhLQjFvQnFqZUdiTXdZSHItT290eWJmYUNfVmFndlZ2eGp0dw?oc=5",
+   "outlet": "Softonic",
+   "via": "Google News",
+   "published": "2026-12-03T10:25:56+00:00",
+   "seen": "2026-12-03T10:36:25+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": true
+  },
+  {
+   "id": "rhian sugden would play gta 6 over sex promises more cleavage on twitch",
+   "title": "Rhian Sugden would play GTA 6 over sex – promises 'more cleavage' on Twitch",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05MWV2VzhrbjZCWlZWcmNsanJJTnotNG8yemRGbFN6bFAzZS1VTGFqZVVnRE1IU1lsVXpfYkJOQ1B4Zzh3NDhfbll2R3RLVjQxOU1laDhQcl9TY2o3R1M5RThUMWpnWWNfNVZ6YlUtcFpEQjZqRnRUSFI0elM?oc=5",
+   "outlet": "Daily Star",
+   "via": "Google News",
+   "published": "2026-12-03T10:21:00+00:00",
+   "seen": "2026-12-03T10:36:25+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
   {
    "id": "rockstar says they considered third gta 6 character but he was scrapped pretty early",
    "title": "Rockstar says they considered third GTA 6 character but he was scrapped pretty early",
