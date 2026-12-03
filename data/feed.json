@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T10:36:27+00:00",
- "started": "2026-12-03T10:36:24+00:00",
+ "updated": "2026-12-03T10:41:29+00:00",
+ "started": "2026-12-03T10:41:27+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-03T10:36:24+00:00"
+   "checked": "2026-12-03T10:41:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-03T10:36:25+00:00"
+   "checked": "2026-12-03T10:41:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 39,
-   "checked": "2026-12-03T10:36:25+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-03T10:41:28+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T10:36:25+00:00"
+   "checked": "2026-12-03T10:41:28+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T10:36:26+00:00"
+   "checked": "2026-12-03T10:41:28+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-03T10:36:26+00:00"
+   "checked": "2026-12-03T10:41:28+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T10:36:26+00:00"
+   "checked": "2026-12-03T10:41:28+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-03T10:36:26+00:00"
+   "checked": "2026-12-03T10:41:28+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T10:36:26+00:00"
+   "checked": "2026-12-03T10:41:28+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T10:36:27+00:00"
+   "checked": "2026-12-03T10:41:29+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T10:36:27+00:00"
+   "checked": "2026-12-03T10:41:29+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T10:36:27+00:00"
+   "checked": "2026-12-03T10:41:29+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T10:36:27+00:00"
+   "checked": "2026-12-03T10:41:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T10:36:27+00:00"
+   "checked": "2026-12-03T10:41:29+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 music licensing cost 40k max per song 11m 16m",
+   "title": "GTA 6 Music Licensing Cost: $40K Max Per Song, $11M-$16M",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUlNsTm96UmV5Nk1qSjhPSUNScUNLWEtLTUJMUVkzc3o0bUVjbmJ2WkExdTBpZm53cHluUk1DNEhmVTFfdTdzR0xJQ2JMcWVwUjRYbV9PMjlEVURrR1hCSDVJN25tTnlKV2NlaFN3SGU2UGpSMGdYbVdYbmdabDVfdDJrTWRmY1J1VkcxTnJvVXQzcHdV?oc=5",
+   "outlet": "shattered.io",
+   "via": "Google News",
+   "published": "2026-12-03T10:38:20+00:00",
+   "seen": "2026-12-03T10:41:27+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
+  },
+  {
+   "id": "a man who claimed to be the protagonist of gta vi ends up arrested for stealing a car and committing two break ins",
+   "title": "A man who claimed to be the protagonist of GTA VI ends up arrested for stealing a car and committing two break-ins",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeTI2c0RpaTJtbzdvejR4REllQS1lcG5QcGVPWDNhVG9PdGdnZGQwMTBLU3c0QzlxZ2kzOHc5NVZtVEhyVTV2ZlRWSWNCZ29XdDR5VlNaRm5hS00xd3ZkLURoV0J5ZEc3WHZUNFA3OEM3TS1lYVpGdUk2dFlYRDZyeUZXWm1XQjM3VUo3RW5aLUk4Vk1OWk9tX2VXSWEyclZRNGJPTzUxb1FtMUNyTEZWa190TDg2YUtVeEZQdW5JSGpkR3gtVUgySFRYMXFWcXc4MnV1dFE1NEp6U0IzbERyd19FWWtGMWg3RWhMZi0wcDV6cGs1VS1wWkczYlVhcXFEWFF30gGDAkFVX3lxTFBTOWE3Nmd6WjBDTFlndkRQQUNIYm1tR0xSZHYzZ3dmZE1BVnNTZmxRdHlrSHlPU0dMcFNIQ1o3Q0xzTlpmcUxsZUxVbWxraF9QeFR3ODluM1Zxai14UnZSWHd5ZHNOOHdrQ1hHajhhZm9HbXJtcjBxNkJtOEZkMlZVNXZCRWxmSDZxZUxhMlRqYi1sdDd5MEM1TTRNbW4wWFg3MG5vcGhvMXFqVHR6c2JLdURhRmFjLW1QZzlPNENwWTJxbU05Q3FSckQwX3gzckZxTm41T3FnVkpFUS1WUllNZmp6ZElnRUN5Sy1ROVp5cmFqYXExQ2pzMjQ0OHhEVXFnYlE?oc=5",
+   "outlet": "MARCA",
+   "via": "Google News",
+   "published": "2026-12-03T10:33:51+00:00",
+   "seen": "2026-12-03T10:41:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "a gta vi port dev has been arrested for exploiting a vulnerability in claude opus 5 5",
    "title": "A GTA VI port dev has been arrested for exploiting a vulnerability in Claude Opus 5.5",
