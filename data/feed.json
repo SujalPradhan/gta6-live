@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T17:03:52+00:00",
- "started": "2026-12-03T17:03:49+00:00",
+ "updated": "2026-12-03T17:08:57+00:00",
+ "started": "2026-12-03T17:08:51+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-03T17:03:49+00:00"
+   "hits": 100,
+   "checked": "2026-12-03T17:08:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-03T17:03:50+00:00"
+   "checked": "2026-12-03T17:08:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-03T17:03:50+00:00"
+   "hits": 25,
+   "checked": "2026-12-03T17:08:52+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T17:03:50+00:00"
+   "checked": "2026-12-03T17:08:53+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T17:03:50+00:00"
+   "checked": "2026-12-03T17:08:53+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-03T17:03:51+00:00"
+   "checked": "2026-12-03T17:08:55+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T17:03:51+00:00"
+   "checked": "2026-12-03T17:08:55+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T17:03:51+00:00"
+   "checked": "2026-12-03T17:08:56+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T17:03:51+00:00"
+   "checked": "2026-12-03T17:08:56+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
-   "hits": 5,
-   "checked": "2026-12-03T17:03:51+00:00"
+   "hits": 4,
+   "checked": "2026-12-03T17:08:56+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-03T17:03:52+00:00"
+   "checked": "2026-12-03T17:08:56+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T17:03:52+00:00"
+   "checked": "2026-12-03T17:08:56+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T17:03:52+00:00"
+   "checked": "2026-12-03T17:08:57+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T17:03:52+00:00"
+   "checked": "2026-12-03T17:08:57+00:00"
   }
  },
  "items": [
@@ -150,6 +150,18 @@
    "seen": "2026-12-03T17:03:49+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 has over 33 000 unique npcs rockstar says there are no background characters",
+   "title": "GTA 6 Has Over 33,000 Unique NPCs, Rockstar Says “There Are No Background Characters”",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVHFmMUNTa3NUTDRGUlFGSnRnVzlpSjBfaXloUFBTV2F6RnVUOUVZQ2hmZ2lHalBUT28weTZTNlN1YUdTZVFnLTdTTlEtWk5rRjBZWHh2cGdsdUJhMTNqVjhkaGtiUnducXhic1hNZHJnTHM3TElwRXRGYXhLenJ4aE1lRUxxQUJ4bTVBVURCSmZoalVpUWR5OXZfamFlUFJ1NjhZcGo3aw?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-03T16:54:08+00:00",
+   "seen": "2026-12-03T17:08:52+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -484,6 +496,18 @@
    "via": "Google News",
    "published": "2026-12-03T15:54:12+00:00",
    "seen": "2026-12-03T16:48:46+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "luis enrique says he has already finished gta vi ahead of paris toulouse",
+   "title": "Luis Enrique says he has already finished GTA VI ahead of Paris-Toulouse",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QaklyZjBvUS1acmNGNjQ2a1VHSDNFWmN6Tk5hUnhCaW9LTTR3VjZpZDFCS25YSWJ1cUozcWF4bjY1algtTDV4eTROQlhncjQ?oc=5",
+   "outlet": "懂球帝",
+   "via": "Google News",
+   "published": "2026-12-03T15:52:00+00:00",
+   "seen": "2026-12-03T17:08:52+00:00",
    "summary": "",
    "topic": "News",
    "record": false
