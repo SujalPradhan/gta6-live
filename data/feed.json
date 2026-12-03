@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-03T10:01:15+00:00",
- "started": "2026-12-03T10:01:12+00:00",
+ "updated": "2026-12-03T10:06:29+00:00",
+ "started": "2026-12-03T10:06:24+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-03T10:01:13+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-03T10:06:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 35,
-   "checked": "2026-12-03T10:01:13+00:00"
+   "hits": 17,
+   "checked": "2026-12-03T10:06:25+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 23,
-   "checked": "2026-12-03T10:01:13+00:00"
+   "hits": 37,
+   "checked": "2026-12-03T10:06:25+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T10:01:14+00:00"
+   "checked": "2026-12-03T10:06:25+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-03T10:01:14+00:00"
+   "hits": 6,
+   "checked": "2026-12-03T10:06:26+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-03T10:01:14+00:00"
+   "checked": "2026-12-03T10:06:26+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T10:01:14+00:00"
+   "checked": "2026-12-03T10:06:27+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-03T10:01:14+00:00"
+   "checked": "2026-12-03T10:06:27+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T10:01:14+00:00"
+   "checked": "2026-12-03T10:06:27+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-03T10:01:15+00:00"
+   "checked": "2026-12-03T10:06:28+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T10:01:15+00:00"
+   "checked": "2026-12-03T10:06:28+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T10:01:15+00:00"
+   "checked": "2026-12-03T10:06:28+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T10:01:15+00:00"
+   "checked": "2026-12-03T10:06:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T10:01:15+00:00"
+   "checked": "2026-12-03T10:06:29+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 the 52 best easter eggs and secrets found so far in leonida",
+   "title": "GTA 6: The 52 best Easter eggs and secrets found so far in Leonida",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2QndFaExMajdqMGdnRjlSQnJ2eW9TdDlPemphWjBVcmNraFlpeWZUVW9BZnV0bng1NmR3WnZLcEdDTFMtVHBQOF9kdkQ1dmx4d3Z0d1pVYjh4cWZCbXZIZlhaamVXNGk0WE9mWGNlMHYxSWRpOUE?oc=5",
+   "outlet": "Indy100",
+   "via": "Google News",
+   "published": "2026-12-03T10:05:08+00:00",
+   "seen": "2026-12-03T10:06:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is now officially the most critically acclaimed game ever",
+   "title": "GTA 6 Is Now Officially “The Most Critically Acclaimed Game Ever”",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BUUpsZ3VPa0tEZjROTEhNWlltWHcxb3FjQWVnb25lUEFkUVdpWFJ4RDdTR0xaVGtNTEVkSFRueU95dEtqSjlrbXdjRmhXUWZCYzJzMnZCRVd0NTYzUGZKX2xUTnJ0ay1aV01ZNjlTNUVJcUE?oc=5",
+   "outlet": "TheGamer",
+   "via": "Google News",
+   "published": "2026-12-03T10:00:19+00:00",
+   "seen": "2026-12-03T10:06:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "how grand theft auto vi is better than a steel factory",
+   "title": "How Grand Theft Auto VI Is Better Than a Steel Factory",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVmtSWDViNmk4VF9ULTJCZGlseWtGWE45TnRvQWJxbjhENVY1OU5CME45TjRiakZyZ3JMSFhhcDlIMFkxRTM2R2pTVVNVZWZUZHpzWVBaRUxpbGJRdW44MGxJaWFxcGd4OHVwZ1N5RzE2c3NNbjZaN2ZvX1FQV29iaF9scEZPMmpRRWNYc2dPR0VhQzhVSkV4RnBfaUFmeE04cmdRenFBV3Q5X0FjTFV5LWJWYllKbWMz?oc=5",
+   "outlet": "Bloomberg.com",
+   "via": "Google News",
+   "published": "2026-12-03T10:00:04+00:00",
+   "seen": "2026-12-03T10:06:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "my hissy fit free gta vi night has a lesson for drag queen hunting ohio lawmakers opinion",
+   "title": "My hissy-fit-free GTA VI night has a lesson for drag-queen-hunting Ohio lawmakers | Opinion",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zUVVCcjBjNWFQYV9PNy1SU3ozZ05SYWtxam1FUkVFN0VNcWREU2twOU9ZVlgxVFMyR1ZZY01hOFZMUjA1SzljZnRfZTM5anNINnFXdmR4U1pMVENxYktsT3JYdmZGMWJHajk3QVVPLWE3M3RMS2RrSw?oc=5",
+   "outlet": "Mahoning Matters",
+   "via": "Google News",
+   "published": "2026-12-03T09:59:11+00:00",
+   "seen": "2026-12-03T10:06:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 exclusive reddit giveaway how to enter and what you can win",
    "title": "GTA 6: Exclusive Reddit giveaway – how to enter and what you can win",
@@ -112,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-03T09:47:00+00:00",
    "seen": "2026-12-03T09:51:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi s cut third protagonist uncovered in leaked files",
+   "title": "GTA VI’s Cut Third Protagonist Uncovered in Leaked Files",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc3VsbHFRZll0ZFpsakdBY21fYm5XZ0xtMU01YUF2V2xjcUNqYXNHUUZJcEh1VUN2NXc2cFZUQzF2d2s0T2xiSWRtRDVfaU1PNnNrVmZJS2FibzQtTWgtcjgzYlFRa2RzTlZLdVNhRzhqeE16RDRFdHdwUy1XUThkbDd4dFNfelRta0E?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-03T09:45:33+00:00",
+   "seen": "2026-12-03T10:06:24+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -258,6 +318,18 @@
    "seen": "2026-12-03T08:40:48+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 alinea analytics report latest and breaking news photos videos on gta 6 alinea analytics report",
+   "title": "GTA 6 Alinea Analytics report: Latest and Breaking News, Photos, Videos on GTA 6 Alinea Analytics report",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQnJIR3d0T3k4b3ZxUUI4RUgtMm9MNkpVRFl3dkJpekFhZ2ZKX01wVTFMVkJYMzRWWkFia25uR0ZETHFxYmN5dU9QdF9yaFhlY1ZURDFpSlM4S0d5ZGJBM3lJN25DcTVyUzR1eVcxN2x1UQ?oc=5",
+   "outlet": "Dynamite News",
+   "via": "Google News",
+   "published": "2026-12-03T08:16:54+00:00",
+   "seen": "2026-12-03T10:06:25+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
