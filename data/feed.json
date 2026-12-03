@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T22:55:55+00:00",
- "started": "2026-12-03T22:55:52+00:00",
+ "updated": "2026-12-03T23:01:05+00:00",
+ "started": "2026-12-03T23:01:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-03T22:55:52+00:00"
+   "checked": "2026-12-03T23:01:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-03T22:55:53+00:00"
+   "checked": "2026-12-03T23:01:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 25,
-   "checked": "2026-12-03T22:55:53+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-03T23:01:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T22:55:53+00:00"
+   "checked": "2026-12-03T23:01:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-03T22:55:53+00:00"
+   "checked": "2026-12-03T23:01:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-03T22:55:54+00:00"
+   "checked": "2026-12-03T23:01:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-03T22:55:54+00:00"
+   "checked": "2026-12-03T23:01:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-03T22:55:54+00:00"
+   "checked": "2026-12-03T23:01:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-03T22:55:54+00:00"
+   "checked": "2026-12-03T23:01:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-03T22:55:54+00:00"
+   "checked": "2026-12-03T23:01:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-03T22:55:55+00:00"
+   "checked": "2026-12-03T23:01:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-03T22:55:55+00:00"
+   "checked": "2026-12-03T23:01:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-03T22:55:55+00:00"
+   "checked": "2026-12-03T23:01:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-03T22:55:55+00:00"
+   "checked": "2026-12-03T23:01:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "here s why gta 6 s casinos are locked and prohibit you from gambling",
+   "title": "Here's Why GTA 6's Casinos Are Locked and Prohibit You From Gambling",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmVJeXBFVk1TUWtMU0VxeDZxMGQ3bDgxcVFXSGpyVHR4MEx5a1dZUE01ZWVWS0Exb3RKa1pTMmNJREhFRGo0azA5RnhCSlBiaVl6Um9WX2t0TEhMNVhOUW5ieDBFX2h1YXpQMlctN29jLWprWU1DM0hTZ2hfdlJXVmRLS0ZKNkVYTFg3V1EyWWxsOUYzbFdTNzkzZXFTYW4yN0dF?oc=5",
+   "outlet": "IGN Nordic",
+   "via": "Google News",
+   "published": "2026-12-03T22:57:51+00:00",
+   "seen": "2026-12-03T23:01:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 locks players out of casinos but that may change in the future",
    "title": "GTA 6 Locks Players Out of Casinos, But That May Change in the Future",
@@ -139,6 +151,18 @@
    "summary": "",
    "topic": "Sales",
    "record": true
+  },
+  {
+   "id": "carly rae jepsen buys a playstation after gta 6 revives her 11 year old song",
+   "title": "Carly Rae Jepsen Buys a PlayStation After GTA 6 Revives Her 11-Year-Old Song",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVc4WHhTVXNnTW91NjFuNnJKa25TekhpeFR1TFZrcmpnZGJZVVZfdEdPMGZ3S2ZQUjc5elVIcU9wOGQ2T1FaSGM0eEQ0R2lMRWFodkk3bEJnd0ktaGkwWDlvMXd2eHlILWNBNlllVjRkQlJNdzNLclByR1BzN1cxVzZ5QVA1RHE5VXBVRmdaNHdFZFIyYVlsUjFtcmhoNkNSaURGV0FJVGZIbWRqLU5B?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-12-03T22:17:32+00:00",
+   "seen": "2026-12-03T23:01:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 cut call of duty and cyberpunk players in half",
@@ -210,6 +234,18 @@
    "seen": "2026-12-03T22:10:40+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players say their ps5s shut off mid game and one repair shop has enough work to keep four technicians busy until march",
+   "title": "GTA 6 players say their PS5s shut off mid-game, and one repair shop has enough work to keep four technicians busy until March",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43d0pETGFScmtiYmNtLTFtejlyMWZZcUJvaXhHTDU3SlNGQzFYM3RjUzZidkNwcmhBMGpueDQyVHNQWGxKUmNEYXNWakVNUmVqR2V4TndnS01IV0o1NnFMemwxWUljX1pUOEZGY0JpVDBOd2FlQy10aWNoOW5Qdw?oc=5",
+   "outlet": "MIXED News",
+   "via": "Google News",
+   "published": "2026-12-03T21:57:53+00:00",
+   "seen": "2026-12-03T23:01:02+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -1612,6 +1648,18 @@
    "via": "Google News",
    "published": "2026-12-03T16:15:00+00:00",
    "seen": "2026-12-03T16:23:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "ram trucks are called bison in gta 6 see other detroit clones fort worth star telegram",
+   "title": "Ram trucks are called 'Bison' in GTA 6. See other Detroit clones - Fort Worth Star-Telegram",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aMkhheHhieTVyajNSSllBYVd5Y2VhZ2x1c3V5aTBsNWJxbFBNaDZnZGtJdHJrYjQwNWdncHJRbFRfZHNTWDQzYU1zVzlrbnVVOXlFR1dhUDF0V3lBT2ZnN3VkWjBJZDdhZWc?oc=5",
+   "outlet": "Fort Worth Star-Telegram",
+   "via": "Google News",
+   "published": "2026-12-03T16:15:00+00:00",
+   "seen": "2026-12-03T23:01:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
