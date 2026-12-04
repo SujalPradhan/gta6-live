@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T20:08:21+00:00",
- "started": "2026-12-04T20:08:17+00:00",
+ "updated": "2026-12-04T20:13:26+00:00",
+ "started": "2026-12-04T20:13:23+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-04T20:08:18+00:00"
+   "checked": "2026-12-04T20:13:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 28,
-   "checked": "2026-12-04T20:08:18+00:00"
+   "hits": 48,
+   "checked": "2026-12-04T20:13:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-04T20:08:19+00:00"
+   "hits": 25,
+   "checked": "2026-12-04T20:13:24+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T20:08:19+00:00"
+   "checked": "2026-12-04T20:13:25+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T20:08:19+00:00"
+   "checked": "2026-12-04T20:13:25+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T20:08:20+00:00"
+   "checked": "2026-12-04T20:13:25+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-04T20:08:20+00:00"
+   "checked": "2026-12-04T20:13:25+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T20:08:20+00:00"
+   "checked": "2026-12-04T20:13:25+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-04T20:08:20+00:00"
+   "checked": "2026-12-04T20:13:25+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T20:08:21+00:00"
+   "checked": "2026-12-04T20:13:26+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T20:08:21+00:00"
+   "checked": "2026-12-04T20:13:26+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T20:08:21+00:00"
+   "checked": "2026-12-04T20:13:26+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T20:08:21+00:00"
+   "checked": "2026-12-04T20:13:26+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T20:08:21+00:00"
+   "checked": "2026-12-04T20:13:26+00:00"
   }
  },
  "items": [
@@ -113,6 +113,30 @@
    "published": "2026-12-04T20:07:24+00:00",
    "seen": "2026-12-04T20:08:20+00:00",
    "summary": "Victor Hugo, Albert Camus, and Rockstar walk into a bar",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "you can thank this ranger veteran for those military references and jokes in gta vi",
+   "title": "You can thank this Ranger veteran for those military references and jokes in ‘GTA VI’",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wNGdMRmNNdGctdTFnM2UwN2Z1ZnBXLXMwdUVCN2JRS244anZ1WjNkZUNtUXlFRjk0NkhnRDZtUlc2RE42VHgwZ1c1NlZhX1NqMm55TjhFNE1GS1FWQmN6WHBCdVVfcGRQWHBiQW5n?oc=5",
+   "outlet": "Task & Purpose",
+   "via": "Google News",
+   "published": "2026-12-04T20:05:29+00:00",
+   "seen": "2026-12-04T20:13:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s locked casinos are frustrating fans but there s a simple explanation",
+   "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IY3d3SkRaa3JreGVvUEJpOUdkX2JfeUZlMWgwOXRqd0t6U0VuUXNlSTlxaEJNUFdkY0Vva1pDU3ZCSEszbXZDdzhyV1hIZXkzd1F0TnR6aEhNbF9SWDMzMg?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-12-04T20:00:18+00:00",
+   "seen": "2026-12-04T20:13:24+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
