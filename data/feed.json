@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-04T13:06:06+00:00",
- "started": "2026-12-04T13:05:42+00:00",
+ "updated": "2026-12-04T13:10:37+00:00",
+ "started": "2026-12-04T13:10:34+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-04T13:05:49+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-04T13:10:34+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-04T13:05:58+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 27,
+   "checked": "2026-12-04T13:10:35+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-04T13:06:03+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 38,
+   "checked": "2026-12-04T13:10:35+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T13:06:04+00:00"
+   "checked": "2026-12-04T13:10:35+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-04T13:06:04+00:00"
+   "checked": "2026-12-04T13:10:35+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 28,
-   "checked": "2026-12-04T13:06:04+00:00"
+   "hits": 27,
+   "checked": "2026-12-04T13:10:36+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-04T13:06:04+00:00"
+   "checked": "2026-12-04T13:10:36+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T13:06:04+00:00"
+   "checked": "2026-12-04T13:10:36+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-04T13:06:05+00:00"
+   "checked": "2026-12-04T13:10:36+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T13:06:05+00:00"
+   "checked": "2026-12-04T13:10:37+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T13:06:05+00:00"
+   "checked": "2026-12-04T13:10:37+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T13:06:05+00:00"
+   "checked": "2026-12-04T13:10:37+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T13:06:06+00:00"
+   "checked": "2026-12-04T13:10:37+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T13:06:06+00:00"
+   "checked": "2026-12-04T13:10:37+00:00"
   }
  },
  "items": [
+  {
+   "id": "official pc version of grand theft auto vi mentioned in take two interactive s copyright documents",
+   "title": "Official PC version of Grand Theft Auto VI mentioned in Take-Two Interactive's copyright documents",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSllheHNwSzNFaXdEQUFfblBCdHVxRGdMVDA5UWliaGFuZFhIdWp5dFQ4RmY4S0xVNVFZTDktRklld3Jyb0Y4U05scXo1bGJTaWphMWppOHdieG9NVmh5S3dBbC1rd2ZaUUdFRWdBMnYzUlBucEx0Skg1eTQ2RjZnT1RtNTFwYnpVeHVUQzRoUmtpM09kM0JvLW9FZHd5UVhleEVQQldtTXo2bU1ZVWFqb2x3a1ZpcGlpTDNrczRzXzZ3ODY1Zl9wQTlEVGhiX1ppNHJUUUwzcm9PSnVsLUNQWkJSTk1oUQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-04T13:05:11+00:00",
+   "seen": "2026-12-04T13:10:34+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "a homemade port of gta vi on pc maintains around 27 5 fps with ray tracing enabled",
+   "title": "A homemade port of GTA VI on PC maintains around 27,5 FPS with Ray Tracing enabled.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTmF0U0dfSW93MXFTRGdkMXJwYm9PUjFxSGJvaG92bnJGME5kNU5UQjRwQUlZLU1nZktmVENfQUdaZExTNWp2TzlsNW5NN1BCVGM5LXp0SkZrQ1BNQ2xKRGNKX2VfVXpYQXJRTlFUc2NVcUFZaDE4cmRYS0FjYjhqSW5IcEYtQnpzVnAtajZXZW5OaVFrWDBDZFJzQlgtbXhMLTlGcTFJd0FiMGktZVdNRw?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-04T13:03:47+00:00",
+   "seen": "2026-12-04T13:10:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "5 best sports cars in gta 6 for winning street races and where to find them",
+   "title": "5 Best Sports Cars in GTA 6 for Winning Street Races (And Where to Find Them)",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTG9DUi05alg4a0FYUWZNZlNmQkdiNzN5aGZwcWktXy1uTERrWjZCWkd5WjJ5cThoTWFwZklsME5jVWJrc0VleVhjR1RhRzJkNFVCVjZ4WlJxSzl0UDB3dU51cEFaVTZCcWRhYVlDRU02a1dVMnBKU191QXpLWWRLeWZYMkdRbFdxck9LeHRqWFViNEttTXp2Vmt6VXJidzJOTGt0YXZoWWdYWmFw?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-04T13:03:07+00:00",
+   "seen": "2026-12-04T13:10:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 player manages to load up and explore a bonus map prompting dlc speculation",
+   "title": "GTA 6 player manages to load up and explore a bonus map prompting DLC speculation",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmlnVWxHWGJvNlctcXFIUHRqMTN5Z1U1M1JBSzBac1ZIVC1makpGcFN0N1dWSjJDRDdCVDJKcUx4LW1QaGdPUXpJSmRmRmdicnB6c1pBbFRuZFpwLTVMZW5vTUZnOWppNG95TU1lNG9jV3N4bk0zbGYyb3BxU0V4Qm14QnJ6bmpoaXJQaWJGLTlzbUp5V0FjZkRMR1R0VDlqNWc?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-04T13:00:00+00:00",
+   "seen": "2026-12-04T13:10:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "all 1010 murals gta 6 locations and how to get the secret grotti cheetah",
    "title": "All 1010 Murals GTA 6 Locations and How to Get the Secret Grotti Cheetah",
@@ -258,6 +306,18 @@
    "seen": "2026-12-04T12:35:26+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "take two stock holds outperform rating at oppenheimer on gta vi pc outlook",
+   "title": "Take-Two stock holds Outperform rating at Oppenheimer on GTA VI PC outlook",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQalFuLW1NcDE4R0FNN2Z6WG1nYUp6T0RXU3VYZzZ5WkFLbGQyMkY2ZENINVk3ZWtTam0zeFF6WEFKWEw3Y2xzT0ZnVkN0RTZRYmNZR2lwdW9qcXBia2VzbmxUWEl2Q2prT2EwQXAxend4ajZEMHBOUTZLR0ppcnd1Wm5td0hXVUJiLUdUTElMVmo4NjdYQm4zNnRlMnI2NDVTZDM1UWhEVkpldE5pazBhX0phZGVLVjBfcTlGUFJNbnM1VXItcENMa3JFakZEdw?oc=5",
+   "outlet": "Investing.com",
+   "via": "Google News",
+   "published": "2026-12-04T12:26:15+00:00",
+   "seen": "2026-12-04T13:10:34+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -1026,6 +1086,18 @@
    "seen": "2026-12-04T07:53:44+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 unofficial pc port developer has been arrested",
+   "title": "GTA 6 Unofficial PC Port Developer Has Been Arrested",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWM2XzdrcmREV2dwY0dkRV9nVkRtcGk3ZTZneDFpZjZXOHc5ZE54enhNeHpmMmoxWW1CYlA5bGxZdHdvWVg0d3hCb1RXdjBmdVZhaHo3UHJ0MFdJUkpURGk4MlhTNzd3djlWY3JoazA4Xy1zUDk3TmQtbWdCa1hRMVV0MkpmS1JlSzdRdkNEYw?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-04T07:39:42+00:00",
+   "seen": "2026-12-04T13:10:34+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
