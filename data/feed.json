@@ -1,109 +1,181 @@
 {
- "updated": "2026-12-04T16:01:57+00:00",
- "started": "2026-12-04T16:01:54+00:00",
+ "updated": "2026-12-04T16:07:09+00:00",
+ "started": "2026-12-04T16:07:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-04T16:01:54+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-04T16:07:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-04T16:01:54+00:00"
+   "hits": 50,
+   "checked": "2026-12-04T16:07:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 25,
-   "checked": "2026-12-04T16:01:55+00:00"
+   "checked": "2026-12-04T16:07:06+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T16:01:55+00:00"
+   "checked": "2026-12-04T16:07:07+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-04T16:01:56+00:00"
+   "checked": "2026-12-04T16:07:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T16:01:56+00:00"
+   "checked": "2026-12-04T16:07:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-04T16:01:56+00:00"
+   "checked": "2026-12-04T16:07:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T16:01:56+00:00"
+   "checked": "2026-12-04T16:07:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T16:01:56+00:00"
+   "checked": "2026-12-04T16:07:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-04T16:01:56+00:00"
+   "checked": "2026-12-04T16:07:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T16:01:57+00:00"
+   "checked": "2026-12-04T16:07:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T16:01:57+00:00"
+   "checked": "2026-12-04T16:07:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T16:01:57+00:00"
+   "checked": "2026-12-04T16:07:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T16:01:57+00:00"
+   "checked": "2026-12-04T16:07:09+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar closed gta 6 s casinos after opening others in earlier games",
+   "title": "Rockstar closed GTA 6's casinos after opening others in earlier games",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVl0X0pqcVZiWER0VmpGYWM2VzVJaEd3dmpkVTZxdXNLOEZ5TWRqT0dIRTJlblVKaERqQWV6ekJ5QTQwd0NUZWZ3Y1lUd1hpN0lNVVB4dkFna29KSEdiOW53V3VJQmJFRFp5UzRvX0J4STJRZzVKUWVJeHFjdlkxSVRtd3VWU2FL?oc=5",
+   "outlet": "qz.com",
+   "via": "Google News",
+   "published": "2026-12-04T16:01:48+00:00",
+   "seen": "2026-12-04T16:07:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to get all 26 muscle cars in gta 6",
+   "title": "How to get all 26 Muscle Cars in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oODQxUl9ENlVoeHFIN2h5WFRfUUo3WU5rd1hWSkZrTUtRWmM0UGRVY3k1Y3lwWHhYME9TNkpCUEhFeGdQM3RwUGJxWGd0UlpkbUR4VVhxQUxucFYzMzdr?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-04T16:00:20+00:00",
+   "seen": "2026-12-04T16:07:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "you don t need a ps5 pro for gta 6 i tested it on the cheapest console to prove it",
+   "title": "You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelVZNVZzRm9pbmFsTGZEdXJOUS1aRzhScXBPeVpPNDRWUWdXN2ZRMDZERS1HemxOYUZpMWRCOXFFX2ZVeW5xWWVfMGtYbGpUWVN4SW80Q2pTWFNCMkU5bUJpTzJkeURoWGl5Z2l6alU5SVRjN0xjRENsbGlfYkw0WTZ2YlRtcU12VkpPUkJMUENpZVkzT0xiUGxwcEJ3WFE?oc=5",
+   "outlet": "PCMag",
+   "via": "Google News",
+   "published": "2026-12-04T16:00:10+00:00",
+   "seen": "2026-12-04T16:07:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi sparks china backlash over taiwanese flag",
+   "title": "GTA VI sparks China backlash over Taiwanese flag",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iVHJWRGxmNGF3cnNPbGRiUXltcFRvbS1pUTdDdTBKNGJ0S3hHUV9EeUQyaFJWTlIxZENrN3I2djA4dGZ1OWhIUkRaeFVYaFlTZWEyWFc0X0RUODhiSDlmek1CbUtYWW51SFNCVEtzSnowN2VNUENxbFln?oc=5",
+   "outlet": "Taipei Times",
+   "via": "Google News",
+   "published": "2026-12-04T16:00:00+00:00",
+   "seen": "2026-12-04T16:07:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 11 more things you didn t know you could do",
+   "title": "GTA 6: 11 MORE Things You Didn't Know You Could Do",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVZ6S2w3UGdEcGtYeUxPU3lMMWltM2ZvWHZFWkRZNjlhVm9mMTd0eFhZRDl4TFNjUUc2ZjRMOVBTaHptZjViN3NHdGpIT2dHTlNTN3pDOTFDSTRYTXJFRWZSaDZtOXJGeXFZQ3pDbkFLdU5aZUFRU05PS2lfUkFEWA?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-04T16:00:00+00:00",
+   "seen": "2026-12-04T16:07:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s cut features sound great so what happened",
+   "title": "GTA 6’s Cut Features Sound Great – So What Happened?",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoRHFselZGWkhfbHhwY3lpNzZGMkxCOWRZQ3lxdVhpbDVQc2ZwSVg0THdGY1I3aVNvRXF3OVNLZHlUOXNJTUpwdzBKXzJwbXZ3V0tfZ0FHSXZPOGVfZ3pIQTBmRHczUXFiSUVQVXpZZF9zU2Zkb0VWQl9jcw?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-04T15:59:04+00:00",
+   "seen": "2026-12-04T16:07:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how to find and complete the watson bay safehouse illegal operation in gta 6 all key valuables",
    "title": "How to Find and Complete the Watson Bay Safehouse Illegal Operation in GTA 6—All Key Valuables",
