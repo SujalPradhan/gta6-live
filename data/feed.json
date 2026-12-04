@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:06:15+00:00",
- "started": "2026-12-04T14:06:11+00:00",
+ "updated": "2026-12-04T14:11:15+00:00",
+ "started": "2026-12-04T14:11:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-04T14:06:12+00:00"
+   "checked": "2026-12-04T14:11:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-04T14:06:12+00:00"
+   "hits": 27,
+   "checked": "2026-12-04T14:11:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 23,
-   "checked": "2026-12-04T14:06:12+00:00"
+   "hits": 24,
+   "checked": "2026-12-04T14:11:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T14:06:13+00:00"
+   "checked": "2026-12-04T14:11:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-04T14:06:13+00:00"
+   "checked": "2026-12-04T14:11:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T14:06:13+00:00"
+   "checked": "2026-12-04T14:11:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-04T14:06:13+00:00"
+   "checked": "2026-12-04T14:11:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T14:06:14+00:00"
+   "checked": "2026-12-04T14:11:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T14:06:14+00:00"
+   "checked": "2026-12-04T14:11:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T14:06:14+00:00"
+   "checked": "2026-12-04T14:11:14+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T14:06:15+00:00"
+   "checked": "2026-12-04T14:11:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T14:06:15+00:00"
+   "checked": "2026-12-04T14:11:14+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T14:06:15+00:00"
+   "checked": "2026-12-04T14:11:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T14:06:15+00:00"
+   "checked": "2026-12-04T14:11:15+00:00"
   }
  },
  "items": [
@@ -501,6 +501,18 @@
    "record": false
   },
   {
+   "id": "rockstar reveals why players can t access grand theft auto vi casinos",
+   "title": "Rockstar reveals why players can't access Grand Theft Auto VI casinos",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFJRUTdfWExHeUlPek1DY1JneWE2aUh0azJfVm1tRWNGNFBvT0x0NXk3azhMeUVTcTdjaG83T2VyTVk2MDlKU1hZWlNld3FvQTJxenJuTWItNzlaZ0s2QS1iaXJDQ2p0andMSFd6Z0hKcFIzdHRkelJiUldZSXgxWWx6d205bzdGY3UwcS1vN3BMNXZGWnQ4NzZnNTdfUTFVUUd6LTBGOFY?oc=5",
+   "outlet": "Female First",
+   "via": "Google News",
+   "published": "2026-12-04T13:01:44+00:00",
+   "seen": "2026-12-04T14:11:11+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
    "id": "gta 6 player manages to load up and explore a bonus map prompting dlc speculation",
    "title": "GTA 6 player manages to load up and explore a bonus map prompting DLC speculation",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmlnVWxHWGJvNlctcXFIUHRqMTN5Z1U1M1JBSzBac1ZIVC1makpGcFN0N1dWSjJDRDdCVDJKcUx4LW1QaGdPUXpJSmRmRmdicnB6c1pBbFRuZFpwLTVMZW5vTUZnOWppNG95TU1lNG9jV3N4bk0zbGYyb3BxU0V4Qm14QnJ6bmpoaXJQaWJGLTlzbUp5V0FjZkRMR1R0VDlqNWc?oc=5",
@@ -568,6 +580,18 @@
    "via": "Google News",
    "published": "2026-12-04T12:53:04+00:00",
    "seen": "2026-12-04T12:55:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "ew camo where to get colours like pink for your gta vi weapons so they aren t boring af",
+   "title": "Ew, camo: Where to get colours like pink for your GTA VI weapons so they aren’t boring af",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdEdZTXpsel82bHNCQXU4ZGZ2QmdxSFNoQzBULWU5bG15VDRhX0ptbUgxbUc1VGZjTjNWQVhfMXUwdDFIYk1Bc0ZkMUpxZVh0bnozNjFBdXpFSUFESWl2NjJTNVc1S1JvQVRXQ2NMTWxSem5wa0hqallETllZZDVqWWp1ZE85N2ZGOVotaUFFbmtiYnpBWDRiaFV1SWdMYmdOMjBYakVRSC1kZWZXclRnM25KMGs5ams?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-04T12:46:25+00:00",
+   "seen": "2026-12-04T14:11:11+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -957,6 +981,18 @@
    "record": false
   },
   {
+   "id": "the foolproof way to rob banks in gta vi as a former bank robber offers ironic advice to players",
+   "title": "The foolproof way to rob banks in GTA VI as a former bank robber offers ironic advice to players",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2tGcGFDUExIOWZkQXFpa0V4OEVQMnhVOF9wdXBzMFo1Nm1fTjVsN3FfMmVKWUdhTmg4bXMwMHU1cDA0MkZJRmU1SWRPTGtkYURRaGw1dmpIcm9HQmx2YTBKcHhlSkh0cjZhM1dKTmFJMVNCRXFxcWVqWjFaR0hLYTEzSEZxSWR0R1hqSzJFZldod3dwZzc2cm45cVJyVnFOTlhrU0pweGNKSm5Ja1pPU0RpRnFzQkhLVlRNZzlNVXhEOEdi?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-04T11:23:38+00:00",
+   "seen": "2026-12-04T14:11:11+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
    "id": "the real reason rockstar won t let you inside gta 6 s casinos",
    "title": "The real reason Rockstar won’t let you inside GTA 6’s casinos",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmVSd050VEdXdjdxeUsxdW5MN0tNVFUyTTNzYlhKV0VsZW9zdmZTOVllVEtxU3F6ekRzX0E4RkpTakozQzdBTUg1c0FiUnBza01OSDNncmh4aEMzaFo4NnFRVmJLU25sMm1RV2wtYWdkMFlydVBmVDlycEVKZVFhdlhTbjNUaFhNSlAtQzQ1cnhmZWF0WFo3amRyYWp4bjNnWVg4bzVyQQ?oc=5",
@@ -1003,6 +1039,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "rockstar finally reveals why the two casinos are locked in gta 6",
+   "title": "Rockstar finally reveals why the two casinos are locked in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONmlNZ1lkYjU1ZE5HV2tad3NvUUpSaWlNOG9zX2k4U0ZSRGpvMVlIaElHVEVVTUtZc25LNzVZbllmQ25LOFBKWkNSdWQ0dDAwMWJIdFJVZ2NxS2tiTXpHeXZRd0hOUll6ZVUxQlpreHMyT1RTNlBwSm9VUGZRNjh1d2x3WWk0YzA3eE9CZHZmQW16Wi1RVWwwZ0Jn?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-04T11:14:06+00:00",
+   "seen": "2026-12-04T14:11:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "rockstar is selling the gta 6 map for 1",
@@ -1173,6 +1221,30 @@
    "record": false
   },
   {
+   "id": "gta 6 randy s wish list pegassi tempesta guide",
+   "title": "GTA 6 Randy’s Wish List: Pegassi Tempesta Guide",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNXQ4YW5yYTMza1VhY0ljT2o5R2d2bFhtNXBUdWg1Q0lmZmVBZFgxQ1Zhd3M3SjkyTUtQdUZ5WmFwMjdrTHN4UFBoYk5jUGdFLVBjNUhpU0dPcHgzNkJHWC1pQWlucDY1T1VLTldvZGVBVWp5Y29QNnc5Ym5pZjRNbw?oc=5",
+   "outlet": "VULKK",
+   "via": "Google News",
+   "published": "2026-12-04T10:26:38+00:00",
+   "seen": "2026-12-04T14:11:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 randy s wish list pegassi vitello guide",
+   "title": "GTA 6 Randy’s Wish List: Pegassi Vitello Guide",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SRTk3Y1hneFFiVlE4MElSbnp4ZFNYZk9RNjllRHpoRnl2STJnSWg4SjlzLUhsaDBkb3gyRnFYc2tPYXcxUzRhY2RZbjFHM09KdG42Zk9Jd2FiNDh5b19MbElwTHdmLWVkZUVuc1dfQV84ZHEyc0FINklCS0xSSGc?oc=5",
+   "outlet": "VULKK",
+   "via": "Google News",
+   "published": "2026-12-04T10:25:49+00:00",
+   "seen": "2026-12-04T14:11:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "rockstar reveals popular gta 6 storyline was almost cut before launch",
    "title": "Rockstar reveals popular GTA 6 storyline was almost cut before launch",
    "link": "https://www.dexerto.com/gta/rockstar-reveals-popular-gta-6-storyline-was-almost-cut-before-launch-3433877/",
@@ -1181,6 +1253,18 @@
    "published": "2026-12-04T10:20:48+00:00",
    "seen": "2026-12-04T10:24:41+00:00",
    "summary": "Rockstar Games almost cut one of Grand Theft Auto 6’s most popular storylines with Lucia before launch, as it had a “huge script” to go through.",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 randy s wish list pegassi infernus guide",
+   "title": "GTA 6 Randy’s Wish List: Pegassi Infernus Guide",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUEN0YVVZc182TGFLck9qVnJHM2JadTZGVWRfRHNVZjRMSzExX2JDd0pISHVFczdwQV90WDRwNzVxQWVYRHlWbUFxeG5lYzdvM3JPTlA5WVIyUk9qNDJDOWk2OUNFY1ItejdsQ2UwdjltT0JfUVlDMUVVZlJ5SzMzVg?oc=5",
+   "outlet": "VULKK",
+   "via": "Google News",
+   "published": "2026-12-04T10:19:51+00:00",
+   "seen": "2026-12-04T14:11:11+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
@@ -1288,6 +1372,42 @@
    "via": "Google News",
    "published": "2026-12-04T09:51:17+00:00",
    "seen": "2026-12-04T09:59:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "cops credit gta vi for dramatic crime rate drop in one north carolina city",
+   "title": "Cops credit GTA VI for dramatic crime rate drop in one North Carolina city",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN0UxOEpFZ3J4Q21KLXN0aTAtcV9PbVgzd2c3VUJtR3JaZnZpVk9mbzk4QWVPbk1ic2ZfcDFobmNnY1lFMlhzMzFkeVVQeUw5MGV3TjJ4aXpaYklybnhuRHNTVnYtdG9xbVJjUzJ0OWdMZngybGtmaVdTNjA1X2Z4M2hxcGVpQ0ZuUjh2UC1DbVdKYmRhS2tZc010Tnl6ZF9mVWx6N193?oc=5",
+   "outlet": "Neowin",
+   "via": "Google News",
+   "published": "2026-12-04T09:48:01+00:00",
+   "seen": "2026-12-04T14:11:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "you can find an invisible car in gta 6 if you look hard enough",
+   "title": "You Can Find An Invisible Car In GTA 6, If You Look Hard Enough",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56YTRvdnlIRTZ2NU9HQW5uNVplRHNPYVh0SF8teFY3WWJ2Zms4eTF1ejhGT2JKMkc4MUVjbElJSGlfQUIwMlAwdXpVTFBqZkNmdHBoU25idWhXbnF5c01JaENwUmotN3NRT0RIbTJXSldETEVwVGtkNnVyQQ?oc=5",
+   "outlet": "TheGamer",
+   "via": "Google News",
+   "published": "2026-12-04T09:45:55+00:00",
+   "seen": "2026-12-04T14:11:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is draining dualsense controllers faster than other ps5 games",
+   "title": "GTA 6 is Draining DualSense Controllers Faster Than Other PS5 Games",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80bUVNQ0wtSG5CS1JWcm9WUjhqb2NFX3R2dE1MUEF2OFdJdGk3LXJNWUdha1JtS19NVHpXdlcwWE1ZR3JKNWZqSXBaclhQM25KV08zbHN4SnRxdS1QMWpuMUsyblc3ekVOdDdWUzNzX2ROa2hqUldYWktB?oc=5",
+   "outlet": "NoobFeed",
+   "via": "Google News",
+   "published": "2026-12-04T09:42:12+00:00",
+   "seen": "2026-12-04T14:11:11+00:00",
    "summary": "",
    "topic": "News",
    "record": false
