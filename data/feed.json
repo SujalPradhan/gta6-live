@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T19:53:15+00:00",
- "started": "2026-12-04T19:53:12+00:00",
+ "updated": "2026-12-04T19:58:17+00:00",
+ "started": "2026-12-04T19:58:13+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-04T19:53:12+00:00"
+   "hits": 99,
+   "checked": "2026-12-04T19:58:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T19:53:13+00:00"
+   "checked": "2026-12-04T19:58:14+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-04T19:53:13+00:00"
+   "checked": "2026-12-04T19:58:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T19:53:13+00:00"
+   "checked": "2026-12-04T19:58:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T19:53:13+00:00"
+   "checked": "2026-12-04T19:58:15+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T19:53:14+00:00"
+   "checked": "2026-12-04T19:58:15+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-04T19:53:14+00:00"
+   "checked": "2026-12-04T19:58:15+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T19:53:14+00:00"
+   "checked": "2026-12-04T19:58:16+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-04T19:53:14+00:00"
+   "checked": "2026-12-04T19:58:16+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T19:53:14+00:00"
+   "checked": "2026-12-04T19:58:16+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T19:53:15+00:00"
+   "checked": "2026-12-04T19:58:17+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T19:53:15+00:00"
+   "checked": "2026-12-04T19:58:17+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T19:53:15+00:00"
+   "checked": "2026-12-04T19:58:17+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T19:53:15+00:00"
+   "checked": "2026-12-04T19:58:17+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-04T19:49:00+00:00",
    "seen": "2026-12-04T19:53:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "sheriff compares ramming stolen school bus to gta 6 after student leads police on high speed chase",
+   "title": "Sheriff compares ramming stolen school bus to GTA 6 after student leads police on high-speed chase",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVW92bWlBb255cVFhcnk5WHZaRGFWak9qeGFfVHlzZllEa3hmb1cyTTl2a3JSbk5vbFZnYVVUMGFNRzFxaVlLZno2b2cyaUY0cmZTM0FYZGJPVFBDNjROc0FVa2xpbUZMcHp2Yk5KZEttTWZBdUxIODVvaDJ4X1dHVGd0OUVaWERuZzJZaFhWUGVXWUJ5bUQ4eUhHNGREZENhQ244b25XRm9sUkNHcGkxMWsxaGtHY2xyakdKb2lOdWgtSEFMU1piMjFCb2RKN0pv?oc=5",
+   "outlet": "Dexerto",
+   "via": "Google News",
+   "published": "2026-12-04T19:44:13+00:00",
+   "seen": "2026-12-04T19:58:14+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -136,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-04T19:30:59+00:00",
    "seen": "2026-12-04T19:38:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "watch carly rae jepsen a late in life gamer play through her incredible gta 6 needle drop",
+   "title": "Watch Carly Rae Jepsen, A ‘Late In Life Gamer,’ Play Through Her Incredible GTA 6 Needle Drop",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV0JzSDdpZkhNU1BDWE1UaDhnTEFzWm1DaGJDdmhkT1dvNWpVU1ZMQzZxcmU3dlRCSmNKYWZtLUlVNVVhazE0V1BfMkNOb1lQeEdCcG5PVzJpeG1UT1JXdEZLUDNORmZmR0pucmZOR21nNDBYMFlLZjVuem1rQkZhVFVHSWNVQUd4TlYxMk9oZzFHdTc3RWx2TjRSSEQ5dlROTml3WjI2YVdfdw?oc=5",
+   "outlet": "Kotaku",
+   "via": "Google News",
+   "published": "2026-12-04T19:30:45+00:00",
+   "seen": "2026-12-04T19:58:13+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -316,6 +340,18 @@
    "via": "Google News",
    "published": "2026-12-04T18:05:12+00:00",
    "seen": "2026-12-04T18:12:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s taiwan flag sparks backlash in china with state media calling for a fix",
+   "title": "GTA 6's Taiwan flag sparks backlash in China, with state media calling for a fix",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYk9JdDFsSlQxXzBTLU52TE56dDFfVEVOcG1STHh4RWtWdk01WW05S2ZpNjlWYWlHejRJS1pNLWtMTW1CejJ3d0E0U1JadG1kbnFuLTRHSnJYVGRqMTZvM3VOdFRLMFNnNDZoZE1qX3h6WGZfb1ROYWk4Wi1JbFRQS21mODUycWhWdG9VZzA4bnVLcnVwenhsMnRmU0pFbXR1OUpYUW5Yb042bElyVVdnTXNyLUYxZEd6cjVkVkFR?oc=5",
+   "outlet": "Inven Global",
+   "via": "Google News",
+   "published": "2026-12-04T18:01:41+00:00",
+   "seen": "2026-12-04T19:58:13+00:00",
    "summary": "",
    "topic": "News",
    "record": false
