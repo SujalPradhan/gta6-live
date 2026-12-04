@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T13:41:11+00:00",
- "started": "2026-12-04T13:41:07+00:00",
+ "updated": "2026-12-04T13:46:10+00:00",
+ "started": "2026-12-04T13:46:06+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-04T13:41:08+00:00"
+   "checked": "2026-12-04T13:46:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T13:41:08+00:00"
+   "checked": "2026-12-04T13:46:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-04T13:41:09+00:00"
+   "checked": "2026-12-04T13:46:07+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T13:41:09+00:00"
+   "checked": "2026-12-04T13:46:07+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-04T13:41:09+00:00"
+   "checked": "2026-12-04T13:46:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T13:41:09+00:00"
+   "checked": "2026-12-04T13:46:08+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-04T13:41:10+00:00"
+   "checked": "2026-12-04T13:46:08+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T13:41:10+00:00"
+   "checked": "2026-12-04T13:46:08+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-04T13:41:10+00:00"
+   "checked": "2026-12-04T13:46:09+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T13:41:11+00:00"
+   "checked": "2026-12-04T13:46:09+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T13:41:11+00:00"
+   "checked": "2026-12-04T13:46:10+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T13:41:11+00:00"
+   "checked": "2026-12-04T13:46:10+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T13:41:11+00:00"
+   "checked": "2026-12-04T13:46:10+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T13:41:11+00:00"
+   "checked": "2026-12-04T13:46:10+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 garages and safehouses how to save cars and buy property",
+   "title": "GTA 6 garages and safehouses: how to save cars and buy property",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fVkY0UEdtcmFOOUtnenVBVlBiU3c5b3FrUlhEUXhKdE5KSHRRREdXbzNhQkZOcl9vOXNrOWE3N3dNYlJ4Skx0VFhXejdMM21xZm9pLU5n?oc=5",
+   "outlet": "Red Bull",
+   "via": "Google News",
+   "published": "2026-12-04T13:40:56+00:00",
+   "seen": "2026-12-04T13:46:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi the album makes billboard 200 history at no 1",
    "title": "GTA VI: The Album makes Billboard 200 history at No. 1",
@@ -139,6 +151,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "gta 6 officially sits alongside france s most celebrated literary works",
+   "title": "GTA 6 Officially Sits Alongside France’s Most Celebrated Literary Works",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BbUE0OEl4UnpZSGhpMmdXUjQyTzFUdlFsdElKRkRyNzhKVzI2SlFJM1Z1MDFYOV9vRVE0RFZsck44T0lnamlFTkFWSWFMdnE0ME13QmhnUGF3Rk9pZW9pS2pCYXRxcHZmZTg0RGx3N2t3cEl1cnV6c1N3?oc=5",
+   "outlet": "GameRant",
+   "via": "Google News",
+   "published": "2026-12-04T13:36:14+00:00",
+   "seen": "2026-12-04T13:46:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 online rumours what we know",
@@ -417,6 +441,18 @@
    "record": false
   },
   {
+   "id": "play gta 6 on a phone with handy new ps5 accessory out now",
+   "title": "Play GTA 6 on a Phone With Handy New PS5 Accessory, Out Now",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWVUtRkFDaU1wd0RTZHpRcmNOUUVFckt4Ylo2UWI2UGVIdTB3RzlfQzVwbFpNM1ZBMEtYWTI5a29lQ0c4T0tqMFFhcGRkWS05cTF0TlVKeHY1blpHeGcwQkVHNGo0N0diYU1rQmQ2RDdLRmZOc29WSjFCeF9PQTlNZnZjNl9fQ3FBRDhzVTlqeGJHRHhaNDlibkdn0gGfAUFVX3lxTE9tU2FfeEhMQXNHdG16VUE2ckdsY0VTbUJRVkpId3oyZ2Q3bWMwc0VMNUltenhlRHZIbU1BZ2hWR3lTZWE5dkRGeUVfekVGWVpCc1dSZDZwWmVuWnhZWW1KT21tV05acElvNlJad2p6aGZJcFNtTmNuOGhwN0RYa2hEcmNnMDRKOXNKUnNqMzBnNGg1THRuMXZJTjMyQ0R4OA?oc=5",
+   "outlet": "PlayStation LifeStyle",
+   "via": "Google News",
+   "published": "2026-12-04T13:00:00+00:00",
+   "seen": "2026-12-04T13:46:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "all 1010 murals gta 6 locations and how to get the secret grotti cheetah",
    "title": "All 1010 Murals GTA 6 Locations and How to Get the Secret Grotti Cheetah",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ndm03ekM4VTZ3a0V1T0pqTjFrZTQyOU9RVDlna0luMHlHQWN6QlVTWmNQM0ZKUzh6RUswbWtIY0xnMEpEY3hiZ1FDbEtmZHNiRE10UGdpd0I2c2N3alRWT294RWJHdVZILV91Tg?oc=5",
@@ -621,6 +657,18 @@
    "record": false
   },
   {
+   "id": "gta 6 had to draw the line with realism to avoid boring features says rockstar boss we re not going to go up to the cashier and pay",
+   "title": "GTA 6 had to draw the line with realism to avoid \"boring\" features, says Rockstar boss: \"We're not going to go up to the cashier and pay\"",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZllId1VBYlZoanU3TThWX0toZXdMQkVmREd5NndIZHpZd1YyTUdXV2VOZldZNnhyVTRZQjJUSnpuWko0OXd2M3JXdFlNd05sU244NDAtcGlqUFM0bnpBUkEwS2VBMHBvZjZYTnZvRzBJRE95MzZrZ3hTa3kzMGpEeTd4NkpwSmg3Wi1RZVVKMzFINHJWZHBCREJPZ0JLcjZLOE45eEhhTnYwWFVGTGxqQXhGZzRzcGR0eVBhUG1COXZGd1hkS0xUNk1tQXJHc212djVrN1N3MTJBNjlROUJTTTAzbmxNbTNWOHRrRlRkTHlkTjFSTUdfbXRFOWlzVjk0Y1JfUkxvVU1XMTRfbGc?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-04T12:25:16+00:00",
+   "seen": "2026-12-04T13:46:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "rockstar sells gta 6 leonida map poster for 99 cents",
    "title": "Rockstar Sells GTA 6 Leonida Map Poster for 99 Cents",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5dENKQWZQczA0aTNkdzVfVFBDX09tSGtpNmxOeHI0UkFNaUlFV0czdHFaRndmUDFNQU5WTnc1UTRnRkJ2Zm9BV19QSkNIclhCU0hPblJIaldWSEVpUWFIWmprT3prZw?oc=5",
@@ -640,6 +688,18 @@
    "via": "Google News",
    "published": "2026-12-04T12:21:23+00:00",
    "seen": "2026-12-04T12:25:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "d angelo s posthumous kamikazi finds new audience through gta vi and critics",
+   "title": "D’Angelo’s Posthumous Kamikazi Finds New Audience Through GTA VI and Critics",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY09qTHprbVAtSmtCQWZJdkVfTVR2cE5yS2p0N0NqMS1vUlJSSUctLW52UG43alQ5VE9tWmNtSFh6cGpfZlRQb0F5dHRNbHREaTROT1VsUjJZbzZWQ3RaVXZUdWJsQmNRem00QWZsUjdVWW82YXlwNDA5TUYwQ0J6b3gtbldiRnlmendGMWRvQkIyX3VnLWhZZEpKYnpDaFQ4cGkzTE0xRXJyVTNEcUxKd3VsNFJUYUxraXc4WUh1dElnQm5x?oc=5",
+   "outlet": "Music Times",
+   "via": "Google News",
+   "published": "2026-12-04T12:16:29+00:00",
+   "seen": "2026-12-04T13:46:06+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1206,6 +1266,18 @@
    "seen": "2026-12-04T09:29:21+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "how to find serial killer s ghost in gta 6 location and how to trigger alvan s easter egg scene in gta vi",
+   "title": "How to find Serial Killer's ghost in GTA 6. Location and how to trigger Alvan's Easter egg scene in GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeDNWNWIxYzM1S1c1b2RKWjB1SVdXTVlxaUlIbFNWektuaDVOZ3AwM2NkcVRWVXM2QkNqN0pUbUVvSXN6QnB4MkJQa0xjd3NqSnRPMnJXRDhFMTUyeVNmZExnbzcxOWJmUE1oSE1PYlFmTEV3NUl4ZWU4eU5WSmo4QkRmeHJHWmhybHZVekduYTZGQWFFUms1S2U2V2pRbkN3bkl0Y3NoajNLLVQ4U3huOHdyeUtjSjFxaTA0d29LRFgxU2FkbHNZRDdLVnJPZHZMRjBEWFNJNm8tQ2Ria1E?oc=5",
+   "outlet": "escorenews.com",
+   "via": "Google News",
+   "published": "2026-12-04T09:12:00+00:00",
+   "seen": "2026-12-04T13:46:06+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
