@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T20:13:26+00:00",
- "started": "2026-12-04T20:13:23+00:00",
+ "updated": "2026-12-04T20:18:24+00:00",
+ "started": "2026-12-04T20:18:20+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-04T20:13:24+00:00"
+   "checked": "2026-12-04T20:18:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-04T20:13:24+00:00"
+   "hits": 28,
+   "checked": "2026-12-04T20:18:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-04T20:13:24+00:00"
+   "hits": 40,
+   "checked": "2026-12-04T20:18:21+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T20:13:25+00:00"
+   "checked": "2026-12-04T20:18:22+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T20:13:25+00:00"
+   "checked": "2026-12-04T20:18:22+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T20:13:25+00:00"
+   "checked": "2026-12-04T20:18:22+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-04T20:13:25+00:00"
+   "checked": "2026-12-04T20:18:23+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-04T20:13:25+00:00"
+   "hits": 8,
+   "checked": "2026-12-04T20:18:23+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-04T20:13:25+00:00"
+   "checked": "2026-12-04T20:18:23+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T20:13:26+00:00"
+   "checked": "2026-12-04T20:18:24+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T20:13:26+00:00"
+   "checked": "2026-12-04T20:18:24+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T20:13:26+00:00"
+   "checked": "2026-12-04T20:18:24+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T20:13:26+00:00"
+   "checked": "2026-12-04T20:18:24+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T20:13:26+00:00"
+   "checked": "2026-12-04T20:18:24+00:00"
   }
  },
  "items": [
@@ -113,6 +113,18 @@
    "published": "2026-12-04T20:07:24+00:00",
    "seen": "2026-12-04T20:08:20+00:00",
    "summary": "Victor Hugo, Albert Camus, and Rockstar walk into a bar",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "carly rae jepsen plays gta vi and rocks out to her own song used in the game",
+   "title": "Carly Rae Jepsen plays 'GTA VI' and rocks out to her own song used in the game",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VdWE0TlpNWFVwUkpCRHczOG1VSnYycnROQTZ6WVM4R2ZlVTU1QmZUaWw3WWNrOWE3WWdxUV9wX3U2Qm9pZWdYbWd4UlRoQ0ZYY2hwS2E3UGs4UEhmVWFjdFl0LTd6QlN1dkE?oc=5",
+   "outlet": "Daily Hive",
+   "via": "Google News",
+   "published": "2026-12-04T20:06:00+00:00",
+   "seen": "2026-12-04T20:18:21+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
@@ -160,6 +172,18 @@
    "via": "Google News",
    "published": "2026-12-04T20:00:00+00:00",
    "seen": "2026-12-04T20:08:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 came out then police noticed something unusual happening in their city",
+   "title": "GTA 6 came out. Then police noticed something unusual happening in their city",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaUplNnJXNlo5TXYyYmQ4elJCa2N4Q2t4OUNISFd0SU9BMXBoWXFlYzFBMU1qQWxYdWlVb2VZV1Zrd1dIOTZvTXN6ME5lSkVBZGcxV1JZcHhBWnhzd0cwMno2a0xxTFFGQVQwQmkwZnBzcU5XQi1QdHpwN29qREtwTEZfMkw1d1NhOXdkQmpqMkZ2R0hGcW5IdjZrSzlKVHRuRTEzamluaDdzS3FYaWZ3Si13RHVjNWRfR0dGVdIB0AFBVV95cUxQUTVfRXFBZUdGSGk4XzNfZVo3a0NLRndkS203X0FPVTg0a2FWVWlmNXQ1ZUZrZWE1N216Vl80WVczVENjWVZ2bDBGZ05qM0hjRDZHNkREcHY5cFBveUdoOW5IRkdFRHhqWG9TSThqdEhMUjcwMURxLTRkUWVrVVNMbTUycFhfYWJacjR2eWQwaUJIOTF2LWZjN2RGTmJyUkpqaVB2TFJCOFdlVk9WNGVqc3ZCdEFRQ0xyajRfaXVHSGtyQ3cyZmV5cTZfaGJvTDNJ?oc=5",
+   "outlet": "Cleveland.com",
+   "via": "Google News",
+   "published": "2026-12-04T20:00:00+00:00",
+   "seen": "2026-12-04T20:18:21+00:00",
    "summary": "",
    "topic": "News",
    "record": false
