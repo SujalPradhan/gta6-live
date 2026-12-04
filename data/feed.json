@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-04T18:07:53+00:00",
- "started": "2026-12-04T18:07:30+00:00",
+ "updated": "2026-12-04T18:12:37+00:00",
+ "started": "2026-12-04T18:12:32+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-04T18:07:38+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-04T18:12:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-04T18:07:43+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 50,
+   "checked": "2026-12-04T18:12:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-04T18:07:51+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 40,
+   "checked": "2026-12-04T18:12:34+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T18:07:51+00:00"
+   "checked": "2026-12-04T18:12:34+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T18:07:51+00:00"
+   "checked": "2026-12-04T18:12:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-04T18:07:51+00:00"
+   "checked": "2026-12-04T18:12:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-04T18:07:52+00:00"
+   "checked": "2026-12-04T18:12:35+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T18:07:52+00:00"
+   "checked": "2026-12-04T18:12:35+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-04T18:07:52+00:00"
+   "checked": "2026-12-04T18:12:35+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T18:07:52+00:00"
+   "checked": "2026-12-04T18:12:36+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T18:07:53+00:00"
+   "checked": "2026-12-04T18:12:37+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T18:07:53+00:00"
+   "checked": "2026-12-04T18:12:37+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T18:07:53+00:00"
+   "checked": "2026-12-04T18:12:37+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T18:07:53+00:00"
+   "checked": "2026-12-04T18:12:37+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar s gta 6 pc port whack a mole continues as 1 200 xbox compatibility layer projects get pulled",
+   "title": "Rockstar's GTA 6 PC port whack-a-mole continues as 1,200 Xbox compatibility layer projects get pulled",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzNfREtRaHpEUTFNdDJlU2F1LVBmOXR6OFV4WkV2c002ckdJNlFZYkFpM3lwSUJ2TEdjM2R0aTBPcVFEZTVfQ2ZLcmk4TmVFTFhSVXo0cW90WmNqUUhuRXh1aWRrc0ttdWdncTRrREd3SVhGQ2RtbkNlYVZOcWFBU0t2ZkdpRGdyXzdaYS0tZUdoSlFncjBvS25DZWYzMVlUNXU5MVVzbmtJUFNiMkExNjY0Y3NpR2FfYnZiUzJMVnZzZ2RvWHdzQjJ3?oc=5",
+   "outlet": "XDA",
+   "via": "Google News",
+   "published": "2026-12-04T18:05:12+00:00",
+   "seen": "2026-12-04T18:12:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 fans are flocking to gtafits to share in game outfits",
+   "title": "GTA 6 Fans Are Flocking To GTAFits To Share In-Game Outfits",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZG1VdDZ0YVRnYTJCMExVTDYtcXh2ZW5Ecm1XNjZLcHJ6aFJPTlZXV3hMSEgydHhnU0JsWm1SWWRmamdILXhEUWtNaDByek1Wd1ZjUzZrTjIxVHlsNTRtT0JjSEsxbE9RUEVsRmtYUEQxSFp0X0ZMR1hvTm04a1ZsWW1tQjlSeEs4bHFXLTVHZURwTl9tUkk1eW1JbXNwUQ?oc=5",
+   "outlet": "Kotaku",
+   "via": "Google News",
+   "published": "2026-12-04T18:00:06+00:00",
+   "seen": "2026-12-04T18:12:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 stylist says customization is a mechanism for emotional investment and an exploration of player agency and can influence gameplay and ",
+   "title": "GTA 6 stylist says customization ‘is a mechanism for emotional investment and an exploration of player agency’ and can influence gameplay and ‘deepen’ the player’s emotional ties to the story — ‘We’ve landed at a really interesting intersection between the c",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNMExNcEU0NzJsRWRQQmpwWGs0amExZ0JjVnlTaFZSMGtUd1BvZzRvU19RZ1pndDQwVGNESXFVZ0pjWGhPeHEwZTJqcm01RnFZSmhZeWJYcTBDSk9ad0VYaGRRSVQ5UUk4TGlPWWEzU0JBek5NWWpFaGoxV0tnVHBnNjkyZTMyYlJwWGVuQlBxNFN5VjRTd2psS2owQVBrNGIwZFJmVjdJZ3JLTnJSZE1NUXQxSEIxSDhBWkJVZmU2NFZISzZkYXdaYVpVUV9oV3NrUnhhQWpKTkdHaW5WQ3pNYm5pdjVUVFFYNTg1NVdqNmNqS0lYN0RtQ21uRFNIMkFLNDJKRVVkd05DVnlNZ0NsOG85Z2RqU0d0VWl4Q2dadFd5R0NSdG5kc0dNX2d4M3ZsdW5LNjR3?oc=5",
+   "outlet": "TechRadar",
+   "via": "Google News",
+   "published": "2026-12-04T18:00:00+00:00",
+   "seen": "2026-12-04T18:12:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi where to find the meteor duster plane",
    "title": "Grand Theft Auto VI – Where to Find the Meteor Duster Plane",
@@ -244,6 +280,18 @@
    "via": "Google News",
    "published": "2026-12-04T17:15:00+00:00",
    "seen": "2026-12-04T17:27:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar submits gta 6 and previously unseen archive of game s creation to national library of france on a hard drive unprecedented donation",
+   "title": "Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive — unprecedented donation sees game sketches, transcripts, internal documents immortalized alongside Mozart, Victor Hugo",
+   "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNZjFCZjFLOVRQQkNvcnJvV0pORGM5MGhEZlpnS2ZqRGNvYVoxMWY1bzNnbUpTeG05cUN0S3MyY3gyZUtpMXlrX2EzX2lPT1dMUlpjb0E0dzBCYjJaTl9mdnNVQ2Q5YzFPQ0J5UUZadDBfbFJkRVhFOGFIM19MMUNsb3l3c2tDMS1XWHBXdTBiVWJxQVZpeldmTE9QZktDX2dNQzNuN0dmZ3A2Ty02cUxlckJCMUNMNUpmRFJ4LWZQaXdKbFg1SVJWTWhSS3BzSldqSnN3U2FySlpjYmkwSkU4RnhITC1IcmJvYnhGaGlQRF8wN3VKbWtPNVFWYWdIY0xZcDBPOFVranRFMExyX1hYMlVyRWp3RU1DSGxEclF3dmhVUklpbXFnZ24tVFN1VlF6Q2lCM3JyNzJuX1JITEZ4ckVaYUZkVm1FWTRpSzFXZ1dJOUZnQnRpcEh5ZmYyZ3FzR0hHZ1JBX3g3RnF1LUV0QlJMc0t2dDFGSTREUVY0VmE3MThnMUM0?oc=5",
+   "outlet": "Tom's Hardware",
+   "via": "Google News",
+   "published": "2026-12-04T17:15:00+00:00",
+   "seen": "2026-12-04T18:12:33+00:00",
    "summary": "",
    "topic": "News",
    "record": false
