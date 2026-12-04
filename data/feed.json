@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T14:26:22+00:00",
- "started": "2026-12-04T14:26:18+00:00",
+ "updated": "2026-12-04T14:31:21+00:00",
+ "started": "2026-12-04T14:31:17+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-04T14:26:18+00:00"
+   "checked": "2026-12-04T14:31:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 26,
-   "checked": "2026-12-04T14:26:19+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-04T14:31:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-04T14:26:19+00:00"
+   "hits": 23,
+   "checked": "2026-12-04T14:31:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
-   "hits": 4,
-   "checked": "2026-12-04T14:26:19+00:00"
+   "hits": 5,
+   "checked": "2026-12-04T14:31:19+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T14:26:20+00:00"
+   "checked": "2026-12-04T14:31:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T14:26:20+00:00"
+   "checked": "2026-12-04T14:31:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-04T14:26:20+00:00"
+   "checked": "2026-12-04T14:31:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T14:26:20+00:00"
+   "checked": "2026-12-04T14:31:20+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 4,
-   "checked": "2026-12-04T14:26:21+00:00"
+   "hits": 3,
+   "checked": "2026-12-04T14:31:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T14:26:21+00:00"
+   "checked": "2026-12-04T14:31:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T14:26:21+00:00"
+   "checked": "2026-12-04T14:31:21+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T14:26:22+00:00"
+   "checked": "2026-12-04T14:31:21+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T14:26:22+00:00"
+   "checked": "2026-12-04T14:31:21+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T14:26:22+00:00"
+   "checked": "2026-12-04T14:31:21+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto vi s in game fashion is now a real life influence",
+   "title": "Grand Theft Auto VI's in-game fashion is now a real-life influence",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObS05dG51SVhwclFCRG5QUGpZb3h2d1QzbFc0TUcyWlZRSFpVN1RxNEZ4dHFjcVZtMm5xTFgwLXZsWTNIVF8zaEV4aTlzcnRHWWlna3pWTzBVWVFia04wWHRBTXFZcEpTWmJ3NkJyT0wwNi1BTzllT1FmLXNpUXRiRFEtcmVORWotMTB3ZzNmSnNkcm1qYzJzd0c3YVozcEp4Q21LZTdoSmFvWEluTWhKZGNqeGY4SWJhSmdkOHBWZVFLRkx4THhF?oc=5",
+   "outlet": "www.glossy.co",
+   "via": "Google News",
+   "published": "2026-12-04T14:26:37+00:00",
+   "seen": "2026-12-04T14:31:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 brooks boatworks safe codes vapid smuggler caracara and clunker 556 location",
    "title": "GTA 6: Brooks Boatworks - Safe Codes, Vapid Smuggler Caracara and Clunker 556 location",
@@ -112,6 +124,30 @@
    "via": "Google News",
    "published": "2026-12-04T14:25:50+00:00",
    "seen": "2026-12-04T14:26:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 bonnie and clyde easter egg weapons and car location",
+   "title": "GTA 6 Bonnie and Clyde easter egg weapons and car location",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFN5VDEyZDNNUHcxbzhPNW1weWYtVTVXM2NDbGMxVzVaRW10c2Zvbmd0S05LRFkwam5JTjdFbF8xeWpLT1hrbDJfRGpMQmRnY2E0dW05NE5BdmxZT2cxMzI2UjRXS2xhX21WTUtmaGRGRGExaXB0UkJKVWh5Qm9VdEVn?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-04T14:23:50+00:00",
+   "seen": "2026-12-04T14:31:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 irons building supply walkthrough",
+   "title": "GTA 6 Irons Building Supply walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wU0ZjVHBiaXRrYXU3cG9pa3llU0loR2tUTjhZT0xZLUptV1BWNmVyWkhoSUltaVJYa040OEpXdFVPbjlPSTY3d2FPWkZuX2xMMFF4dW9TQ2NQMmdHOUdpc3ZSNFJraUhjQ1M2MnRTSmk4X28?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-04T14:23:30+00:00",
+   "seen": "2026-12-04T14:31:18+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -390,6 +426,18 @@
    "seen": "2026-12-04T13:41:08+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "turtle beach will pay 25 000 to the gta 6 player who finds one specific palm tree",
+   "title": "Turtle Beach Will Pay $25,000 to the GTA 6 Player Who Finds One Specific Palm Tree",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZMVE1ODF1VGtTbTQ1Z3dpaDFpeTNyZEQ1MHh5UnhiLUxpVGgtS3JLVTNxSC1oVU1Ba3VBZVBSNmZTMFpEMkxJUFdMRFZkTmNycmhDd3VPdHFHTDNkdXc?oc=5",
+   "outlet": "GameByte",
+   "via": "Google News",
+   "published": "2026-12-04T13:30:26+00:00",
+   "seen": "2026-12-04T14:31:18+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
