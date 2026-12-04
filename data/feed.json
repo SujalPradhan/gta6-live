@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-04T17:12:16+00:00",
- "started": "2026-12-04T17:12:11+00:00",
+ "updated": "2026-12-04T17:17:19+00:00",
+ "started": "2026-12-04T17:17:14+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-04T17:12:12+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-04T17:17:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-12-04T17:12:12+00:00"
+   "hits": 26,
+   "checked": "2026-12-04T17:17:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-04T17:12:13+00:00"
+   "checked": "2026-12-04T17:17:16+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T17:12:13+00:00"
+   "checked": "2026-12-04T17:17:16+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-04T17:12:13+00:00"
+   "checked": "2026-12-04T17:17:16+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-04T17:12:14+00:00"
+   "checked": "2026-12-04T17:17:16+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-04T17:12:14+00:00"
+   "checked": "2026-12-04T17:17:17+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T17:12:14+00:00"
+   "checked": "2026-12-04T17:17:17+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T17:12:15+00:00"
+   "checked": "2026-12-04T17:17:18+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T17:12:15+00:00"
+   "checked": "2026-12-04T17:17:18+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T17:12:16+00:00"
+   "checked": "2026-12-04T17:17:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T17:12:16+00:00"
+   "checked": "2026-12-04T17:17:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T17:12:16+00:00"
+   "checked": "2026-12-04T17:17:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T17:12:16+00:00"
+   "checked": "2026-12-04T17:17:19+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 all illegal operations list",
+   "title": "GTA 6 All Illegal Operations list",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMko3ekdNRmtzZDhzbkNrTFFrckk1MXhmWmpHMDRJeXo4OUtFSk1wdDBzVzQtOV9VZGh6dnRVR0dTOWZoMVNhdmo2dm5zeVNILU1aZEdJTWxFa29QRVR6RjlDR3M?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-04T17:10:10+00:00",
+   "seen": "2026-12-04T17:17:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the gta 6 pc release date is still a mystery but evidence suggests a 2027 launch",
+   "title": "The GTA 6 PC Release Date Is Still a Mystery, But Evidence Suggests a 2027 Launch",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OYnllNVU0Rlg5WmM1eFJKeWVoaHMyVDUwbnpCcWVTY19wZjU2bUNaVWpQU0FPeHdhYzk4d0IxNDQxSTZIWGRaTFlyTHkwZ3AtZ204RGR2RnZfZGJnbW93?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-04T17:09:35+00:00",
+   "seen": "2026-12-04T17:17:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 this sniper rifle comes with a terrifying secret",
+   "title": "GTA 6: This Sniper Rifle Comes With a Terrifying Secret",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQzhLelBUNnFHS3BHanZNU2xVTmxfSlhFZGc4VXBIOTBjUEpQZlRnU1E2Q2JEQVRJVmdIYkpHZkVJWm1VV0NqYmlsT0JhZVd2djRwcEVjV1BaYU14VWxzV2g0aE16cGo3Uk1jQzFPRGtNeFhLYzJXbVhsYUxRTTMzN3I2SjNBNm1v?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-04T17:05:02+00:00",
+   "seen": "2026-12-04T17:17:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "42 gta 6 cars and the real ones behind them from a ferrari testarossa to a humvee",
    "title": "42 GTA 6 Cars and the Real Ones Behind Them, From a Ferrari Testarossa to a Humvee",
@@ -174,6 +210,18 @@
    "seen": "2026-12-04T17:07:11+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "free sweepstakes casino options to enjoy since grand theft auto vi prohibited gambling",
+   "title": "Free Sweepstakes Casino Options To Enjoy Since Grand Theft Auto VI Prohibited Gambling",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOGxNNjN3X2k2ZDlEWmpiRFhaVlB4LUMwLVFjTEV6N2tqQVpNYUdqUmkyalJHWFlGR0F3VTRBVnBDZzBIdGx1cklCa1FqQzlhN19LaTUwUlFIdUFjXzloc2V4dG9zRndqNUlKakFxb3U3cnBiRWxST2NZRWNkcmwxQmtsQXZ4MS1sdUtWNkp3?oc=5",
+   "outlet": "Saturday Down South",
+   "via": "Google News",
+   "published": "2026-12-04T17:00:00+00:00",
+   "seen": "2026-12-04T17:17:15+00:00",
+   "summary": "",
+   "topic": "Outage",
    "record": false
   },
   {
