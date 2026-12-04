@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T17:47:29+00:00",
- "started": "2026-12-04T17:47:24+00:00",
+ "updated": "2026-12-04T17:52:29+00:00",
+ "started": "2026-12-04T17:52:25+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-04T17:47:25+00:00"
+   "checked": "2026-12-04T17:52:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 50,
-   "checked": "2026-12-04T17:47:25+00:00"
+   "checked": "2026-12-04T17:52:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-04T17:47:26+00:00"
+   "hits": 25,
+   "checked": "2026-12-04T17:52:27+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T17:47:26+00:00"
+   "checked": "2026-12-04T17:52:27+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T17:47:26+00:00"
+   "checked": "2026-12-04T17:52:27+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-04T17:47:27+00:00"
+   "checked": "2026-12-04T17:52:27+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 11,
-   "checked": "2026-12-04T17:47:27+00:00"
+   "hits": 12,
+   "checked": "2026-12-04T17:52:27+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T17:47:27+00:00"
+   "checked": "2026-12-04T17:52:28+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T17:47:27+00:00"
+   "checked": "2026-12-04T17:52:28+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T17:47:28+00:00"
+   "checked": "2026-12-04T17:52:28+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T17:47:28+00:00"
+   "checked": "2026-12-04T17:52:29+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T17:47:28+00:00"
+   "checked": "2026-12-04T17:52:29+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T17:47:29+00:00"
+   "checked": "2026-12-04T17:52:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T17:47:29+00:00"
+   "checked": "2026-12-04T17:52:29+00:00"
   }
  },
  "items": [
+  {
+   "id": "the geforce rtx 5080 runs the unofficial pc version of grand theft auto vi at 1440p at 40 fps",
+   "title": "The GeForce RTX 5080 runs the unofficial PC version of Grand Theft Auto VI at 1440p at 40 FPS.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOei1EM1dzbFJ2M0VhdE1LbGdSa1h2ZjRCWV9TSHJzWHRMSGFIbkVDNnFCN1QwVTM2RmlMZmNuZ0U3OWVIRFUyTm5uUHVBcDZqaXVFME4yQmltdUt3Q2xsMkZCRE1QSmctMHd4OHdfZEZPaW1QMmZYaHBQdHY3NldWdC0tQTIxblhYblZTVUwzTEJEWEVvT2JFalRHM0lBYWVlNmY0TTl0c2Y0NVNqS0tSaUp6SnhIdU51VWNFeW1FdFJsdw?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-04T17:43:46+00:00",
+   "seen": "2026-12-04T17:52:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to tell which gta 6 buildings you can enter for hidden loot and more",
+   "title": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-04T17:43:16+00:00",
+   "seen": "2026-12-04T17:52:27+00:00",
+   "summary": "There are over 1,000 enterable buildings in GTA 6, and this is how to identify them on the map",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 safe codes for all three guardia brothers hideouts",
    "title": "GTA 6: Safe codes for all three Guardia Brothers hideouts",
@@ -112,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-04T17:40:48+00:00",
    "seen": "2026-12-04T17:42:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 leveraged in malicious cyber campaign",
+   "title": "GTA 6 Leveraged in Malicious Cyber Campaign",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOak03d0VQUktLeWRtRzVGc0E4OGRaV1B2Q3kxMVBPaHIzUXl0eVJUb0xVQ1JnVWNUeVo2RjFZWU9EZFpMZFBZNEpaLTdaSjZNRjdxOXVJWlRabkttaU5vNXdQMEZ3aWo2dkZuMzJIXzBLWnNlUFhNQkJfSUczUzZOcVFhS3ZFMGVaTlhFemtwbnZNcWxkdEcw?oc=5",
+   "outlet": "Security Magazine",
+   "via": "Google News",
+   "published": "2026-12-04T17:40:00+00:00",
+   "seen": "2026-12-04T17:52:26+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -345,6 +381,18 @@
    "record": false
   },
   {
+   "id": "grand theft auto vi review jason lucia and leonida",
+   "title": "Grand Theft Auto VI Review: Jason, Lucia and Leonida",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRG9QWjRLT0hTeXNDWVpUTVRySmVIZHRCME03OGV3T1cyUk9xWms5XzVvaWo4YjQ3SVhPYzc4N1hKLUZOYUwyYmVCMlMzZlY4TEFiUWJCeDRTNDN1SWsxSFc1a3RsNEJ4d252TXAtNlZjbVc2TzA4dFM0aEhtTFN0dTdPTXE5dw?oc=5",
+   "outlet": "destroy all fanboys!",
+   "via": "Google News",
+   "published": "2026-12-04T16:40:39+00:00",
+   "seen": "2026-12-04T17:52:26+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
    "id": "what is dub reggae 12 essential songs for gta 6 radio on u fans",
    "title": "What Is Dub Reggae? 12 Essential Songs for GTA 6 Radio On-U Fans",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEdRLTJ4Q3FSRno0VEItS0VKSTYxUThBMDJYcGZpYkRTWFRpZy0tNVBpZlhGeU9PbFBlWTZucUxYM0N2cEdXMURucUdHNk12X1kybVBwN0dFZGdkU3p3VmMxRkdFeURhRDFkWTQ1Vm9JNzRWV1I2UUk3Nl80bE85eVJ2OENfYTRXbmU3WFVlamx1Z2ZfLURZ?oc=5",
@@ -366,6 +414,18 @@
    "seen": "2026-12-04T16:47:06+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "after 13 years of waiting gta vi s adrenaline exceeds expectations",
+   "title": "After 13 years of waiting, GTA VI’s adrenaline exceeds expectations",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObUt3MWJwMFJQbDZKTUd0OVd5TU80U0gtcEpOZUhYVTFlY19QVlZGcWliOHJleWU2eDZKM2o4TVBaM0pNdDdaS3o2Y3VSQWN0b2gyZUZPZHFCaDVHdHdDRTM4NEhmdUREcXM1R2ZIclQ4c05FZ1NoaGh1dnd2d091cjZHZFZfallSRWd1aFhUa3BqY3ozaHNhRkdBVnl2QWJBZlRHYW53?oc=5",
+   "outlet": "Kentucky Kernel",
+   "via": "Google News",
+   "published": "2026-12-04T16:32:06+00:00",
+   "seen": "2026-12-04T17:52:26+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
