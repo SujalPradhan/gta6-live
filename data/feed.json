@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T22:44:20+00:00",
- "started": "2026-12-04T22:44:16+00:00",
+ "updated": "2026-12-04T22:49:13+00:00",
+ "started": "2026-12-04T22:49:09+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-04T22:44:17+00:00"
+   "checked": "2026-12-04T22:49:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-04T22:44:17+00:00"
+   "checked": "2026-12-04T22:49:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 40,
-   "checked": "2026-12-04T22:44:18+00:00"
+   "checked": "2026-12-04T22:49:10+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T22:44:18+00:00"
+   "checked": "2026-12-04T22:49:10+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T22:44:18+00:00"
+   "checked": "2026-12-04T22:49:11+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T22:44:18+00:00"
+   "checked": "2026-12-04T22:49:11+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-04T22:44:18+00:00"
+   "checked": "2026-12-04T22:49:11+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T22:44:19+00:00"
+   "checked": "2026-12-04T22:49:12+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-04T22:44:19+00:00"
+   "checked": "2026-12-04T22:49:12+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T22:44:19+00:00"
+   "checked": "2026-12-04T22:49:13+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T22:44:20+00:00"
+   "checked": "2026-12-04T22:49:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T22:44:20+00:00"
+   "checked": "2026-12-04T22:49:13+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T22:44:20+00:00"
+   "checked": "2026-12-04T22:49:13+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T22:44:20+00:00"
+   "checked": "2026-12-04T22:49:13+00:00"
   }
  },
  "items": [
@@ -414,6 +414,18 @@
    "seen": "2026-12-04T21:08:37+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "a new gta 6 website helps players turn jason and lucia into john wick indiana jones and more",
+   "title": "A new GTA 6 website helps players turn Jason and Lucia into John Wick, Indiana Jones, and more",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3VOcURRYjV3S0YxdXkzdnBlZ2VZdlZkbURTOXltUlI4V0dZcXdzVUxFMUhGSzZrRl9pSnBzNjE3cGl2N3FQUWNuUTB4cDVXNFRMT1NCMzlZTE5CMnNJZDd5eFhSaTBONHc4TUJwaWlVSFFzZHh4YUsyOWIwcUJHV0NQNEpFV1BMWTZVQUNmYi1ITE5EZkVIbDlLdlJUR0FWdmJYNTRQUUY1UlI5LTVHY2VzekRRMDZVYXY1WXFPQkR1ZTFUZTd6MXNkZXBaZHJMQ2YxbtIB6AFBVV95cUxNSWxWQmNzS0U4WGVlT1pYcl9lWGlyZFlwUk9fcjRoSWJma2lNdmIzRTNSNnN4SjFlYjNwRUZqbDNNc2Ntb3FRUFJraXpNLU1PcGxRc2RnSEM1c3ZteVIybWZVdW9TTmJtRnZJMWJSZG5QVzh4UlFvZnhhUWItX0ZsOF9hMi1mN0RRanNJSV8zYXdyZlNWeXZhSTRnODdReWQtSGh3OTlLdDB5N2M2eThkS3F6R2k4emRsNU56VGYwZHJycUNGNXZoOVprZHhCQXY0eG4wNTFwVGFRZFFRUWpic2ZaazR0T3cx?oc=5",
+   "outlet": "Diario AS",
+   "via": "Google News",
+   "published": "2026-12-04T20:58:19+00:00",
+   "seen": "2026-12-04T22:49:09+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
