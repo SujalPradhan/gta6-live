@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-04T14:16:15+00:00",
- "started": "2026-12-04T14:16:12+00:00",
+ "updated": "2026-12-04T14:21:19+00:00",
+ "started": "2026-12-04T14:21:15+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-04T14:16:13+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-04T14:21:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-04T14:16:13+00:00"
+   "hits": 27,
+   "checked": "2026-12-04T14:21:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-04T14:16:13+00:00"
+   "checked": "2026-12-04T14:21:16+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T14:16:14+00:00"
+   "checked": "2026-12-04T14:21:16+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T14:16:14+00:00"
+   "checked": "2026-12-04T14:21:16+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T14:16:14+00:00"
+   "checked": "2026-12-04T14:21:17+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-04T14:16:14+00:00"
+   "checked": "2026-12-04T14:21:17+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T14:16:14+00:00"
+   "checked": "2026-12-04T14:21:17+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T14:16:14+00:00"
+   "checked": "2026-12-04T14:21:18+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T14:16:15+00:00"
+   "checked": "2026-12-04T14:21:18+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T14:16:15+00:00"
+   "checked": "2026-12-04T14:21:18+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T14:16:15+00:00"
+   "checked": "2026-12-04T14:21:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T14:16:15+00:00"
+   "checked": "2026-12-04T14:21:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T14:16:15+00:00"
+   "checked": "2026-12-04T14:21:19+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar puts gta vi early builds and design documents in library",
+   "title": "Rockstar Puts GTA VI Early Builds And Design Documents In Library",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUHZVaVBaSGhNeU01YmgyVDBKSUcya3YxQTNnYUJSZUo0V3hDLURrTVZjQXktS3FxTWxwRld0dVlKSmlfTGJUVzBFUm9tQ2stLUltT29kRjBsU3Yxd3dKTjV6TkM1Rzcybi1rOU1vMXo5U2EwdzlFWU1HSUVFQkQxQ3ZXUEpObTZCTi1zV0xRN2VrTTQzZEpz?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-04T14:12:33+00:00",
+   "seen": "2026-12-04T14:21:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "fake gta vi for pc is a cobalt strike trap inside a multi account github campaign targeting gamers",
+   "title": "Fake GTA VI for PC Is a Cobalt Strike Trap: Inside a Multi-Account GitHub Campaign Targeting Gamers",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXMzRGhseHEzS29yQTNHM2hVS25fXzR4dTkzZUlWUzBqUU1tT2s0SFpBSFV3dVZhQ3dwTDEyNzlyNHpENXpxSUs2cUNHbGJxTmxzOEE5Rjc4OW9wc3JaSTVtWExqbDVpTXdYek9qQmZsTUgzaHktTzFKdE1fOG1WbnI2cDN6VGZiY1h5aGQyb2c0aUxyTDNqdnIxZzhwSllmX1BocTBPTjFKRFRhcC1SN3NfWldlTmI5UFRJdTRlWkdmaUE2RUhzb2dSVFdYd3l1SFpF?oc=5",
+   "outlet": "Security Boulevard",
+   "via": "Google News",
+   "published": "2026-12-04T14:11:35+00:00",
+   "seen": "2026-12-04T14:21:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to get all known gta 6 endings with the best and worst one",
+   "title": "How To Get All Known ‘GTA 6’ Endings With The Best And Worst One",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVnB3RlZFcjhzX0dfdjhQcHZOOHVLaVMyRy16QmhPWlU1RE5TbjBHRWdPWnFlaDVGRzhsZXZONHVQZ29PQXJnd2FqQkY0ZUc4UkZiZ2Q2OXNydm1xYnhnX2dzZmtobDJrR29nQTN6Qk4wazVmeGJiR0VTME5qaVFQVXBsTEt4b1FNSjlMc1JXUGdKX3lnSmtFSk5RbGhRUUpSb0Vpd2d5bGJUMUt0R29OMExvZw?oc=5",
+   "outlet": "Forbes",
+   "via": "Google News",
+   "published": "2026-12-04T14:10:59+00:00",
+   "seen": "2026-12-04T14:21:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 violence soaked satire is my escape from the ai dystopia we actually live in",
    "title": "GTA 6 violence-soaked satire is my escape from the AI dystopia we actually live in",
@@ -772,6 +808,18 @@
    "via": "Google News",
    "published": "2026-12-04T12:22:56+00:00",
    "seen": "2026-12-04T12:30:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how many chapters are there in gta 6",
+   "title": "How many Chapters are there in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KZzFrOWR6YXEwcXNpZG5udnVhS2hNVDRiYTVvWGFtVW9MYlJyVTNvUUczQXJySzdsR3BmdGxfRVY4UXhENHlRLUhacFhfUzIxRWFqUlZ5YkFuUW1rekdZbHowM1RvM01EbG1KQkRR?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-04T12:21:50+00:00",
+   "seen": "2026-12-04T14:21:15+00:00",
    "summary": "",
    "topic": "News",
    "record": false
