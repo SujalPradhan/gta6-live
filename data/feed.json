@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T01:02:05+00:00",
- "started": "2026-12-04T01:02:02+00:00",
+ "updated": "2026-12-04T01:06:40+00:00",
+ "started": "2026-12-04T01:06:36+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-04T01:02:02+00:00"
+   "checked": "2026-12-04T01:06:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-04T01:02:03+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 23,
+   "checked": "2026-12-04T01:06:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-04T01:02:03+00:00"
+   "hits": 44,
+   "checked": "2026-12-04T01:06:37+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-04T01:02:04+00:00"
+   "checked": "2026-12-04T01:06:38+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T01:02:04+00:00"
+   "checked": "2026-12-04T01:06:38+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-04T01:02:04+00:00"
+   "checked": "2026-12-04T01:06:38+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-04T01:02:04+00:00"
+   "checked": "2026-12-04T01:06:39+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T01:02:04+00:00"
+   "checked": "2026-12-04T01:06:39+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-04T01:02:04+00:00"
+   "checked": "2026-12-04T01:06:39+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T01:02:05+00:00"
+   "checked": "2026-12-04T01:06:39+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-04T01:02:05+00:00"
+   "checked": "2026-12-04T01:06:39+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T01:02:05+00:00"
+   "checked": "2026-12-04T01:06:40+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T01:02:05+00:00"
+   "checked": "2026-12-04T01:06:40+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T01:02:05+00:00"
+   "checked": "2026-12-04T01:06:40+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar made gta 6 the players are making gta 7",
+   "title": "Rockstar made GTA 6. The players are making GTA 7",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGVXNVlZSjNmMmRFaF90VXBTNEwyY3U5Y2xkNXphbTZURFJLZDY3R3RzU0VVX0pOZks5MUYyWW9od0NZWmp5aEQzQzdTeHU0ZjhXN0JZRHpzVTNBNE45cGxhNTgxa1NjQU92ZjFjd0V3NmpnMy1Yak9RU2ZscUJReFFfWTRaMVUyU2drM09wQQ?oc=5",
+   "outlet": "Adafruit",
+   "via": "Google News",
+   "published": "2026-12-04T01:02:32+00:00",
+   "seen": "2026-12-04T01:06:37+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 cheats all the codes and how to unlock them",
    "title": "GTA 6 cheats: All the codes and how to unlock them",
@@ -199,6 +211,18 @@
    "summary": "",
    "topic": "Reviews",
    "record": false
+  },
+  {
+   "id": "esports roundup blast announces ticketing and data partnership gta 6 records historic launch",
+   "title": "Esports Roundup: BLAST Announces Ticketing and Data Partnership; GTA 6 Records Historic Launch",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMndPZmFyS01VNzVEQ1lXd09CR3djVS1jMDhtcGZsdjFMZlVTZ2ZmVUpKb0p1d2pFd3pFRFVCVUJWbGFkMmNWMTIxVERTLVRHbzVDMFVlNk9WeUJtVWZxX2xqbXJMUjE5ZHBYZjEtaDMxVm8yVS13Rlp2ZEVvbU9DUDl0ZHFtVEY5MnhmZ3ctbU1KTzRpcU4ycHo5Tmd2VW5UTmkyNWtQZXdYTjdkT19jZ0RpSUQ4WGdDd285ZUFBYmthZ1BtN2U0aGl3SnVBNTFMZVNrU3dhZnRBdw?oc=5",
+   "outlet": "Sports Travel Magazine",
+   "via": "Google News",
+   "published": "2026-12-03T23:22:12+00:00",
+   "seen": "2026-12-04T01:06:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "while issuing takedowns against thousands of unofficial gta 6 port projects online take two casually confirmed its own commercial release of",
@@ -355,6 +379,18 @@
    "summary": "",
    "topic": "Sales",
    "record": true
+  },
+  {
+   "id": "how it felt listening to the gta 6 controversy youtube",
+   "title": "HOW IT FELT, LISTENING TO THE GTA 6 CONTROVERSY! - YouTube",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNTU5KV0hWYlRrT0Z0MzhkSlJFQ1V0NTZaX0dtTnhHTFlSVnBva0YxTFpGRFI5NGxwSmh3?oc=5",
+   "outlet": "Howl.Link",
+   "via": "Google News",
+   "published": "2026-12-03T22:21:07+00:00",
+   "seen": "2026-12-04T01:06:37+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
   },
   {
    "id": "gta vi became the best selling physical game of 2026 in the united states",
@@ -4747,6 +4783,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 breaks sales records but drives playstation 5 shortages in india and the us",
+   "title": "GTA 6 Breaks Sales Records, But Drives PlayStation 5 Shortages in India and the US",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU18xV1FKa3pTRlZiMklkQ21SekNNa29ITThEX2JxdXhuMTB2Mk1BS0VDTTBVSkdZNWtJOGlnM3UydXo1cnpoV2lSdkd2NkZjX1JfQjdJQVY0Sno4YXp1ZXFtNGVEb0xCVWxLT3g4NE5iWnBVT09sejVnOTV5UGVGU3FFaE9ta25ZY1VId0hEMTdMZWlkYlhibjBDNjhhS1g1YWIwbllndlRUdnNMNmY0M3lzT1FKM3NQc3c2WXBR0gHDAUFVX3lxTE5HRlB6dDFBYnk4MzdNVzE0T0tFc1RQbGxYWkYzeWRQOFNzRjlubWMxeU9mdHh1el9TZEdLSHc0THRqcUdCd1gyWElkdzR2NHZvU0pOeFRzMGhVWGo2cWx4cHpHSTk1S3JrY3I2NXlSMGxNSXhGb3JYQktJUU1wZlE0Y2pqRzdFMU9IREpZcDJ0NXMwTlVJOXl6aHpianBHLTkyblMxUXd3bVdLTVNYOWNVRHBISmIzR2pLZ3ptcld3VFZjVQ?oc=5",
+   "outlet": "PCQuest",
+   "via": "Google News",
+   "published": "2026-12-03T04:31:20+00:00",
+   "seen": "2026-12-04T01:06:37+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
   },
   {
    "id": "youth mentoring program on indy s east side hosts event about gta vi",
