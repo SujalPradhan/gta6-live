@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T21:33:48+00:00",
- "started": "2026-12-04T21:33:44+00:00",
+ "updated": "2026-12-04T21:38:50+00:00",
+ "started": "2026-12-04T21:38:47+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-04T21:33:45+00:00"
+   "hits": 100,
+   "checked": "2026-12-04T21:38:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-04T21:33:45+00:00"
+   "checked": "2026-12-04T21:38:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-04T21:33:46+00:00"
+   "checked": "2026-12-04T21:38:48+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T21:33:46+00:00"
+   "checked": "2026-12-04T21:38:49+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T21:33:46+00:00"
+   "checked": "2026-12-04T21:38:49+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T21:33:46+00:00"
+   "checked": "2026-12-04T21:38:49+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-04T21:33:47+00:00"
+   "checked": "2026-12-04T21:38:49+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T21:33:47+00:00"
+   "checked": "2026-12-04T21:38:49+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T21:33:47+00:00"
+   "checked": "2026-12-04T21:38:49+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T21:33:47+00:00"
+   "checked": "2026-12-04T21:38:50+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T21:33:47+00:00"
+   "checked": "2026-12-04T21:38:50+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T21:33:48+00:00"
+   "checked": "2026-12-04T21:38:50+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T21:33:48+00:00"
+   "checked": "2026-12-04T21:38:50+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T21:33:48+00:00"
+   "checked": "2026-12-04T21:38:50+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-04T21:31:49+00:00",
    "seen": "2026-12-04T21:33:45+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "when gta 6 online will release what to expect from multiplayer",
+   "title": "When GTA 6 Online Will Release & What to Expect From Multiplayer",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1ctaHFueldZQjdId3dYZlczOE41M3ZkX0llaGZXc2QyTS1yZWRBeHRUdmpGMDlvYXpTTTB0dUM5T2ZuWXBtTUFHRi1oNXVmNkozUWRtZ1RjcDBOemlnZVUzSnVKRm5IN1VUeHE4TVN1WFdwbVR0RWF4NnZncUxJcjBEWTdGUHF3TEd1dWc5Y0FuMlhWdDAyeFJ0dmpObFYtWUE?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-04T21:29:53+00:00",
+   "seen": "2026-12-04T21:38:47+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -174,6 +186,18 @@
    "seen": "2026-12-04T21:13:46+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "take two issues dcma to github for unofficial gta 6 pc port",
+   "title": "Take-Two issues DCMA to GitHub for unofficial GTA 6 PC port",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZkVzZkpodEN0MzIwVHA0cTN0ZG9ROG56T1NtX1hWZjc3SU43UEVud2FEMGFSR2hBUHRqS05IMGtOemRrMTVEQWFuTS1aTW5Dc2xRNWN1ZlRtU3l5RG9YYVBhUXV5LXlYVjh2ZDZ1dmdSSE81RER0Rkp0VkViZ0Q3RlVGeWhKTWkzX3ZVbENhSmNXWEdBd3psNWpmLVZoWnBzSUlNRzlsUzU?oc=5",
+   "outlet": "Android Headlines",
+   "via": "Google News",
+   "published": "2026-12-04T21:04:01+00:00",
+   "seen": "2026-12-04T21:38:47+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -285,6 +309,18 @@
    "record": false
   },
   {
+   "id": "gta 6 s taiwan flag sets off boycott calls in china",
+   "title": "GTA 6’s Taiwan Flag Sets Off Boycott Calls In China",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlUXlRdElaYlRqcjFQYS1wZTFWbTZmTVdyQk5DcDA0SzRYaTM0U1BGYnpCQTNJREpuZXpnV1I5UWZJZFFVRS1uSzUwVVROZGppZjJR?oc=5",
+   "outlet": "Cosmic Book News",
+   "via": "Google News",
+   "published": "2026-12-04T20:10:50+00:00",
+   "seen": "2026-12-04T21:38:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 development archives will be preserved at the national library of france",
    "title": "GTA 6 development archives will be preserved at the National Library of France",
    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
@@ -342,6 +378,18 @@
    "seen": "2026-12-04T21:28:50+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players find exploit to deliver cars to randy without triggering advanced tracker",
+   "title": "GTA 6 Players Find Exploit To Deliver Cars To Randy Without Triggering Advanced Tracker",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDbTNvS1dxY2JkaEVSSEVPQk5NZDhqTUtLZVhSSmJWQ25ZdEpjM09xY2FjTGdRQ19SS0lQNmw3SzZ4RFpNUEI1bTNtaG5XRU9TWGxuMlhZUnQzY0RxY2hva2hiQUFJbEU?oc=5",
+   "outlet": "TheGamer",
+   "via": "Google News",
+   "published": "2026-12-04T20:00:19+00:00",
+   "seen": "2026-12-04T21:38:47+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -429,6 +477,18 @@
    "record": false
   },
   {
+   "id": "7 most unique car wraps in gta 6 ranked",
+   "title": "7 Most Unique Car Wraps in GTA 6, Ranked",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGNjRjQXRfeVRiVk5rQzRZZGZia0EzNVM3ZGtMR3N1dUF2QmZxcEFFVmc5VWs3cFVVRUdvNjU2c09NVFZ0bG5ubVVsU1lXY055SndmRUZLRFZ0ZFp1VXdVaFdhR2R4SnhiRjRHUHRn?oc=5",
+   "outlet": "FandomWire",
+   "via": "Google News",
+   "published": "2026-12-04T19:48:34+00:00",
+   "seen": "2026-12-04T21:38:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "an enthusiast has improved the graphics of grand theft auto vi consoles using dlss 5 and rtx hdr",
    "title": "An enthusiast has improved the graphics of Grand Theft Auto VI consoles using DLSS 5 and RTX HDR.",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmkyVjRDSmxNUy1Jd2xTWXdxbTFkSHF3cUlXMWVIQUlFUmdHSU9ZazlXWTQxQ01EZFktZEtHeF90bTZQMk1XV0JYSE9vYUlEbG5Fd2FPdkNUQlJVU1ljYXZobnpCYmpLajQ4cDZoa2treE9nUWxrVFFIZkFqYS16VVh6S2pnd1o3VDJDWVltbmdxOFl0VTFiMEREYkJxemhHUDVfcHp2NktYZm9KTWRaYldhMHpxVURHOGpNVg?oc=5",
@@ -436,6 +496,18 @@
    "via": "Google News",
    "published": "2026-12-04T19:45:46+00:00",
    "seen": "2026-12-04T21:13:46+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto doesn t need another trevor and gta 6 s jason proves it",
+   "title": "Grand Theft Auto Doesn’t Need Another Trevor, and GTA 6’s Jason Proves It",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR25lRGVlXzJLTi1QQS04UHhiTVdUeTRsSkVvclZDSmY5b0UyOGwwb252U2dueV9HMVRGc3lHc3hMc3gxZVp2T0VyRVhPSEQ1SkpJWUtkbXlEdTlKbE1JTjZwY1RRZ1N6VHRmT3RfQzRuYWRaZTQ1UVZ0VW9LX0s4d01scTR1bjdHRnc?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-04T19:45:00+00:00",
+   "seen": "2026-12-04T21:38:47+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1192,6 +1264,18 @@
    "via": "Google News",
    "published": "2026-12-04T16:32:06+00:00",
    "seen": "2026-12-04T17:52:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "everything to do in gta 6 before the end of chapter 1",
+   "title": "Everything to do in GTA 6 before the end of Chapter 1",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RcmJlUHZEQkdiQkdjcFFGTlJwUDBRUzFwWGhIVkZyLVRuQXJWY0xIYVBGX19Ua3NPOFpjak5HUjVyNDF3OUZDaUpudElEUkpNM0FzUDBUMUVDc0pZSWhfZm4zdXV4enUyaDdTVDZlUVJ5dVJpQ0p0aA?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-04T16:27:37+00:00",
+   "seen": "2026-12-04T21:38:47+00:00",
    "summary": "",
    "topic": "News",
    "record": false
