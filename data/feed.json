@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-04T16:42:07+00:00",
- "started": "2026-12-04T16:42:01+00:00",
+ "updated": "2026-12-04T16:47:08+00:00",
+ "started": "2026-12-04T16:47:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-04T16:42:02+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-04T16:47:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 49,
-   "checked": "2026-12-04T16:42:02+00:00"
+   "checked": "2026-12-04T16:47:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 38,
-   "checked": "2026-12-04T16:42:03+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-04T16:47:07+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T16:42:03+00:00"
+   "checked": "2026-12-04T16:47:07+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-04T16:42:03+00:00"
+   "checked": "2026-12-04T16:47:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-04T16:42:04+00:00"
+   "checked": "2026-12-04T16:47:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-04T16:42:04+00:00"
+   "checked": "2026-12-04T16:47:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T16:42:04+00:00"
+   "checked": "2026-12-04T16:47:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T16:42:05+00:00"
+   "checked": "2026-12-04T16:47:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T16:42:05+00:00"
+   "checked": "2026-12-04T16:47:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T16:42:06+00:00"
+   "checked": "2026-12-04T16:47:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T16:42:06+00:00"
+   "checked": "2026-12-04T16:47:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T16:42:06+00:00"
+   "checked": "2026-12-04T16:47:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T16:42:07+00:00"
+   "checked": "2026-12-04T16:47:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "what is dub reggae 12 essential songs for gta 6 radio on u fans",
+   "title": "What Is Dub Reggae? 12 Essential Songs for GTA 6 Radio On-U Fans",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEdRLTJ4Q3FSRno0VEItS0VKSTYxUThBMDJYcGZpYkRTWFRpZy0tNVBpZlhGeU9PbFBlWTZucUxYM0N2cEdXMURucUdHNk12X1kybVBwN0dFZGdkU3p3VmMxRkdFeURhRDFkWTQ1Vm9JNzRWV1I2UUk3Nl80bE85eVJ2OENfYTRXbmU3WFVlamx1Z2ZfLURZ?oc=5",
+   "outlet": "RouteNote",
+   "via": "Google News",
+   "published": "2026-12-04T16:39:00+00:00",
+   "seen": "2026-12-04T16:47:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "unofficial gta vi pc build hits 40 fps on rtx 5080 as community progress score falls to 77 7",
+   "title": "Unofficial GTA VI PC Build Hits 40 FPS on RTX 5080 as Community Progress Score Falls to 77.7%",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwRHE0QTQ0anYzeDVFd1FEU1hkZzc2aHYwc01Lb2FacmVNZnVhbzJ3SDZsRmVCaTYyalIyZDNWZDdCWjEyT3hMeXoyb2RpSHFfbkhYTHpPMTcyN252OGR1M3Btcjhid2hnSmhhanNpV01tMEt0MWc?oc=5",
+   "outlet": "finance.biggo.com",
+   "via": "Google News",
+   "published": "2026-12-04T16:35:00+00:00",
+   "seen": "2026-12-04T16:47:06+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "rockstar sells a physical gta 6 map for 0 99 each",
    "title": "Rockstar sells a physical GTA 6 map for $0.99 each",
@@ -150,6 +174,18 @@
    "seen": "2026-12-04T16:22:01+00:00",
    "summary": "Streamer PrincessUnicorn has decided to return GTA 6 after five hours, citing content concerns as clips of her struggling with its controls go viral.",
    "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "take two s gta vi dmca push takes down xbox compatibility layer xcl and 1 200 forks",
+   "title": "Take-Two's GTA VI DMCA push takes down Xbox compatibility layer XCL and 1,200 forks",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcU90NjVwTzZHMU5VX2JLSW9oTnd4aC1QUDdzdmV3T0lxQXZJeUpBVXZUVWllMmpMYlN4dVYwdFNZSm1NM2ZZSlpGOFpxMkU5SVVYZWhld2ZscE9LaUNIT1ZLM0FBaWM1WnhMTXBOOTlqNDExTS1GRHlXTUtxSVFPV0ZPWTA1YjJpVGVzTWtTem9jRWxaMG1NTFIxRVdHSk5OdzM5aDJCNFkwd0lodDdhMWpPNFVrbmkwcGFrNHBXVFRkQQ?oc=5",
+   "outlet": "Inven Global",
+   "via": "Google News",
+   "published": "2026-12-04T16:15:14+00:00",
+   "seen": "2026-12-04T16:47:06+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
