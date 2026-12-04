@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T05:23:09+00:00",
- "started": "2026-12-04T05:23:05+00:00",
+ "updated": "2026-12-04T05:28:05+00:00",
+ "started": "2026-12-04T05:28:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-04T05:23:06+00:00"
+   "checked": "2026-12-04T05:28:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-04T05:23:06+00:00"
+   "checked": "2026-12-04T05:28:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 29,
-   "checked": "2026-12-04T05:23:07+00:00"
+   "hits": 28,
+   "checked": "2026-12-04T05:28:02+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T05:23:07+00:00"
+   "checked": "2026-12-04T05:28:02+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T05:23:07+00:00"
+   "checked": "2026-12-04T05:28:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-04T05:23:07+00:00"
+   "checked": "2026-12-04T05:28:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-04T05:23:08+00:00"
+   "checked": "2026-12-04T05:28:03+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T05:23:08+00:00"
+   "checked": "2026-12-04T05:28:03+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-04T05:23:08+00:00"
+   "checked": "2026-12-04T05:28:03+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-04T05:23:08+00:00"
+   "checked": "2026-12-04T05:28:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-04T05:23:09+00:00"
+   "checked": "2026-12-04T05:28:04+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T05:23:09+00:00"
+   "checked": "2026-12-04T05:28:04+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T05:23:09+00:00"
+   "checked": "2026-12-04T05:28:04+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T05:23:09+00:00"
+   "checked": "2026-12-04T05:28:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "the gta 6 physical map is up for less than 1 but aussie shipping is a killer",
+   "title": "The GTA 6 Physical Map Is Up For Less Than $1 But Aussie Shipping Is A Killer",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRHpUOWpsTnB6YkV6OVZnSm5EcmJRbnVFOFNBTm9kTmlxclRzd01lWVpTVldwR29XRVZCNDJrT2lobFlNMWY1TVhYd3BwdVlVdlR5LS1QZ2NaXzZlMFMxaXllMWR3WE16cmFiZW9JV0cwb1N4c29hYm03dHJxVHBhMHBXOXdmMDQ5TW9sdUU5Y3FTeHNJX1gtMXZvREtlWDJWd2hsZVRXSDVJLVY3S2pDaGc4eE82UnBIeTdtTWZyTFlzWWdSLUM0YW1qR2g?oc=5",
+   "outlet": "Press Start Australia",
+   "via": "Google News",
+   "published": "2026-12-04T05:26:04+00:00",
+   "seen": "2026-12-04T05:28:01+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "gta 6 s street race secret has been cracked here s how to win every time",
    "title": "GTA 6's Street Race Secret Has Been Cracked, Here's How to Win Every Time",
