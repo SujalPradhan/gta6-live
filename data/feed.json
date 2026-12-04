@@ -1,109 +1,169 @@
 {
- "updated": "2026-12-04T17:02:12+00:00",
- "started": "2026-12-04T17:02:08+00:00",
+ "updated": "2026-12-04T17:07:15+00:00",
+ "started": "2026-12-04T17:07:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-04T17:02:09+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-04T17:07:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-12-04T17:02:09+00:00"
+   "hits": 26,
+   "checked": "2026-12-04T17:07:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-04T17:02:09+00:00"
+   "hits": 26,
+   "checked": "2026-12-04T17:07:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T17:02:10+00:00"
+   "checked": "2026-12-04T17:07:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-04T17:02:10+00:00"
+   "checked": "2026-12-04T17:07:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-04T17:02:10+00:00"
+   "checked": "2026-12-04T17:07:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-04T17:02:10+00:00"
+   "checked": "2026-12-04T17:07:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T17:02:10+00:00"
+   "checked": "2026-12-04T17:07:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T17:02:11+00:00"
+   "checked": "2026-12-04T17:07:13+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T17:02:11+00:00"
+   "checked": "2026-12-04T17:07:14+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T17:02:11+00:00"
+   "checked": "2026-12-04T17:07:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T17:02:12+00:00"
+   "checked": "2026-12-04T17:07:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T17:02:12+00:00"
+   "checked": "2026-12-04T17:07:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T17:02:12+00:00"
+   "checked": "2026-12-04T17:07:15+00:00"
   }
  },
  "items": [
+  {
+   "id": "42 gta 6 cars and the real ones behind them from a ferrari testarossa to a humvee",
+   "title": "42 GTA 6 Cars and the Real Ones Behind Them, From a Ferrari Testarossa to a Humvee",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZGNGV3I1bjFtNmUtMkszbFNzTkJCdW1hNnZSZVZKYks2TmNiVGtLemFGaTRmLTlqcjJmckdvblJxWVh4dEhSRnA5UHhPak9STkk5aUEwQWZ2UkRlaFg3ODlqVWJfdnNjVzZmY2k2YWYxTFI1VGtFbUp1U0gyeXNSMkRFTzloSlBPTGZmaC1xZjliTk1IOXZpYnZhMkktTGhCd01qU05sR2JlN2tGSU5LUA?oc=5",
+   "outlet": "MotorBiscuit",
+   "via": "Google News",
+   "published": "2026-12-04T17:03:41+00:00",
+   "seen": "2026-12-04T17:07:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 pc release confirmed in copyright complaint against unofficial ports",
+   "title": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2tHY0xXLWtNd195VHA1OVV2cGI5TkZaNGFBdG1HdlRVQ0czenRPRDk3ZWl1ZFRNWGRqdTdfa1dacHZxNlJBY3dGTEE3TVNqSVM1a1FZU2NLMm40X1hZa18wQmtQQVg0aXJMa093anhlbmowSTZRZV9nd1I1VTY1X0FlX0VtOXNJMVV4NzY2bVotLWNtVU1UOW55YzdyeGxOMjM4?oc=5",
+   "outlet": "PCMag",
+   "via": "Google News",
+   "published": "2026-12-04T17:01:29+00:00",
+   "seen": "2026-12-04T17:07:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi imagines a world where latinos aren t npcs",
+   "title": "‘GTA VI’ imagines a world where Latinos aren’t NPCs",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2tBSkFKaWRTeFZfcWNtcEQtS3YxaHNOZk1hS2ZsSUdKMThzdTZnY3FTUlVRRjZhdDA0OU8ySG1ISTR4ZkkteVVQbUp0dm9PQl9VMXlqOVlZSjg3S1RGTHprNXlWWHJ5akJLbXd5dFZNZ2lJQW13Z2hwSWdqOXdFdzRfWjd0S3JhTjR3ZlQ2TDNoLXdkdlVGeEdZVG5iUUItWkNZbVdtYkEzWEtfbE5DV3F6X1lBZGhsSWJGV1FvMVFoNHZaVlZUNVB3?oc=5",
+   "outlet": "Los Angeles Times",
+   "via": "Google News",
+   "published": "2026-12-04T17:00:00+00:00",
+   "seen": "2026-12-04T17:07:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "5 weirdest and creepiest things we ve found in gta 6 so far",
+   "title": "5 Weirdest And Creepiest Things We've Found In GTA 6 (So Far)",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZjFLU2stdEhwMlhJYUZ3MDdXUnlxYkVWWExTNnVpM0s2dy0yOFdlNExDT1EwZEZaRlJ6NmlUR1Z4TGV5Z2FVdGNHcmlEMzJGVXRGd3N3N0V5QmZSM3NvRjZMOXg3VzlLamJwZg?oc=5",
+   "outlet": "www.svg.com",
+   "via": "Google News",
+   "published": "2026-12-04T17:00:00+00:00",
+   "seen": "2026-12-04T17:07:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how long will it take for gta 6 online to come out",
+   "title": "How long will it take for GTA 6 online to come out?",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGE2SVdreGpUcGZ5eUlUd3FGVEx1b2NaTE5YdE5sWXBiX0hJcGdTa3ZJSWtCb0JoeFVaSHRzWXZjVFpHeE5SRS1iUUtORU5fRG90ZmRFRFhSX2lTMGZVNF8xOXk5dzZYVEw1NURoMWt1M3FVYXcxeHhrbDVGdUt2WUlQYy01WGxjMGZtZjM3YkpzR05PQXlFTXlldW54YWItMDlDOERha2lOX1RiMWc4UVBibVhQUGJQQWRj?oc=5",
+   "outlet": "The Independent",
+   "via": "Google News",
+   "published": "2026-12-04T16:57:00+00:00",
+   "seen": "2026-12-04T17:07:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "what is dub reggae 12 essential songs for gta 6 radio on u fans",
    "title": "What Is Dub Reggae? 12 Essential Songs for GTA 6 Radio On-U Fans",
