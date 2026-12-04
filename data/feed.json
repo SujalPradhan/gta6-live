@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T16:47:08+00:00",
- "started": "2026-12-04T16:47:05+00:00",
+ "updated": "2026-12-04T16:52:07+00:00",
+ "started": "2026-12-04T16:52:04+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-04T16:47:06+00:00"
+   "hits": 98,
+   "checked": "2026-12-04T16:52:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-04T16:47:06+00:00"
+   "hits": 27,
+   "checked": "2026-12-04T16:52:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-04T16:47:07+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 25,
+   "checked": "2026-12-04T16:52:06+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T16:47:07+00:00"
+   "checked": "2026-12-04T16:52:06+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-04T16:47:07+00:00"
+   "checked": "2026-12-04T16:52:06+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-04T16:47:07+00:00"
+   "checked": "2026-12-04T16:52:06+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-04T16:47:07+00:00"
+   "checked": "2026-12-04T16:52:06+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T16:47:07+00:00"
+   "checked": "2026-12-04T16:52:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-04T16:47:07+00:00"
+   "checked": "2026-12-04T16:52:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T16:47:08+00:00"
+   "checked": "2026-12-04T16:52:07+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T16:47:08+00:00"
+   "checked": "2026-12-04T16:52:07+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T16:47:08+00:00"
+   "checked": "2026-12-04T16:52:07+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T16:47:08+00:00"
+   "checked": "2026-12-04T16:52:07+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T16:47:08+00:00"
+   "checked": "2026-12-04T16:52:07+00:00"
   }
  },
  "items": [
@@ -126,6 +126,18 @@
    "seen": "2026-12-04T16:47:06+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "what a joke we used to get them for free rockstar s official gta 6 map is now on sale but shipping is ridiculous although some gamers have w",
+   "title": "'What a joke we used to get them for free': Rockstar's official GTA 6 map is now on sale, but shipping is ridiculous — although some gamers have workarounds",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYllmYXRrUXlKQUpRRjg5anBKd0s1NTBTNmhSZTNpcEVqU1J6ZDRBOW9VWk1UeTBSdFR5XzlGWm5POU5RYWVDcGJ6bmJma3E0QVlqSVdOQnhNVFBHZW04aWxBdU94cUNIbWp3QmU5TFlIVkVTQTZFbTFVQW1pWi13R1BqdEdQNjk2WktWWkpFMWV2cjRPanFiNk1kZE96Qzhyb1NTMWtDeW9GbjgtZzM0RE5uTDhiUUVpN0s2OVRNU3l5N3VwS0w3OWRUYm9wSU9kNlNFVXdkWkUxVGZ0RkdGQ1loRnZmUDZRSWFyYlpOUGM4MjdEU2hXcmJDWHNBVkw2dkFRanRNY21ZVXg5aUw4?oc=5",
+   "outlet": "TechRadar",
+   "via": "Google News",
+   "published": "2026-12-04T16:24:15+00:00",
+   "seen": "2026-12-04T16:52:05+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -186,6 +198,18 @@
    "seen": "2026-12-04T16:47:06+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "how to unlock and use the key cloner in gta 6",
+   "title": "How to Unlock and Use the Key Cloner in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WR1J5a3FwVXlnaHltQzgwa3ZDY2NGa29kSy1ublBKNEdBOHNObmNKNEs3ZW9qZk5xRzhXUXFGVUFPRVU1UUF2YXUzN1l2UjdGSUdpdnVuSU9WQXNMZnZyaFBzaHVIeVFLYVhPYnpkRW1UczcyMUhHRlMyN2ZIdw?oc=5",
+   "outlet": "GameTyrant",
+   "via": "Google News",
+   "published": "2026-12-04T16:15:00+00:00",
+   "seen": "2026-12-04T16:52:05+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -714,6 +738,18 @@
    "seen": "2026-12-04T14:36:28+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 relaxing drive from rialto islands to gloriana key beach 4k gameplay",
+   "title": "GTA 6 – Relaxing Drive from Rialto Islands to Gloriana Key Beach | 4K Gameplay",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BRmlrWEVtM2dDRFVOd2VBYjdnRXhFbUVtdWRWWGFuMXdfdUxNUzRzbHJKN2FwUUQ0YkxjSXIxNUhxQQ?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-12-04T14:30:51+00:00",
+   "seen": "2026-12-04T16:52:05+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
