@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T09:24:23+00:00",
- "started": "2026-12-04T09:24:18+00:00",
+ "updated": "2026-12-04T09:29:25+00:00",
+ "started": "2026-12-04T09:29:21+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-04T09:24:19+00:00"
+   "checked": "2026-12-04T09:29:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-04T09:24:19+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 41,
+   "checked": "2026-12-04T09:29:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-04T09:24:20+00:00"
+   "checked": "2026-12-04T09:29:22+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T09:24:20+00:00"
+   "checked": "2026-12-04T09:29:22+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-04T09:24:20+00:00"
+   "checked": "2026-12-04T09:29:22+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-04T09:24:20+00:00"
+   "checked": "2026-12-04T09:29:23+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-04T09:24:21+00:00"
+   "checked": "2026-12-04T09:29:23+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T09:24:21+00:00"
+   "checked": "2026-12-04T09:29:23+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-04T09:24:21+00:00"
+   "checked": "2026-12-04T09:29:23+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-04T09:24:22+00:00"
+   "checked": "2026-12-04T09:29:24+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-04T09:24:22+00:00"
+   "checked": "2026-12-04T09:29:24+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T09:24:22+00:00"
+   "checked": "2026-12-04T09:29:24+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T09:24:23+00:00"
+   "checked": "2026-12-04T09:29:24+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T09:24:23+00:00"
+   "checked": "2026-12-04T09:29:25+00:00"
   }
  },
  "items": [
+  {
+   "id": "take two expands gta vi pc crackdown nearly 14 000 github repositories taken down",
+   "title": "Take-Two expands GTA VI PC crackdown, nearly 14,000 GitHub repositories taken down",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcmVYZzdYbU5DbmIwdldUQkl0d2RQWG5Qdl9RNmtjNVU4V0JZeVUtQ1hlSkNwQWJWeDJuRWZSdFlWSWM0MXR0NUFMN3E1YjU3aFNpQ09mYThTaXVWc1dVcmJKVnZ4b3RHcHFWaTMzdERIdldkdHpmOTlhVTdnblVSZUZzTXFLdnRrM1BEY2w3b3NINkJNX1N4ODNtd29oRG1EUzZkQ3Rzd2IwT1hw?oc=5",
+   "outlet": "VideoCardz.com",
+   "via": "Google News",
+   "published": "2026-12-04T09:14:51+00:00",
+   "seen": "2026-12-04T09:29:21+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "official gta 6 speedrunning hasn t started yet so runners are creating the wildest categories",
    "title": "Official GTA 6 Speedrunning Hasn't Started Yet, So Runners Are Creating The Wildest Categories",
@@ -138,6 +150,18 @@
    "seen": "2026-12-04T09:19:25+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 almost had three protagonists like gta 5 new leak reveals scrapped character",
+   "title": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeFRuQlFHQjcxTkZhQzJlUEIzTndVS0xNZXhOakcxZnVWY254SWlvTS1kb1BxcTZkY1NrMXg0TWVGTlRoUThWaEM3cGw0T09aZnV1b0E4V2ltNWpHU3p4QTlLQjlHR2dDZFpvODU2Z3ZqOExzZmFRUzlxa2xVdEdEckRCYVhhQkV6RnV5dHBHMmVweUliOTVfSDBNZnRhLXNuSmpmN3Y3YUxIN25ZQm4xbE1JVllmR1Y4TVlVQUgtckNkTk5QTm1PakRrbGdDZUVTUkF1ZGhHS3hHSHlIUF9mRGg1TXBFZmpJZXg4ZkRYbVdNZzhCeHfSAfsBQVVfeXFMTUVGWDNRNFZ3Vi1xUG5OWlh6ODFOQTZLOWdMampVWHM5YXd6S242U0lMd0k2NUc0QTZIUlRZNlBORU1tTlJVdXdDZHJaZHZVUUwyWm1seUx0UXZQM2M3bDdRYnlBeTZWeEFmU3NIdUZwY0JTMEl0Yi1Gel9qYjNPSnNERDNQTWd6VlZDM2Q2TzZLYWFSWUlQMDhjeDRXaENHQXhxRUxqWlYtUHdGVmhYOXgzTjRFRkViRm1NYWc2a1FnUExRaEZGWW1yejItVHFQM3lxLU5tUV9LR0xNX2pUWW9yMzVSS3lCYkRQeTBhUHpoVjl6Q1o3dW0tdlU?oc=5",
+   "outlet": "The Times of India",
+   "via": "Google News",
+   "published": "2026-12-04T08:56:00+00:00",
+   "seen": "2026-12-04T09:29:21+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
