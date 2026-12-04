@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T21:53:56+00:00",
- "started": "2026-12-04T21:53:52+00:00",
+ "updated": "2026-12-04T21:58:55+00:00",
+ "started": "2026-12-04T21:58:52+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-04T21:53:53+00:00"
+   "hits": 99,
+   "checked": "2026-12-04T21:58:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-04T21:53:53+00:00"
+   "checked": "2026-12-04T21:58:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-04T21:53:54+00:00"
+   "checked": "2026-12-04T21:58:53+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T21:53:54+00:00"
+   "checked": "2026-12-04T21:58:53+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T21:53:54+00:00"
+   "checked": "2026-12-04T21:58:53+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T21:53:54+00:00"
+   "checked": "2026-12-04T21:58:54+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-04T21:53:55+00:00"
+   "checked": "2026-12-04T21:58:54+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T21:53:55+00:00"
+   "checked": "2026-12-04T21:58:54+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-04T21:53:55+00:00"
+   "checked": "2026-12-04T21:58:54+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T21:53:55+00:00"
+   "checked": "2026-12-04T21:58:54+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T21:53:56+00:00"
+   "checked": "2026-12-04T21:58:54+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T21:53:56+00:00"
+   "checked": "2026-12-04T21:58:55+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T21:53:56+00:00"
+   "checked": "2026-12-04T21:58:55+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T21:53:56+00:00"
+   "checked": "2026-12-04T21:58:55+00:00"
   }
  },
  "items": [
@@ -160,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-04T21:43:02+00:00",
    "seen": "2026-12-04T21:48:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to play gta 6 in dad mode so your kids don t see anything m rated",
+   "title": "How to Play GTA 6 in 'Dad Mode' (so Your Kids Don't See Anything M-Rated)",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORURKZFhKY280cmFjc0hRVU9mQURESG5ZeDVrQkxsMEpIMXN2Sk05NVhCU3pEOUk1MmVVeDJ1Qlp2RzNIclI3SHd1OFkxYkVaZWg3Ty0yWXAyX2pfUkJKQUpHNl9seVhRVGhqYmtXRE5LMFdtX1BOMF9BWENJbUZLWDVqSmZaOEJ4NE9udQ?oc=5",
+   "outlet": "Lifehacker",
+   "via": "Google News",
+   "published": "2026-12-04T21:38:20+00:00",
+   "seen": "2026-12-04T21:58:52+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -261,6 +273,18 @@
    "record": false
   },
   {
+   "id": "why catholics can t play gta 6",
+   "title": "Why Catholics Can’t Play GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51dEdzeGgzdzcwUkJvVjZtajVxaV9KTEZfME5wMFF3OFZ4Zi1RVFlnVTlEeGNpdlMzZVFRYWt5WWJhU09FV0Y4bzk0Wl8tMExrSGJqT3RqQ3hNTzl3YWlQeFpUakJCMkQ3MXBxaDd3?oc=5",
+   "outlet": "Catholic Answers",
+   "via": "Google News",
+   "published": "2026-12-04T21:01:04+00:00",
+   "seen": "2026-12-04T21:58:52+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 hype sees an original copy of the game sell for 25 000",
    "title": "GTA 6 Hype Sees An Original Copy Of The Game Sell For $25,000",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01d2NndkhDVWx0a3QyNS1LX2NGcUFCSGpsbGp5dG5JVi1OMzYyVTJla1BRdjFtMmg0eElIM1FaOFJmb0RiQU1fRlZfY2Rrc3RuYXlhVllKZzE2Ym8xUFQ4MVF1S0puWTZCMkJ5R3FKcDJzVjg?oc=5",
@@ -294,6 +318,18 @@
    "seen": "2026-12-04T21:08:37+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "the best easter eggs and references we ve found in gta 6",
+   "title": "The Best Easter Eggs And References We've Found In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pTDZsZ2kyb0MxdXBwcV95elBlbnMtOTBGeURqUXd5U3lIODJpZm0xbDNUeGxqN3Jfc2VDU2tLTHhDeldrak8tbVVnMHgxa05YWExDeWhtNnBSSUhmaFBwbTl0dVBOekE?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-04T20:51:27+00:00",
+   "seen": "2026-12-04T21:58:52+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
