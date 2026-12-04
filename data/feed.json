@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T21:58:55+00:00",
- "started": "2026-12-04T21:58:52+00:00",
+ "updated": "2026-12-04T22:03:59+00:00",
+ "started": "2026-12-04T22:03:55+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-04T21:58:52+00:00"
+   "checked": "2026-12-04T22:03:55+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-04T21:58:53+00:00"
+   "checked": "2026-12-04T22:03:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-04T21:58:53+00:00"
+   "checked": "2026-12-04T22:03:56+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T21:58:53+00:00"
+   "checked": "2026-12-04T22:03:57+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-04T21:58:53+00:00"
+   "checked": "2026-12-04T22:03:57+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-04T21:58:54+00:00"
+   "checked": "2026-12-04T22:03:57+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-04T21:58:54+00:00"
+   "checked": "2026-12-04T22:03:58+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-04T21:58:54+00:00"
+   "checked": "2026-12-04T22:03:58+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-04T21:58:54+00:00"
+   "checked": "2026-12-04T22:03:58+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T21:58:54+00:00"
+   "checked": "2026-12-04T22:03:59+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-04T21:58:54+00:00"
+   "checked": "2026-12-04T22:03:59+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-04T21:58:55+00:00"
+   "checked": "2026-12-04T22:03:59+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-04T21:58:55+00:00"
+   "checked": "2026-12-04T22:03:59+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-04T21:58:55+00:00"
+   "checked": "2026-12-04T22:03:59+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-04T21:51:47+00:00",
    "seen": "2026-12-04T21:53:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "bayo turns 10 from a jacmel street jam to the gta vi soundtrack with kodak black",
+   "title": "BAYO Turns 10: From a Jacmel Street Jam to the GTA VI Soundtrack With Kodak Black",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUFISkdCeFJsYlFFSlY2YU9IM3R0dEVKX2ZyZVJrdURHaFlPMEtPeC1taW1LbnAwQ1NXUVUyOTRqRjNIQjh5MzQ3bUtIdkhWakhpTDBsUDlROElSbFhxNGdMSVdmVWxOVjdodGl3MmxnNzhnb0dVVHU4bDYtMzZSRzhFU3B3dUlPY3V0UjhjUWFFZVJv?oc=5",
+   "outlet": "Hypebeast",
+   "via": "Google News",
+   "published": "2026-12-04T21:50:24+00:00",
+   "seen": "2026-12-04T22:03:55+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -141,6 +153,18 @@
    "record": true
   },
   {
+   "id": "all gold vehicles and locations in gta 6",
+   "title": "All Gold Vehicles And Locations In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2pJbWlRcHFremE1MXVoRnpTUmhYR2IwajlvV19EVWhLNzREalNNM0tHQmI0a2JkYnlkZThra1BwV21kbE8tNjk1V1V3d1Zqb25HWC1sclBDQWFLVkZxc0Vib01ETXotTmVFc2tBRnpObmVPYnBYdTMxS3IwT0huVw?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-04T21:47:59+00:00",
+   "seen": "2026-12-04T22:03:55+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "why gta 6 casinos are locked for jason and lucia",
    "title": "Why GTA 6 Casinos Are Locked for Jason and Lucia",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ09DTF9KS21BQkNMYnl5SThYQ1RtdGREbktRS0hiUmNfZWxoc2NJWXJoVzQ4YnpGRTdFWmJXYnVMdHljb1d5eVR0TFRCMUlpQjRWU21VLWp6X3RtbGpnRlRzX3Rpd29nY1l3cXBTS0ZOLTlnTnB1QnNIWEJ3MmZSVC0xaGt2YXNvdW5N?oc=5",
@@ -153,6 +177,18 @@
    "record": false
   },
   {
+   "id": "gta 6 skunk apeology 101 quest guide decisions and rewards",
+   "title": "GTA 6 - Skunk Apeology 101 Quest Guide (Decisions and Rewards)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOUxqZkJ4aUZ4UUlNaFZOZFN5R2NUZGk5NTVqQ2ZQOXBPNnhnaGtBN1JvbzNnalhJRjB6YWYxbkFWdHZtVFhaaUFaQ1FHWERGb2c3QXQyUV9zVG5fTmlVQ1psTnlxMHJxZkZ5V0toTHN3OExQUWNVYzdSV1hsX214MExNUWRxREJ1ZVB1MHpB?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-04T21:46:06+00:00",
+   "seen": "2026-12-04T22:03:55+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "change these 10 controller settings to up your game in gta 6",
    "title": "Change These 10 Controller Settings to up Your Game in GTA 6",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ1gtb0VNUTBGSGpLWU9CWHlyWC1LT3BwSHJXTl9OQ2loTUhsdDc1UXR2UWpKRlcyWFkwdTh2cUF0VEc5YUNGb201dXBzeXhEMUY0Vk52NXVVME1BUU9VcGdpeU1fMG5ERV81UFNuMGVDa1IyT0hsa193QVJyRjgxd3NzTDMzT1h1bWw3eFU4YnM0cEtWMkdnTldYTQ?oc=5",
@@ -160,6 +196,18 @@
    "via": "Google News",
    "published": "2026-12-04T21:43:02+00:00",
    "seen": "2026-12-04T21:48:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the gta 6 story won t take you to lummox county but here s why you should make time for it anyway",
+   "title": "The GTA 6 Story Won't Take You To Lummox County, But Here's Why You Should Make Time For It Anyway",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORHpzTlF0YUR0SkRVV1ZTV21ZbmJEZC1HY3E0QlJMMnNGSkZ1VnVST1phQ3BqUklrdXd0RGVYVmxsdDcxdVZSdkVhdTRUdHp1dGJYUDNoVjlPS3NhcDZQWU5oRzJySHlCRHNWRGpRZzdTWjFURmpGSHZqbzFqTmRuVEZQdkZ3YnpLVHhhRVZhekZJNXYxVmI3RC1zZVg3RWdsZFhzcko2OXZUdWZ5VjFHNkJtWHpLU1Q5dWhneHJfemZhdVdBLUwyRkV3?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-04T21:42:05+00:00",
+   "seen": "2026-12-04T22:03:55+00:00",
    "summary": "",
    "topic": "News",
    "record": false
