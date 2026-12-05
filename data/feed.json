@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T01:35:11+00:00",
- "started": "2026-12-05T01:35:08+00:00",
+ "updated": "2026-12-05T01:40:12+00:00",
+ "started": "2026-12-05T01:40:09+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-05T01:35:08+00:00"
+   "hits": 99,
+   "checked": "2026-12-05T01:40:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-05T01:35:09+00:00"
+   "hits": 47,
+   "checked": "2026-12-05T01:40:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-05T01:35:09+00:00"
+   "hits": 40,
+   "checked": "2026-12-05T01:40:10+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T01:35:09+00:00"
+   "checked": "2026-12-05T01:40:10+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-05T01:35:09+00:00"
+   "checked": "2026-12-05T01:40:10+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-05T01:35:10+00:00"
+   "checked": "2026-12-05T01:40:10+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-05T01:35:10+00:00"
+   "checked": "2026-12-05T01:40:11+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-05T01:35:10+00:00"
+   "checked": "2026-12-05T01:40:11+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T01:35:10+00:00"
+   "checked": "2026-12-05T01:40:11+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-05T01:35:10+00:00"
+   "checked": "2026-12-05T01:40:11+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T01:35:11+00:00"
+   "checked": "2026-12-05T01:40:11+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-05T01:35:11+00:00"
+   "checked": "2026-12-05T01:40:12+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-05T01:35:11+00:00"
+   "checked": "2026-12-05T01:40:12+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-05T01:35:11+00:00"
+   "checked": "2026-12-05T01:40:12+00:00"
   }
  },
  "items": [
@@ -112,6 +112,42 @@
    "via": "Google News",
    "published": "2026-12-05T01:31:45+00:00",
    "seen": "2026-12-05T01:35:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "stephen root says he recorded 15 000 dialogue lines for gta 6",
+   "title": "Stephen Root says he recorded 15,000 dialogue lines for GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdU1ERFFIbTlJelhBVVpNc3NudzBVdG5XVXZTNFlEZ0hYdmJudFhxd241a01sb2FBUHk3MlY3M1RuUU53WGNNVUN2ZUljenpGVnVTV1lhM3dVa2lLSEVwdnF0OW02RmpGQnRSZEc2UFM4ZER3a082alVXQmpOM0xuMnJ3?oc=5",
+   "outlet": "Mezha.net",
+   "via": "Google News",
+   "published": "2026-12-05T01:30:00+00:00",
+   "seen": "2026-12-05T01:40:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the future of driving down under will it be just like gta 6",
+   "title": "The Future of Driving Down Under — Will It Be Just Like GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd204R2lLcWdCYkJIaTN6M2d3TmNBaU43TEhOZWRjMmlwc2FFUEVCNC04LTdENUctVjc2ZHd0SlNPYmpvREQ5eG5NemdoZlREYk5DUVgzMlR5RHRoVmpaRGw0b3cxMVpyeXVzSzZkNi1uVGVoVEw3YWxQNEJuUmhuZHFGSHlUaVRfbWszSHJBMGRZSnozaTVWcm1xeEdvQQ?oc=5",
+   "outlet": "CleanTechnica",
+   "via": "Google News",
+   "published": "2026-12-05T01:29:43+00:00",
+   "seen": "2026-12-05T01:40:09+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "gta 6 honest abe walkthrough meet abe and hear the pardon deal",
+   "title": "GTA 6 Honest Abe Walkthrough: Meet Abe and Hear the Pardon Deal",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EN1pWNXF1N3NST2pyUHV4Z3VTd3R4ZDFMVnJOUG1PcnlQci1LS29VaWQxV2xFZUhUazNsQnR0VHNoeFZ6b1ZVTHJOWkVwX1FpeUdNekp3ZE04Z2tTUlFEZWhmNW1JOC1H?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-05T01:12:12+00:00",
+   "seen": "2026-12-05T01:40:09+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -151,6 +187,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "gta 6 randy s wish list guide to the bravado banshee location and delivery",
+   "title": "GTA 6 Randy's Wish List Guide to the Bravado Banshee Location and Delivery",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUlTX1NsSlNXNDlCQlBKRzZmRDdTbmVTMTd4WV9jVzJ6bjZSeWxnS2daNTFmZFJPSTl6ajZlQ0JNZ0ZZS0pkU051ZFBNSE91WWR5LWVDWjY4blhGaENCMmdHaF9pY1NFQThMdWFrRWduNGVFRmtMU0dBbmlVTG1NcUFpTzhweVB4OU5J?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-05T00:52:12+00:00",
+   "seen": "2026-12-05T01:40:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "all gta 6 collectible cards in kelly county",
@@ -256,6 +304,18 @@
    "via": "Google News",
    "published": "2026-12-05T00:02:11+00:00",
    "seen": "2026-12-05T01:20:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 janjak s garage safe code and all loot",
+   "title": "GTA 6: Janjak’s Garage Safe Code and All Loot",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMFBPalhoaVJLdFRUc0FjUmdjM002M25RVndPODY0bXNfOVJSZzQ5LThsamZQU0tXeHlqOUMzT2RmWkJsQlpvbFFzRVNMcTlYbWFWakF2UlBiUnFWSDh1Zm01MDBERFJhTURSTHVGdlU5TFhJV0gyM1Q3aFNBYlJocm5zR0RfVldSaTh5OTZhYw?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-04T23:49:53+00:00",
+   "seen": "2026-12-05T01:40:09+00:00",
    "summary": "",
    "topic": "News",
    "record": false
