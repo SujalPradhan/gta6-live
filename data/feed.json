@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T01:30:11+00:00",
- "started": "2026-12-05T01:30:08+00:00",
+ "updated": "2026-12-05T01:35:11+00:00",
+ "started": "2026-12-05T01:35:08+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-05T01:30:08+00:00"
+   "checked": "2026-12-05T01:35:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 46,
-   "checked": "2026-12-05T01:30:09+00:00"
+   "checked": "2026-12-05T01:35:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-05T01:30:09+00:00"
+   "hits": 39,
+   "checked": "2026-12-05T01:35:09+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T01:30:09+00:00"
+   "checked": "2026-12-05T01:35:09+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-05T01:30:09+00:00"
+   "checked": "2026-12-05T01:35:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-05T01:30:10+00:00"
+   "checked": "2026-12-05T01:35:10+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-05T01:30:10+00:00"
+   "checked": "2026-12-05T01:35:10+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-05T01:30:10+00:00"
+   "checked": "2026-12-05T01:35:10+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T01:30:10+00:00"
+   "checked": "2026-12-05T01:35:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-05T01:30:10+00:00"
+   "checked": "2026-12-05T01:35:10+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T01:30:11+00:00"
+   "checked": "2026-12-05T01:35:11+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-05T01:30:11+00:00"
+   "checked": "2026-12-05T01:35:11+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-05T01:30:11+00:00"
+   "checked": "2026-12-05T01:35:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-05T01:30:11+00:00"
+   "checked": "2026-12-05T01:35:11+00:00"
   }
  },
  "items": [
+  {
+   "id": "man who stole car went on dc crime spree said he was gta 6 character court docs abc news",
+   "title": "Man who stole car, went on DC crime spree said he was GTA 6 character: Court docs - ABC News",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbG56SEpTRTFqN19zOWM4NUtEUHM4X2NjSE9VTC0zMXJJanR1eDhQRTVnVG5FRHk4X3FsMmxDQThHY25LUk1NaTlXTlc4dnFUQUxNS0lnak54UE1uTktxamxuR0JwYkVPNXlTcC1EN2R4WTNBSWtWaHRXWVVXd21EYW1n0gGHAUFVX3lxTFB3YlU0REdueXZkZXFhbVNqVmJocVRLaHpTQzZzT0pxLTNqMkhBRHQ2b19hYjNwVTg4NzdNS0pqNU5PaHQyeVdfLVJWd3dZaVl0eVhIQ3l5VUpkUXJ3RXdWaEJSV1NvSkRNcXBPVTFOTjlSZE9FNmdfbTNibzRQR1lpanZrNFY5MA?oc=5",
+   "outlet": "Breaking News, Latest News and Videos",
+   "via": "Google News",
+   "published": "2026-12-05T01:31:45+00:00",
+   "seen": "2026-12-05T01:35:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "there s a fortune teller in gta 6 who knows all your secrets",
    "title": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
