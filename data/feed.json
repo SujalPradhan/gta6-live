@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T13:33:59+00:00",
- "started": "2026-12-05T13:33:55+00:00",
+ "updated": "2026-12-05T13:38:57+00:00",
+ "started": "2026-12-05T13:38:54+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-05T13:33:56+00:00"
+   "checked": "2026-12-05T13:38:55+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-05T13:33:56+00:00"
+   "checked": "2026-12-05T13:38:55+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-05T13:33:57+00:00"
+   "hits": 46,
+   "checked": "2026-12-05T13:38:55+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T13:33:57+00:00"
+   "checked": "2026-12-05T13:38:56+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-05T13:33:57+00:00"
+   "checked": "2026-12-05T13:38:56+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-05T13:33:58+00:00"
+   "checked": "2026-12-05T13:38:56+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-05T13:33:58+00:00"
+   "checked": "2026-12-05T13:38:56+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-05T13:33:58+00:00"
+   "checked": "2026-12-05T13:38:56+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T13:33:58+00:00"
+   "checked": "2026-12-05T13:38:56+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-05T13:33:58+00:00"
+   "checked": "2026-12-05T13:38:56+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T13:33:59+00:00"
+   "checked": "2026-12-05T13:38:57+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-05T13:33:59+00:00"
+   "checked": "2026-12-05T13:38:57+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-05T13:33:59+00:00"
+   "checked": "2026-12-05T13:38:57+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-05T13:33:59+00:00"
+   "checked": "2026-12-05T13:38:57+00:00"
   }
  },
  "items": [
@@ -138,6 +138,18 @@
    "seen": "2026-12-05T13:08:46+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "hideo kojima shares special gta 6 ps5 pro rockstar games gave him",
+   "title": "Hideo Kojima Shares Special GTA 6 PS5 Pro Rockstar Games Gave Him",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGlrZl93RXdwWUJOZ2syR2E0QWF6MjlNZ2tVc1NpLUVVLUFReDhUS3VDMnlSc0dOTlhPVVNveVBLN0w4YWYtQUdsX1doVVk2QW84My1vX2ExbjRpSGNhbXBCQUlnVjZCVkZFTDhRX01EU1NURHFNSlMxMkdBeW5uSUpTemRLYkFvM0plNWVHRVVVQWZnT25sMXJvTzFIcFhDeWc?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-05T13:00:00+00:00",
+   "seen": "2026-12-05T13:38:55+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -201,6 +213,18 @@
    "record": false
   },
   {
+   "id": "gta 6 devs were nervous about a chapter 1 slice of life mission but rockstar boss says those non violent moments are his favorite",
+   "title": "GTA 6 devs were \"nervous\" about a Chapter 1 \"slice-of-life\" mission, but Rockstar boss says those non-violent moments are his \"favorite\"",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPa0Z3ZTFVWFBCUmVXVXJXTEp3ZmxhUVRZcTN5TXNFZ0NheDZOMW4wcTk4bnE4Ny0tdHlHN2JNV184UWplLXpLY2E3RUVTa1U1eGJNSjVhVUE2amJERWhwR3RzWGktM3NKVUxrVF84WTMtWDVHLWdyRjd4RmRmRTNxVXdvd1hfc0R6NVRWUWsyRGpRc05uX2dsczMzMm56TGszQXlRQ2xKaHRPV2VNNzdtUEtrdHZqa3p3dkk5bkV0R1pGWUtWdGVVTXpBVksxbVRfaEtYaXlJLXNfT1FJWDJWSGNIMTc5bU1ScTJWTDlnZ2F3NTBpWWJDdFZYa0tsWjdQaS1EOWFYRXJtbzhT?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-05T12:49:18+00:00",
+   "seen": "2026-12-05T13:38:55+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "13 years later this gta 6 meets person of interest action series is still a masterpiece",
    "title": "13 Years Later, This ‘GTA 6’ Meets ‘Person of Interest’ Action Series Is Still a Masterpiece",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3MwMTQ1Tl9HTjE0SjhUWTUtUXV5QkZtSllZUF9XT0ZxNms3WEtTckY1TTNwWGd3bkZiYXNuVjU5UWp4VGpvcmo2ZGUwYXF4anZmMWg4bVF4bE14YUl2SjUwbmYyVDNGU0FSaG5ncV84aWV5LTBxYWpETzFvVFA3LXFURDZ5QmtQRDI0?oc=5",
@@ -210,6 +234,18 @@
    "seen": "2026-12-05T12:53:41+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players discover unkillable npc and hidden encounters",
+   "title": "GTA 6 Players Discover Unkillable NPC and Hidden Encounters",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51ZXVLWDRUZVhyY3kzXzlXa1E1OWJFcndVdldvTUhTQTFSR0xYd3FkWjdVODNESHJfYmVFZ1duV0hQa0NHT1lBbUNPYUduNEhRNDRaZ0hDWUNtbWRNRkdMWTVpNy1zc3o0SXRsbkdR?oc=5",
+   "outlet": "cwibc.co.id",
+   "via": "Google News",
+   "published": "2026-12-05T12:45:07+00:00",
+   "seen": "2026-12-05T13:38:55+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -333,6 +369,18 @@
    "record": false
   },
   {
+   "id": "nyt puts gta vi on its unranked list of 2026 s best games",
+   "title": "NYT puts GTA VI on its unranked list of 2026's best games",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUZpQ0lJTFAzbzE1QzFWcTFORS02YTZVandVTVBRY0FaSlBfRENSUktBWHdNVkxuZUw1UUl5aGQteU1LNlYtejJfR2RTcUp2bmZlNldoQk1NaGdEbXZmRmtWR0hGTkhWbzBQOVNiWWxBaG1lYUh1d1E0dk56N2FjMS1HU0Jsbkx0ZFFfOVI2ek55Z9IBlwFBVV95cUxNZ1ZYeHFvMGRnTlMtcUk5TzJUeWREUkgyTTRGTVpBNUxtVTZOaEd6LTN5ZUcxMVBxa09JT0tNbXVMNGxGUzlZeW1oaV9OUk9Ea0lmWDQ3V0dpTFVZOEc4QzQ2ZXR2OHhLcTM4MDFRUUV6Tk04Y3RldzBoYzJKcTBsYnpsd1duRGFVMkNkSmRZUFRzNnVtQlpZ?oc=5",
+   "outlet": "Gagadget.com",
+   "via": "Google News",
+   "published": "2026-12-05T10:57:43+00:00",
+   "seen": "2026-12-05T13:38:55+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "is key west coming to gta 6 a building cut from the trailer has fans eyeing an expansion",
    "title": "Is Key West coming to GTA 6? A building cut from the trailer has fans eyeing an expansion",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUZhWENUVHZUaXBpMEVPMW84N3ZxRlVFX193Z01iSHNrVThtS0h0dXkxNjU5alVpUHdfTmtmQUplYkFDbzFJeGw5WkEtRExpRi01V1lFeFEzU3FybzVqOG1SSjBNQzhTeGF5cWVMV3BDeE1BV2daOEwtNEJBMDBJRTMwcjY0VXZSRlpXQVdBZ3RWeVZfVDlFZXNHZ3FuazA0Z25ONlNuWW9BUmZo?oc=5",
@@ -340,6 +388,18 @@
    "via": "Google News",
    "published": "2026-12-05T10:55:36+00:00",
    "seen": "2026-12-05T11:03:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "carly rae jepsen plays gta vi after run away with me inclusion",
+   "title": "Carly Rae Jepsen plays GTA VI after ‘Run Away With Me' inclusion",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON3lJTzl6UGxZaDNsWUxsakFGYVdvb3RHbUsySGZNTlJ1U1E2Yks0RS16a1RSMW1KN1Q4XzNZVUotZnhTWjlKR0hhMDNjYmc0Q0NhLVNnSzdwLTExZGU4V01xRFJXakRwTjE3RGxhRExIcFVEaEtlOUJtaTdfS2ZESDJFTFFuT3k2cVo4ckZxTVNzN2FpR3N5YURyWQ?oc=5",
+   "outlet": "Geo News",
+   "via": "Google News",
+   "published": "2026-12-05T10:53:00+00:00",
+   "seen": "2026-12-05T13:38:55+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -438,6 +498,18 @@
    "seen": "2026-12-05T10:02:43+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 patch 2 adds new bugs missing outfits and more crashes",
+   "title": "GTA 6 Patch 2 Adds New Bugs, Missing Outfits, and More Crashes",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YWm40MXZGRGdoeUVRdDJtaU96aGFsRzM0Q2RJMGlmdkpxMnJMa1FaOWY3OE1UVDFORUZJWFk3Mmo2SlJOZjlhOTBhenNNY25QUWhmYV9lQ0VsTDhJOC1KRHl6TXNsZVotVy1Zekw5dGNEd3lHTHUyQ0xqQzc?oc=5",
+   "outlet": "NoobFeed",
+   "via": "Google News",
+   "published": "2026-12-05T09:52:17+00:00",
+   "seen": "2026-12-05T13:38:55+00:00",
+   "summary": "",
+   "topic": "Outage",
    "record": false
   },
   {
