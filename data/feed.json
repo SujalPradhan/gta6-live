@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T08:32:24+00:00",
- "started": "2026-12-05T08:32:20+00:00",
+ "updated": "2026-12-05T08:37:25+00:00",
+ "started": "2026-12-05T08:37:21+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-05T08:32:21+00:00"
+   "checked": "2026-12-05T08:37:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-12-05T08:32:21+00:00"
+   "checked": "2026-12-05T08:37:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-05T08:32:21+00:00"
+   "hits": 40,
+   "checked": "2026-12-05T08:37:22+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T08:32:21+00:00"
+   "checked": "2026-12-05T08:37:22+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-05T08:32:22+00:00"
+   "checked": "2026-12-05T08:37:23+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-05T08:32:22+00:00"
+   "checked": "2026-12-05T08:37:23+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-05T08:32:22+00:00"
+   "checked": "2026-12-05T08:37:23+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-05T08:32:22+00:00"
+   "checked": "2026-12-05T08:37:24+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T08:32:23+00:00"
+   "checked": "2026-12-05T08:37:24+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-05T08:32:23+00:00"
+   "checked": "2026-12-05T08:37:24+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T08:32:24+00:00"
+   "checked": "2026-12-05T08:37:25+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-05T08:32:24+00:00"
+   "checked": "2026-12-05T08:37:25+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-05T08:32:24+00:00"
+   "checked": "2026-12-05T08:37:25+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-05T08:32:24+00:00"
+   "checked": "2026-12-05T08:37:25+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto vi runs at 30 fps on a budget graphics card radeon rx 9060 xt v linux",
+   "title": "Grand Theft Auto VI runs at 30 FPS on a budget graphics card Radeon RX 9060 XT v Linux",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdVNOcnVidVBybTNCT0xFY3lvQUVFcWZMbkVMMnl2ZE03eVlYaWoyemFwb2htOW9oMXpkMEstMWpZMVgwWkZ1aWpyYjYzTVE1b1VCVUl0YkJwcXEybGFiVW53dnFXdXliekEtM25kRW9TUGh6VEtHSHZBTVk0REU2eEtGMW0zTDFIVkpZdDkzcjRVb1gtSGVpc1hMRldyeVJJOTJWUm04YzFlZmFWSHZNZ2hlV0tKRU9VVkxkeEJ5Z1pLTFE?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-05T08:30:02+00:00",
+   "seen": "2026-12-05T08:37:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi has nothing on the kind of insanity you can get for free in public these days writer mhedi",
    "title": "GTA VI has nothing on the kind of insanity you can get for free in public these days. 😂 Writer: Mhedi",
@@ -112,6 +124,30 @@
    "via": "Google News",
    "published": "2026-12-05T08:30:01+00:00",
    "seen": "2026-12-05T08:32:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 online leak points to 39 99 standalone price the return of heists",
+   "title": "GTA 6 Online Leak Points to $39.99 Standalone Price & the Return of Heists",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa3lvd2Q5eGxoZnZJcHpYTkJCNHhzR1VyeDlScmVyc0V1QWdXWFhZYVdZR0xOYkxLbzVnbjlzLUZfb1NCYUl6Z2lyWTFfV3lWbmc1Y1dQd1BiZmx3dTZPX3psOUk0amxqVC1UdmloeGx6X3hpZW50NS1ta3dna3I5UWV3V1ZmVHM3VkcwLTRMT3k3RWY0RkVfb3BmbkY4QQ?oc=5",
+   "outlet": "TechJuice",
+   "via": "Google News",
+   "published": "2026-12-05T08:28:37+00:00",
+   "seen": "2026-12-05T08:37:22+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi where to find the declasse broken oak bobcat",
+   "title": "Grand Theft Auto VI – Where to Find the Declasse Broken Oak Bobcat",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3B2b3dnYWdWS2ZNV0Q2dmNIalN2MG5yVlc2MmVlYkttbXg3X3dsS3FhUTIwdWxtNHFwZjJ4MUh2ejVBSW1jRTZYYVNJcTFSeU10eE9ya1dqVml2MnhZRGcxMkw1RmhFUmVBS2tabERDbGlrLXh5aVJubmRVUnFfcDhILXdmOGtiNlNZZk1zdEo2N01qVHduMVlwam9UWjZzS1JjMjl3?oc=5",
+   "outlet": "Gamer Social Club",
+   "via": "Google News",
+   "published": "2026-12-05T08:25:18+00:00",
+   "seen": "2026-12-05T08:37:21+00:00",
    "summary": "",
    "topic": "News",
    "record": false
