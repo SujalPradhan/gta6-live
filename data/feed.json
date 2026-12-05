@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T14:54:21+00:00",
- "started": "2026-12-05T14:54:18+00:00",
+ "updated": "2026-12-05T14:59:26+00:00",
+ "started": "2026-12-05T14:59:22+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-05T14:54:18+00:00"
+   "checked": "2026-12-05T14:59:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-05T14:54:19+00:00"
+   "hits": 42,
+   "checked": "2026-12-05T14:59:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-05T14:54:19+00:00"
+   "checked": "2026-12-05T14:59:24+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T14:54:19+00:00"
+   "checked": "2026-12-05T14:59:24+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-05T14:54:19+00:00"
+   "checked": "2026-12-05T14:59:24+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-05T14:54:19+00:00"
+   "checked": "2026-12-05T14:59:24+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-05T14:54:20+00:00"
+   "checked": "2026-12-05T14:59:25+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-05T14:54:20+00:00"
+   "checked": "2026-12-05T14:59:25+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T14:54:20+00:00"
+   "checked": "2026-12-05T14:59:25+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-05T14:54:20+00:00"
+   "checked": "2026-12-05T14:59:25+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-05T14:54:20+00:00"
+   "checked": "2026-12-05T14:59:26+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-05T14:54:21+00:00"
+   "checked": "2026-12-05T14:59:26+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-05T14:54:21+00:00"
+   "checked": "2026-12-05T14:59:26+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-05T14:54:21+00:00"
+   "checked": "2026-12-05T14:59:26+00:00"
   }
  },
  "items": [
@@ -125,6 +125,18 @@
    "published": "2026-12-05T14:46:05+00:00",
    "seen": "2026-12-05T14:49:25+00:00",
    "summary": "\"It's lots of different scenarios\"",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "emmy winning gta 6 actor stephen root says he recorded 15 000 voice lines for brian it s very weird",
+   "title": "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian: \"It's very weird\"",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLVptdTVoR0JOenFVVlJMQjl2cS1qNkZMVnU0WTljOUtDN0x4U3BnY1AtWkR2aS1MUkdBWU9UV0pGcjBnTVpkWmFaNDM1a01leGRSUmRGeXpfbENadW1tNFh4dXB1R2c1T01McndwbWtzWW5RZURtcG4yTVVHSXQ5T0IxRS1PNnRYRHRqNGlPeDRidGhQVXpXN1VuNGgycFQ2bG45cXd1NEZWYk1qUU5SbG5uWGNZQ0xEUXpTaDIxT2VDLW1mYjNERC14VTVkc3VwTDgxNG5fNHlaSlltQ250ejVWVQ?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-05T14:46:05+00:00",
+   "seen": "2026-12-05T14:59:23+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
@@ -772,6 +784,18 @@
    "via": "Google News",
    "published": "2026-12-05T09:09:56+00:00",
    "seen": "2026-12-05T09:17:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 5 best cars and bikes to pick for lucia in chapter 2 ranked",
+   "title": "GTA 6: 5 Best Cars and Bikes to Pick for Lucia in Chapter 2, Ranked",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXZF9RQlhMTkVpU0hyeXNZUVRGYmNTdFBMRm10VENvemgzMVZta2RCR2NLVDRVOE1jem9LaXMxMFExRi1nT2Z1SGRBVXRHQ3lTN1lfWm5KTVVLeG9GOVFaWFNRbVFKdHc?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-05T09:07:39+00:00",
+   "seen": "2026-12-05T14:59:23+00:00",
    "summary": "",
    "topic": "News",
    "record": false
