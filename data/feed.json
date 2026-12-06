@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T16:02:50+00:00",
- "started": "2026-12-06T16:02:47+00:00",
+ "updated": "2026-12-06T16:07:51+00:00",
+ "started": "2026-12-06T16:07:48+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-06T16:02:48+00:00"
+   "checked": "2026-12-06T16:07:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-06T16:02:48+00:00"
+   "checked": "2026-12-06T16:07:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-06T16:02:48+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 41,
+   "checked": "2026-12-06T16:07:49+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T16:02:48+00:00"
+   "checked": "2026-12-06T16:07:49+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-06T16:02:49+00:00"
+   "checked": "2026-12-06T16:07:49+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-06T16:02:49+00:00"
+   "checked": "2026-12-06T16:07:49+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-06T16:02:49+00:00"
+   "checked": "2026-12-06T16:07:50+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-06T16:02:49+00:00"
+   "checked": "2026-12-06T16:07:50+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-06T16:02:49+00:00"
+   "checked": "2026-12-06T16:07:50+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T16:02:50+00:00"
+   "checked": "2026-12-06T16:07:50+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T16:02:50+00:00"
+   "checked": "2026-12-06T16:07:50+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-06T16:02:50+00:00"
+   "checked": "2026-12-06T16:07:50+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-06T16:02:50+00:00"
+   "checked": "2026-12-06T16:07:51+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-06T16:02:50+00:00"
+   "checked": "2026-12-06T16:07:51+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 could spark surprising used car trend for carvana",
+   "title": "GTA 6 could spark surprising used-car trend for Carvana",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uamxtV3J4OG4wLVRDSkJLS2JvVzcwdFBrQnBoQmhCaDdsN0NHdlhIcFRuMGRpRFlVT05TT2xabUpsTTd4Tl9nUHA4ZjNYNTNPMmhqMnNvUUstZGp2c0dmSF9nS3VHR3YtQVZ6bG9rcWpZRnM?oc=5",
+   "outlet": "TheStreet",
+   "via": "Google News",
+   "published": "2026-12-06T16:03:00+00:00",
+   "seen": "2026-12-06T16:07:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "alternate cutscenes you can find in gta 6 chapter 1 and 2",
+   "title": "Alternate Cutscenes You Can Find in GTA 6 (Chapter 1 and 2)",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUZucE5FNmdZUGxxb3RVYjA2c1VhbHF2WFM0RHdJeU1sUXlRQU9wcTVjSjBROTZwME5GSDRlU0ZZVnI5SDVTTGxUdDVGdTI1cTRxVWRzYjluOVYydG1QZVc3VDVOd1l6RUlKVTFKZ0Z3MXVYQ012a25oQ2V4bnRqTHpQdlJDVDZZVUI3NA?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-06T16:00:00+00:00",
+   "seen": "2026-12-06T16:07:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 builds on rockstar s past for a clearer message on america",
    "title": "GTA 6 Builds on Rockstar’s Past for a Clearer Message on America",
@@ -138,6 +162,18 @@
    "seen": "2026-12-06T15:47:43+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 s rating in ps store has become almost the same high as red dead redemption 2",
+   "title": "GTA 6's Rating in PS Store Has Become Almost the Same High as Red Dead Redemption 2",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1E1eF9JZ2RhSVotNHc4SjVfd0hFSHZWUGNfY040a2pVU013Szd3UEdkdFVscG9QUzNBXy1kaGsxRUhTZ2s3c1B4ZkNHaVozUU5ONXhBNWNjbDZqMmIxbmR5dVpBalJJWkpnbXFIUm9qNGhuRWFJOV9sbGFuUDJfZG1YYlJFcHdRWVBkVVpPMEhJZG1nWDhBaFphSQ?oc=5",
+   "outlet": "EGW.News",
+   "via": "Google News",
+   "published": "2026-12-06T15:41:33+00:00",
+   "seen": "2026-12-06T16:07:49+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
