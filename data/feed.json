@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T17:03:18+00:00",
- "started": "2026-12-06T17:03:14+00:00",
+ "updated": "2026-12-06T17:08:21+00:00",
+ "started": "2026-12-06T17:08:17+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-06T17:03:14+00:00"
+   "checked": "2026-12-06T17:08:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-06T17:03:15+00:00"
+   "checked": "2026-12-06T17:08:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-06T17:03:15+00:00"
+   "hits": 41,
+   "checked": "2026-12-06T17:08:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T17:03:15+00:00"
+   "checked": "2026-12-06T17:08:19+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-06T17:03:16+00:00"
+   "checked": "2026-12-06T17:08:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-06T17:03:16+00:00"
+   "checked": "2026-12-06T17:08:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-06T17:03:16+00:00"
+   "checked": "2026-12-06T17:08:20+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-06T17:03:17+00:00"
+   "checked": "2026-12-06T17:08:20+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-06T17:03:17+00:00"
+   "checked": "2026-12-06T17:08:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T17:03:17+00:00"
+   "checked": "2026-12-06T17:08:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T17:03:18+00:00"
+   "checked": "2026-12-06T17:08:21+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-06T17:03:18+00:00"
+   "checked": "2026-12-06T17:08:21+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-06T17:03:18+00:00"
+   "checked": "2026-12-06T17:08:21+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-06T17:03:18+00:00"
+   "checked": "2026-12-06T17:08:21+00:00"
   }
  },
  "items": [
@@ -114,6 +114,54 @@
    "seen": "2026-12-06T17:03:17+00:00",
    "summary": "Darius earned $166,000 in GTA 6 for his mom’s cake business, and one final police chase determined how much she’d take home.",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "how many people have beaten gta 6 nearly 1 5 million on ps5 one estimate says",
+   "title": "How many people have beaten GTA 6? Nearly 1.5 million on PS5, one estimate says",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ2ROOWU2N09kTVZjZDFZc0JKZXhwZV85YTJPTHIyNUQtTVF0SzU5bTBqdDBaZFgtcTFoM005VkJUczNCdk9MYUgwWDVnOU1kTDhqSlVONERycS1hXzJURUttdXNZZ2QzaVpNTlhhSVFwX2o4S3hIWUZnVWpzVEFfMWNvZWx2WExQTHZnbVo2NmthT3VmWkpWQjllbnhEQkxyMUVPYm9yckhGMlNPVkE?oc=5",
+   "outlet": "Nacionale",
+   "via": "Google News",
+   "published": "2026-12-06T17:01:41+00:00",
+   "seen": "2026-12-06T17:08:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 post credits scene sets up future expansions single player dlc",
+   "title": "GTA 6 Post-Credits Scene Sets Up Future Expansions & Single-Player DLC",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45UHUxRUJ3QUdiNFFjdkNDZkpzRXVOdDE3aXlmYnVBUHVFYjZ4aFZTMndIRUxvWlMzRnFGVGNrUDU2NXpTRC1GTE9FX19aVmlkUjQwWlJMUEhUZjA5enRTMklCa1hJV2NzTVpQWUt1dzgtODJqT3JseQ?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-06T17:00:18+00:00",
+   "seen": "2026-12-06T17:08:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "playing gta vi for the first time writer marie",
+   "title": "Playing GTA VI for the first time... Writer: Marie",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15bEpVY3JBVk5fWEFPalNwVDJBazljRk5yaldETWRVTmQwMU44VV9mbHNQVm8yb3NZVWZZQjdVczVFak9GTklXMzgtRDFXMWJXdVV6WW80U0JYNEV2TW8wYThpTlBMOEtUUEJNRw?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-06T17:00:03+00:00",
+   "seen": "2026-12-06T17:08:18+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "rockstar s ambitious vision for gta 6 s varying character sizes and body types meant the animators had to adopt new techniques compared to a",
+   "title": "Rockstar’s ambitious vision for GTA 6's varying character sizes and body types meant the animators had to ‘adopt new techniques compared to a traditional approach’ — ‘We also had to grow a team dedicated to overseeing the implementation,’ says dev",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxON3RoMk9rVDJtN3pub3Vybi1FODFLVndEa0xyWENOdngzVzFLU0I0TmtpdE85dmR3UVA0MnNOTDVQLUhUSTRodHlLUmhwcHFuNkVuanRtbE5TVVRqN1VVYndZdXRSVEJiTTkwUVhwTHQ1Q0s2T2J5b1VCbVpSUUNIQlZyOGQwb25fS1NoZFVjZXJsaV9UeUZSVU41VUxWdXdRZkNtMzJESHAwWTA1NTBScjNMZ0k3SmduTTZpNHVfMFhaWklvd1ZaLTVQTWNLbjRERUNHR2VQM1pCOXZ5MThBRmoxRUpmQkI1LVN4R3lMRU40MzhSTTFCZEtIb0dKQU95SUVTTE5sRlpmUGxXZ0J1N3h2cWcwUzZ6UTNVSHFfdl9MeVVFSW9vZE5sTDJWVmRHbzBmWnozT0FQa19IY3ViUmdaYzNZNjRqNHFENHZaVmFLZ0J5cElPWDdR?oc=5",
+   "outlet": "TechRadar",
+   "via": "Google News",
+   "published": "2026-12-06T17:00:00+00:00",
+   "seen": "2026-12-06T17:08:18+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -139,6 +187,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "gta 6 boss rob nelson officially reveals his favorite missions",
+   "title": "GTA 6 Boss Rob Nelson Officially Reveals His Favorite Missions",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBWVJCRTRvY0R2X2JsWFh3aWRXVDBwQlZuOVJlLTNpaGRodW5Rd1F6VWFvMmtId0FOUVFudjZFc3Vvdk16YXlSR2lUUFRKdE05S1RSOF9XZ1VOTlJMYWFQRWVERE5pNjA?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-06T16:34:17+00:00",
+   "seen": "2026-12-06T17:08:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 how to get the secret garages free cars in chapter 3",
