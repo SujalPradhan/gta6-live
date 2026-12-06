@@ -1,106 +1,106 @@
 {
- "updated": "2026-12-06T12:01:42+00:00",
- "started": "2026-12-06T12:01:38+00:00",
+ "updated": "2026-12-06T12:06:41+00:00",
+ "started": "2026-12-06T12:06:38+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-06T12:01:38+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-06T12:06:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-06T12:01:39+00:00"
+   "checked": "2026-12-06T12:06:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-06T12:01:39+00:00"
+   "hits": 43,
+   "checked": "2026-12-06T12:06:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T12:01:40+00:00"
+   "checked": "2026-12-06T12:06:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-06T12:01:40+00:00"
+   "checked": "2026-12-06T12:06:39+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-06T12:01:40+00:00"
+   "checked": "2026-12-06T12:06:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-06T12:01:40+00:00"
+   "checked": "2026-12-06T12:06:40+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-06T12:01:40+00:00"
+   "checked": "2026-12-06T12:06:40+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T12:01:40+00:00"
+   "checked": "2026-12-06T12:06:40+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T12:01:41+00:00"
+   "checked": "2026-12-06T12:06:40+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-12-06T12:01:41+00:00"
+   "hits": 1,
+   "checked": "2026-12-06T12:06:41+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-06T12:01:41+00:00"
+   "checked": "2026-12-06T12:06:41+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-06T12:01:42+00:00"
+   "checked": "2026-12-06T12:06:41+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-06T12:01:42+00:00"
+   "checked": "2026-12-06T12:06:41+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-06T11:46:53+00:00",
    "seen": "2026-12-06T11:56:39+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": true
+  },
+  {
+   "id": "gta 6 is two weeks old but nearly 90 of players haven t reached chapter 4 is rockstar s biggest game too big to finish",
+   "title": "GTA 6 is two weeks old, but nearly 90% of players haven't reached Chapter 4. Is Rockstar's biggest game too big to finish?",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNYm1zeDBhZzdqUkNJa0RwVlNzdnRULUtkNXp0UEpIb0w2S1NLaXJhOFZfekxtc0NlUXhUaDhlSVNmeG8ybFVwUXlEWjNIcDl5ZzNGNmJ2Tng2d3g3ODlNTjRLcXlEZVBwWldNYjNMRlVEOGZFYkdRU0lrbzh5R1FKcFByWXBuYmpfd1NwWVZHVVphT1VfYWJJVGVTc1h4QTY3ZUZwNGs4bjZFTWxMYkU2dWVMNmx5UEV5bXhKZjBXVnRSM2xlTGNsZnlZUHh4dC1zZHZDN25WZjAtSHhyTjBJVld5eFBqUUhfdi1uNmt6ZHBPWFZvTmpPNS1aVl9WTzZNRWZaTzZidnRmNzY0TkRUZm1CeU4yQ0x5WXVuRXcwZFpFazNPdWdZ?oc=5",
+   "outlet": "The Economic Times",
+   "via": "Google News",
+   "published": "2026-12-06T11:46:53+00:00",
+   "seen": "2026-12-06T12:06:38+00:00",
    "summary": "",
    "topic": "Players",
    "record": true
