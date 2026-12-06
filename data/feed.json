@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-06T11:36:58+00:00",
- "started": "2026-12-06T11:36:37+00:00",
+ "updated": "2026-12-06T11:41:35+00:00",
+ "started": "2026-12-06T11:41:31+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-06T11:36:45+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-06T11:41:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-06T11:36:51+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 43,
+   "checked": "2026-12-06T11:41:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-06T11:36:57+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-06T11:41:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T11:36:57+00:00"
+   "checked": "2026-12-06T11:41:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-06T11:36:57+00:00"
+   "checked": "2026-12-06T11:41:33+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-06T11:36:57+00:00"
+   "checked": "2026-12-06T11:41:33+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-06T11:36:58+00:00"
+   "checked": "2026-12-06T11:41:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-06T11:36:58+00:00"
+   "checked": "2026-12-06T11:41:34+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T11:36:58+00:00"
+   "checked": "2026-12-06T11:41:34+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T11:36:58+00:00"
+   "checked": "2026-12-06T11:41:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-06T11:36:58+00:00"
+   "checked": "2026-12-06T11:41:35+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-06T11:36:58+00:00"
+   "checked": "2026-12-06T11:41:35+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-06T11:36:58+00:00"
+   "checked": "2026-12-06T11:41:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-06T11:36:58+00:00"
+   "checked": "2026-12-06T11:41:35+00:00"
   }
  },
  "items": [
+  {
+   "id": "france gets rockstar s gta vi files access in 2027",
+   "title": "France Gets Rockstar's GTA VI Files, Access in 2027",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWxFZ1YyRUxqcjlIcmt6Zm9SUzZUdk05dmdsQjh0VGNxV19yLVdWZ3NPcnp1Nzl1bXBoT3VJQzFTUXRrY0hoQ1AxSFV6SU96T05QTENrQVNIVjNtVndRdzVOenZ2eHRhVU5oVmtHSzN2eDFTRDlDLXNPU09Zdk8zYmE3S0Z1Z2V4eGxicmdR?oc=5",
+   "outlet": "shattered.io",
+   "via": "Google News",
+   "published": "2026-12-06T11:34:15+00:00",
+   "seen": "2026-12-06T11:41:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "real life artists bring their work to the world of gta 6 see their art",
+   "title": "Real-life artists bring their work to the world of GTA 6. See their art",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjIyQXlmOUVHeFM0cWhQc2RZTzZMM2pvYzBsRGpyQm90TXdQa0Vrc1dkWXNHRklKcWs5aGs5MnF2REhsOFZ6ajE2YndZY2JIUnpyUmlMMlRrNk1Oa0x5ZTU0VU44WGUwcllSNnN4ck5HdVFIUGpyejdXdzVrZGR6OHlucC1fVmJWNUJES09DUFRSMlhvZWI5SEVNbTRvX00tNjVieDJRSG9hdnVBSDE5RFgtdlpjOU0?oc=5",
+   "outlet": "USA Today",
+   "via": "Google News",
+   "published": "2026-12-06T11:33:18+00:00",
+   "seen": "2026-12-06T11:41:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 how to boost tyrone and yasmani payouts",
    "title": "GTA 6: How to Boost Tyrone and Yasmani Payouts",
