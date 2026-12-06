@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T17:53:34+00:00",
- "started": "2026-12-06T17:53:29+00:00",
+ "updated": "2026-12-06T17:58:32+00:00",
+ "started": "2026-12-06T17:58:29+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-06T17:53:29+00:00"
+   "checked": "2026-12-06T17:58:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-06T17:53:30+00:00"
+   "hits": 43,
+   "checked": "2026-12-06T17:58:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-06T17:53:30+00:00"
+   "hits": 43,
+   "checked": "2026-12-06T17:58:31+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T17:53:30+00:00"
+   "checked": "2026-12-06T17:58:31+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-06T17:53:31+00:00"
+   "checked": "2026-12-06T17:58:31+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-06T17:53:31+00:00"
+   "checked": "2026-12-06T17:58:31+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-06T17:53:31+00:00"
+   "checked": "2026-12-06T17:58:31+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-06T17:53:32+00:00"
+   "checked": "2026-12-06T17:58:31+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-06T17:53:32+00:00"
+   "checked": "2026-12-06T17:58:31+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T17:53:33+00:00"
+   "checked": "2026-12-06T17:58:32+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T17:53:33+00:00"
+   "checked": "2026-12-06T17:58:32+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-06T17:53:33+00:00"
+   "checked": "2026-12-06T17:58:32+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-06T17:53:34+00:00"
+   "checked": "2026-12-06T17:58:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-06T17:53:34+00:00"
+   "checked": "2026-12-06T17:58:32+00:00"
   }
  },
  "items": [
@@ -292,6 +292,18 @@
    "via": "Google News",
    "published": "2026-12-06T16:34:17+00:00",
    "seen": "2026-12-06T17:08:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 how to get a 6 star wanted level",
+   "title": "GTA 6: How to Get a 6-Star Wanted Level",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SMDNUSWNpWC1TN3FhTW10SEJpWVZDZ0hyeHJvUUFJZV8yWGltQ0RRY2g4Ymw1Y2liVDZ1R0o4MHBTS3piWi1Gb0M2Q3F1WXNBeTVWWldsblJqUTdsdFE2RERjdlV5cUE?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-06T16:34:17+00:00",
+   "seen": "2026-12-06T17:58:30+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -2296,6 +2308,18 @@
    "via": "Google News",
    "published": "2026-12-05T22:35:52+00:00",
    "seen": "2026-12-06T05:09:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "school pitches attendance as a gta 6 side quest dexerto reports",
+   "title": "School pitches attendance as a GTA 6 side quest, Dexerto reports",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02MnpFLVV0Q0tMUmt2UkxIOTF4NlZfNUszckhfNGZRNS1zMGtyajJYQ1JZUjV0VzlvVUJoRUxfWjRYNjAtcEo2cXV2NEU2U3Zp?oc=5",
+   "outlet": "Digg",
+   "via": "Google News",
+   "published": "2026-12-05T22:33:32+00:00",
+   "seen": "2026-12-06T17:58:31+00:00",
    "summary": "",
    "topic": "News",
    "record": false
