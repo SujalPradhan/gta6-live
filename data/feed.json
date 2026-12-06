@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T12:11:43+00:00",
- "started": "2026-12-06T12:11:40+00:00",
+ "updated": "2026-12-06T12:16:46+00:00",
+ "started": "2026-12-06T12:16:43+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-06T12:11:40+00:00"
+   "hits": 100,
+   "checked": "2026-12-06T12:16:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-06T12:11:41+00:00"
+   "hits": 43,
+   "checked": "2026-12-06T12:16:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-12-06T12:11:41+00:00"
+   "checked": "2026-12-06T12:16:44+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T12:11:41+00:00"
+   "checked": "2026-12-06T12:16:44+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-06T12:11:41+00:00"
+   "checked": "2026-12-06T12:16:45+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 26,
-   "checked": "2026-12-06T12:11:41+00:00"
+   "hits": 27,
+   "checked": "2026-12-06T12:16:45+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-06T12:11:42+00:00"
+   "checked": "2026-12-06T12:16:45+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-06T12:11:42+00:00"
+   "checked": "2026-12-06T12:16:45+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T12:11:42+00:00"
+   "checked": "2026-12-06T12:16:45+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T12:11:42+00:00"
+   "checked": "2026-12-06T12:16:45+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T12:11:42+00:00"
+   "checked": "2026-12-06T12:16:46+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-06T12:11:43+00:00"
+   "checked": "2026-12-06T12:16:46+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-06T12:11:43+00:00"
+   "checked": "2026-12-06T12:16:46+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-06T12:11:43+00:00"
+   "checked": "2026-12-06T12:16:46+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar s past is key to understanding gta 6 s present its message on america is more clear than ever",
+   "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+   "link": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+   "outlet": "Eurogamer",
+   "via": "Eurogamer",
+   "published": "2026-12-06T12:14:50+00:00",
+   "seen": "2026-12-06T12:16:45+00:00",
+   "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, very much doesn't speak) about its games, and how it's been engaging with American culture, past and present, in the process. Read more",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 partner can be scared off mid heist if you get too violent",
+   "title": "GTA 6 Partner Can Be Scared Off Mid-Heist If You Get Too Violent",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUXVodXpEdXRWUnY4UHNkRGk1NHRUWUxQc19LYmtnUHRwU2NWekw0OGpKaTJkT0VCbXhoYTJ4S0RYMUNra0x5cDdhMHJaYzJybVVFc1VYVDgxMDhXOXZEaHEzaG5OTnhaX0dGZmlZcWZhd1dKVXdPVi1rX2dJUVBSWFF4WHp2NFVuYUJ5QWhUMFd0RjR4YXQ3N2pfb0VodWc?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-06T12:11:12+00:00",
+   "seen": "2026-12-06T12:16:44+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "gta 6 borrows its sharpest satire from tenebrae lux a fictional indie puzzler",
    "title": "GTA 6 Borrows Its Sharpest Satire from Tenebrae Lux, a Fictional Indie Puzzler",
@@ -184,6 +208,30 @@
    "via": "Google News",
    "published": "2026-12-06T11:33:18+00:00",
    "seen": "2026-12-06T11:41:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "in the shadow of billion dollar blockbusters like gta vi independent developers may soon enjoy a golden age with five minute brain games",
+   "title": "In the shadow of billion-dollar blockbusters like GTA VI, independent developers may soon enjoy a golden age with five-minute brain games",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yUlRxVEZ6dm9adzZQY2wyTlp2M1loNmJnMnZMNDVMeml6WExGdHV2aEZRWHJDbnFGVDZ3RHdLR09TZHZBRi03TWg2bHVlN1N1bUNUd2ZnM3FoYzltUjhzYXpxc0w0RmZMeVFXVGk4ZkVmRDg?oc=5",
+   "outlet": "Fortune",
+   "via": "Google News",
+   "published": "2026-12-06T11:30:00+00:00",
+   "seen": "2026-12-06T12:16:44+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 mission day release",
+   "title": "GTA 6 Mission: Day Release",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90clhWdURTRkVJM2sza1VRbXFtR1FsMjVqY2hSSWtJRmt4VVpjdmZqc1J2Q0s1YlZTNHZiUkdmVVVfOXdwajA2NXVmTElPOUIzQThVTVExdVI3UkhzLW1lMQ?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-06T11:21:19+00:00",
+   "seen": "2026-12-06T12:16:44+00:00",
    "summary": "",
    "topic": "News",
    "record": false
