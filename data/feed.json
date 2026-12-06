@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T14:02:18+00:00",
- "started": "2026-12-06T14:02:14+00:00",
+ "updated": "2026-12-06T14:07:17+00:00",
+ "started": "2026-12-06T14:07:14+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-06T14:02:14+00:00"
+   "checked": "2026-12-06T14:07:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-06T14:02:15+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 43,
+   "checked": "2026-12-06T14:07:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-06T14:02:15+00:00"
+   "checked": "2026-12-06T14:07:15+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T14:02:15+00:00"
+   "checked": "2026-12-06T14:07:15+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-06T14:02:16+00:00"
+   "checked": "2026-12-06T14:07:16+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-06T14:02:16+00:00"
+   "checked": "2026-12-06T14:07:16+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-06T14:02:16+00:00"
+   "checked": "2026-12-06T14:07:16+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-06T14:02:16+00:00"
+   "checked": "2026-12-06T14:07:16+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T14:02:17+00:00"
+   "checked": "2026-12-06T14:07:16+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T14:02:17+00:00"
+   "checked": "2026-12-06T14:07:16+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T14:02:18+00:00"
+   "checked": "2026-12-06T14:07:17+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-06T14:02:18+00:00"
+   "checked": "2026-12-06T14:07:17+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-06T14:02:18+00:00"
+   "checked": "2026-12-06T14:07:17+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-06T14:02:18+00:00"
+   "checked": "2026-12-06T14:07:17+00:00"
   }
  },
  "items": [
@@ -717,6 +717,18 @@
    "record": true
   },
   {
+   "id": "why is niko bellic in gta 6",
+   "title": "Why Is Niko Bellic in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BRUtxaThnR09iZnc4djliMEtScmxwWm9tRWhXX290YmFvMzlLSDk1ampLQXFmTTk0dVVVY09qU2psWFdDVkNLbVNnYjNLTTZfVVBybGpGcWs2RDg3TUl1TEktWExYcE0?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-06T10:10:15+00:00",
+   "seen": "2026-12-06T14:07:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "up to 148 fps in gta 6 on pc with rx 9070 xt thanks to fsr 4 and frame generation",
    "title": "Up to 148 FPS in GTA 6 on PC with RX 9070 XT thanks to FSR 4 and frame generation",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQXy1qSl9NZ0JXTHpjckVTWWMxNC1UYU1LdnZNY2djRWFpOFJYajl3U2JqbmtoTjYxRGRIVEJWc0U5TTB1SElXTVB1XzVJNm1xR0x1b3psREhQZGJCdFpsdGhLcW1vVGVGaHFYbkRmaHpLeG1uZTNoZkhPMjMwWGc0ZjNHNUVDLUJ4b0QyNksxUmwwN28xMXBSZWV4aldkcHNIYnJsbUVSek1Ha1E?oc=5",
@@ -904,6 +916,18 @@
    "via": "Google News",
    "published": "2026-12-06T08:09:32+00:00",
    "seen": "2026-12-06T08:15:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "stephen root recorded 15 000 adr lines for gta 6",
+   "title": "Stephen Root recorded 15,000 ADR lines for GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16amM3ZVJTVHdhV1JuakhrdlZCLTg4Xzh0cEtWV1dVZFVlVG5kZWFGOXl0ZURLV1dFTmJma1JqSi1yc3VVRjhTeWJvTG02bHBzYTJyZkdLTTk0TWtLbHZ1amh2MHc2SkhnYURUQmY4VFFmWVRKaWtaS2o5bXc?oc=5",
+   "outlet": "virus.hr",
+   "via": "Google News",
+   "published": "2026-12-06T08:03:51+00:00",
+   "seen": "2026-12-06T14:07:15+00:00",
    "summary": "",
    "topic": "News",
    "record": false
