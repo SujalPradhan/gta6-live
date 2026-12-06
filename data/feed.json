@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-06T16:18:21+00:00",
- "started": "2026-12-06T16:17:59+00:00",
+ "updated": "2026-12-06T16:22:58+00:00",
+ "started": "2026-12-06T16:22:54+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-06T16:18:06+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-06T16:22:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-06T16:18:14+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-06T16:22:55+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-06T16:18:20+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 41,
+   "checked": "2026-12-06T16:22:55+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T16:18:20+00:00"
+   "checked": "2026-12-06T16:22:55+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-06T16:18:20+00:00"
+   "checked": "2026-12-06T16:22:55+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-06T16:18:20+00:00"
+   "checked": "2026-12-06T16:22:56+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-06T16:18:20+00:00"
+   "checked": "2026-12-06T16:22:56+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-06T16:18:20+00:00"
+   "checked": "2026-12-06T16:22:57+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-06T16:18:20+00:00"
+   "checked": "2026-12-06T16:22:57+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T16:18:20+00:00"
+   "checked": "2026-12-06T16:22:57+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T16:18:21+00:00"
+   "checked": "2026-12-06T16:22:57+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-06T16:18:21+00:00"
+   "checked": "2026-12-06T16:22:57+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-06T16:18:21+00:00"
+   "checked": "2026-12-06T16:22:58+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-06T16:18:21+00:00"
+   "checked": "2026-12-06T16:22:58+00:00"
   }
  },
  "items": [
+  {
+   "id": "xbox has released a limited edition alligator themed promo controller for grand theft auto vi",
+   "title": "Xbox has released a limited-edition alligator-themed promo controller for Grand Theft Auto VI.",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1dBc21wWWxlRS1nZmd3Uy1hUUx3MEZCRjF6dmZ6SUtMLXFuTDdOaHltVXotenhYQlh0QU5aSkdtb0Z2a1E4ZTdHZ0J4bnpQSzRDU096VWRtUVNGbWpZeDcxd1RQWVJtZi1jYjhLU0R5d092S0xka180RS01Y1dlUW9kT3R2VXg3WG9faC1TUkVFRVM4TjIyNXlnY1VZOU9UZktqcnp2czZNSVZ1STN6SF9LR1pUWEsxWHA3WEEyd2VJOVFhaGc?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-06T16:15:19+00:00",
+   "seen": "2026-12-06T16:22:54+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "take two targets 11 github repositories in gta 6 crackdown",
+   "title": "Take-Two Targets 11 GitHub Repositories in GTA 6 Crackdown",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJNS1CYmd2MmZXcVdPYnhTNDlNTkwxeGNZRFlLOW9QU3NGd1FEMDZrNlM5VmNjZ3o0cDAzUUktZWt4dXhsNVFHbGxDMXBHZVJFMExaNTdBR05BVmMzbGJnY193MA?oc=5",
+   "outlet": "cwibc.co.id",
+   "via": "Google News",
+   "published": "2026-12-06T16:15:01+00:00",
+   "seen": "2026-12-06T16:22:55+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "gta 6 could spark surprising used car trend for carvana",
    "title": "GTA 6 could spark surprising used-car trend for Carvana",
