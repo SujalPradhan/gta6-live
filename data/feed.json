@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T15:42:46+00:00",
- "started": "2026-12-06T15:42:42+00:00",
+ "updated": "2026-12-06T15:47:46+00:00",
+ "started": "2026-12-06T15:47:43+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-06T15:42:43+00:00"
+   "checked": "2026-12-06T15:47:43+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-06T15:42:43+00:00"
+   "hits": 44,
+   "checked": "2026-12-06T15:47:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 42,
-   "checked": "2026-12-06T15:42:43+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-06T15:47:44+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-06T15:42:44+00:00"
+   "checked": "2026-12-06T15:47:44+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-06T15:42:44+00:00"
+   "checked": "2026-12-06T15:47:44+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-06T15:42:44+00:00"
+   "checked": "2026-12-06T15:47:44+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-06T15:42:45+00:00"
+   "checked": "2026-12-06T15:47:45+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-06T15:42:45+00:00"
+   "checked": "2026-12-06T15:47:45+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-06T15:42:45+00:00"
+   "checked": "2026-12-06T15:47:45+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T15:42:45+00:00"
+   "checked": "2026-12-06T15:47:45+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-06T15:42:46+00:00"
+   "checked": "2026-12-06T15:47:45+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-06T15:42:46+00:00"
+   "checked": "2026-12-06T15:47:45+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-06T15:42:46+00:00"
+   "checked": "2026-12-06T15:47:46+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-06T15:42:46+00:00"
+   "checked": "2026-12-06T15:47:46+00:00"
   }
  },
  "items": [
+  {
+   "id": "the walking dead star confirms surprise gta 6 role",
+   "title": "The Walking Dead Star Confirms Surprise GTA 6 Role",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQelJjY29mR2RSM3JXNHJFN28zX1ZyeDV6U0d0dDhpaEIzalBnREZyU2xFTFBGYkNmWmtGUGk0LUplZXJ6cWdOc0NYLXBPd2ZDY3FKU2hBYnIzblNtVFlOQVFndTdsZ3R6SWJ0TmZJSkFxOVdzT2h1aXJmcWt3ckhQQlZHbUo5ZTFSUUVGVw?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-06T15:41:35+00:00",
+   "seen": "2026-12-06T15:47:43+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "the cnf build for grand theft auto vi showed around 32 35 fps on the ryzen 7 7800x3d and rtx 4090",
    "title": "The CNF build for Grand Theft Auto VI showed around 32-35 FPS on the Ryzen 7 7800X3D and RTX 4090",
@@ -124,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-06T15:36:34+00:00",
    "seen": "2026-12-06T15:42:43+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "holy sh t you can turn lucia into barry bonds in gta vi source adil mirza ig writer michael",
+   "title": "Holy sh*t, you can turn Lucia into Barry Bonds in GTA VI 🤣 Source: Adil Mirza (IG) / Writer: Michael",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NTBUT29xeXhEa3pBZGFha0JvbmliRllabGRJX190SW9PU2ZSakdmSVhOVHJ4YThOMjBPcEctZi1KZ2pua1FMMmlTbzFwRkRzRkM3VmNobHdPUG90bTR1VHVXcFh5WUJldmt5SQ?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-06T15:35:00+00:00",
+   "seen": "2026-12-06T15:47:43+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -748,6 +772,18 @@
    "via": "Google News",
    "published": "2026-12-06T11:34:15+00:00",
    "seen": "2026-12-06T11:41:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "rockstar gives france gta vi files access opens 2027",
+   "title": "Rockstar Gives France GTA VI Files: Access Opens 2027",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWxFZ1YyRUxqcjlIcmt6Zm9SUzZUdk05dmdsQjh0VGNxV19yLVdWZ3NPcnp1Nzl1bXBoT3VJQzFTUXRrY0hoQ1AxSFV6SU96T05QTENrQVNIVjNtVndRdzVOenZ2eHRhVU5oVmtHSzN2eDFTRDlDLXNPU09Zdk8zYmE3S0Z1Z2V4eGxicmdR?oc=5",
+   "outlet": "shattered.io",
+   "via": "Google News",
+   "published": "2026-12-06T11:34:15+00:00",
+   "seen": "2026-12-06T15:47:43+00:00",
    "summary": "",
    "topic": "News",
    "record": true
