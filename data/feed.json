@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T16:11:22+00:00",
- "started": "2026-12-07T16:11:17+00:00",
+ "updated": "2026-12-07T16:16:20+00:00",
+ "started": "2026-12-07T16:16:16+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-07T16:11:17+00:00"
+   "checked": "2026-12-07T16:16:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-07T16:11:18+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 49,
+   "checked": "2026-12-07T16:16:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-07T16:11:18+00:00"
+   "checked": "2026-12-07T16:16:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T16:11:19+00:00"
+   "checked": "2026-12-07T16:16:19+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-07T16:11:19+00:00"
+   "checked": "2026-12-07T16:16:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-07T16:11:19+00:00"
+   "checked": "2026-12-07T16:16:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T16:11:19+00:00"
+   "checked": "2026-12-07T16:16:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T16:11:20+00:00"
+   "checked": "2026-12-07T16:16:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T16:11:20+00:00"
+   "checked": "2026-12-07T16:16:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T16:11:21+00:00"
+   "checked": "2026-12-07T16:16:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T16:11:21+00:00"
+   "checked": "2026-12-07T16:16:20+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T16:11:21+00:00"
+   "checked": "2026-12-07T16:16:20+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T16:11:21+00:00"
+   "checked": "2026-12-07T16:16:20+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T16:11:22+00:00"
+   "checked": "2026-12-07T16:16:20+00:00"
   }
  },
  "items": [
+  {
+   "id": "brian heder s voice actor says he recorded 15 000 lines of adr for gta 6",
+   "title": "Brian Heder’s Voice Actor Says He Recorded “15,000 Lines of ADR” for GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdG5hNTl5aEl2N1A4R2M0WTRhelg3ZkVCUWZvQ1otTDBlam5mUmR2UGlyVUtiV2FKWDk2NGZEdjdPWEJtV1EtVkdsMmQ5MndBVUZldmlhMlVfaDR4eVBSODNoN0lCVDlJRHNvSTl4Mm1SczE0MjRPSEYzNHFMc0c3R2t0bmhmSWJuaWtmS0FLX3JyNTEwUlBaRw?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-07T16:10:55+00:00",
+   "seen": "2026-12-07T16:16:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 vcia takedown walkthrough all rewards and missable weapons",
    "title": "GTA 6 VCIA Takedown walkthrough: All rewards and missable weapons",
