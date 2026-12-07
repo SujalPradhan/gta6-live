@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T23:08:50+00:00",
- "started": "2026-12-07T23:08:45+00:00",
+ "updated": "2026-12-07T23:13:58+00:00",
+ "started": "2026-12-07T23:13:46+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T23:08:46+00:00"
+   "checked": "2026-12-07T23:13:46+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-07T23:08:46+00:00"
+   "hits": 44,
+   "checked": "2026-12-07T23:13:46+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 46,
-   "checked": "2026-12-07T23:08:47+00:00"
+   "ok": false,
+   "error": "HTTP Error 404: Not Found",
+   "hits": 0,
+   "checked": "2026-12-07T23:13:56+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T23:08:47+00:00"
+   "checked": "2026-12-07T23:13:57+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-07T23:08:47+00:00"
+   "checked": "2026-12-07T23:13:57+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-07T23:08:47+00:00"
+   "checked": "2026-12-07T23:13:57+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-07T23:08:48+00:00"
+   "checked": "2026-12-07T23:13:57+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-07T23:08:48+00:00"
+   "checked": "2026-12-07T23:13:57+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-07T23:08:48+00:00"
+   "checked": "2026-12-07T23:13:57+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T23:08:49+00:00"
+   "checked": "2026-12-07T23:13:57+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T23:08:49+00:00"
+   "checked": "2026-12-07T23:13:58+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T23:08:50+00:00"
+   "checked": "2026-12-07T23:13:58+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T23:08:50+00:00"
+   "checked": "2026-12-07T23:13:58+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T23:08:50+00:00"
+   "checked": "2026-12-07T23:13:58+00:00"
   }
  },
  "items": [
@@ -1494,6 +1494,18 @@
    "seen": "2026-12-07T16:26:26+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "zelda ocarina of time overtakes gta 6 on metacritic",
+   "title": "Zelda: Ocarina of Time overtakes GTA 6 on Metacritic",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSnhvQ2pmZEJFMnhTSkZBOHEwc0tUOGxXWUNmY3RFek1UX2lCWlRPaXZCUk5LRVJGZHkzVFVlOWpEVEMzWlExNU8zckRzTTlHWWtKOHRQbDlFNzdBTjdhaGRsUGNxTk8wVElrQXp0VFpEMGM1N1NfSXpUM19DMVBZZWtMSEVnNlk0Y2RxVzBFSmFjU0VaQUllYjlud0J6eW52UmloRnFmb3FIRzU1aG5jdm82c012aEctSl9rb0dR?oc=5",
+   "outlet": "KarloBag.eu",
+   "via": "Google News",
+   "published": "2026-12-07T16:17:38+00:00",
+   "seen": "2026-12-07T23:13:46+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
