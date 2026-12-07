@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-07T15:51:12+00:00",
- "started": "2026-12-07T15:51:08+00:00",
+ "updated": "2026-12-07T15:56:18+00:00",
+ "started": "2026-12-07T15:56:14+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-07T15:51:08+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-07T15:56:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-07T15:51:09+00:00"
+   "hits": 47,
+   "checked": "2026-12-07T15:56:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 46,
-   "checked": "2026-12-07T15:51:09+00:00"
+   "checked": "2026-12-07T15:56:15+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T15:51:09+00:00"
+   "checked": "2026-12-07T15:56:15+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-07T15:51:10+00:00"
+   "checked": "2026-12-07T15:56:16+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-07T15:51:10+00:00"
+   "checked": "2026-12-07T15:56:16+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-07T15:51:10+00:00"
+   "checked": "2026-12-07T15:56:16+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T15:51:10+00:00"
+   "checked": "2026-12-07T15:56:17+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T15:51:10+00:00"
+   "checked": "2026-12-07T15:56:17+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T15:51:11+00:00"
+   "checked": "2026-12-07T15:56:17+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T15:51:11+00:00"
+   "checked": "2026-12-07T15:56:18+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T15:51:11+00:00"
+   "checked": "2026-12-07T15:56:18+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T15:51:12+00:00"
+   "checked": "2026-12-07T15:56:18+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T15:51:12+00:00"
+   "checked": "2026-12-07T15:56:18+00:00"
   }
  },
  "items": [
+  {
+   "id": "where to find bulletproof cars in gta 6",
+   "title": "Where to find bulletproof cars in GTA 6",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bulletproof-cars/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-07T15:51:13+00:00",
+   "seen": "2026-12-07T15:56:16+00:00",
+   "summary": "The Devil's Rope Gauntlet and Bourbon Windsor are two GTA 6 bulletproof cars you can steal from gang hideouts",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 can t beat clair obscur s game awards record",
    "title": "GTA 6 Can't Beat Clair Obscur's Game Awards Record",
@@ -124,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-07T15:31:30+00:00",
    "seen": "2026-12-07T15:35:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 hides an entire city inside a minigame zombie map discovery fuels liberty city dlc theories",
+   "title": "\"GTA 6\" Hides an Entire City Inside a Minigame—Zombie Map Discovery Fuels Liberty City DLC Theories",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EODdwTDlFYVE5aVNBdHZ3MUJKODBPc2ZqN0RwZGpaN1BkRUVOTEVmZnZpVkUtQl8yX3k1LWJpbUFxTzA5VGZldktxMjJWazdt?oc=5",
+   "outlet": "玩具人 TOY PEOPLE",
+   "via": "Google News",
+   "published": "2026-12-07T15:22:10+00:00",
+   "seen": "2026-12-07T15:56:15+00:00",
    "summary": "",
    "topic": "News",
    "record": false
