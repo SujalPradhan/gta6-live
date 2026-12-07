@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T18:57:15+00:00",
- "started": "2026-12-07T18:57:11+00:00",
+ "updated": "2026-12-07T19:02:22+00:00",
+ "started": "2026-12-07T19:02:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T18:57:12+00:00"
+   "checked": "2026-12-07T19:02:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-07T18:57:12+00:00"
+   "checked": "2026-12-07T19:02:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-07T18:57:12+00:00"
+   "hits": 47,
+   "checked": "2026-12-07T19:02:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T18:57:13+00:00"
+   "checked": "2026-12-07T19:02:20+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-07T18:57:13+00:00"
+   "checked": "2026-12-07T19:02:20+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 25,
-   "checked": "2026-12-07T18:57:13+00:00"
+   "checked": "2026-12-07T19:02:20+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-07T18:57:13+00:00"
+   "checked": "2026-12-07T19:02:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T18:57:13+00:00"
+   "checked": "2026-12-07T19:02:21+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T18:57:14+00:00"
+   "checked": "2026-12-07T19:02:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T18:57:14+00:00"
+   "checked": "2026-12-07T19:02:22+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T18:57:14+00:00"
+   "checked": "2026-12-07T19:02:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T18:57:14+00:00"
+   "checked": "2026-12-07T19:02:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T18:57:14+00:00"
+   "checked": "2026-12-07T19:02:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T18:57:15+00:00"
+   "checked": "2026-12-07T19:02:22+00:00"
   }
  },
  "items": [
@@ -160,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-07T18:35:39+00:00",
    "seen": "2026-12-07T18:47:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 enters the bnf how video games say a lot about our societies",
+   "title": "GTA 6 enters the BnF: how video games say a lot about our societies",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR056eHJuZ3JrM1JBNUJkUjlvMm1aWEhGakNhSzZxaVlrLWI2eGFBUzN2cEl2OE1IMFJZel92TWVLSXNhcmYxRjVURzNjZGFicWVCYUtpQWVTNHEzZzM0dUJMLUsweXRCTURmTGE4YmJyZDZwUEY4VEktY2wyOUZsUGxzU3ptSXB2bmJ2R2RsQW1NUVJnYUxxTThZcWpRbVBaOXFpeHB3cUFBRWVRRDk3aDJDd1FoQmhyTlMzbEp5OE9nbnlEOTBaSk8tUDVRamlla0VLV0V3?oc=5",
+   "outlet": "Sortir à Paris",
+   "via": "Google News",
+   "published": "2026-12-07T18:27:25+00:00",
+   "seen": "2026-12-07T19:02:18+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -799,6 +811,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "take two interactive software inc ttwo stock price news quote history",
+   "title": "Take-Two Interactive Software, Inc. (TTWO) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Y29Wdjh2eDRCRHI5S3ZPZkVlaXQxNXdCMGt2N1JwQ3VTUzg1ektHWGg0YmxfQ1NBai1hai02SHpDUlZfTWp1Q1lsMVVyNFgwNVE?oc=5",
+   "outlet": "Yahoo! Finance Canada",
+   "via": "Google News",
+   "published": "2026-12-07T16:11:26+00:00",
+   "seen": "2026-12-07T19:02:19+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
   },
   {
    "id": "here s how to get the secret bulletproof car in gta 6 with exact map location",
