@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T10:49:05+00:00",
- "started": "2026-12-07T10:49:01+00:00",
+ "updated": "2026-12-07T10:54:07+00:00",
+ "started": "2026-12-07T10:54:03+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T10:49:01+00:00"
+   "checked": "2026-12-07T10:54:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 51,
-   "checked": "2026-12-07T10:49:02+00:00"
+   "hits": 50,
+   "checked": "2026-12-07T10:54:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-07T10:49:02+00:00"
+   "checked": "2026-12-07T10:54:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T10:49:02+00:00"
+   "checked": "2026-12-07T10:54:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-07T10:49:03+00:00"
+   "checked": "2026-12-07T10:54:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 28,
-   "checked": "2026-12-07T10:49:03+00:00"
+   "checked": "2026-12-07T10:54:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-07T10:49:04+00:00"
+   "checked": "2026-12-07T10:54:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-07T10:49:04+00:00"
+   "checked": "2026-12-07T10:54:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-07T10:49:04+00:00"
+   "checked": "2026-12-07T10:54:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
-   "ok": true,
-   "error": "",
-   "hits": 1,
-   "checked": "2026-12-07T10:49:04+00:00"
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
+   "hits": 0,
+   "checked": "2026-12-07T10:54:06+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
-   "ok": true,
-   "error": "",
-   "hits": 1,
-   "checked": "2026-12-07T10:49:05+00:00"
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
+   "hits": 0,
+   "checked": "2026-12-07T10:54:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T10:49:05+00:00"
+   "checked": "2026-12-07T10:54:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T10:49:05+00:00"
+   "checked": "2026-12-07T10:54:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T10:49:05+00:00"
+   "checked": "2026-12-07T10:54:07+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 may be hiding an invisible car",
+   "title": "GTA 6 May Be Hiding An Invisible Car",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vNmtHMVUzY0hvTzNldGpSR3R4U093eG1oV1VBWDF6ODdPLW5fb0UzOXF3VktGTXJmd2tvWXIxaUMzSV84eThjdXhhbU04WVpVeDhodFpxd3BGZVBQNS0wWl9BTy1ZN2M?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-07T10:51:07+00:00",
+   "seen": "2026-12-07T10:54:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "branding experts want to fill gta 6 with real life ads",
+   "title": "Branding Experts Want To Fill GTA 6 With Real-Life Ads",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzQxWE1mNVJlOC1SRUFHb0hsdGVsbVp6NGQ4SjZ3VjNUQnJpUlh0ejdOQ09OVFM2RldsTlZyZEpMMzBDNlFwcWh1Zzd2LWd1NlR0VlFZRFp1aUdOek1mRjRIRXZzRlZJZFlMb2NxTVFjdTFFUUVwNHFfQzAtUjBEYVF3MFlza1k5ZFdULU51N1RiUQ?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-07T10:50:13+00:00",
+   "seen": "2026-12-07T10:54:03+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 what you absolutely need to do before chapter 2 ends",
+   "title": "GTA 6: What You Absolutely Need to Do Before Chapter 2 Ends",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVWQ3MWdldVFoMzI2enFNNGtpYmpoaVdUTk5IYXlsTmc1RGVUVTVnMXQ1WnlUWldHZzVfaEpXWmdkQl9JdFEwUWk5TUxxSmtqOUxPQi1hemRmRGk0MjlTQnNQT3l2R19fUnB4TUNWcmRzUHJST1BtTWJQYndjb3psUWZ5VWRkYXVwTExkem9wVTcteXFnNmxRYU5vUkZRdUFhLW1WOWtwaVpoY29CbmpMT3BteWNUMXN2LXpLb1YybXdWQ05tQWxPSm0tZkM2dk44NWstUFBR?oc=5",
+   "outlet": "Sortir à Paris",
+   "via": "Google News",
+   "published": "2026-12-07T10:29:50+00:00",
+   "seen": "2026-12-07T10:54:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "take two shares climb after gta 6 release",
    "title": "Take-Two Shares Climb After GTA 6 Release",
