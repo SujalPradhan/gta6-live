@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T09:08:24+00:00",
- "started": "2026-12-07T09:08:20+00:00",
+ "updated": "2026-12-07T09:13:25+00:00",
+ "started": "2026-12-07T09:13:20+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T09:08:20+00:00"
+   "checked": "2026-12-07T09:13:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 51,
-   "checked": "2026-12-07T09:08:21+00:00"
+   "checked": "2026-12-07T09:13:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-07T09:08:21+00:00"
+   "hits": 41,
+   "checked": "2026-12-07T09:13:21+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T09:08:21+00:00"
+   "checked": "2026-12-07T09:13:22+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T09:08:22+00:00"
+   "checked": "2026-12-07T09:13:22+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-07T09:08:22+00:00"
+   "checked": "2026-12-07T09:13:22+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-07T09:08:22+00:00"
+   "checked": "2026-12-07T09:13:23+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-07T09:08:22+00:00"
+   "checked": "2026-12-07T09:13:23+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-07T09:08:22+00:00"
+   "checked": "2026-12-07T09:13:23+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T09:08:23+00:00"
+   "checked": "2026-12-07T09:13:24+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T09:08:23+00:00"
+   "checked": "2026-12-07T09:13:24+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T09:08:24+00:00"
+   "checked": "2026-12-07T09:13:25+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T09:08:24+00:00"
+   "checked": "2026-12-07T09:13:25+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T09:08:24+00:00"
+   "checked": "2026-12-07T09:13:25+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 demand reportedly leaves ps5 consoles sold out in multiple markets",
+   "title": "GTA 6 Demand Reportedly Leaves PS5 Consoles Sold Out in Multiple Markets",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xdjNEdXdQNGNlTm1TRm1LTlhfaTZFYlhCOUZxTGhzU0V4MjkzaGpiWFJvNElDZ2p0S0tSdGZDbkV0TzI5Z1Y5ZnZYNEk2aG5adG5wR0JnRElJczNvUWdJOTFmeTJsa3B2a1ZrRzA2eE1ObFk4?oc=5",
+   "outlet": "happygamer.com",
+   "via": "Google News",
+   "published": "2026-12-07T09:05:57+00:00",
+   "seen": "2026-12-07T09:13:21+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "gta 6 women are built different dove off a skyscraper got right back up and went straight to kicking someone s ass writer julie",
    "title": "🇺🇸 GTA 6 women are built DIFFERENT. Dove off a skyscraper, got right back up and went straight to kicking someone's ass 😆 Writer: Julie",
