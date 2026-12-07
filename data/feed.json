@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T06:12:25+00:00",
- "started": "2026-12-07T06:12:21+00:00",
+ "updated": "2026-12-07T06:17:29+00:00",
+ "started": "2026-12-07T06:17:26+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T06:12:22+00:00"
+   "checked": "2026-12-07T06:17:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-12-07T06:12:22+00:00"
+   "hits": 49,
+   "checked": "2026-12-07T06:17:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-12-07T06:12:23+00:00"
+   "checked": "2026-12-07T06:17:27+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T06:12:23+00:00"
+   "checked": "2026-12-07T06:17:28+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T06:12:23+00:00"
+   "checked": "2026-12-07T06:17:28+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-07T06:12:24+00:00"
+   "checked": "2026-12-07T06:17:28+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-07T06:12:24+00:00"
+   "checked": "2026-12-07T06:17:28+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-07T06:12:24+00:00"
+   "checked": "2026-12-07T06:17:28+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-07T06:12:24+00:00"
+   "checked": "2026-12-07T06:17:28+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T06:12:25+00:00"
+   "checked": "2026-12-07T06:17:28+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T06:12:25+00:00"
+   "checked": "2026-12-07T06:17:29+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T06:12:25+00:00"
+   "checked": "2026-12-07T06:17:29+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T06:12:25+00:00"
+   "checked": "2026-12-07T06:17:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T06:12:25+00:00"
+   "checked": "2026-12-07T06:17:29+00:00"
   }
  },
  "items": [
@@ -220,6 +220,18 @@
    "via": "Google News",
    "published": "2026-12-07T04:49:07+00:00",
    "seen": "2026-12-07T06:07:23+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to save nicole in gta 6 and complete the perfect cartel heist",
+   "title": "How to Save Nicole in GTA 6 and Complete the Perfect Cartel Heist",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FcTNFOEN5b1pnVTlaaVRIbmk5RU1TMmg4NUt1VGwtWFdyQTNrWi1SNV9UdXJqTnR6SmZycUJGU3JicFFQcGl2cDdMU1lVNUlzM3N3WFNNbk9mVFXSAWBBVV95cUxNeWZ0aTVBejJnN1N3MGhieUZwM0pZOTBVN1MwUWRoN2VoaVRvcWJOdThJT29adUhhMGQzU281NkhaMU12MnRMVThKSkREbG9meFR1VVo4RzNMLWNNTlg4VS0?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-12-07T04:42:30+00:00",
+   "seen": "2026-12-07T06:17:27+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -465,6 +477,18 @@
    "record": true
   },
   {
+   "id": "gta 6 mall rats walkthrough jewelry store safe code and escape",
+   "title": "GTA 6 Mall Rats Walkthrough: Jewelry Store, Safe Code and Escape",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XNVZVa0d4SjV5cnlrcm0xcmZqemtDX28wNGg3OGs1YUJzNXZURm1BUk4zU0E2ZkVWQkE2ZUt1WDlUMGFrVmFmUjB0MFV1M2VvSjJ3WE53Y3JKMEtYY0IwLTQxc0NkQjRRamdFMUFpMA?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-07T00:53:15+00:00",
+   "seen": "2026-12-07T06:17:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta vi captures 50 of console play time during launch week",
    "title": "GTA VI captures 50% of console play time during launch week",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWp3eXNqbHZBby1fUEpIcE9JT3F2TDZKQXFZckNOWGU4N3ZiZ3gzMmszcmtDVnAyTU1DY25DTWJkd0tEaEdvSkFLeDRjWlFiTW1ka0twdmxVTzdNVnU3NWI5T1p6dEE3T1oxWmE4VWNKcGk5LXVOTU96elItN2RVRDZEU2VXUUlLa1RKY095RQ?oc=5",
@@ -585,6 +609,18 @@
    "record": false
   },
   {
+   "id": "gta 6 all vice beach utility markings locations noflushers",
+   "title": "GTA 6 - All Vice Beach Utility Markings Locations (NoFlushers)",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOalpIdEpiTXh2R3RxUjNnNXRzZUVBYkVFY19JUk1wcllVZmI1QXd1ekFTbFNnNVotNWtlLUZmNUl0MVhqUUZaUHdLRW5Wa3hmX0pWVF81dUE0ZzNyWEhYdUZRWlVIVmd5eEsyLTA5SUpmOXFBUUdUWEx4MU95U3VwbHhXelExS0R3VmVkdkVXT1VCYlFvVzNNZXRoanJWSFZ5N0VxWXpRZG9rczBDbU5QdFlpdkNWWFlOZF9zWG5R?oc=5",
+   "outlet": "Xbox Achievements",
+   "via": "Google News",
+   "published": "2026-12-07T00:03:02+00:00",
+   "seen": "2026-12-07T06:17:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 alternative officially releases in 2027",
    "title": "GTA 6 Alternative Officially Releases in 2027",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03T2lMTkFtRzd6TlRuUVNHOXV6T2V5dFdYWG1wTHFzTzFGN1ZRNzFHWWNGYnBWRTRldWo4LWNvUkw3UlQzZ1FTMTVoTV80NGJRcW1iRk84TTlkTEtFcEpoMmJR?oc=5",
@@ -619,6 +655,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "a modder brings snow to vice city using unused gta 6 assets",
+   "title": "A Modder Brings Snow to Vice City Using Unused GTA 6 Assets",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVhROHhjeW5MUWRpNTRmczBVVFBiaDVQWVJQOU54cFBxVy0yeGRiTXQyc1UwbnVSRk9nc3IyRlFRem1PVTlyN2RONjRJZERWYmZ0SzI5WURpYUFNN1pibTVRNkZOQW5kWnFfemNGTzVhQXlHOGd3WEVOQW9lbjRCZm5R?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-06T23:58:19+00:00",
+   "seen": "2026-12-07T06:17:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "grand theft auto 6 is a gift youtube",
@@ -1410,6 +1458,18 @@
    "seen": "2026-12-06T20:54:21+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "what fox news got right and wrong about lucia s romance in gta 6",
+   "title": "What Fox News Got Right and Wrong About Lucia’s Romance in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWlJucFQ5SVRiazY0Y0lfMmJUeFJEZndZcWNpMl9Ga1ZXSG5QNkJwT0NwNzZudWVzS09oZ1dReW5VTy1NTW5HN0VEeldpOU9PcHNzM3N1Z2Zsd2RqZS1xN2ZrQ21vVWFueVJVcENRdURhQ2oxcWNDLWhNZW5MSnRWV19LQXlva3FFVHBB?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-06T17:31:26+00:00",
+   "seen": "2026-12-07T06:17:27+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
