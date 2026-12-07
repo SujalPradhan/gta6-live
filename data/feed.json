@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T11:39:20+00:00",
- "started": "2026-12-07T11:39:18+00:00",
+ "updated": "2026-12-07T11:44:22+00:00",
+ "started": "2026-12-07T11:44:19+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T11:39:18+00:00"
+   "checked": "2026-12-07T11:44:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 52,
-   "checked": "2026-12-07T11:39:19+00:00"
+   "hits": 51,
+   "checked": "2026-12-07T11:44:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-07T11:39:19+00:00"
+   "hits": 46,
+   "checked": "2026-12-07T11:44:20+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T11:39:19+00:00"
+   "checked": "2026-12-07T11:44:20+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-07T11:39:19+00:00"
+   "checked": "2026-12-07T11:44:21+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-07T11:39:19+00:00"
+   "checked": "2026-12-07T11:44:21+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-07T11:39:20+00:00"
+   "checked": "2026-12-07T11:44:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-07T11:39:20+00:00"
+   "checked": "2026-12-07T11:44:21+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T11:39:20+00:00"
+   "checked": "2026-12-07T11:44:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T11:39:20+00:00"
+   "checked": "2026-12-07T11:44:21+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T11:39:20+00:00"
+   "checked": "2026-12-07T11:44:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T11:39:20+00:00"
+   "checked": "2026-12-07T11:44:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T11:39:20+00:00"
+   "checked": "2026-12-07T11:44:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T11:39:20+00:00"
+   "checked": "2026-12-07T11:44:22+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi unofficial pc port now runs on ryzen and steamos handhelds",
+   "title": "GTA VI unofficial PC port now runs on Ryzen and SteamOS handhelds",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWFBEVTVjWUItT2FWV1puV09HVFdvMk9saHNRMFB6WkpkSThyTVpORUJjeDlVa3RJSmVaV19mT212RS1teE9fRUpGcGZIc2FhNWlnSEd2MXZwT2dSNVlvSF9FMHZCaE54dlM3TmJPTGhQNmItdm9QSUN5YXhheDJPakNBeHBWWEZpaENJQTQ5ZjhxRlMtVF9hNg?oc=5",
+   "outlet": "VideoCardz.com",
+   "via": "Google News",
+   "published": "2026-12-07T11:35:06+00:00",
+   "seen": "2026-12-07T11:44:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "5 crime tv shows to binge while playing grand theft auto vi with a combined 436 episodes",
    "title": "5 Crime TV Shows to Binge While Playing Grand Theft Auto VI, With a Combined 436 Episodes",
@@ -364,6 +376,18 @@
    "via": "Google News",
    "published": "2026-12-07T09:53:15+00:00",
    "seen": "2026-12-07T10:13:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 handed steam its first weaker november and the money is only delayed",
+   "title": "GTA 6 Handed Steam Its First Weaker November, and the Money Is Only Delayed",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2NGdTdqZ3BNdUtaMGkzcXUyLVo3U1Y5OXRxdXNZNXBGQWllOXJ2WXZQLXZTaXdlUDJDM0M3T2pTLXZPSXpKRjJ4d2x4OHpTcFdTaXVUVm9Oc1ZpVndYNUZKcEd5UkVlVk8zOXR1ZzRmc2djN05LTnFiZ1FSODdrYnRBZEdsdw?oc=5",
+   "outlet": "Martin Cid Magazine",
+   "via": "Google News",
+   "published": "2026-12-07T09:42:23+00:00",
+   "seen": "2026-12-07T11:44:19+00:00",
    "summary": "",
    "topic": "News",
    "record": false
