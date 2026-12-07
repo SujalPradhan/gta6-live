@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-07T18:02:07+00:00",
- "started": "2026-12-07T18:02:03+00:00",
+ "updated": "2026-12-07T18:07:05+00:00",
+ "started": "2026-12-07T18:07:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-07T18:02:04+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-07T18:07:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-07T18:02:04+00:00"
+   "hits": 50,
+   "checked": "2026-12-07T18:07:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-07T18:02:05+00:00"
+   "hits": 47,
+   "checked": "2026-12-07T18:07:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T18:02:05+00:00"
+   "checked": "2026-12-07T18:07:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-07T18:02:06+00:00"
+   "checked": "2026-12-07T18:07:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 25,
-   "checked": "2026-12-07T18:02:06+00:00"
+   "checked": "2026-12-07T18:07:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-07T18:02:06+00:00"
+   "checked": "2026-12-07T18:07:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T18:02:06+00:00"
+   "checked": "2026-12-07T18:07:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T18:02:06+00:00"
+   "checked": "2026-12-07T18:07:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T18:02:06+00:00"
+   "checked": "2026-12-07T18:07:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T18:02:07+00:00"
+   "checked": "2026-12-07T18:07:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T18:02:07+00:00"
+   "checked": "2026-12-07T18:07:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T18:02:07+00:00"
+   "checked": "2026-12-07T18:07:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T18:02:07+00:00"
+   "checked": "2026-12-07T18:07:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 starting from zero walkthrough",
+   "title": "GTA 6 Starting From Zero walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc3NNTTRSSGt4QmNxYThYVHVoVE5BelRDSXd3VGExa2FZRk1XakdZZXhXTHpiMnNYMm9aMU1RYjRla1JSR2FQckxfQWtwSEQzZXY3VWFhRXJNTnBUU2d6NUUzSWVBekRMWS1sSWRlVEFzdU9rNC1BVklFWk5Bdlh4d3VrSE1FQQ?oc=5",
+   "outlet": "Video Games Chronicle",
+   "via": "Google News",
+   "published": "2026-12-07T18:03:43+00:00",
+   "seen": "2026-12-07T18:07:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 the thirsty wolf safe code and where to find the monarch avarus",
+   "title": "GTA 6: The Thirsty Wolf safe code and where to find the Monarch Avarus",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNzF5dVdCRFEyMFpyZ091bWlkNnRQa1hyVE1ZS2k1d1lPRUpNejl1NjNGdjM1aWt1UG5FdDBySmgwelQ4NUlBTU5wYVNwR0IxMEhnU0FLQVNCdmtvNmRWdE1YVVh0NXpXbUZ4TWRnckFIOWF5SWpkcXR2Tk9XNzFWdVpGSzRrMGxtN1RMRg?oc=5",
+   "outlet": "space4games",
+   "via": "Google News",
+   "published": "2026-12-07T18:01:39+00:00",
+   "seen": "2026-12-07T18:07:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s npcs are angry because it s a funny version of the world we all live in today",
+   "title": "GTA 6’s NPCs Are Angry Because It’s a “Funny Version of the World We All Live in Today”",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnZEX2RkVDB3S0NoaW03b05CWmduSWdaR29hYWtHSkl0UUFBOXVJNGxLTV9kN05MaTdaRWJKSjI3Z1RCS2NUMWFZS19BTThnbmNINnlUWjd3cE1IUUNMTmRMWTgxNjcxdXcxRkU3bjJPNmZvaGdQZTQtWnVVQ2FEcUE3ZFVjanlVaTZGNWxQZFFwOW1NZEVpeERZdTV6OUNDOXMzbk15T2gzZw?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-07T18:00:24+00:00",
+   "seen": "2026-12-07T18:07:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 is bigger than christmas music",
    "title": "GTA 6 Is Bigger Than Christmas (Music)",
@@ -112,6 +148,54 @@
    "via": "Google News",
    "published": "2026-12-07T18:00:14+00:00",
    "seen": "2026-12-07T18:02:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "we don t consider ourselves to be the masters of anything gta 6 s rob nelson on building lived in open worlds",
+   "title": "\"We don't consider ourselves to be the masters of anything\": GTA 6's Rob Nelson on building lived-in open worlds",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/we-dont-consider-ourselves-to-be-the-masters-of-anything-gta-6s-rob-nelson-on-building-lived-in-open-worlds/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-07T18:00:00+00:00",
+   "seen": "2026-12-07T18:07:04+00:00",
+   "summary": "Year in Review 2026 | \"We feel the pressure of development just like any other team would\"",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 s bulletproof car hype is a little overblown",
+   "title": "GTA 6’s Bulletproof Car Hype Is A Little Overblown",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWDZEX294WkRBV0d0VEFMa3FobDN4ZDZIaHdzSzdlaVJGck5yVnpEMnBtWDBmZHJlMjJkMllLWVhlYXFkczZZdDRsZXdfMllxTWs2anVWWGFjY1ZWOGFubUVONjlDMTVyR3ZXUktrZkFzRko4Q2YxZGg2TGllMV85YUtyb0ExcHhBbTNV?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-07T17:52:21+00:00",
+   "seen": "2026-12-07T18:07:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s npcs and their anger are merely a parody of today s society",
+   "title": "GTA 6's NPCs and their anger are merely a parody of today's society",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLXhpNGgzZnZfNzZiTXQwaVFOVU9keUJPUmNIYUxlRm1FQm0zc09MWkh3azJHQjRFd0IwUHk2YWx5aUtHZmdnc3hKLWNlZUh3R1dDLTE4cWlMNWNrSXlOVnh5ZFY0TzJPU29TODZJR2VVT0tYV0MxTkFWcWtxenpaTUxuQktCSGRzQUdwM0F1QkdxSWpfelJJeWVOUnpVMV9TSlNjUUxPVG4zMjU4aGIyM3FzazB1cDdGUmNBUlo1WjM5QQ?oc=5",
+   "outlet": "Windows Central",
+   "via": "Google News",
+   "published": "2026-12-07T17:52:05+00:00",
+   "seen": "2026-12-07T18:07:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rayman legends retold enters the uk chart at 7 while gta vi rules the roost",
+   "title": "Rayman Legends Retold enters the UK chart at #7, while GTA VI rules the roost",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWHdOb2FlcFRhNjhFVDFlZ2dQbGpSSUxoNTNwaVZCaXA5R3hValh5UFd3VVpPd3VVYUVxLTdzMVhuWjh3RFJhcHJ3OTZoSHRURzlRTWwwOWhkdmE4a0FRSkRtdXlzRXJoQjF1ZjBmMjhFemx0MDhPRnZDd1M3Z3R3RzlRUjkxZlZrUnBVVnllWUJNWUE5cTE2T3dTM213MFZnV3oyMVRLd0ZMSVdScTI2MndWVERCUQ?oc=5",
+   "outlet": "Games Asylum",
+   "via": "Google News",
+   "published": "2026-12-07T17:52:02+00:00",
+   "seen": "2026-12-07T18:07:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -184,6 +268,18 @@
    "via": "Google News",
    "published": "2026-12-07T17:29:17+00:00",
    "seen": "2026-12-07T17:36:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the games that had delays of a year usually got worse industry veterans bing gordon and danny bilson on gta 6 saints row and the eternal val",
+   "title": "\"The games that had delays of a year usually got worse\" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQV01oLWFSZVpqc1pMbmp0bGV0alVaODR3aERncFdOSnNwMHlENXBrUnkyUWtybGlzV1dnTVh0UjhWMW04ODIzM0dWaEN6U0pJeGdXTU83Ty1LVDhGUEVEM2N6dmRySU4zS0g5VUpOa1c1bDdaT0w5RlNYNkJUWDFGV0tuZ0JsamtfbjY1dHFmcDdmZW00SWZPTFVlWlU0dHVFWFNQOFlFNm0zZHdQQ250WUprUXEzUmpoNEVsRGZHeHVtdVlPcGdaR3lWYXE2WDFWTmxVNXBqS3U1X0tIYXVSUU1SRWI3ZVNWZFphWkJzQ2xtemE2cXNWckduYmg3ODJWOEp6Tm9mRjR0c0tMWWJ4REtQalhPUQ?oc=5",
+   "outlet": "GamesIndustry.biz",
+   "via": "Google News",
+   "published": "2026-12-07T17:20:50+00:00",
+   "seen": "2026-12-07T18:07:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
