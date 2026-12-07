@@ -1,106 +1,106 @@
 {
- "updated": "2026-12-07T17:01:44+00:00",
- "started": "2026-12-07T17:01:40+00:00",
+ "updated": "2026-12-07T17:06:39+00:00",
+ "started": "2026-12-07T17:06:34+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-07T17:01:40+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-07T17:06:35+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-07T17:01:41+00:00"
+   "hits": 47,
+   "checked": "2026-12-07T17:06:35+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-07T17:01:41+00:00"
+   "hits": 48,
+   "checked": "2026-12-07T17:06:36+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T17:01:41+00:00"
+   "checked": "2026-12-07T17:06:36+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-07T17:01:42+00:00"
+   "checked": "2026-12-07T17:06:36+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-07T17:01:42+00:00"
+   "checked": "2026-12-07T17:06:37+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T17:01:42+00:00"
+   "checked": "2026-12-07T17:06:38+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T17:01:43+00:00"
+   "checked": "2026-12-07T17:06:38+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T17:01:43+00:00"
+   "checked": "2026-12-07T17:06:38+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T17:01:43+00:00"
+   "checked": "2026-12-07T17:06:38+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T17:01:44+00:00"
+   "checked": "2026-12-07T17:06:39+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T17:01:44+00:00"
+   "checked": "2026-12-07T17:06:39+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T17:01:44+00:00"
+   "checked": "2026-12-07T17:06:39+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T17:01:44+00:00"
+   "checked": "2026-12-07T17:06:39+00:00"
   }
  },
  "items": [
@@ -114,6 +114,54 @@
    "seen": "2026-12-07T17:01:43+00:00",
    "summary": "Here's a guide explaining three ways players can change their outfits in GTA 6 without using their vehicles. The post How to Change Your Outfit Without Vehicles in GTA 6 appeared first on Insider Gaming .",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "how to change your outfit without vehicles in gta 6 lose outfit heat fast explained",
+   "title": "How to Change Your Outfit Without Vehicles in GTA 6—Lose Outfit Heat Fast, Explained",
+   "link": "https://insider-gaming.com/gta-6-outfit-change-without-vehicles/",
+   "outlet": "Insider Gaming",
+   "via": "Insider Gaming",
+   "published": "2026-12-07T17:01:36+00:00",
+   "seen": "2026-12-07T17:06:38+00:00",
+   "summary": "Here's a guide explaining three ways players can change their outfits in GTA 6 without using their vehicles. The post How to Change Your Outfit Without Vehicles in GTA 6—Lose Outfit Heat Fast, Explained appeared first on Insider Gaming .",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "more diy than gbh inside the unexpectedly wholesome world of gta vi",
+   "title": "More DIY than GBH: inside the unexpectedly wholesome world of GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3p1RGdZV3RDeUFlNzN1OVc0eVJvalBTWHM0SVFFN3NGZ0pNbFRHaVMyTjFXWUFvUV92a0hiamJVRjl0ODBTVFpqREQtV1BYdHVtakNUUGpkX2ZpSlo3SUYwSDBJR3BtdVJsZmdCc0lMSWllS3pidXV6LTVudHotTkRGU05FN0NUR2QzbHk4ZEI5MzRoOXczVXVoQ25GeWJSdWh6Y1djV1ZGc2s?oc=5",
+   "outlet": "The Times",
+   "via": "Google News",
+   "published": "2026-12-07T17:00:00+00:00",
+   "seen": "2026-12-07T17:06:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why this totally unrealistic gta 6 feature is in the game",
+   "title": "Why This Totally Unrealistic GTA 6 Feature Is In The Game",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT1ZCd0ZYYnRaZGlKRUw3amNiWm9jdVpsUnIwMTdob2NCRHhJRDRaemxuM0ZpLXVSelNSRFcyNGFtWE5nQ3ptWWVWbmZfUldKb2xIQm5zc3JQMG1xWWNNTjdqcW9xNmhtVF9WVzZpOFdrdG1zclFrRlhiLVdJZEdMcC1STlQyMlIySFpVdDdEWVBvTXU1dUpN?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-07T16:55:35+00:00",
+   "seen": "2026-12-07T17:06:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is a legendary game but here are 10 things some gamers dislike about it",
+   "title": "GTA 6 Is a Legendary Game, but Here Are 10 Things Some Gamers Dislike About It",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFdxMnBpdFNsUUdiTTBGTFJMU3ZtTWxxemRqR3ZQbjZqUDV3NHZQdy1JalFmMGM1S3dYWVJ0ZnVqYlJJX1BydUZSc0JwV3BKS0dON1JWalljN3BmQXNpWmF2c0ZCbGJpQUFZalNqaW82a2prRDZ4UVFMMXlrTW44TFN1WU13SGQ2Y1E2Q0NQZXM0ZkxMd1FWLTlPSUR5S2Iyemc?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-07T16:55:24+00:00",
+   "seen": "2026-12-07T17:06:35+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
