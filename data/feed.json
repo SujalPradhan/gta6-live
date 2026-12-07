@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T19:02:22+00:00",
- "started": "2026-12-07T19:02:18+00:00",
+ "updated": "2026-12-07T19:07:23+00:00",
+ "started": "2026-12-07T19:07:19+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T19:02:18+00:00"
+   "checked": "2026-12-07T19:07:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-07T19:02:19+00:00"
+   "checked": "2026-12-07T19:07:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-07T19:02:19+00:00"
+   "checked": "2026-12-07T19:07:20+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T19:02:20+00:00"
+   "checked": "2026-12-07T19:07:20+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-07T19:02:20+00:00"
+   "checked": "2026-12-07T19:07:21+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 25,
-   "checked": "2026-12-07T19:02:20+00:00"
+   "checked": "2026-12-07T19:07:21+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-07T19:02:21+00:00"
+   "checked": "2026-12-07T19:07:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T19:02:21+00:00"
+   "checked": "2026-12-07T19:07:21+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T19:02:21+00:00"
+   "checked": "2026-12-07T19:07:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T19:02:22+00:00"
+   "checked": "2026-12-07T19:07:22+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
-   "hits": 1,
-   "checked": "2026-12-07T19:02:22+00:00"
+   "hits": 0,
+   "checked": "2026-12-07T19:07:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T19:02:22+00:00"
+   "checked": "2026-12-07T19:07:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T19:02:22+00:00"
+   "checked": "2026-12-07T19:07:23+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T19:02:22+00:00"
+   "checked": "2026-12-07T19:07:23+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto vi launched on pc with a first person view and frame rates up to 60 fps",
+   "title": "Grand Theft Auto VI launched on PC with a first-person view and frame rates up to 60 FPS.",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNWlUTXlnWmd6cDRYTlR5T3hvRmY0NW5xUHBxNTNvamRCZFA0TTJHUldMbEEzMGJEQ2RFVUtiU1BHa3RLaUtBMExTc0VWc1Q1ejN1dS03bHFXOGhCV2twd2h0el9ub24yWEtLN1ZJQ0hoZW5yUENSQ3lPTEF5UnQySENWeEN0VEhkdmtOUFZVS0FWUXMtQl9CejNkTUphNnRHZEFFbExlN05qY1R6T2VGTkd4Mk5jU2lXX25Sc1pza2FMUQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-07T19:00:21+00:00",
+   "seen": "2026-12-07T19:07:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 boss denies rockstar had unlimited money to burn agrees with christopher nolan on budgets",
    "title": "GTA 6 boss denies Rockstar had \"unlimited money\" to burn, agrees with Christopher Nolan on budgets",
@@ -211,6 +223,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 modders beat ps5 pro s 30 fps cap on a 30w amd ryzen handheld",
+   "title": "GTA 6 Modders Beat PS5 Pro's 30 FPS Cap On A 30W AMD Ryzen Handheld",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tdXN6ZnduQUJHN1p5Tl9YUENpa0VsZnpoQ09EY2cyaTRlNlJKTWVuQ2pWTV9Bai1DX0VEX0NHU1B6NUVDanZIVnF4ZlZ4cndZQjhUemZJaDdNSGZ0bjAxMXg2Wk9uMnNs?oc=5",
+   "outlet": "HotHardware",
+   "via": "Google News",
+   "published": "2026-12-07T18:01:00+00:00",
+   "seen": "2026-12-07T19:07:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta 6 s npcs are angry because it s a funny version of the world we all live in today",
