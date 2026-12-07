@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-07T16:21:20+00:00",
- "started": "2026-12-07T16:21:17+00:00",
+ "updated": "2026-12-07T16:26:32+00:00",
+ "started": "2026-12-07T16:26:26+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-07T16:21:17+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-07T16:26:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 51,
-   "checked": "2026-12-07T16:21:18+00:00"
+   "hits": 48,
+   "checked": "2026-12-07T16:26:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-07T16:21:18+00:00"
+   "hits": 45,
+   "checked": "2026-12-07T16:26:27+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T16:21:18+00:00"
+   "checked": "2026-12-07T16:26:28+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-07T16:21:19+00:00"
+   "checked": "2026-12-07T16:26:28+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-07T16:21:19+00:00"
+   "checked": "2026-12-07T16:26:30+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T16:21:19+00:00"
+   "checked": "2026-12-07T16:26:30+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T16:21:19+00:00"
+   "checked": "2026-12-07T16:26:30+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T16:21:19+00:00"
+   "checked": "2026-12-07T16:26:31+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T16:21:20+00:00"
+   "checked": "2026-12-07T16:26:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T16:21:20+00:00"
+   "checked": "2026-12-07T16:26:32+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T16:21:20+00:00"
+   "checked": "2026-12-07T16:26:32+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T16:21:20+00:00"
+   "checked": "2026-12-07T16:26:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T16:21:20+00:00"
+   "checked": "2026-12-07T16:26:32+00:00"
   }
  },
  "items": [
+  {
+   "id": "carly rae jepsen drives hilariously badly in gta 6 to her own song and i love it",
+   "title": "Carly Rae Jepsen Drives Hilariously Badly In GTA 6 To Her Own Song, And I Love It",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTFJWFBIanpDOUtITjhHeTNVRUw0ZTk5RUxKbW92bkc0YjM0TlVwREVNeWpSUDBXQ2pzZlhObm1aX1hEMVlUa2FYVjJKTVFiazE5VTllSFM0dFFlcGtiWVR2RFB1Qi1VN0Z5QXpuMmVRaHV4ME1pNTZQMzdkTnZxOGd4NVVmMEc0VWhnSGN2N1dyUllHM3ktWmdqdUJMNlZaZWtVbTlwdlBRaXdfZ2FWTkh5cjROQQ?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-07T16:20:28+00:00",
+   "seen": "2026-12-07T16:26:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 everything you should do before finishing chapter 4",
+   "title": "GTA 6: Everything You Should Do Before Finishing Chapter 4",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRUdOUW5zcElkV0JNdWc4eXJJQ3YzRHhlY3hadU5IVXVjbWViVFU0b0hyVENvclhrNHBuUGRiZEo5dHJWOEZnVVdVNDJVN2o2cHQwWERLdnN0Yk11cmpiTTZEaEduV2pnV0tvREk3MnM5VlM5MHVlenpheGZ3ZnVlQUFlTjJuUW1naWJkMkFzcW5pc0NWSDlV?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-07T16:18:06+00:00",
+   "seen": "2026-12-07T16:26:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to get all 14 vans in gta 6",
+   "title": "How to get all 14 Vans in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VUUJ3b3BONTA5RFZNVml3RlBJbEpBWERmMVhJdy1ObVhEcHJJNEZ4Y2pLeTRVdWdqM3BOTklSbVpUTHlBT2IwazJaYm1XbGpvTGN1S1dR?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-07T16:17:10+00:00",
+   "seen": "2026-12-07T16:26:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is creepier than you think 15 chilling discoveries",
+   "title": "GTA 6 Is Creepier Than You Think – 15 Chilling Discoveries",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSXpkZ1JuNEFiTWVRTlRUVXM1YV9kY1lILVRyQjhTa0ljYTcxSGZrZEw2UWdLUVZlTzlyRTR1MHBiZGc1bS05cFVOSUJpNlZTc2NHOWVKcy1NLVZzVkg3RHdvbjZsejBhRTBwVTNOakxocmtTb2lCV2tBS3BUMUktUDlGQllYUQ?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-07T16:15:24+00:00",
+   "seen": "2026-12-07T16:26:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "brian heder s voice actor says he recorded 15 000 lines of adr for gta 6",
    "title": "Brian Heder’s Voice Actor Says He Recorded “15,000 Lines of ADR” for GTA 6",
