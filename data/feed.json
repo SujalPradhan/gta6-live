@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T06:47:38+00:00",
- "started": "2026-12-07T06:47:34+00:00",
+ "updated": "2026-12-07T06:52:39+00:00",
+ "started": "2026-12-07T06:52:35+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T06:47:34+00:00"
+   "checked": "2026-12-07T06:52:35+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 50,
-   "checked": "2026-12-07T06:47:34+00:00"
+   "checked": "2026-12-07T06:52:36+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-07T06:47:35+00:00"
+   "checked": "2026-12-07T06:52:37+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T06:47:35+00:00"
+   "checked": "2026-12-07T06:52:37+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T06:47:35+00:00"
+   "checked": "2026-12-07T06:52:37+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-07T06:47:35+00:00"
+   "checked": "2026-12-07T06:52:37+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-07T06:47:36+00:00"
+   "checked": "2026-12-07T06:52:38+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-07T06:47:36+00:00"
+   "checked": "2026-12-07T06:52:38+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-07T06:47:36+00:00"
+   "checked": "2026-12-07T06:52:38+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T06:47:37+00:00"
+   "checked": "2026-12-07T06:52:38+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T06:47:37+00:00"
+   "checked": "2026-12-07T06:52:39+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T06:47:37+00:00"
+   "checked": "2026-12-07T06:52:39+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T06:47:37+00:00"
+   "checked": "2026-12-07T06:52:39+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T06:47:38+00:00"
+   "checked": "2026-12-07T06:52:39+00:00"
   }
  },
  "items": [
@@ -124,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-07T06:38:15+00:00",
    "seen": "2026-12-07T06:42:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 burned man should you accept the bribe or blackmail him",
+   "title": "GTA 6 Burned Man: Should You Accept the Bribe or Blackmail Him?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT3Z4SDBUajBLTS1nQTZDWjJfcFNKcVJCOHUwVlFIR2NEUE9FbUlMQkI3YjBJa0V5dUF0cndraHRQZFRJTGJkT1dpaHRYRGI1SjhiQ0c4dXBkdWpfTktjaDRLOVVTLWZPS1JJQ3VESWVJbk1jVzc1TzFVak1sdUVRbHpMTVN6Y3UxX0hFb2ZBX0FxM3k5OS13b0Q1Q0hxdkEyVjd6NUZpMUstdw?oc=5",
+   "outlet": "games.gg",
+   "via": "Google News",
+   "published": "2026-12-07T06:26:37+00:00",
+   "seen": "2026-12-07T06:52:35+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -189,6 +201,18 @@
    "record": false
   },
   {
+   "id": "should you free or load tootsie in gta 6 what each choice gives",
+   "title": "Should You Free or Load Tootsie in GTA 6? What Each Choice Gives",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXhoUDZYMUhmcDVfWFlLYzk4VWZvaGlId3BNX1dNQVBDR0hDY2dEVUhNd1k1Nkw1Q09iVTlQcHUxaXhIZnBxdmw2OVJiZGxaSUcyaGRLNENoN1FiV0pwY1NFcFJITmVtbTROOGt0LTE1OUNUZmphMDd4ZGRqRDJpVy1ua0FWZHlWdHk2Ynd3Mnk3VVhlZHl6bzJuQjZfQ3FYUnowdlRvZmlheUxY?oc=5",
+   "outlet": "games.gg",
+   "via": "Google News",
+   "published": "2026-12-07T05:36:11+00:00",
+   "seen": "2026-12-07T06:52:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "the 195 grand theft auto vi ps4 launch video turned out to be a simple edit",
    "title": "The $195 Grand Theft Auto VI PS4 launch video turned out to be a simple edit.",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUXdBbW80V1RVTXNMa3VsVHZVZ3FLQmwtQmFyRkhJOUlKVnJnc1NBUldsNTJiOGtlaUdRMDZpdzhQN3N1MVJYWEdLd0FDM2xGSFE0SkVvM2JBSDZXd0tIeGNZVmxyWFAxandXdWJ6Q3JMYmdfVG5yVTZBVUNTWGFQTWVlX080MF9ueVVtWlNiZWRsWktUX19fWE5jNU52V2FFQmpwdUpFY1VWdmM3Mmk2S25NdjV3WlhSZ3FBTktiZ01xQQ?oc=5",
@@ -208,6 +232,18 @@
    "via": "Google News",
    "published": "2026-12-07T05:30:00+00:00",
    "seen": "2026-12-07T05:37:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "should you invest in dacitycoin in gta 6 when to sell it",
+   "title": "Should You Invest in DacityCoin in GTA 6? When to Sell It",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSF9DOFFadHU5MXhRZlJBOThheEFZQWVzczQtS19QYjdMRi1adEZDR1RhZTJLR0NGTklPTFU3Qmh5dGEzQXhNQkdWRThXem5FLVZvUGdyUm1MSy1hOFpLZUZscGY4Y1ltdmd5MS1ub3pnNmZuODhIS0FDVUFnN0YzcXl0NklNREo5blJHRndfVm5IaVNyeXNCMy1tYnByZnc?oc=5",
+   "outlet": "games.gg",
+   "via": "Google News",
+   "published": "2026-12-07T05:23:07+00:00",
+   "seen": "2026-12-07T06:52:35+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -268,6 +304,18 @@
    "via": "Google News",
    "published": "2026-12-07T04:42:30+00:00",
    "seen": "2026-12-07T06:17:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 writer explains why side characters need greater depth and personality",
+   "title": "GTA 6 writer explains why side characters need greater depth and personality",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEdFcjBObXdnaU8zUEhzS2FaQkRsall1eEJYZDh2eWpUQk1MT21SazkwOXRvNTRhVkJGaXlUdkhfUWhWbExNNVVjTVp4a3BfaUVvaWl5M0d1Ty0zU3lramY1MXc0LWt5Sy1tbERWM2lKQzFjc0dkNHh3a3ZmRkplT05XZkVMNGhQQ3JWZHdJMXlJdkc4aUFSZElrZi1fdTdROUE?oc=5",
+   "outlet": "Tech Edition",
+   "via": "Google News",
+   "published": "2026-12-07T04:04:41+00:00",
+   "seen": "2026-12-07T06:52:35+00:00",
    "summary": "",
    "topic": "News",
    "record": false
