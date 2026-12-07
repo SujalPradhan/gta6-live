@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T21:28:16+00:00",
- "started": "2026-12-07T21:28:11+00:00",
+ "updated": "2026-12-07T21:33:19+00:00",
+ "started": "2026-12-07T21:33:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T21:28:12+00:00"
+   "checked": "2026-12-07T21:33:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-07T21:28:13+00:00"
+   "hits": 0,
+   "checked": "2026-12-07T21:33:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-07T21:28:13+00:00"
+   "hits": 47,
+   "checked": "2026-12-07T21:33:16+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T21:28:13+00:00"
+   "checked": "2026-12-07T21:33:17+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-07T21:28:13+00:00"
+   "checked": "2026-12-07T21:33:17+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-07T21:28:14+00:00"
+   "checked": "2026-12-07T21:33:17+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-07T21:28:14+00:00"
+   "checked": "2026-12-07T21:33:18+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-07T21:28:14+00:00"
+   "checked": "2026-12-07T21:33:18+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-07T21:28:14+00:00"
+   "checked": "2026-12-07T21:33:18+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T21:28:15+00:00"
+   "checked": "2026-12-07T21:33:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T21:28:15+00:00"
+   "checked": "2026-12-07T21:33:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T21:28:16+00:00"
+   "checked": "2026-12-07T21:33:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T21:28:16+00:00"
+   "checked": "2026-12-07T21:33:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T21:28:16+00:00"
+   "checked": "2026-12-07T21:33:19+00:00"
   }
  },
  "items": [
+  {
+   "id": "unofficial gta vi pc port hits 40 fps with frame generation on the lenovo legion go s",
+   "title": "Unofficial GTA VI PC port hits 40 FPS with frame generation on the Lenovo Legion Go S",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWHI0aG0zeFQwQlBvRnk3UGZkNnpLLU1vMUtBZ3M3MlFnLVlMVE9qaEtVd3ZNMWduSFo4dUd4enR0bk1HeXcwaE93a3c0cnhHTmxzNkxlZ0FidjhTQjhIcUVkZDFYMUJvUGFHZHp6VEg5eVhjRGNoR3E1TnBBa2dsejFOVDNSdDgzQXY2NnpRTjNjbE9tV2dwVEJQWkl1QjAyeGRXMWdBekhfa0JPUjNnTE1SWVRQZGtwaHQ4eXZFREF6Q2FOcnRka3VabHZaZEE?oc=5",
+   "outlet": "TweakTown",
+   "via": "Google News",
+   "published": "2026-12-07T21:27:14+00:00",
+   "seen": "2026-12-07T21:33:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi wins november s ps5 download charts after 12 days on sale",
    "title": "GTA VI wins November's PS5 download charts after 12 days on sale",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-07T21:25:15+00:00",
    "seen": "2026-12-07T21:28:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is up for game of the year at the game awards and one of its 5 rivals retells a story nintendo first told in 1998",
+   "title": "‘GTA 6’ Is Up For Game Of The Year At The Game Awards, And One Of Its 5 Rivals Retells A Story Nintendo First Told In 1998.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRFZvTVk3YV9qS3hxUjRyVGJQb0pNTkRJdDlydEcxUlZFMm54YzNaNWhWMnFPd2hvMW1iUjVrZl9fUURuUnd5YnlieklQMHd2T010TmxBeF9BaGJFM0xqZ0hzMGlMNTBBSzMwNDVQZTJKSzI3dFk3YjlHRS0xeFNodTB3?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-07T21:11:57+00:00",
+   "seen": "2026-12-07T21:33:12+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1840,6 +1864,18 @@
    "via": "Google News",
    "published": "2026-12-07T13:54:37+00:00",
    "seen": "2026-12-07T18:11:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "all vehicles and cars in gta 6",
+   "title": "All Vehicles and Cars in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zU2FPX0xaNk9SMnZIcXhCM1U1RGlOX0FjZ0lIVlc4eFVpN21yTlVfWGVHVkw2cFNRVWlXU3kxSkJqSUVMMEh3Q20za1I3M2h0b1E?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-07T13:54:37+00:00",
+   "seen": "2026-12-07T21:33:12+00:00",
    "summary": "",
    "topic": "News",
    "record": false
