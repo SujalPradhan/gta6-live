@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T06:02:24+00:00",
- "started": "2026-12-07T06:02:19+00:00",
+ "updated": "2026-12-07T06:07:27+00:00",
+ "started": "2026-12-07T06:07:22+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T06:02:20+00:00"
+   "checked": "2026-12-07T06:07:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-07T06:02:20+00:00"
+   "hits": 50,
+   "checked": "2026-12-07T06:07:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-07T06:02:21+00:00"
+   "hits": 37,
+   "checked": "2026-12-07T06:07:23+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T06:02:21+00:00"
+   "checked": "2026-12-07T06:07:24+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-07T06:02:21+00:00"
+   "checked": "2026-12-07T06:07:24+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-07T06:02:22+00:00"
+   "checked": "2026-12-07T06:07:25+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-07T06:02:22+00:00"
+   "checked": "2026-12-07T06:07:25+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-07T06:02:22+00:00"
+   "checked": "2026-12-07T06:07:25+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-07T06:02:23+00:00"
+   "checked": "2026-12-07T06:07:26+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T06:02:23+00:00"
+   "checked": "2026-12-07T06:07:26+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T06:02:24+00:00"
+   "checked": "2026-12-07T06:07:27+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T06:02:24+00:00"
+   "checked": "2026-12-07T06:07:27+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T06:02:24+00:00"
+   "checked": "2026-12-07T06:07:27+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T06:02:24+00:00"
+   "checked": "2026-12-07T06:07:27+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-07T05:55:00+00:00",
    "seen": "2026-12-07T06:02:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "7 best unique snipers in gta 6 ranked",
+   "title": "7 Best Unique Snipers in GTA 6 Ranked",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzhRMDMyVHI3S0xncy00OUQ4RnlxaUtQcmMzQ3FIZWV6MmtDZUo2ZlN1ZVJXQXBRNWxJTHFYaEV2cTlqMGRON25Ma3BDcHhYbGIzZFlEVkctQnlGZVFkMGFkbUY4Zmg4VUhtb2JpVmk4alNyZlNNOVBsdF9NdWtfdkR3?oc=5",
+   "outlet": "Mobalytics",
+   "via": "Google News",
+   "published": "2026-12-07T05:45:30+00:00",
+   "seen": "2026-12-07T06:07:23+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -153,6 +165,18 @@
    "record": false
   },
   {
+   "id": "gta 6 price editions explained how much does grand theft auto vi cost on ps5 xbox",
+   "title": "‘GTA 6’ Price & Editions Explained: How Much Does ‘Grand Theft Auto VI’ Cost on PS5 & Xbox?",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGRjVIQmVHRGNmR3dnR2FoYjZuWVo0ZDZ6cjNqOUk2Si1FM0lyXzVWSzA3c0tYZGs4cUo4WG8zSmtkaVR0b09EaVl0VXFfdw?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-07T05:10:18+00:00",
+   "seen": "2026-12-07T06:07:23+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "the walking dead star confirms surprise role in gta 6 yes that was me",
    "title": "The Walking Dead Star Confirms Surprise Role in GTA 6: 'Yes, That Was Me'",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMS0ZRYk1ZR0V3VURVMXl1TF9YbnUycjVqUUtWbFlwR2Nvc1ZaZFFzUEdDOXRnM3kxczl0ajd1bkZGTEstSG9PblBoNkVuYy03ejZzdEU2YTNoR3BVMG1CQzhjWFFqcFpIYm9QeWFB?oc=5",
@@ -175,6 +199,18 @@
    "summary": "",
    "topic": "Streaming",
    "record": true
+  },
+  {
+   "id": "kurdistan islamic scholars urge ban on pornographic websites after gta vi fatwa",
+   "title": "Kurdistan Islamic scholars urge ban on pornographic websites after GTA VI fatwa",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSMnlSMnpaUjdOSHBiLWlvUkZNYl9GWWJwT1BNQ3hSTjZIbkh6a0tMMUw1LUV5V0xDSDBFamI4azNId05VOHNZNGdPR0dIWmt6NktvRG56YVRaenA1WFpQSFNTTjNieEJOSWc?oc=5",
+   "outlet": "Rudaw",
+   "via": "Google News",
+   "published": "2026-12-07T04:49:07+00:00",
+   "seen": "2026-12-07T06:07:23+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "radeon rx 9070 xt beat the geforce rtx 5080 in a fan made port of grand theft auto vi for pc",
@@ -1168,6 +1204,18 @@
    "via": "Google News",
    "published": "2026-12-06T18:59:41+00:00",
    "seen": "2026-12-06T20:09:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar donates gta 6 development archives to france s national library",
+   "title": "Rockstar Donates GTA 6 Development Archives to France’s National Library",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZWNDWlZhSTJpV3ZtLTd2TERMV3FaWWJhUjVsUWtZS3BsR245eWtWNG02TTBYNlhJR05EWlFvZElNNFQ2U1RxZ3JDZUtocllPR0ZjZmVoZHRIUFkwX3JNay11X0FxTDBWdlNHNFltbkNsM2xEVzcwbHhSZjdLX3phRmxIc2xjaTZDWEVqMGVxdzl2UkwwMmVxcnJTNGZQOTVpUGFRU05vN2tJOVJO?oc=5",
+   "outlet": "Game News Plus",
+   "via": "Google News",
+   "published": "2026-12-06T18:59:41+00:00",
+   "seen": "2026-12-07T06:07:23+00:00",
    "summary": "",
    "topic": "News",
    "record": false
