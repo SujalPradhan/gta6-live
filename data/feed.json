@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T11:24:19+00:00",
- "started": "2026-12-07T11:24:14+00:00",
+ "updated": "2026-12-07T11:29:17+00:00",
+ "started": "2026-12-07T11:29:14+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,149 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-07T11:24:14+00:00"
+   "checked": "2026-12-07T11:29:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 51,
-   "checked": "2026-12-07T11:24:15+00:00"
+   "checked": "2026-12-07T11:29:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-07T11:24:15+00:00"
+   "hits": 46,
+   "checked": "2026-12-07T11:29:15+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T11:24:15+00:00"
+   "checked": "2026-12-07T11:29:16+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-07T11:24:16+00:00"
+   "checked": "2026-12-07T11:29:16+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 28,
-   "checked": "2026-12-07T11:24:16+00:00"
+   "hits": 27,
+   "checked": "2026-12-07T11:29:16+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-07T11:24:17+00:00"
+   "checked": "2026-12-07T11:29:16+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-07T11:24:17+00:00"
+   "hits": 9,
+   "checked": "2026-12-07T11:29:16+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-07T11:24:17+00:00"
+   "checked": "2026-12-07T11:29:16+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T11:24:18+00:00"
+   "checked": "2026-12-07T11:29:17+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-07T11:24:18+00:00"
+   "checked": "2026-12-07T11:29:17+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-07T11:24:18+00:00"
+   "checked": "2026-12-07T11:29:17+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-07T11:24:18+00:00"
+   "checked": "2026-12-07T11:29:17+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-07T11:24:19+00:00"
+   "checked": "2026-12-07T11:29:17+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 actor reveals rockstar had him record 15 000 lines of dialogue for brian",
+   "title": "GTA 6 actor reveals Rockstar had him record 15,000 lines of dialogue for Brian",
+   "link": "https://www.dexerto.com/gaming/gta-6-actor-reveals-rockstar-had-him-record-15000-lines-of-dialogue-for-brian-3434407/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-07T11:26:25+00:00",
+   "seen": "2026-12-07T11:29:16+00:00",
+   "summary": "Root explained that he had to record different variations of conversations to accommodate player choices, including simple optional events.",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 the 63 best easter eggs and secrets found in leonida so far",
+   "title": "GTA 6: The 63 best Easter eggs and secrets found in Leonida so far",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WdnhZUU1pUlZ1eE1EV0g3Qm1SbU02RWxrcG1jMjhHUEZFTGwyZHlaU1huTkRMM3F0VENFNlROdDBXQXQzbjhSbXdsOGFpbkk0MFp2NV9EWFhXRTFydlliZU9DcHBmVHRPUXUycHR4dVlfajc2MkE?oc=5",
+   "outlet": "Indy100",
+   "via": "Google News",
+   "published": "2026-12-07T11:24:41+00:00",
+   "seen": "2026-12-07T11:29:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 bulletproof car how to get the bravado devil s rope gauntlet",
+   "title": "GTA 6 bulletproof car: How to get the Bravado Devil's Rope Gauntlet",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSUJMX1pGMmFEbWFFbXhGN1pGT0V6YXJYRWgyeFlMQWVCVjdKNE5ZUWNxSUN2OEgwbVJSUW5jRGktSUFBeVZhWUpvU3AzUlpuTzhaUXhWZGdoSnNJeDFWTk5RX0tsNl9GSUhONXZ5QWNEYVlGM0taaGpGeGtFSHhDSWJ1VmdZbUZjV1NnSW9zOThoaG1TMlgxbmdVUWE?oc=5",
+   "outlet": "Radio Times",
+   "via": "Google News",
+   "published": "2026-12-07T11:23:59+00:00",
+   "seen": "2026-12-07T11:29:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 snow weather found in game files as modder reveals what it looks like",
+   "title": "GTA 6 snow weather found in game files as modder reveals what it looks like",
+   "link": "https://www.dexerto.com/gta/gta-6-snow-weather-found-in-game-files-as-modder-reveals-what-it-looks-like-3434403/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-07T11:13:21+00:00",
+   "seen": "2026-12-07T11:29:16+00:00",
+   "summary": "A GTA 6 modder has shown off what snowy weather could look like in Leonida, and it looks absolutely stunning.",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi soundtrack billboard 200 109 000 units week 2",
    "title": "GTA VI Soundtrack Billboard 200: 109,000 Units, Week 2",
@@ -222,6 +270,18 @@
    "seen": "2026-12-07T10:23:50+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta vi players uncover wild moments in vice city s open w",
+   "title": "GTA VI Players Uncover Wild Moments in Vice City's Open W...",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00WEJUaHJKdGhrNmlwMWVDbjZjUTVhVFBxMVZ1RlNGRmd5ODhUaEJmSUE4bWw3alBvWUVZUEJkMmdNQndnYlVwUUlJaHcxNUZKVDdzM0xlMA?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-07T10:20:04+00:00",
+   "seen": "2026-12-07T11:29:15+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
