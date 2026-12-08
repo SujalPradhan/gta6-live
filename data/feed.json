@@ -1,109 +1,169 @@
 {
- "updated": "2026-12-08T12:53:27+00:00",
- "started": "2026-12-08T12:53:25+00:00",
+ "updated": "2026-12-08T12:58:32+00:00",
+ "started": "2026-12-08T12:58:28+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-08T12:53:25+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-08T12:58:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-08T12:53:25+00:00"
+   "hits": 42,
+   "checked": "2026-12-08T12:58:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-08T12:53:26+00:00"
+   "hits": 39,
+   "checked": "2026-12-08T12:58:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T12:53:26+00:00"
+   "checked": "2026-12-08T12:58:30+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-08T12:53:26+00:00"
+   "checked": "2026-12-08T12:58:30+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T12:53:26+00:00"
+   "checked": "2026-12-08T12:58:30+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-08T12:53:26+00:00"
+   "checked": "2026-12-08T12:58:30+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T12:53:26+00:00"
+   "checked": "2026-12-08T12:58:31+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 4,
-   "checked": "2026-12-08T12:53:27+00:00"
+   "hits": 5,
+   "checked": "2026-12-08T12:58:31+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T12:53:27+00:00"
+   "checked": "2026-12-08T12:58:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T12:53:27+00:00"
+   "checked": "2026-12-08T12:58:31+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T12:53:27+00:00"
+   "checked": "2026-12-08T12:58:32+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T12:53:27+00:00"
+   "checked": "2026-12-08T12:58:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T12:53:27+00:00"
+   "checked": "2026-12-08T12:58:32+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 all scarface easter eggs and references",
+   "title": "GTA 6: All Scarface easter eggs and references",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmhld0ptOTROdzFabXFwc3YxbExNUVN0eHpiZkFBbVZPS0xKVjFpMVQ0cEs5OHoxVFdVMUFibXdDZml4U01KTkkyMUh6QzhoOWo2STJYbUl5Wi1uMmVKbWhuZW10TWI1V2dBUFVKdE9tNmwtNHdsWVFScnp6QXJUSWxYYjd5OGs?oc=5",
+   "outlet": "Video Games Chronicle",
+   "via": "Google News",
+   "published": "2026-12-08T12:53:39+00:00",
+   "seen": "2026-12-08T12:58:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s latest update fixes lod pops progression blocks in missions wanted level bugs",
+   "title": "GTA 6’s Latest Update Fixes LOD Pops, Progression Blocks in Missions, Wanted Level Bugs",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXZ5emtab045bURIOXVHWTZrOXdjc3pfNmZsS3JfSFpsc2h4VWI1eWRLSDJlRzZycmZwdzhiTkJERmtkUkhFUTN1VjN0U0s1ZWFoYzN6Q2lvTEpMazZNWndRekJ1UlpHdkRPWHFMdTZzdENHODBXcWxPOV9NREZOTXBnSDJtbHd5UUtlMkZILVJ3eHQ4YTR2V3Q4NnN0RzFQSVFNWEJaNk81ZjA?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-08T12:51:25+00:00",
+   "seen": "2026-12-08T12:58:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 update fixes notorious wall clipping glitch",
+   "title": "GTA 6 Update Fixes Notorious Wall-Clipping Glitch",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjVwZURnZlBnZ2hFWWF5TzNWUDJRTFViRnQ4WWZKTEhUNVBobnItbEZkVU50UkRodjZQRHBpREU5bmpBN203MWprZExTS0otd2xySkhXWTRmWk1IR19pNmJxRzhTMnJPUUhXRzhKdUJOVlJ2T2F0eFlSbnJqb0VqRncycw?oc=5",
+   "outlet": "Insider Gaming",
+   "via": "Google News",
+   "published": "2026-12-08T12:50:54+00:00",
+   "seen": "2026-12-08T12:58:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "all bullet proof cars in gta 6 and where to find them",
+   "title": "All Bullet Proof Cars in GTA 6 and Where to Find Them",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44R3EzdWJORzdpdFdINFpoUlZJYmY3aTJJbFU0a1I3a0FlbFNHXy1xaEpCV3FibE5qZzVHVTVPUFg2YnNfVEJEY3hJdFp2bkI4NlE0Wi1iZG5DTE1XMGRwRWg3REpVcFlUM1Nr?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-08T12:46:29+00:00",
+   "seen": "2026-12-08T12:58:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "new gta 6 patch fixes mission progression bugs autosave issues and wanted levels",
+   "title": "New GTA 6 Patch Fixes Mission Progression Bugs, Autosave Issues, and Wanted Levels",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdUdOSVJaY1hmOENXU00xVF80T3JLYVRPLXBPZnBOZ2FTc2N3Q2FiS0dLa3pnOGpEYl84dVgxMlFHazY2WFhZVTQ3elBpNXhWTUhCWS1IdHYwX0RMQUhMVVJ5RU9JR29uaXc4MElJd2pMN3FrY0tMTWVFWG9peDdOUkNpNm5jSkQxTm1ubDV5U0hIajdqMmhjX3V2QmgzWlo3RXl4YVQ0OG5FSjZ4UkNvbW1FNlJmSldpWXNzMw?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-08T12:46:10+00:00",
+   "seen": "2026-12-08T12:58:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi named most critically acclaimed game ever",
    "title": "GTA VI Named Most Critically Acclaimed Game Ever",
