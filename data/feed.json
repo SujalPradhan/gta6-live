@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T17:05:05+00:00",
- "started": "2026-12-08T17:05:02+00:00",
+ "updated": "2026-12-08T17:10:06+00:00",
+ "started": "2026-12-08T17:10:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-08T17:05:03+00:00"
+   "checked": "2026-12-08T17:10:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-08T17:05:03+00:00"
+   "hits": 40,
+   "checked": "2026-12-08T17:10:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-08T17:05:03+00:00"
+   "hits": 40,
+   "checked": "2026-12-08T17:10:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T17:05:04+00:00"
+   "checked": "2026-12-08T17:10:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-12-08T17:05:04+00:00"
+   "hits": 7,
+   "checked": "2026-12-08T17:10:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T17:05:04+00:00"
+   "checked": "2026-12-08T17:10:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-08T17:05:04+00:00"
+   "checked": "2026-12-08T17:10:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 11,
-   "checked": "2026-12-08T17:05:04+00:00"
+   "hits": 10,
+   "checked": "2026-12-08T17:10:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T17:05:05+00:00"
+   "checked": "2026-12-08T17:10:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-08T17:05:05+00:00"
+   "checked": "2026-12-08T17:10:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T17:05:05+00:00"
+   "checked": "2026-12-08T17:10:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T17:05:05+00:00"
+   "checked": "2026-12-08T17:10:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T17:05:05+00:00"
+   "checked": "2026-12-08T17:10:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T17:05:05+00:00"
+   "checked": "2026-12-08T17:10:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 sneakthief trophy and achievement guide",
+   "title": "GTA 6: Sneakthief trophy and achievement guide",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-sneakthief-trophy-achievement-guide/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-12-08T17:09:11+00:00",
+   "seen": "2026-12-08T17:10:05+00:00",
+   "summary": "How to unlock the Sneakthief trophy and achievement in Grand Theft Auto 6",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 in the beginning trophy and achievement guide",
+   "title": "GTA 6: In The Beginning… trophy and achievement guide",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-in-the-beginning-trophy-achievement-guide/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-12-08T17:06:12+00:00",
+   "seen": "2026-12-08T17:10:05+00:00",
+   "summary": "How to unlock the In The Beginning... trophy and achievement in Grand Theft Auto 6",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "why gta 6 skipped online at launch and what it means for the industry",
    "title": "Why GTA 6 Skipped Online at Launch, and What It Means for the Industry",
@@ -112,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-08T17:03:52+00:00",
    "seen": "2026-12-08T17:05:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how gta 6 helped catapult carly rae jepsen s bubblegum pop song run away with me into the billboard hot 100",
+   "title": "How 'GTA 6' helped catapult Carly Rae Jepsen's bubblegum pop song 'Run Away With Me' into the Billboard Hot 100",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQXRHeVJnLUV2aXU4T2FSeURhZGptakJvT19mNDdaa0RmRHlkQXFwSjdUZnh6ZkhGM1hTNk44b2p5ZVdNeHNhQ1VhNWhGYi1lQzhlLVh1Ni0zSjBKQ1FkYnlwamx6Q0VRRU1lYjlLU3hOeHdOTHl0Vk56WmxkM21rZXFmZklaUUk3OGNLZnJvMm9NV3lwOGV1RGx1VmNGQWptaUZNcXdtQTJMRmFyUnlJVmNQTTJuT1JjOGpUbm1OYzB0MWxsQ3U0SnltR21CMGVoVTE3UWFPMjhnam0wQjE0U1Vucmk4eHkzWkpPRjlITDhXdU1OUUc2cXU2eEJrS0pu?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-12-08T17:00:53+00:00",
+   "seen": "2026-12-08T17:10:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -127,6 +163,18 @@
    "summary": "Back to making an honest living",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "the fastest cars in gta 6 and where to find them",
+   "title": "The Fastest Cars In GTA 6 And Where To Find Them",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93X21QNENVUVR2YzZqUXFQcVRpMTBXSjRRNl9xRDZUeG1FSXBwZ1R0a1AzU2JjMVNLbUVqS196OHZYSHVNVDBBdGZ5Zk40WXMtWF9EUFpDVHlmamprcURBOWdybk56b1ExVjlma1c5T1g?oc=5",
+   "outlet": "SVG",
+   "via": "Google News",
+   "published": "2026-12-08T17:00:00+00:00",
+   "seen": "2026-12-08T17:10:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "sony recommits to ending ps5 discs with gta 6 digital code in box a path forward",
@@ -160,6 +208,18 @@
    "via": "Google News",
    "published": "2026-12-08T16:57:38+00:00",
    "seen": "2026-12-08T17:05:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 buck me gameplay walkthrough 4k",
+   "title": "GTA 6: Buck Me | Gameplay Walkthrough (4K)",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aZlJybFNDWXFuV1piMExfcnFiRXhWU2psdWpGSTJ3VlBmVmV1c3hHcnJkTGdFVmVVX3QwcTMyTFVhQ3RqOXBUSjU4RU1oakFjYktnM3VLdHE3Y1U5N1Z4ampMUmo3c3VySlFydUp2dF80QQ?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-08T16:57:02+00:00",
+   "seen": "2026-12-08T17:10:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -940,6 +1000,18 @@
    "via": "Google News",
    "published": "2026-12-08T14:24:00+00:00",
    "seen": "2026-12-08T14:34:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "childcare reentry fintech the real world urban economics of gta 6",
+   "title": "Childcare, Reentry, Fintech: The Real-World Urban Economics of GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX21oYVRaTFFYM09hWklBRDBJUXlSZFl0bVdrbzJ6NXJiMkRGMWtYUkhabEdpRWoySDd0TkpodlA2VUxhLWZOVmxYQ1NFN3lpMWR3OVpabUF4Mmxpc21sd2lNaG80aVVaNUZyeXphVkg2RnBpUjVFRjJKeERZeHByenZLMWFnUHluZUxaV2NjcExyTDFHb0tOWXRxU0tVVXlwRlE?oc=5",
+   "outlet": "Next City",
+   "via": "Google News",
+   "published": "2026-12-08T14:22:00+00:00",
+   "seen": "2026-12-08T17:10:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
