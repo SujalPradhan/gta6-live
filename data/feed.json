@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T03:00:06+00:00",
- "started": "2026-12-08T03:00:01+00:00",
+ "updated": "2026-12-08T03:05:08+00:00",
+ "started": "2026-12-08T03:05:04+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-08T03:00:02+00:00"
+   "checked": "2026-12-08T03:05:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-08T03:00:02+00:00"
+   "hits": 44,
+   "checked": "2026-12-08T03:05:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-08T03:00:03+00:00"
+   "hits": 47,
+   "checked": "2026-12-08T03:05:05+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T03:00:03+00:00"
+   "checked": "2026-12-08T03:05:05+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T03:00:03+00:00"
+   "checked": "2026-12-08T03:05:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T03:00:03+00:00"
+   "checked": "2026-12-08T03:05:06+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-08T03:00:04+00:00"
+   "checked": "2026-12-08T03:05:06+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T03:00:04+00:00"
+   "checked": "2026-12-08T03:05:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T03:00:05+00:00"
+   "checked": "2026-12-08T03:05:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T03:00:05+00:00"
+   "checked": "2026-12-08T03:05:07+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T03:00:06+00:00"
+   "checked": "2026-12-08T03:05:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T03:00:06+00:00"
+   "checked": "2026-12-08T03:05:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T03:00:06+00:00"
+   "checked": "2026-12-08T03:05:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T03:00:06+00:00"
+   "checked": "2026-12-08T03:05:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "king gizzard s stu mackenzie explains how the band ended up on gta vi s theme song",
+   "title": "King Gizzard's Stu Mackenzie Explains How the Band Ended Up on GTA VI's Theme Song",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa0tkN01ISXRzd0owbmt0Z2gwOGlNMDJib1lKWFdaYXI1MWdRUXRib1lUc1hDdGhMcmZkSmY2bXRUa3kxaG1hLUlzVm1hOXZHaGw0Mm1hZ2xzMV9UekphdFh1S0g2WkROQVRwRkJxcklka0wweWZJOXh2bl82dnhLeGRyd2tVV3NKMzlZLU9Ra2pnbXlhUEpXanYydUEtTGVObG5YTFNyYnhhTnBaeFRvQjdVWk1udzdxVUFtcXdlRUpYSDBHT1Z6Z3Z1WHR0ZG9qYVE?oc=5",
+   "outlet": "Ultimate Guitar",
+   "via": "Google News",
+   "published": "2026-12-08T03:03:48+00:00",
+   "seen": "2026-12-08T03:05:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s clever police trick makes raiding gang hideouts ridiculously easy",
+   "title": "GTA 6's clever police trick makes raiding gang hideouts ridiculously easy",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ2J6QkZHU1pFQ1BWS0QwU2J1c1d2Ym9xang5aFBhdHJZcmZWRGxGR1ppck5lMFBmMDhZYm1FWnZKU1BoeC1xb1ZmMENCbWxhb2xFV1U0YkI5UUROVnNkdFQwb05VTUVVYlc2VU1vOWIzRVBtLXdjVHhFdFdqZlg2TzFveGx5ckJwQ2dPeGxSTTZjZ0d0TGpHLVh5eTRWTklkaTBNS3BUOEVhZzJQNmpV?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-08T03:00:01+00:00",
+   "seen": "2026-12-08T03:05:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "what s next for gta 6 my dream dlc wishlist",
+   "title": "What's Next for GTA 6? My Dream DLC Wishlist",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBNlc2TWt6eGNHTzFWaVM5VGRZNUtScjdzekFxUzlzZ3BVbVZMbnR2ZE4xTXNLWGtTeFRXZ2ZaRDlNQURIWjNDMktfN2NPY25XZVRiSmhnT2swTng1MWdnVnlKRHBSSXRrc2lLaFpneDJ2U2hobUZlbw?oc=5",
+   "outlet": "PCMag",
+   "via": "Google News",
+   "published": "2026-12-08T02:59:34+00:00",
+   "seen": "2026-12-08T03:05:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "i knew there were ufos in gta 6 the finding an actual alien part is news to me i don t think you can kill it it looks pretty dead already wr",
    "title": "🎮 I knew there were UFOs in GTA 6. The finding an actual alien part is news to me. I don’t think you can kill it… it looks pretty dead already. Writer: Jamie",
