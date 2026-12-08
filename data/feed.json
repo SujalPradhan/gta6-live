@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T20:31:28+00:00",
- "started": "2026-12-08T20:31:23+00:00",
+ "updated": "2026-12-08T20:36:30+00:00",
+ "started": "2026-12-08T20:36:26+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-08T20:31:24+00:00"
+   "checked": "2026-12-08T20:36:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-08T20:31:24+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 41,
+   "checked": "2026-12-08T20:36:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-08T20:31:25+00:00"
+   "hits": 40,
+   "checked": "2026-12-08T20:36:27+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T20:31:25+00:00"
+   "checked": "2026-12-08T20:36:27+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T20:31:25+00:00"
+   "checked": "2026-12-08T20:36:28+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T20:31:25+00:00"
+   "checked": "2026-12-08T20:36:28+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T20:31:26+00:00"
+   "checked": "2026-12-08T20:36:28+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-08T20:31:26+00:00"
+   "checked": "2026-12-08T20:36:28+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T20:31:27+00:00"
+   "checked": "2026-12-08T20:36:28+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-08T20:31:27+00:00"
+   "checked": "2026-12-08T20:36:29+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T20:31:28+00:00"
+   "checked": "2026-12-08T20:36:29+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T20:31:28+00:00"
+   "checked": "2026-12-08T20:36:29+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T20:31:28+00:00"
+   "checked": "2026-12-08T20:36:30+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T20:31:28+00:00"
+   "checked": "2026-12-08T20:36:30+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 now available on samsung tvs via xbox streaming",
+   "title": "GTA 6 Now Available on Samsung TVs Via Xbox Streaming",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeUItdHRXMVFqV1dOWTZkRU9QbWNWbDFtc0d6TWNxRHJ1ck9CMDdrZlBNaHFaUXJyM19STHFVMHQ2SVV2bHhNZ0dtMXlZR1dwSkY0M1ZPOTlpLVY2V19EaTVFNFZ0c1JqbHRFVWx2b3lmVW1OakN4WW9yRFc0aHBWNzc2Nmd0Wmc?oc=5",
+   "outlet": "PCMag",
+   "via": "Google News",
+   "published": "2026-12-08T20:33:08+00:00",
+   "seen": "2026-12-08T20:36:26+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "a 74 year old yacht rock icon is the voice behind the opening song in grand theft auto vi",
+   "title": "A 74-Year-Old Yacht Rock Icon Is the Voice Behind the Opening Song in ‘Grand Theft Auto VI’",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEhtZ0cwQlNOQnNVN0lqSTU0X0lySlBaeEVlTHNQMXdYa0N3N3Z6Ri01d00wQW9rejIxU2ZSdk11U0Etbkllc1FkeDZyd2ZmUDNpX2ZVTHA3M3BIWjVxSEgtUDBDUi00Y3FTc2hqYU1OaElfd3UzRFhXME1QbnBRYUl3YmV2cE45c0tPUUFtQVBkS2txU3BnNk5Vc1czdEhCOU5uNXFOZGJPOWx0ZzVKSjNVTDRoQmdrbEQyOGppZw?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-08T20:28:44+00:00",
+   "seen": "2026-12-08T20:36:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 is so popular that it s costing the nfl viewership per new study",
    "title": "'GTA 6' is so popular that it's costing the NFL viewership, per new study",
@@ -331,6 +355,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 as a life sim five ways it beats the sims at its own game",
+   "title": "GTA 6 as a life sim: five ways it beats The Sims at its own game",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVEg2WGl0SXVoOUFuYVJOZ2g3QklUOWN6ckhNblpVTnhyTUtONTVyeXNkTUhFN0JIdFZPaks4b0J6aXRnblZTOTdTaEFpYjAxemZ0c0NRT2xmaWF2Smc2Ulk1ZGRrZXJlbTh1enFJLXpMcmhJSXZaSUwxQUZfcFhPbEgzNHZOcXBqNTI0?oc=5",
+   "outlet": "eGamers.io",
+   "via": "Google News",
+   "published": "2026-12-08T19:30:28+00:00",
+   "seen": "2026-12-08T20:36:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "opinion how grand theft auto vi can show students the road to future stem careers",
