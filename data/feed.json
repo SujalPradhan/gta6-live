@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T17:00:01+00:00",
- "started": "2026-12-08T16:59:58+00:00",
+ "updated": "2026-12-08T17:05:05+00:00",
+ "started": "2026-12-08T17:05:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,161 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-08T16:59:58+00:00"
+   "checked": "2026-12-08T17:05:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-08T16:59:59+00:00"
+   "hits": 41,
+   "checked": "2026-12-08T17:05:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-08T16:59:59+00:00"
+   "hits": 39,
+   "checked": "2026-12-08T17:05:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T16:59:59+00:00"
+   "checked": "2026-12-08T17:05:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-08T16:59:59+00:00"
+   "hits": 6,
+   "checked": "2026-12-08T17:05:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T17:00:00+00:00"
+   "checked": "2026-12-08T17:05:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-08T17:00:00+00:00"
+   "checked": "2026-12-08T17:05:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-08T17:00:00+00:00"
+   "checked": "2026-12-08T17:05:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T17:00:01+00:00"
+   "checked": "2026-12-08T17:05:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-08T17:00:01+00:00"
+   "checked": "2026-12-08T17:05:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T17:00:01+00:00"
+   "checked": "2026-12-08T17:05:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T17:00:01+00:00"
+   "checked": "2026-12-08T17:05:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T17:00:01+00:00"
+   "checked": "2026-12-08T17:05:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T17:00:01+00:00"
+   "checked": "2026-12-08T17:05:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "why gta 6 skipped online at launch and what it means for the industry",
+   "title": "Why GTA 6 Skipped Online at Launch, and What It Means for the Industry",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZXpsNHZNVnJvUGtCMTdBMU9lUmZFVGY4S3plOTJJamZRbFRmRDNlYVVWU3h0LURrT0daa1Jma21sR2JtQUZCZGg4cXZJSmt5dk5qYTBaWmZxcHlVMmp2N1Y4cTFNZ1dDLWFzSnFfNjY1SDBWZWIzdTBJbUV5X0FlWGJTbkFDRTBEbjhGNV8xYkZhc1lHVkEzLUZDQndDMVZGOEk0UjZNQ1ZyVW9vUDk4dWZkOG5ZT2otZUdFYWhkQ3R3QQ?oc=5",
+   "outlet": "Gameindustry.com",
+   "via": "Google News",
+   "published": "2026-12-08T17:03:52+00:00",
+   "seen": "2026-12-08T17:05:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "it took 19 days but rockstar has finally killed gta 6 s stash bag money exploit",
+   "title": "It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-08T17:00:00+00:00",
+   "seen": "2026-12-08T17:05:04+00:00",
+   "summary": "Back to making an honest living",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "sony recommits to ending ps5 discs with gta 6 digital code in box a path forward",
+   "title": "Sony recommits to ending PS5 discs, with GTA 6 digital code-in-box a path forward",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVW02TW5OaHRmQW1TMkhuYmNEaV8wZXhOdkNFbXAyRXV4UjBHOWtyQ1Z2aXRLRUpMX19TeW5OdVhYUUF1bDRpbVliejlKRGZkNkZTNENSY0h4ZFpMdExyVTU3dmxXNEZSY0lqUEE4OHpsN2pmZ0cyN3lTTlBteWpxR2N2YXVTRmpmTXFXcHlIUVdDYS1qMUlYWGJIM0ZlTERyWUJ0a1VvMHZZVmIzVEJJX3FHckVRNWdTaG9IQnoxTzhNZEE?oc=5",
+   "outlet": "Notebookcheck",
+   "via": "Google News",
+   "published": "2026-12-08T16:59:00+00:00",
+   "seen": "2026-12-08T17:05:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "enthusiast thzultra demonstrated nvidia dlss 5 and character model substitution in grand theft auto vi",
+   "title": "Enthusiast THZULTRA demonstrated NVIDIA DLSS 5 and character model substitution in Grand Theft Auto VI.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMzBJcjR0a1UtZk5XUXZrb3FzanlrbC1qN29qeTdUdEM2aGVaXzBwUEtwSnl0ZDhmbjRPZXY5bjBCUTNsMGxEZFhZREVoaWc2S1pmM1UyY1B6X2laU3FVRTduY1hlOTBVbnV0dUxUZHRtV3Brb0kzaDNoUFY0Vml4Nmk0WEJpMDhXVVhpTW1KLVg5ZlNTU2xsekx5LVV1dHVXcFQyblJnUWpTVi05Tmc2V3prcVhIX3o4a1JrSkFXcExPbXk1Z3RvMHVaSU0?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-08T16:58:10+00:00",
+   "seen": "2026-12-08T17:05:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 on pc rumors what to expect and what s just hype",
+   "title": "GTA 6 on PC Rumors: What to Expect and What's Just Hype",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FT1BzQlEyNGpZbWNNblVkWmtHd19rcEkzU21KaHNKem9oNGJwX01QdkhxWFZpbHFwMDJEZkpqTlB4bnF4b1VMdDZ0MFJuR01zdU9wTk9UY21MaEt5ZlQ2QjgtVmMxRmRxTTNEcXd5QXZkMlItUlNiZDNib2U1Zw?oc=5",
+   "outlet": "PCMag",
+   "via": "Google News",
+   "published": "2026-12-08T16:57:38+00:00",
+   "seen": "2026-12-08T17:05:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "rockstar deliberately left 6 7 memes out of gta 6 to keep the game timeless",
    "title": "Rockstar deliberately left 6-7 memes out of GTA 6 to keep the game timeless",
