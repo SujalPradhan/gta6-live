@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T10:02:38+00:00",
- "started": "2026-12-08T10:02:36+00:00",
+ "updated": "2026-12-08T10:07:32+00:00",
+ "started": "2026-12-08T10:07:29+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-08T10:02:36+00:00"
+   "checked": "2026-12-08T10:07:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-08T10:02:37+00:00"
+   "checked": "2026-12-08T10:07:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-08T10:02:37+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 44,
+   "checked": "2026-12-08T10:07:31+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T10:02:37+00:00"
+   "checked": "2026-12-08T10:07:31+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T10:02:37+00:00"
+   "checked": "2026-12-08T10:07:31+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T10:02:37+00:00"
+   "checked": "2026-12-08T10:07:31+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-08T10:02:37+00:00"
+   "checked": "2026-12-08T10:07:31+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T10:02:37+00:00"
+   "checked": "2026-12-08T10:07:31+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-12-08T10:02:37+00:00"
+   "hits": 1,
+   "checked": "2026-12-08T10:07:32+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T10:02:38+00:00"
+   "checked": "2026-12-08T10:07:32+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T10:02:38+00:00"
+   "checked": "2026-12-08T10:07:32+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T10:02:38+00:00"
+   "checked": "2026-12-08T10:07:32+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T10:02:38+00:00"
+   "checked": "2026-12-08T10:07:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T10:02:38+00:00"
+   "checked": "2026-12-08T10:07:32+00:00"
   }
  },
  "items": [
+  {
+   "id": "is gta vi stealing business from restaurants",
+   "title": "Is GTA VI stealing business from restaurants?",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ1hZV0F4S09qTWxvTjBGSnV4bGVoby05NDVfRjQ5NW9QRy1SWjE3SE1rX0VmNnJLdzRwNEZLZFR6T2QyVDJMRUpfUnItS3NzbVlfOHozUk9iQXFhRkFmbkk0RFd5YnNjdjVMRUF5dllXNW1CeFMtRElqXzR3djNtejFzS3FNb1k2UDltZDZXaHBHYmwzNkpTVU5sZF9hMTdv?oc=5",
+   "outlet": "restaurantonline.co.uk",
+   "via": "Google News",
+   "published": "2026-12-08T10:04:11+00:00",
+   "seen": "2026-12-08T10:07:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "someone already got an unofficial gta 6 pc port running on their lenovo legion go s handheld",
+   "title": "Someone already got an unofficial GTA 6 PC port running on their Lenovo Legion Go S handheld",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2gxUnRXN2F3a3luMmo3N3g4TjU0SlBzd25sR1VVZDFES25nR05lOXVseHVwdEs1dWl0dTN6cEI3S2NmcG5Pa04tWXVSODlucVNmQTNwNGpjQnZkWElZYkdZb0JUOGc5Y3pKZENiM213U2ZtYVNmOWE5RVhnNjZTcnJmdUl2RmdNT3Nfd1VUUEZ1QjMtMzBUTm1uM1daM2Q2QlBob1BhMGF2UHU3N25EdVgwekJuRHYtdHNPQy1iWQ?oc=5",
+   "outlet": "PC Guide",
+   "via": "Google News",
+   "published": "2026-12-08T10:03:32+00:00",
+   "seen": "2026-12-08T10:07:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi launched on pc via a new fork gimzzy larp with an fps increase of up to 60",
    "title": "Grand Theft Auto VI launched on PC via a new fork GIMZZY LARP with an FPS increase of up to 60%",
@@ -136,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-08T09:09:07+00:00",
    "seen": "2026-12-08T09:17:14+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "video gta 6 player spots jeffrey epstein in game al bawaba",
+   "title": "Video: GTA 6 player spots Jeffrey Epstein in game - Al-Bawaba",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZW5GS21tdjc1TkZsVF9qQnlVTk01VFRERGNEeHUwbkpLLUduM0xiVFl5NnpodHAxdUFtWmtLWVVyMEZLVzVONWpHMVJNdzJLejJhaGZLZl8xNmljX1AydFVOUE1rX1VoWGp3TDJNM0Y3eU1mUEtLSDlJOG1aVENVY2hkYXUzQnJXRXhvWUpxYUo?oc=5",
+   "outlet": "Al-Bawaba",
+   "via": "Google News",
+   "published": "2026-12-08T08:50:56+00:00",
+   "seen": "2026-12-08T10:07:31+00:00",
    "summary": "",
    "topic": "News",
    "record": false
