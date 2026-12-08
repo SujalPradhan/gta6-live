@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T12:43:23+00:00",
- "started": "2026-12-08T12:43:20+00:00",
+ "updated": "2026-12-08T12:48:29+00:00",
+ "started": "2026-12-08T12:48:24+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-08T12:43:20+00:00"
+   "checked": "2026-12-08T12:48:25+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-08T12:43:21+00:00"
+   "hits": 41,
+   "checked": "2026-12-08T12:48:25+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 40,
-   "checked": "2026-12-08T12:43:21+00:00"
+   "checked": "2026-12-08T12:48:26+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T12:43:21+00:00"
+   "checked": "2026-12-08T12:48:26+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-08T12:43:21+00:00"
+   "checked": "2026-12-08T12:48:26+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T12:43:22+00:00"
+   "checked": "2026-12-08T12:48:26+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-08T12:43:22+00:00"
+   "checked": "2026-12-08T12:48:27+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T12:43:22+00:00"
+   "checked": "2026-12-08T12:48:27+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-08T12:43:22+00:00"
+   "checked": "2026-12-08T12:48:27+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T12:43:22+00:00"
+   "checked": "2026-12-08T12:48:28+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T12:43:22+00:00"
+   "checked": "2026-12-08T12:48:28+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T12:43:22+00:00"
+   "checked": "2026-12-08T12:48:28+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T12:43:23+00:00"
+   "checked": "2026-12-08T12:48:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T12:43:23+00:00"
+   "checked": "2026-12-08T12:48:29+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s december 8 patch tackles disappearing explosives and other mission ruining nonsense",
+   "title": "GTA 6’s December 8 patch tackles disappearing explosives and other mission-ruining nonsense",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBuc0VoWFpzQ2VpNG1sMnhhSk92ZlZvSE96TlBJcjZkV040TkxtTVNOcXRZT0R4YmtjNmxyQ1luZW1tZlZYSDU4?oc=5",
+   "outlet": "Digg",
+   "via": "Google News",
+   "published": "2026-12-08T12:42:44+00:00",
+   "seen": "2026-12-08T12:48:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 fan discovers creepy hidden message on radio",
    "title": "'GTA 6' fan discovers creepy hidden message on radio",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-08T12:42:08+00:00",
    "seen": "2026-12-08T12:43:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 fan discovers creepy hidden message while listening to radio station",
+   "title": "‘GTA 6’ fan discovers creepy hidden message while listening to radio station",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRlRyRThEeWFzV0hnWkNjWHB1dmZ5b0J4dWpvSzdZN3BKRUJicDd3TWlKemR2RXhkak81dFpqcnBpcFdIeVBMRnZSWEZkYXYwXy1OanZRUzlwOFBHQUd2eVRxWjJnY2l4NjZzYlV2SzMzV1lqUmhtSkxINXNxazRIajdYb2JsRUtuUzV6c2l0Ump6ZnNXcVkwTnp4NVNHRTNPV25MVFNyUkxPVElXeGJGcVcyXzBpVEli?oc=5",
+   "outlet": "NME",
+   "via": "Google News",
+   "published": "2026-12-08T12:42:08+00:00",
+   "seen": "2026-12-08T12:48:25+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -472,6 +496,18 @@
    "via": "Google News",
    "published": "2026-12-08T11:37:39+00:00",
    "seen": "2026-12-08T12:08:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 update 1 003 001 is live december 8 patch notes download size and mission fixes",
+   "title": "GTA 6 update 1.003.001 is live: December 8 patch notes, download size, and mission fixes",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTDBiOTAxa19taWtoeklsN1Z2SWFyR3dRMFVzRzAwYnVIM1BSVzJJZ2F5WmV3bDdReVVCYUV0Y0NGNENlWVVlVGNFc0ZoWC1HWnRsdVAwUmJxR1VyczZJbUY1eVdYMW0zQlNGem1mZW9yY0I0M21feGp4U3QzMGJJRGFfcUtLbHJYWUFmTmtwZGJkR1lmTy1IVndWYmFCMmxNeFhpektMOGoza09VNm9JbWtoZVVTSFg3S3A4c1BpTHlnczNvelNlTnBibE_SAdIBQVVfeXFMTnNocnFGamJEdUhhRUtrNGZqQU9vdmkzWTdDR1ZQR19OWmNMMmg1RnVNMXYtdkpOLUJRMDdvRTJFcG5QdFZMNk5keFdBdHZwMS1tYThQVE5kUUZXRThGUGQxdEN5al8tWDgyUEtpZDdHSXppQ3RRaW8tUTVvUVVEMU1NS1BXdTVEQ1JxNV9xS1NsQXJXZzRCb1FVNGRqYUw0bVE1ZlBjYkptWE9pckF3NE43cVBZdXI5REhuM0lPQnlxaU4wUnQ1ZU1iSGlZRWt6aDZ3?oc=5",
+   "outlet": "Clarin.com",
+   "via": "Google News",
+   "published": "2026-12-08T11:35:41+00:00",
+   "seen": "2026-12-08T12:48:25+00:00",
    "summary": "",
    "topic": "News",
    "record": false
