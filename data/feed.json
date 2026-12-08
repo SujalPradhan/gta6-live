@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T12:03:11+00:00",
- "started": "2026-12-08T12:03:08+00:00",
+ "updated": "2026-12-08T12:08:19+00:00",
+ "started": "2026-12-08T12:08:17+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-08T12:03:08+00:00"
+   "hits": 99,
+   "checked": "2026-12-08T12:08:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-08T12:03:09+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 44,
+   "checked": "2026-12-08T12:08:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-08T12:03:09+00:00"
+   "hits": 43,
+   "checked": "2026-12-08T12:08:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T12:03:09+00:00"
+   "checked": "2026-12-08T12:08:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-08T12:03:09+00:00"
+   "checked": "2026-12-08T12:08:18+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T12:03:09+00:00"
+   "checked": "2026-12-08T12:08:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-08T12:03:10+00:00"
+   "checked": "2026-12-08T12:08:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 9,
-   "checked": "2026-12-08T12:03:10+00:00"
+   "hits": 10,
+   "checked": "2026-12-08T12:08:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T12:03:10+00:00"
+   "checked": "2026-12-08T12:08:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T12:03:10+00:00"
+   "checked": "2026-12-08T12:08:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T12:03:11+00:00"
+   "checked": "2026-12-08T12:08:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T12:03:11+00:00"
+   "checked": "2026-12-08T12:08:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T12:03:11+00:00"
+   "checked": "2026-12-08T12:08:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T12:03:11+00:00"
+   "checked": "2026-12-08T12:08:19+00:00"
   }
  },
  "items": [
+  {
+   "id": "ad expert says gta 6 is missing out by not selling real ad space in game",
+   "title": "Ad expert says GTA 6 is missing out by not selling real ad space in-game",
+   "link": "https://www.dexerto.com/gta/ad-expert-says-gta-6-is-missing-out-by-not-selling-real-ad-space-in-game-3434866/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-08T12:04:16+00:00",
+   "seen": "2026-12-08T12:08:19+00:00",
+   "summary": "A marketing expert says that other marketers are “pissed” that Grand Theft Auto 6 won’t sell ad space for real-life adverts in-game.",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 update fixes mission bugs and gameplay issues",
+   "title": "GTA 6 Update Fixes Mission Bugs and Gameplay Issues",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWHIzZzNVZ19vcFlOaE93dkpGaFBpOHNLa3RvMTRWMGFJZjVNeDRkUTI2aTF4VUpkVUNzd1RDMHhROU9WamN4ZnN2S3Y0MzVjZmQ2Y2lwRUFSVUM1eE04cEl4ZkR5MkVSMlE?oc=5",
+   "outlet": "Demokratis.co.id",
+   "via": "Google News",
+   "published": "2026-12-08T12:01:58+00:00",
+   "seen": "2026-12-08T12:08:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "stuck in a broken gta 6 mission the latest patch could fix that",
    "title": "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That",
@@ -129,6 +153,18 @@
    "record": false
   },
   {
+   "id": "amid the global hype of gta 6 one homebrewer is looking to bring grand theft auto iii to nokia n gage",
+   "title": "Amid the Global Hype of GTA 6, One Homebrewer Is Looking to Bring Grand Theft Auto III to Nokia N-Gage",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTk5ETzJISmZXTWx5YkIwcXpzWHN3ZkZrQ0ZYeklRbVZsMENMaUNRb0VaZUdMVDFXUjVaQVJmUnB5MlQ4dEEtendFY0tLX3habnNfVDlLZ3h3cW5PaktsTzJ1VERXZzFFU0t1T0FvZ2RSYjZLM3dFVnY5bmVrRnlVSTBMTlpwR3FGeVcwOEhBR1E3aWVKQ2QxYlVDOF8zZjNUMFAyVDhkaTFWRVc5VWYwZktOcG5Eb1JoREp3RkE3QXdvejQ0TjNPaktyU2NQanZQdl80dklwZHhkOGM3?oc=5",
+   "outlet": "Time Extension",
+   "via": "Google News",
+   "published": "2026-12-08T12:00:00+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "here s what you can do with gta 6 watches",
    "title": "Here's what you can do with GTA 6 watches",
    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
@@ -138,6 +174,42 @@
    "seen": "2026-12-08T12:03:10+00:00",
    "summary": "Watches in GTA 6 aren't a type of loot that can be sold",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "you can t sell gta 6 watches but here s what they re for",
+   "title": "You can't sell GTA 6 watches but here's what they're for",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XREMxOVdWZm5hTEcwUTg2LW5zMjBiVm1TQkN3LWhFNmpPRWQ2dFI5am1SaGoyZFVLZlA3TFBNZGpwWGRGSlZHb2tKYmplTFJmalRrOTd4VXROVHBseUg0WHBVMS1Sd2NTSU5OSWZqNGFNZw?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-08T11:55:52+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "people have spotted an editing error in gta 6 and it really is so irritating",
+   "title": "People have spotted an editing error in GTA 6 and it really is so irritating",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa20zVTdVV0ZEd1M1SWEtb2hZdjJVTmh4VGtuRTlDdTFOaTFwdTRlcDRvQTlVOFViMlhROXpXSjQwVm5OM1locFptT1F4SElBMWpPV09QQ0dBM29heVRhUTZTQWJFbHVvdUNxeElvS3VmTUpYc0VjaG5FRG44SG9vSXRTUUJOS3lXSDNVbGkydWV2NV9TMUx3RkJpamhxSVJVOXVFUVJvLVBIdw?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-08T11:55:32+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "the only four cars you need in your gta 6 collection that will cover every mission",
+   "title": "The only four cars you need in your GTA 6 collection, that will cover every mission",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSW1BaUpEWUUzWjIwRWlqYlFXcnctMjc5bldIM25zUi1rWE9aNEtNRFBrcGRMbkt0T3NCQ3NRYngzU1diZjI2R2EwMHpzUl9PelppMUs0QUxNZXo4MmRUSk4zeDZBbFJfYkE2cTlHcmFMOGZNNjF6bnFQb3BFQTE5NS1oby1mcTRLNU9YZTdjcEJ5ZmVfYkhIc0NKdHlfVVVBUEdxd01XZFpwYnN6ZGZzb3Bn?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-08T11:55:11+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -189,6 +261,18 @@
    "record": false
   },
   {
+   "id": "gta 6 s latest update fixes three of the game s missions but weather is still broken",
+   "title": "GTA 6's Latest Update Fixes Three Of The Game’s Missions, But Weather Is Still Broken",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRHFIeWxSb0pCZ3ZwVjdXYUk2T1ZxSmh0eEJMYlZYeGZBME1RYnBtb1RiZV9LMkhfemNQYlpUenQ0ZENiT1JHd0gzOUl6M1RXZmM1M0NfTDNXRDdmRlFmM3JuU29weTVEYXB1NFB1amVES1FyXzBNakJROUJ0R2otOXJpNTRrZm8?oc=5",
+   "outlet": "TheGamer",
+   "via": "Google News",
+   "published": "2026-12-08T11:43:25+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 mysterious radio message sparks search for hidden city",
    "title": "GTA 6: Mysterious radio message sparks search for hidden city",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNHZ2SUdlbkUxNTBqeUZDdWM1Q0Y2d2txNjhYN216OTNnZnRVNWtzaXByUVZZUWwwSzNqUmNSZ3hsRTVrR1pwdWg5TGVIYlRRZG54OHpFbGV1bHNzT1RNMXIxM0ZpMzJicVNKVDlveEVMNzYxNnN5VXdHMVJqNWVodDc3R1hCaDdJcllpVm55VnNNRDJyTENlYXM1VTRzT2RVVlU5MlZ5eHI?oc=5",
@@ -201,6 +285,18 @@
    "record": false
   },
   {
+   "id": "gta 6 issues official patch notes for december 8 update",
+   "title": "GTA 6 Issues Official Patch Notes for December 8 Update",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM18yby1hNzZCMjJseWJiM2phNHJUZ1VCQjY2Nl82d0hBZ2NUaWJidFpXQ2ZzNFIzdUFNWnB2TXhtbFNQUURGWWkxeEZaaVRmVVA3cmEyUWZCSUpKeXVGN0pKc1k2NzVLZ2NSR1dzVVRHTHRScEdDSHk5VTNSSlk1N196c2dWWU9EQ0dGVlRfSkMwZ3M?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-08T11:41:49+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
    "id": "no man s sky joins gta 6 as the latest game getting fsr 4 support on xbox consoles",
    "title": "No Man’s Sky joins GTA 6 as the latest game getting FSR 4 support on Xbox consoles",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1F4MmxCSGVtZkxqUW1IMi1qa054ZmhaQ1d5VTRlMkRHTFBmQjVwM3pYeXJxc0V5a09JaVBOd2N4Tnl4bUhUQnF1elR4bklZS1lNOHlVNFNfR0tEOVlrRDAwOGp1OTBia1lKOUstbURPS3hvUFBzTVA0aElrRmhWM1B4RkJDLVM3aXpGMS00cGVwY3lrQ0VRT1BuRHIzblNsc0tnS2FuaURpRkVESEFDZg?oc=5",
@@ -208,6 +304,18 @@
    "via": "Google News",
    "published": "2026-12-08T11:41:16+00:00",
    "seen": "2026-12-08T11:48:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 patch notes for december 8 update",
+   "title": "GTA 6 patch notes for December 8 update",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BLUVrQWtjWGpLNTN2TEFuSzRuUWNpQ0oyZFBZRElpc0p1ekkzMEdRRVFVYVhMUkkwTEkta0dNeUpsQzQ1OEtHQ19Senp3Um5wSnd2NklISjA1bkp6aVpNUlRxLUpKb3c?oc=5",
+   "outlet": "The Big Lead",
+   "via": "Google News",
+   "published": "2026-12-08T11:37:39+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -249,6 +357,18 @@
    "record": false
   },
   {
+   "id": "new gta 6 update fixes progression blockers but it remains to be seen if rockstar is leaving a popular money making exploit alone",
+   "title": "New GTA 6 update fixes progression blockers – but it remains to be seen if Rockstar is leaving a popular money-making exploit alone",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNQUU5aWZjcnp5UjN5Q29EZk1IYTJRdnZuOU5zZ3I1cS04Zi1sdThoZUdTSHpKcEJrTHBDemVPZFNPSW1JNlY3QjFLMHVEdlo4YUMyQ1JxUkhPUU9nNC15Q2xJUVJxenBDVEdrSXJmdXJnQnl0WkdvN08zbjdKNmtUbl8xY3ZXMXRDOENKMGl2RVpNaHlDTk9hMmJLN0l5NHBXa3F5NXRBMDFzajVHdy14MEFzVkxiU0c3VWsyZVVLNnpadGJGR1VWNUN4VTFBQ09aWjA2SjJFdWRkWlNqMXVGN1k2SEdpZlJqYnhBZTdvRU0tUDVnZ1Z1d2s1WFhGemp0MkhKUzloTUMzX2ta?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-08T11:30:41+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "rockstar patches gta 6 with 13 important fixes including the cartel heist mission problem",
    "title": "Rockstar patches GTA 6 with 13 important fixes including The Cartel Heist mission problem",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVEh5NXNka1NKTmlGTXVOa3F1TFFCYlVmbnNrNU5aOU83NlZ4UDBZUmFDblpKZ3hGbUg5Z3dRNjltd1FpeVdyOXhuRHBLV1pkWUQxMzZWTWl6YVExR3oyMWw3NmxHUWItN2pBQjJrck1xWGI4eTJiQ0djV2JjaE90Tm9TWF9jUGJUR3A3Z3BLdHR4MWpyYmtBVTh0TFQ1VlJTS2lEbzN5RFYzUQ?oc=5",
@@ -256,6 +376,42 @@
    "via": "Google News",
    "published": "2026-12-08T11:30:40+00:00",
    "seen": "2026-12-08T11:38:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 boss rob nelson officially addresses unlimited budget rumors",
+   "title": "GTA 6 Boss Rob Nelson Officially Addresses “Unlimited” Budget Rumors",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVYjVjem1wc2tSYldmRmxrcUZQVkhzQzd3WUJfejQwQUhtMkl6ZUcwclFxNUVUOHE2UXNFai1mQzRpbG5nd1ZIV2pCMk1KX2FNMWozeGRrbG0tMEZ0MlVUZDB2dlRrN3o1LUdLNWVKVTZ3TXdnbHcwUFlsZUI2Q3M?oc=5",
+   "outlet": "FandomWire",
+   "via": "Google News",
+   "published": "2026-12-08T11:27:14+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 update fixes multiple progression blockers and autosave issues",
+   "title": "GTA 6 update fixes multiple progression blockers and autosave issues",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSVd3RTd5dXBWSVNKYXdoSHM4My1Zc3lFRmY5YXNGMTRsNUpsR2dLOGNmTVpNYXV0b3VaMWRCby1LYWk0WjRURVdlb0NsbFFhZ0ZBcVNiSHFMaWJWcmRaNlJSTDU2OXlVX1Rvd2ZRbjhLSDYwaWp6OUdITlgyWHk4QWxpeVc?oc=5",
+   "outlet": "TrueAchievements",
+   "via": "Google News",
+   "published": "2026-12-08T11:25:35+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 ps5 update 1 003 001 rolling out patch notes released",
+   "title": "GTA 6 PS5 Update 1.003.001 Rolling Out, Patch Notes Released",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdURkdWJIN0VPMVltTlBNY3dOTDBRYUFjU3RHYjlPU2dYNWE1MnhZQlp5YVVCeUhuam8yYkJxRVpwMmtvX2dONjNMMmtUNFgyM3VyMXN6dzM5SktvV1V3OHVsZ0FvcGdwdGV3NC04ZFMwd2VxZ3pIQ09VVC1oNHluZFFpb3dnT09MTGVxdHRqSVBEa2N5OUt30gGcAUFVX3lxTE1ZZXRxeGtnZmNCRDdybGJ2MG02ckZQNXNyZ3pmeW1acWpaZFpadjF2VHlQSkZNYzY2V01sTW5EM1lxWHJrUVhVMWRmQXhwLV9yV1I3TFh4MFQ2cldxY1Q0dnFuQVFNMWdlbllEcnJTOGEycFJvZXZSVlJiRWtjS3VXbUMyVlBwaHptUGQ1M2k2QlgzZGYtLXhFU3RmZw?oc=5",
+   "outlet": "PlayStation LifeStyle",
+   "via": "Google News",
+   "published": "2026-12-08T11:24:20+00:00",
+   "seen": "2026-12-08T12:08:17+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -691,6 +847,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 is now the most pre ordered game in history data suggests",
+   "title": "GTA 6 Is Now the Most Pre-ordered Game in History, Data Suggests",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IMEM4eVRjYkNmZjUzUm42QXNoMmJsZG1uQzZxYlhOTGpXbzhMbElDNzJhWTJSNDVDZXBYQzhqNFByckhPRV94VGQ0aVpoUmw1S2hnb0liRDQ5UkpIM3RvbWd1eGVzQTg?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-08T07:54:22+00:00",
+   "seen": "2026-12-08T12:08:18+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
   },
   {
    "id": "gta 6 is a cultural artifact worth preserving says michele y smith ceo museum of pop culture",
