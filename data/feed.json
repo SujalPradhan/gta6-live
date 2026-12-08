@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T13:33:42+00:00",
- "started": "2026-12-08T13:33:39+00:00",
+ "updated": "2026-12-08T13:38:42+00:00",
+ "started": "2026-12-08T13:38:39+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-08T13:33:39+00:00"
+   "checked": "2026-12-08T13:38:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-08T13:33:40+00:00"
+   "hits": 42,
+   "checked": "2026-12-08T13:38:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-08T13:33:40+00:00"
+   "hits": 41,
+   "checked": "2026-12-08T13:38:40+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T13:33:40+00:00"
+   "checked": "2026-12-08T13:38:41+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-08T13:33:41+00:00"
+   "checked": "2026-12-08T13:38:41+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T13:33:41+00:00"
+   "checked": "2026-12-08T13:38:41+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-08T13:33:41+00:00"
+   "checked": "2026-12-08T13:38:41+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T13:33:41+00:00"
+   "checked": "2026-12-08T13:38:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-08T13:33:41+00:00"
+   "checked": "2026-12-08T13:38:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T13:33:41+00:00"
+   "checked": "2026-12-08T13:38:42+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T13:33:42+00:00"
+   "checked": "2026-12-08T13:38:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T13:33:42+00:00"
+   "checked": "2026-12-08T13:38:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T13:33:42+00:00"
+   "checked": "2026-12-08T13:38:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T13:33:42+00:00"
+   "checked": "2026-12-08T13:38:42+00:00"
   }
  },
  "items": [
@@ -237,6 +237,18 @@
    "record": false
   },
   {
+   "id": "grand theft auto vi update fixes mission progression autosaves wanted levels and more",
+   "title": "Grand Theft Auto VI Update Fixes Mission Progression, Autosaves, Wanted Levels, and More",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFdTN1B1TmlZSEw0RVhiRGZkakxLNTREdkdRZDJhZGp3ZmFqNFlPSTEtcFNSYXRaNFRsY1A3NExrUzVvRUFrc1gtUGNfbjJxaVR5Um1hUXRqRjFkQ1NPOHVHLThrRkE2RG5Vc1JORlhKWl9sMFgtZVZZYXRKZ0lhaUtycG0tQXloSE54Tl9EbnpNaUR3cjZ4Ng?oc=5",
+   "outlet": "Noisy Pixel",
+   "via": "Google News",
+   "published": "2026-12-08T13:03:22+00:00",
+   "seen": "2026-12-08T13:38:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "new gta 6 update officially released with major changes and fixes",
    "title": "New GTA 6 Update Officially Released With Major Changes And Fixes",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aMXpGNU01MWlYUTNOYnpaZTdjWDcxU0Y2Rlkwc1A4b0d1TmJPNjU0eDBFdUtqSGFrNDJaS3pLM25fbkxNbXRESDNIQTBiWVgyU1dIcEVXd3dTVW1GUFVLYnJR?oc=5",
@@ -256,6 +268,18 @@
    "via": "Google News",
    "published": "2026-12-08T13:00:00+00:00",
    "seen": "2026-12-08T13:08:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 pc port runs on legion go s and rog ally x ahead of official pc release",
+   "title": "GTA 6 PC Port Runs on Legion Go S and ROG Ally X Ahead of Official PC Release",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CUE9WOXBVcGhxOXlMMlF4bTlHdmkzbk9USHROZTF2Mkh2V21ZNHNYVUhhLTRyb0YxMjdld180TDZfdEdVWGh2ank4QkhMTnJSbVFZMEZLcXNLdkhTb1NDTm9fUjFoeU9RcDRKU183TDU2UQ?oc=5",
+   "outlet": "ThePCEnthusiast",
+   "via": "Google News",
+   "published": "2026-12-08T12:57:47+00:00",
+   "seen": "2026-12-08T13:38:40+00:00",
    "summary": "",
    "topic": "News",
    "record": false
