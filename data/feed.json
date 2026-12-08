@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T12:58:32+00:00",
- "started": "2026-12-08T12:58:28+00:00",
+ "updated": "2026-12-08T13:03:31+00:00",
+ "started": "2026-12-08T13:03:28+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-08T12:58:29+00:00"
+   "hits": 99,
+   "checked": "2026-12-08T13:03:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-08T12:58:29+00:00"
+   "hits": 43,
+   "checked": "2026-12-08T13:03:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-08T12:58:29+00:00"
+   "checked": "2026-12-08T13:03:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T12:58:30+00:00"
+   "checked": "2026-12-08T13:03:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-08T12:58:30+00:00"
+   "checked": "2026-12-08T13:03:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T12:58:30+00:00"
+   "checked": "2026-12-08T13:03:30+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-08T12:58:30+00:00"
+   "checked": "2026-12-08T13:03:30+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T12:58:31+00:00"
+   "checked": "2026-12-08T13:03:30+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-08T12:58:31+00:00"
+   "checked": "2026-12-08T13:03:30+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T12:58:31+00:00"
+   "checked": "2026-12-08T13:03:30+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T12:58:31+00:00"
+   "checked": "2026-12-08T13:03:30+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T12:58:32+00:00"
+   "checked": "2026-12-08T13:03:31+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T12:58:32+00:00"
+   "checked": "2026-12-08T13:03:31+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T12:58:32+00:00"
+   "checked": "2026-12-08T13:03:31+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 update fixes mission blockers on ps5 and xbox",
+   "title": "GTA 6 update fixes mission blockers on PS5 and Xbox",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VNWhHTkdhUm1SY3RmcnRlSmlYa1ZQUEVma3FKMW9kSFZXZGhWRUlXV2xnOXIzWmN0eTU2a2RvdEYyYTN1SWYtNFhOSDlVbS0ybDZEd2ZOWmpqRTFvamZFZVRaQnc?oc=5",
+   "outlet": "games.gg",
+   "via": "Google News",
+   "published": "2026-12-08T12:56:51+00:00",
+   "seen": "2026-12-08T13:03:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 patch fixes autosave bug that caused players to lose hours of progress",
+   "title": "GTA 6 Patch Fixes Autosave Bug that Caused Players to Lose Hours of Progress",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY3FSNEhsUDR6Z0JJQ09sNGx3VWFEUWlWOXZYOU1XQW40MzFGYmdYNWZBR0Zic1hwNHU1Yl9Uc3dpQ3daOVhuZmo4THdhTVBtekVqWlhPR0xvcDdydHViRG8zX18zSmRRVzg4bXBYa0JBSVQtZkNPeDlSSmU?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-12-08T12:55:50+00:00",
+   "seen": "2026-12-08T13:03:28+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 all scarface easter eggs and references",
    "title": "GTA 6: All Scarface easter eggs and references",
@@ -160,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-08T12:46:10+00:00",
    "seen": "2026-12-08T12:58:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 latest patch released addresses autosave issues and critical mission progression bugs",
+   "title": "GTA 6 Latest Patch Released, Addresses Autosave Issues and Critical Mission Progression Bugs",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdUdOSVJaY1hmOENXU00xVF80T3JLYVRPLXBPZnBOZ2FTc2N3Q2FiS0dLa3pnOGpEYl84dVgxMlFHazY2WFhZVTQ3elBpNXhWTUhCWS1IdHYwX0RMQUhMVVJ5RU9JR29uaXc4MElJd2pMN3FrY0tMTWVFWG9peDdOUkNpNm5jSkQxTm1ubDV5U0hIajdqMmhjX3V2QmgzWlo3RXl4YVQ0OG5FSjZ4UkNvbW1FNlJmSldpWXNzMw?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-08T12:46:10+00:00",
+   "seen": "2026-12-08T13:03:28+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -979,6 +1015,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "developer turns errands into gta 6 style missions",
+   "title": "Developer Turns Errands Into GTA 6-Style Missions",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxUnVzbHFHYXUwbG9yNXJZODJ1UEk1UWhBSDRJZ2JaOGpjVXhLYlB1VnZVLXNXWm13Z0FBR1ZVRFdXdW1zZWRjanMzRHMxVzJ3ZzdjeTlpZ3U2NUpuZzlkdVpZcTRIWDMxTm92TjQwODlpclpz?oc=5",
+   "outlet": "Wisevoter",
+   "via": "Google News",
+   "published": "2026-12-08T09:58:00+00:00",
+   "seen": "2026-12-08T13:03:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "grand theft auto vi launched on pc via a new fork gimzzy larp with an fps increase of up to 60",
