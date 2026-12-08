@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T16:55:09+00:00",
- "started": "2026-12-08T16:55:05+00:00",
+ "updated": "2026-12-08T17:00:01+00:00",
+ "started": "2026-12-08T16:59:58+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-08T16:55:06+00:00"
+   "checked": "2026-12-08T16:59:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-08T16:55:06+00:00"
+   "hits": 39,
+   "checked": "2026-12-08T16:59:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-12-08T16:55:06+00:00"
+   "checked": "2026-12-08T16:59:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T16:55:07+00:00"
+   "checked": "2026-12-08T16:59:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T16:55:07+00:00"
+   "checked": "2026-12-08T16:59:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T16:55:07+00:00"
+   "checked": "2026-12-08T17:00:00+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-08T16:55:07+00:00"
+   "checked": "2026-12-08T17:00:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 10,
-   "checked": "2026-12-08T16:55:07+00:00"
+   "hits": 11,
+   "checked": "2026-12-08T17:00:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T16:55:08+00:00"
+   "checked": "2026-12-08T17:00:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-08T16:55:08+00:00"
+   "checked": "2026-12-08T17:00:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T16:55:08+00:00"
+   "checked": "2026-12-08T17:00:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T16:55:09+00:00"
+   "checked": "2026-12-08T17:00:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T16:55:09+00:00"
+   "checked": "2026-12-08T17:00:01+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T16:55:09+00:00"
+   "checked": "2026-12-08T17:00:01+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar deliberately left 6 7 memes out of gta 6 to keep the game timeless",
+   "title": "Rockstar deliberately left 6-7 memes out of GTA 6 to keep the game timeless",
+   "link": "https://www.dexerto.com/gta/rockstar-deliberately-left-6-7-memes-out-of-gta-6-to-keep-the-game-timeless-3435005/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-08T16:52:45+00:00",
+   "seen": "2026-12-08T17:00:00+00:00",
+   "summary": "The lengthy process of writing GTA 6’s narrative and designing its missions also influenced how Rockstar approached topical subjects.",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto 6 patch notes latest update and full patch history december 2026",
    "title": "Grand Theft Auto 6 Patch Notes: Latest Update and Full Patch History (December 2026)",
@@ -509,6 +521,18 @@
    "published": "2026-12-08T15:32:45+00:00",
    "seen": "2026-12-08T15:39:39+00:00",
    "summary": "Getting the Dye Pack Jammer in GTA 6 is a safe road to bigger money hauls and more cash for Jason and Lucia in Vice City. The post How to Get Dye Pack Jammer in GTA 6—Location Guide appeared first on Insider Gaming .",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "15 songs like justice s ambulance ride from gta 6 for high energy gaming playlists",
+   "title": "15 Songs Like Justice’s “Ambulance Ride” From GTA 6 for High-Energy Gaming Playlists",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUFabDBLejJNWDRIX0hQZ3hEcjBLaml1YXRPYkN1QmJkUjVNcHVXaGhEelI3NnFxMjZ3MWNxdGxLbVZWUmFxbklRamlkWkl0QUpCMVg4aGhieWFvR3N0UzgtbkdfLU5uUGNfQWZaQlpJaFF1WTBWSjM0aEhGdm9pNFlQdFE4eXRUQnhDOWFFaTZMb1pGUk5GLVdGZ0xSNkUza19Mb1piSkdldGpNUWRF?oc=5",
+   "outlet": "RouteNote",
+   "via": "Google News",
+   "published": "2026-12-08T15:32:00+00:00",
+   "seen": "2026-12-08T16:59:58+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
