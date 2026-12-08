@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T18:10:30+00:00",
- "started": "2026-12-08T18:10:27+00:00",
+ "updated": "2026-12-08T18:15:30+00:00",
+ "started": "2026-12-08T18:15:26+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-08T18:10:27+00:00"
+   "checked": "2026-12-08T18:15:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-08T18:10:28+00:00"
+   "hits": 42,
+   "checked": "2026-12-08T18:15:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-08T18:10:28+00:00"
+   "hits": 39,
+   "checked": "2026-12-08T18:15:28+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T18:10:28+00:00"
+   "checked": "2026-12-08T18:15:28+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T18:10:29+00:00"
+   "checked": "2026-12-08T18:15:28+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T18:10:29+00:00"
+   "checked": "2026-12-08T18:15:29+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T18:10:29+00:00"
+   "checked": "2026-12-08T18:15:29+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T18:10:29+00:00"
+   "checked": "2026-12-08T18:15:29+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-12-08T18:10:29+00:00"
+   "hits": 1,
+   "checked": "2026-12-08T18:15:29+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-08T18:10:30+00:00"
+   "checked": "2026-12-08T18:15:29+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T18:10:30+00:00"
+   "checked": "2026-12-08T18:15:29+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T18:10:30+00:00"
+   "checked": "2026-12-08T18:15:30+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
-   "hits": 0,
-   "checked": "2026-12-08T18:10:30+00:00"
+   "hits": 1,
+   "checked": "2026-12-08T18:15:30+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T18:10:30+00:00"
+   "checked": "2026-12-08T18:15:30+00:00"
   }
  },
  "items": [
+  {
+   "id": "xbox brings gta vi to samsung s smart tvs no console required",
+   "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+   "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+   "outlet": "The Verge",
+   "via": "The Verge",
+   "published": "2026-12-08T18:14:38+00:00",
+   "seen": "2026-12-08T18:15:30+00:00",
+   "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung […]",
+   "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "gta vi players discover a creepy hidden message on the radio but what does it mean",
+   "title": "‘GTA VI’ players discover a creepy hidden message on the radio — but what does it mean?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XaWdidHVZc2p0aWNnNUpqUWZ6LTZLMHhZUGh5LTRleHB4b1ZCZ005Z19LVHV4MUUxbWtiTll3S3lFLUJpZl9UdnlYb2pOVnRsMmdPOGF3TjNRUC1JNVFaOGZrbHZGcW91Ukd4eF9n?oc=5",
+   "outlet": "Entertainment Weekly",
+   "via": "Google News",
+   "published": "2026-12-08T18:09:45+00:00",
+   "seen": "2026-12-08T18:15:27+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "how to get all 29 bikes in gta 6",
+   "title": "How to get all 29 Bikes in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ESGo3RXI2aThqemhSLV93Z05xNmZzM3hwQ0NNR3BXelNSUFNMR1Z5X2RqLVJKYnVpQnhYV01FS1ktNElLd3ZUSVhYeFJJZEhhRlptazlLdw?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-08T18:08:00+00:00",
+   "seen": "2026-12-08T18:15:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 jason and lucia voice actors manni perez dylan rourke sign with uta exclusive",
    "title": "‘GTA 6’: Jason and Lucia Voice Actors Manni Perez, Dylan Rourke Sign With UTA (EXCLUSIVE)",
@@ -196,6 +232,18 @@
    "via": "Google News",
    "published": "2026-12-08T17:30:28+00:00",
    "seen": "2026-12-08T17:40:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the official gta 6 map is yours for just 99 cents or for free how to claim",
+   "title": "The official 'GTA 6' map is yours for just 99 cents (or for free): How to claim",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rWVlVa2E4UHN5VFBxYWRsQkJNUC1kQkhSNXVQTnhEUk50bnh2RnctMllSRnlXMk1VS2ttOVAwTDRhOFFuZGtsNnQzQV9ZMjlrR0dfbklMRzVLS2ph?oc=5",
+   "outlet": "Mashable",
+   "via": "Google News",
+   "published": "2026-12-08T17:27:21+00:00",
+   "seen": "2026-12-08T18:15:27+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1098,6 +1146,18 @@
    "seen": "2026-12-08T15:19:26+00:00",
    "summary": "",
    "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "gta vi review ps5 dad edition",
+   "title": "GTA VI Review (PS5) – Dad Edition",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MlVoWWVuYkstMTNtVklILTdPSnAwNTNBbDJpdkQ3eDBPeEpfQ3o5Q3ZQMjNxa0tmZHQ2YktUY1RrSHlKVFlfcF9weGREb3pIUjFWSHFaeDBRd2ZNaE9KTUFjR3B3WEpaUkNQVDh1R2hOMERVZHc?oc=5",
+   "outlet": "Mark Ellis Reviews",
+   "via": "Google News",
+   "published": "2026-12-08T15:07:11+00:00",
+   "seen": "2026-12-08T18:15:27+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
