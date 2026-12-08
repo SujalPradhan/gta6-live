@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-08T19:26:00+00:00",
- "started": "2026-12-08T19:25:58+00:00",
+ "updated": "2026-12-08T19:30:57+00:00",
+ "started": "2026-12-08T19:30:53+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 99,
-   "checked": "2026-12-08T19:25:58+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-08T19:30:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-08T19:25:59+00:00"
+   "hits": 39,
+   "checked": "2026-12-08T19:30:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 40,
-   "checked": "2026-12-08T19:25:59+00:00"
+   "checked": "2026-12-08T19:30:54+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T19:25:59+00:00"
+   "checked": "2026-12-08T19:30:55+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T19:26:00+00:00"
+   "checked": "2026-12-08T19:30:55+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T19:26:00+00:00"
+   "checked": "2026-12-08T19:30:55+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T19:26:00+00:00"
+   "checked": "2026-12-08T19:30:55+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T19:26:00+00:00"
+   "checked": "2026-12-08T19:30:55+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T19:26:00+00:00"
+   "checked": "2026-12-08T19:30:56+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-08T19:26:00+00:00"
+   "checked": "2026-12-08T19:30:56+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T19:26:00+00:00"
+   "checked": "2026-12-08T19:30:57+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T19:26:00+00:00"
+   "checked": "2026-12-08T19:30:57+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T19:26:00+00:00"
+   "checked": "2026-12-08T19:30:57+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T19:26:00+00:00"
+   "checked": "2026-12-08T19:30:57+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 is now playable on samsung smart tvs without a console here s how to play what you need",
+   "title": "GTA 6 Is Now Playable on Samsung Smart TVs Without a Console: Here’s How to Play & What You Need",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQUdqcDNnT18tYnRVVnkzUGxUUFJwdVp1V2hsN0tiSUhsZktPdlJCVGpHYVZCLWNaQWJSbjBZM0tBaHZkdUtUZnBPbUJDNzNuQWYtaHJuVlZQaE1iblM3dGpHRXJic2VTQV9JQzhiamRmWFRzNlpEdjRkY1VHTWpqa1Boa3ltRTBUNW93UkRDaFVhZw?oc=5",
+   "outlet": "Just Jared",
+   "via": "Google News",
+   "published": "2026-12-08T19:26:41+00:00",
+   "seen": "2026-12-08T19:30:54+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "here s how much money musicians were offered to have their songs in gta 6",
    "title": "Here’s How Much Money Musicians Were Offered to Have Their Songs in GTA 6",
@@ -532,6 +544,18 @@
    "via": "Google News",
    "published": "2026-12-08T18:00:00+00:00",
    "seen": "2026-12-08T19:21:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 december 8 update 1 0 3 1 930 087 001 full patch notes download size",
+   "title": "GTA 6 December 8 Update (1.0.3.1 / 930.087.001): Full Patch Notes & Download Size",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rX3ZzRzZiLVNRNjN0XzU2U2NkejhjMEtQamFFakFiZVNSY19wRDdhOWxYS210RzBLcUpHSHVHVW5rRzVCY1FqTzc5cDdNVzRESEVtVGxiMWh0bGdxR3VWRDVIbVByZzd5YmozRXV1aFdIUQ?oc=5",
+   "outlet": "theoptimist.news",
+   "via": "Google News",
+   "published": "2026-12-08T17:54:59+00:00",
+   "seen": "2026-12-08T19:30:54+00:00",
    "summary": "",
    "topic": "News",
    "record": false
