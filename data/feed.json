@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T22:17:06+00:00",
- "started": "2026-12-08T22:17:01+00:00",
+ "updated": "2026-12-08T22:22:06+00:00",
+ "started": "2026-12-08T22:22:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-08T22:17:02+00:00"
+   "hits": 99,
+   "checked": "2026-12-08T22:22:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-12-08T22:17:02+00:00"
+   "checked": "2026-12-08T22:22:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2026-12-08T22:17:03+00:00"
+   "hits": 38,
+   "checked": "2026-12-08T22:22:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T22:17:03+00:00"
+   "checked": "2026-12-08T22:22:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T22:17:03+00:00"
+   "checked": "2026-12-08T22:22:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T22:17:04+00:00"
+   "checked": "2026-12-08T22:22:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-08T22:17:04+00:00"
+   "checked": "2026-12-08T22:22:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T22:17:04+00:00"
+   "checked": "2026-12-08T22:22:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T22:17:04+00:00"
+   "checked": "2026-12-08T22:22:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-08T22:17:05+00:00"
+   "checked": "2026-12-08T22:22:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T22:17:05+00:00"
+   "checked": "2026-12-08T22:22:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T22:17:06+00:00"
+   "checked": "2026-12-08T22:22:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T22:17:06+00:00"
+   "checked": "2026-12-08T22:22:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T22:17:06+00:00"
+   "checked": "2026-12-08T22:22:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto vi is now playable on samsung smart tvs",
+   "title": "Grand Theft Auto VI is now playable on Samsung Smart TVs",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFd3SmNmSzYwdWFWZVFEcm5jUWRNcUtScm9Fb2lzYVVQd0hJOXU1ZGVGR0hsaW05alZLS2psVDBTSHE3S1h1WVVnbzBhNmlFb25tdHJTMFE3TU96S090LWlyMDZBbW9xa0l1Yk9sRXM2YXdCaUc3RC1IZUZwOGFkWkFUSFBHOXl4ZWwxRF84NA?oc=5",
+   "outlet": "GamingTrend",
+   "via": "Google News",
+   "published": "2026-12-08T22:19:14+00:00",
+   "seen": "2026-12-08T22:22:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi isn t set in houston but this houstonian found the bayou city all over vice city",
+   "title": "‘GTA VI’ isn’t set in Houston. But this Houstonian found the Bayou City all over Vice City.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNanRseGF2VlhtcWkweHVVaGgxeHVLVm1NU1RUeWMyX1JfNGN5QUxZNllSaE54ZEFQMTZaVDRZS2NJMjlhbHZYX2dZRkFHNVBCbU9KbHdLdUs1Q0RmMkJtRmlLdlpwMmFnMHl2T2dkbzdBdVdvMTFDQ1RkTG5pRGxOZ3FEOTA4QQ?oc=5",
+   "outlet": "Houston Chronicle",
+   "via": "Google News",
+   "published": "2026-12-08T22:18:58+00:00",
+   "seen": "2026-12-08T22:22:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to fix driving in gta 6 for a smoother getaway",
+   "title": "How to Fix Driving In GTA 6 for a Smoother Getaway",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zUWJWcDRNSk94WnYyVENRM2pzRmVsVS1aU0FpTTFDWDJNYUtnT29mNVpKZ2d1NkZHVFk2TTVfMWh6a1lySmFLakloTndBbzhZZHloNzZtaGdydmIwSmJDNVVYLUUzNGEwbnpEc3p4aw?oc=5",
+   "outlet": "Comic Book Resources",
+   "via": "Google News",
+   "published": "2026-12-08T22:17:30+00:00",
+   "seen": "2026-12-08T22:22:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "samsung brings gta vi to gaming hub giving lapsed gamers like me another reason to love my tv",
    "title": "Samsung Brings GTA VI to Gaming Hub, Giving Lapsed Gamers Like Me Another Reason to Love My TV",
