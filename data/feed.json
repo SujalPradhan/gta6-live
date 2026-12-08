@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T06:21:16+00:00",
- "started": "2026-12-08T06:21:13+00:00",
+ "updated": "2026-12-08T06:26:17+00:00",
+ "started": "2026-12-08T06:26:14+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-08T06:21:13+00:00"
+   "checked": "2026-12-08T06:26:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-08T06:21:14+00:00"
+   "checked": "2026-12-08T06:26:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-08T06:21:14+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 48,
+   "checked": "2026-12-08T06:26:15+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T06:21:14+00:00"
+   "checked": "2026-12-08T06:26:16+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T06:21:15+00:00"
+   "checked": "2026-12-08T06:26:16+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T06:21:15+00:00"
+   "checked": "2026-12-08T06:26:16+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-08T06:21:15+00:00"
+   "checked": "2026-12-08T06:26:16+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T06:21:15+00:00"
+   "checked": "2026-12-08T06:26:16+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T06:21:15+00:00"
+   "checked": "2026-12-08T06:26:16+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T06:21:16+00:00"
+   "checked": "2026-12-08T06:26:16+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T06:21:16+00:00"
+   "checked": "2026-12-08T06:26:17+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T06:21:16+00:00"
+   "checked": "2026-12-08T06:26:17+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T06:21:16+00:00"
+   "checked": "2026-12-08T06:26:17+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T06:21:16+00:00"
+   "checked": "2026-12-08T06:26:17+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 is approaching 60 million sales and 5 billion in revenue with ps5 driving 77 of sales",
+   "title": "GTA 6 is approaching 60 million sales and $5 billion in revenue, with PS5 driving 77% of sales",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRDltX1VsS1FuM1Z4RDF1WWZDWExUamhFMkxsZnMwRzNmVWNqM05uOUsxYkhZdEcwU29ZZnlnMFFxOHFCX2ZqcUZEY09DblRpTVh5S0hnMXQzdlRaWEl3MWtPdEVoZGNtd0w1dnY0M1NiYndtVXBDQlplM0oyVXRRZFRyb2Nfb0U0R2VNei1tc2pickY2RTlIdzVDUDhoV2FJUlYxeFN1YklYTHUyQjlkS3I1V0h5blczUW5OVUQzNzhTMGhQc3JOQm8tbHJtbEZzTUxxTFRjTTlPN3VZN1lqMU0xN0R0RDliamx3?oc=5",
+   "outlet": "TweakTown",
+   "via": "Google News",
+   "published": "2026-12-08T06:23:03+00:00",
+   "seen": "2026-12-08T06:26:15+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "gta 6 user score 5 6 10 vs 99 metascore 30fps cap",
    "title": "GTA 6 User Score 5.6/10 vs 99 Metascore: 30FPS Cap",
@@ -222,6 +234,18 @@
    "seen": "2026-12-08T06:06:13+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi advertising",
+   "title": "Grand Theft Auto VI advertising",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb215VDJtTFVIX1lWV016YmV6clJWNzViZ1VVOEhQcERLM2traVJzUjE0TWtvSE9lM3RUYnN2ZlVyQXBFZWdDbHFZUFhEM1RtNXVxRVhldVNYS1F2YklfSXRwbDRKaHk2cjZNZkxmUzBSQnE1YUxsYVJUZDBNNGNFcWpxUVJzRUlaaFk5NTlVZ2RnSFJsMzl2LXZUVW9kLUh2UFg0OV9hVFZGZlh5WF9mN3p3YXRWZkh3cThMUWlPaGFLLVRs?oc=5",
+   "outlet": "The Daily News | Texas' Oldest Newspaper",
+   "via": "Google News",
+   "published": "2026-12-08T05:38:29+00:00",
+   "seen": "2026-12-08T06:26:15+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
