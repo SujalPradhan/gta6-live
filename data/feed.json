@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T15:34:30+00:00",
- "started": "2026-12-08T15:34:27+00:00",
+ "updated": "2026-12-08T15:39:39+00:00",
+ "started": "2026-12-08T15:39:37+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,149 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-08T15:34:28+00:00"
+   "checked": "2026-12-08T15:39:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-08T15:34:28+00:00"
+   "hits": 38,
+   "checked": "2026-12-08T15:39:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-08T15:34:29+00:00"
+   "hits": 39,
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T15:34:29+00:00"
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T15:34:29+00:00"
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T15:34:29+00:00"
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T15:34:29+00:00"
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 9,
-   "checked": "2026-12-08T15:34:29+00:00"
+   "hits": 10,
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T15:34:30+00:00"
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-08T15:34:30+00:00"
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T15:34:30+00:00"
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T15:34:30+00:00"
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T15:34:30+00:00"
+   "checked": "2026-12-08T15:39:39+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T15:34:30+00:00"
+   "checked": "2026-12-08T15:39:39+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s unofficial pc port is now running on handhelds despite take two s clampdown",
+   "title": "GTA 6’s unofficial PC port is now running on handhelds despite Take-Two’s clampdown",
+   "link": "https://www.dexerto.com/gta/gta-6s-unofficial-pc-port-is-now-running-on-handhelds-despite-take-twos-clampdown-3434973/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-08T15:38:18+00:00",
+   "seen": "2026-12-08T15:39:39+00:00",
+   "summary": "Unofficial PC ports for GTA 6 have been shown running on handheld devices with SteamOS and Windows, even though there have been clampdowns from Take-Two.",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "twitch releases 2026 recap highlighting gta vi streaming records",
+   "title": "Twitch Releases 2026 Recap Highlighting GTA VI Streaming Records",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZHVpUGZIN0d0eU12UDBuNkpHQ3pwVlhzQ0hkcnBvcWl0Y1VMNzN3T3RIRmNKdVVPQlJrTkV6NGlkMjFuR3FDc2lqUjBTREt1bUdaYnB0d1MyOHM?oc=5",
+   "outlet": "cwibc.co.id",
+   "via": "Google News",
+   "published": "2026-12-08T15:33:11+00:00",
+   "seen": "2026-12-08T15:39:38+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": true
+  },
+  {
+   "id": "research shows grand theft auto vi impacted nfl viewership",
+   "title": "Research shows Grand Theft Auto VI impacted NFL viewership",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XcFNmdVZNX3pfRnVrQ0UzMEhKNUtvSzJMWmRpLVdzRVhPbHd2Y2lyVDFObGVJcFBMTF9KVFBpNGZWd2lJdHVHRlJNcG9TQ1BKVFNQRlFfVmFvanpRUWdIU0hKdWNTRXd6RGktNHEzWDIxQk45eHlGWHZBWQ?oc=5",
+   "outlet": "Awful Announcing",
+   "via": "Google News",
+   "published": "2026-12-08T15:32:52+00:00",
+   "seen": "2026-12-08T15:39:38+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "how to get dye pack jammer in gta 6 location guide",
+   "title": "How to Get Dye Pack Jammer in GTA 6—Location Guide",
+   "link": "https://insider-gaming.com/dye-pack-jammer-gta-6/",
+   "outlet": "Insider Gaming",
+   "via": "Insider Gaming",
+   "published": "2026-12-08T15:32:45+00:00",
+   "seen": "2026-12-08T15:39:39+00:00",
+   "summary": "Getting the Dye Pack Jammer in GTA 6 is a safe road to bigger money hauls and more cash for Jason and Lucia in Vice City. The post How to Get Dye Pack Jammer in GTA 6—Location Guide appeared first on Insider Gaming .",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "playing gta vi as a miamian made me feel insane",
    "title": "Playing \"GTA VI\" as a Miamian made me feel insane",
@@ -161,6 +209,18 @@
    "published": "2026-12-08T15:22:08+00:00",
    "seen": "2026-12-08T15:24:29+00:00",
    "summary": "A girlfriend has created a web app to get her boyfriend to do everyday errands by presenting them as GTA 6-style missions. The post Girlfriend Creates GTA 6 Mission App to Send Her Boyfriend on Real Chores appeared first on Insider Gaming .",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi releases fourth patch to improve quality of life for video game",
+   "title": "‘Grand Theft Auto VI’ releases fourth patch to improve quality of life for video game",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNazBmRFJpUW9OeXdRcUpHdF9TRFVvQ0tqVGZ4NHBPczB3T3ROenNDNVRTY3NmQlJBTE51TW5QTFkxdmFKWjJTQnZqcUhRckNENU4zSkxMSF9ja3B1ZklnLVNJM1JxOTNnSC0tRXdob2dQdk1RaHNTSlc1VGVvNjhkOW1ISTRrODd4UHpOR0dnaWRVNWZsSDN6akM3dGdKaEhxTjEwWGg2ZzlHZ1VtZUR6bERLcnJKaEhh?oc=5",
+   "outlet": "Washington Times",
+   "via": "Google News",
+   "published": "2026-12-08T15:19:18+00:00",
+   "seen": "2026-12-08T15:39:38+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
