@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T13:48:50+00:00",
- "started": "2026-12-08T13:48:46+00:00",
+ "updated": "2026-12-08T13:53:51+00:00",
+ "started": "2026-12-08T13:53:48+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-08T13:48:46+00:00"
+   "checked": "2026-12-08T13:53:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-08T13:48:47+00:00"
+   "checked": "2026-12-08T13:53:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-08T13:48:47+00:00"
+   "checked": "2026-12-08T13:53:49+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-08T13:48:48+00:00"
+   "checked": "2026-12-08T13:53:49+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-08T13:48:48+00:00"
+   "checked": "2026-12-08T13:53:49+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-08T13:48:48+00:00"
+   "checked": "2026-12-08T13:53:50+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-08T13:48:49+00:00"
+   "checked": "2026-12-08T13:53:50+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-08T13:48:49+00:00"
+   "checked": "2026-12-08T13:53:50+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-08T13:48:49+00:00"
+   "checked": "2026-12-08T13:53:50+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-08T13:48:49+00:00"
+   "checked": "2026-12-08T13:53:51+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-08T13:48:50+00:00"
+   "checked": "2026-12-08T13:53:51+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-08T13:48:50+00:00"
+   "checked": "2026-12-08T13:53:51+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-08T13:48:50+00:00"
+   "checked": "2026-12-08T13:53:51+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-08T13:48:50+00:00"
+   "checked": "2026-12-08T13:53:51+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 bravado gauntlet hellfire vehicle location",
+   "title": "GTA 6: Bravado Gauntlet Hellfire vehicle location",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-bravado-gauntlet-hellfire-vehicle-location/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-12-08T13:52:03+00:00",
+   "seen": "2026-12-08T13:53:49+00:00",
+   "summary": "Where to find the Bravado Gauntlet Hellfire Muscle car in Grand Theft Auto 6",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "does gta 6 have a post credits cutscene credits length future of gta 6 explained",
    "title": "Does GTA 6 Have A Post-Credits Cutscene? Credits Length & Future of GTA 6, Explained",
@@ -462,6 +474,18 @@
    "seen": "2026-12-08T12:43:20+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "best ways to make money in gta 6 in chapter 1 2 3 and late game",
+   "title": "Best ways to make money in GTA 6 in Chapter 1, 2, 3 and late game",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ySnFoQnJEU21iaE5UTmxlc2RCcUVEdXFtc1dHU1ZkenN2eU1sVnBrbGdkR1paTTVkcFVHSnJlSHpwTG1KNnRfRnJKT0l6bzh1M20ybkk1cHdOeUJPN2ZxQUJn?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-08T12:34:50+00:00",
+   "seen": "2026-12-08T13:53:48+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
