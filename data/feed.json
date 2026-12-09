@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T13:27:33+00:00",
- "started": "2026-12-09T13:27:29+00:00",
+ "updated": "2026-12-09T13:32:39+00:00",
+ "started": "2026-12-09T13:32:32+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T13:27:29+00:00"
+   "checked": "2026-12-09T13:32:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-09T13:27:30+00:00"
+   "hits": 40,
+   "checked": "2026-12-09T13:32:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 35,
-   "checked": "2026-12-09T13:27:30+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-09T13:32:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T13:27:31+00:00"
+   "checked": "2026-12-09T13:32:34+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T13:27:31+00:00"
+   "checked": "2026-12-09T13:32:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T13:27:31+00:00"
+   "checked": "2026-12-09T13:32:37+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 9,
-   "checked": "2026-12-09T13:27:31+00:00"
+   "hits": 8,
+   "checked": "2026-12-09T13:32:37+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 8,
-   "checked": "2026-12-09T13:27:32+00:00"
+   "hits": 7,
+   "checked": "2026-12-09T13:32:37+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T13:27:32+00:00"
+   "checked": "2026-12-09T13:32:38+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T13:27:32+00:00"
+   "checked": "2026-12-09T13:32:38+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T13:27:33+00:00"
+   "checked": "2026-12-09T13:32:38+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T13:27:33+00:00"
+   "checked": "2026-12-09T13:32:38+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T13:27:33+00:00"
+   "checked": "2026-12-09T13:32:39+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T13:27:33+00:00"
+   "checked": "2026-12-09T13:32:39+00:00"
   }
  },
  "items": [
+  {
+   "id": "inde navarrette spent the night playing gta 6 to relax before golden globes nominations",
+   "title": "Inde Navarrette spent the night playing ‘GTA 6’ to relax before Golden Globes nominations",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTJRMHRjZFhObmZfWW1iQmZ5X1RaeFBoVTFEb3BHNnlqam5vaXFpUlNUSnBweGROQ3RXcmpteG9QTElUbWFjeWFvUEt0UmEtZ2hxOFNKblZ4eWRLMDhrZ0NKVnA3MkdNdWFndFhQamlVNlBBVU4yeWlqOUpIQW1XV2JiUWpsVkFfSmVQcG02RHItVV9YMVNVZTdZbElfRWU2aEhwZ2NjTlUzdEJKdEkwRlVyOVJSSl9WSlhpTnpSTk9xTW8tVXRscWwzeEs?oc=5",
+   "outlet": "NME",
+   "via": "Google News",
+   "published": "2026-12-09T13:25:20+00:00",
+   "seen": "2026-12-09T13:32:32+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi runs on a laptop with a graphics card geforce rtx 3060 6 gb",
+   "title": "Grand Theft Auto VI runs on a laptop with a graphics card GeForce RTX 3060 6 GB",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN282SkEySXpFOVZMcjUzZlhNdXphYlphcV9kT1BuLWZicjV6MDhmWElxbkk0UjhOM1BWUGpfN1hLSTBrNVUwSGlxeWw0eUVpY01Ka1hDbFVyeWhmQVFCMFFIcW9GVjNNT3V3VnNIdVBaVnpzVWRWYmtBaGVtS25BcFpxbzZnSGlPb21feVR4V0kzQkxFY3BjZWpmdGpfbjRYR3gzdEZlM1lwd3I4cnZv?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-09T13:22:52+00:00",
+   "seen": "2026-12-09T13:32:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how to find and complete the mario luigi easter egg in gta 6 free caps reward",
    "title": "How to Find and Complete the Mario & Luigi Easter Egg in GTA 6—Free Caps Reward",
@@ -112,6 +136,30 @@
    "via": "Google News",
    "published": "2026-12-09T13:21:13+00:00",
    "seen": "2026-12-09T13:27:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 vs nfl why one of gaming s biggest releases may have stolen football s thanksgiving audience",
+   "title": "GTA 6 vs NFL: Why one of gaming's biggest releases may have stolen Football's Thanksgiving audience",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTVhtTEFqTksybzNsWS00YUVLNjBKQVpXS0lmNTdPcDFpWkREd3VTekpTZjZxVFEzU0kzNW03UkNSLW1lanFhUEE0d2h2TXljT0RxeWQzZTZYRGpLWm0zZHlqZEZPakhjVVFRSjlQekNvc293TTdLRzB4NHp3RlVzWDdfMlZxaWJrd3lha2VFd1VMNm9RLUNNMWt4ZFZwcG5kdE5OakZiaEkwZVYtRURCdmR4dEZmNVJsR0dVazNTQ1BBbi03SmtfdENrcEg2WHJRVVJQWEZPVkxiclZkWVZvSktEeElLYjQ2WlZmbENub0NxQk04b3hZcDBoV09fT3lobTZwYtIBigJBVV95cUxNNjhSQk96QW14RDhWLUtCY3FJSHhhaUNsRU8xa1A1eDFIYTdaZjVEWUFtUXJvR1ZuNkZSSFVVZ253WFhQVHVTYVlPeXJkbldvYTR0aEdna2ZvazhULVJmS2dWRVZicHBnT2dqVThEMnRldWViR3liaVhXdFQ0ZEdzZTU2ZGlUMTdNM2tNc05vblB5SE5SRlJHSTl4OWtwS2dJWW4zQk9EOUIzaE5LQUZVcWdWNjAzQXBGNmJJbmliUnRpb3BzZlczVVhmWVRiUmNCclA3ZHhWekllMFVsNFMwUmNoWklEcllYb0prNjJON2QzeHd3TUZUMVlMX1owczl5U0RfNHJ3UnE2UQ?oc=5",
+   "outlet": "The Times of India",
+   "via": "Google News",
+   "published": "2026-12-09T13:12:00+00:00",
+   "seen": "2026-12-09T13:32:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "how to rob bank vaults in gta 6 bank robbery guide",
+   "title": "How to Rob Bank Vaults in GTA 6: Bank Robbery Guide",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XM3pMTXFhZzBSUDU3bUlPXzhrWUktbW4xWEY1S2ZsZGVQejVNekdkMk5DVzR4SWF4bFJ0VVcwM1pybUxHY0ZLdy15T0hQcUx4VURvam8xTnFQUm5ZYzItMV9DVHpVSzZMMDdsdA?oc=5",
+   "outlet": "PlayDayOne",
+   "via": "Google News",
+   "published": "2026-12-09T13:07:09+00:00",
+   "seen": "2026-12-09T13:32:32+00:00",
    "summary": "",
    "topic": "News",
    "record": false
