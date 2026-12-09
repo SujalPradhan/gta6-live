@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T16:23:34+00:00",
- "started": "2026-12-09T16:23:30+00:00",
+ "updated": "2026-12-09T16:28:34+00:00",
+ "started": "2026-12-09T16:28:30+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T16:23:31+00:00"
+   "checked": "2026-12-09T16:28:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-09T16:23:31+00:00"
+   "hits": 41,
+   "checked": "2026-12-09T16:28:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-09T16:23:32+00:00"
+   "hits": 39,
+   "checked": "2026-12-09T16:28:32+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T16:23:32+00:00"
+   "checked": "2026-12-09T16:28:32+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T16:23:32+00:00"
+   "checked": "2026-12-09T16:28:32+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T16:23:32+00:00"
+   "checked": "2026-12-09T16:28:32+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-09T16:23:32+00:00"
+   "checked": "2026-12-09T16:28:33+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-09T16:23:33+00:00"
+   "hits": 6,
+   "checked": "2026-12-09T16:28:33+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-09T16:23:33+00:00"
+   "checked": "2026-12-09T16:28:33+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T16:23:33+00:00"
+   "checked": "2026-12-09T16:28:33+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T16:23:33+00:00"
+   "checked": "2026-12-09T16:28:34+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T16:23:34+00:00"
+   "checked": "2026-12-09T16:28:34+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T16:23:34+00:00"
+   "checked": "2026-12-09T16:28:34+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T16:23:34+00:00"
+   "checked": "2026-12-09T16:28:34+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 has the nba commissioner rethinking basketball broadcasts",
+   "title": "GTA 6 Has the NBA Commissioner Rethinking Basketball Broadcasts",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1NUYnFKVGZqQkxwN0hlZ3pfOGZTT0NjckRGRVdLX1dZZUZHTnVfdnpBNnJ2ZnFDeVZQdVdaWXJzd2lxUDNzT3ZQMmFRbS16TmRFTms5RmxSYVRRQUJjU1VnTnEteWhWQ1hfdmp2Y2dRLUNwdks5TjN2bE5mZHhoX29CVTllOS1JaGxKU0VyM3E4dnlvV0VaYnVEcjZEYm8?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-09T16:20:57+00:00",
+   "seen": "2026-12-09T16:28:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "rockstar knew people would say that s not my gta in response to grand theft auto 6 s relationship",
    "title": "Rockstar knew people would say \"that's not my GTA\" in response to Grand Theft Auto 6's relationship",
@@ -3208,6 +3220,18 @@
    "via": "Google News",
    "published": "2026-12-09T00:30:00+00:00",
    "seen": "2026-12-09T00:37:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "barcelona packed playstations for gta vi downtime on a champions league trip the athletic",
+   "title": "Barcelona packed PlayStations for GTA VI downtime on a Champions League trip - The Athletic",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNanpQZ18tb0dva2Z3WFhQX0htMms5SDh6akZvUlFuZWpLWDlpVGpoamt5NHdQaE1VblRSTHNrWE5MRE9PRjJUNnQ3Mkw3b3BfdXVDRlpGMkZyWnpDNzQ4aGpSLXVuSWlGU1pNdmc5YWlTU2UyYmJkdnpnLTlyQU1pMUNPMGZub2FrUWllMDQtS05oWERDREhIX0Y0ZEM?oc=5",
+   "outlet": "The New York Times",
+   "via": "Google News",
+   "published": "2026-12-09T00:30:00+00:00",
+   "seen": "2026-12-09T16:28:31+00:00",
    "summary": "",
    "topic": "News",
    "record": false
