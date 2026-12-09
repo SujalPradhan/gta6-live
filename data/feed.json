@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T12:12:02+00:00",
- "started": "2026-12-09T12:11:58+00:00",
+ "updated": "2026-12-09T12:17:01+00:00",
+ "started": "2026-12-09T12:16:58+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T12:11:59+00:00"
+   "checked": "2026-12-09T12:16:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-09T12:11:59+00:00"
+   "hits": 40,
+   "checked": "2026-12-09T12:16:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-12-09T12:11:59+00:00"
+   "hits": 37,
+   "checked": "2026-12-09T12:16:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T12:12:00+00:00"
+   "checked": "2026-12-09T12:17:00+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-12-09T12:12:00+00:00"
+   "hits": 5,
+   "checked": "2026-12-09T12:17:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T12:12:00+00:00"
+   "checked": "2026-12-09T12:17:00+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T12:12:01+00:00"
+   "checked": "2026-12-09T12:17:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T12:12:01+00:00"
+   "checked": "2026-12-09T12:17:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T12:12:01+00:00"
+   "checked": "2026-12-09T12:17:00+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-09T12:12:01+00:00"
+   "checked": "2026-12-09T12:17:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T12:12:02+00:00"
+   "checked": "2026-12-09T12:17:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T12:12:02+00:00"
+   "checked": "2026-12-09T12:17:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T12:12:02+00:00"
+   "checked": "2026-12-09T12:17:01+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T12:12:02+00:00"
+   "checked": "2026-12-09T12:17:01+00:00"
   }
  },
  "items": [
@@ -196,6 +196,18 @@
    "via": "Google News",
    "published": "2026-12-09T11:44:11+00:00",
    "seen": "2026-12-09T11:56:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "iraq s media regulator bans grand theft auto vi citing harmful digital content",
+   "title": "Iraq's media regulator bans Grand Theft Auto VI citing harmful digital content",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UaHF4a2lUeVA2S1djWVBURVFUYWRLVW11TkQ5T0NocmJjcFEtM2Qzd09XNHVkcGJsX0F2cHExYV9Id2JDM1BybDQzODdBOEtzWUw3WmhTRGRkcmw2RTExeXFFTGIxN0ZycWttVQ?oc=5",
+   "outlet": "The Jerusalem Post",
+   "via": "Google News",
+   "published": "2026-12-09T11:44:05+00:00",
+   "seen": "2026-12-09T12:16:59+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -486,6 +498,18 @@
    "seen": "2026-12-09T10:56:33+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "microsoft launches gta vi cloud streaming on samsung smart tvs no console needed anymore",
+   "title": "Microsoft launches GTA VI cloud streaming on Samsung Smart TVs - no console needed anymore",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOWdHSUkteTVRVUJQQmsyNEpMeW5MQktucWhWeEdkM012OXpwNTJSZG5kQUxqQVA4QjVhckJLZmtOOFNKSmNWSE1qOW9ybHZFNE1DOFB0WFB2Sy1CT0VTTC1lcEU2SklhTldIbjBCZzQzdFgxVFh1ZGRnZy1wOXQtQWlGb3lLSEJJX0FzZkViQ1BqUFdGaDhMTWVPTUdEUGk4dngzSHpwMjcxSExpVzRNYQ?oc=5",
+   "outlet": "dev.ua",
+   "via": "Google News",
+   "published": "2026-12-09T10:40:00+00:00",
+   "seen": "2026-12-09T12:16:59+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
