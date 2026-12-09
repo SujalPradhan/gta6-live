@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T17:33:59+00:00",
- "started": "2026-12-09T17:33:56+00:00",
+ "updated": "2026-12-09T17:38:59+00:00",
+ "started": "2026-12-09T17:38:56+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T17:33:57+00:00"
+   "checked": "2026-12-09T17:38:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-09T17:33:57+00:00"
+   "hits": 43,
+   "checked": "2026-12-09T17:38:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-09T17:33:57+00:00"
+   "checked": "2026-12-09T17:38:57+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T17:33:58+00:00"
+   "checked": "2026-12-09T17:38:57+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T17:33:58+00:00"
+   "checked": "2026-12-09T17:38:57+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T17:33:58+00:00"
+   "checked": "2026-12-09T17:38:58+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-09T17:33:58+00:00"
+   "checked": "2026-12-09T17:38:58+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T17:33:58+00:00"
+   "checked": "2026-12-09T17:38:58+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-09T17:33:58+00:00"
+   "checked": "2026-12-09T17:38:58+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T17:33:59+00:00"
+   "checked": "2026-12-09T17:38:58+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T17:33:59+00:00"
+   "checked": "2026-12-09T17:38:59+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T17:33:59+00:00"
+   "checked": "2026-12-09T17:38:59+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T17:33:59+00:00"
+   "checked": "2026-12-09T17:38:59+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T17:33:59+00:00"
+   "checked": "2026-12-09T17:38:59+00:00"
   }
  },
  "items": [
+  {
+   "id": "ai powered gta vi clones underscore the urgency of rockstar s q1 2027 pc release plans",
+   "title": "AI-powered GTA VI clones underscore the urgency of Rockstar’s Q1 2027 PC release plans",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlpNLWlBeENLOUVMMkx4NlplaUpkMlE5YXMzcXpCRGdES1JTUlV6ckhzLVJONlg4MTNuWDBQUW5YUHBUcUdkTVpobkxNaVVuZEs5elBDNi02ZDBpbkFaZmNMZkl4WFlaZkVJRnlhRzYtU29DUUtNbHBaZGViMUtwek1MbWIwSml0cjJYOTduU3lEb2tjZTEwc3l1Z0J3cUhhQTM0TjBDY190bFVL?oc=5",
+   "outlet": "GamesBeat",
+   "via": "Google News",
+   "published": "2026-12-09T17:33:47+00:00",
+   "seen": "2026-12-09T17:38:56+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "gta 6 the end of the road walkthrough",
    "title": "GTA 6 The End of the Road walkthrough",
@@ -823,6 +835,18 @@
    "summary": "From Resident Evil Veronica to GTA 6, I'm making 10 predictions for The Game Awards 2026 to help you know what to look out for",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "gta vi brings down nfl viewership as fans turn away from chiefs bills more primetime games",
+   "title": "GTA VI Brings Down NFL Viewership as Fans Turn Away From Chiefs, Bills & More Primetime Games",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYTVXNy04enZHNFlEbHdiczItTXhueUZRMkEzakFSS25GaW9tRDFqcy1ueld5alVZNnNnMC1Hd09SWFBlUjljZzJiLVV5SEhlTFlodUZ1YVVNREJkdTVBbmFsZy1wSDRFdnBjV3EwZ0FmNU9wWVlXZmVwbkw4Ulk3bW41T3VvMGR4Rm95cTZqdUVVWnc2RXZVUjNlbWxlaXBLSWNzYlZpbmFsWUhBYWg2aTNCVHBjOFMtcG9xNlZXMkk2NGFja25Ja0R4bVdKN0VxUk9Tc1lDNVowS1E2ZDF1Y2VLLWZnQzNGMWtCS0d0WmQ?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2026-12-09T14:57:50+00:00",
+   "seen": "2026-12-09T17:38:56+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
   },
   {
    "id": "gta 6 trading cards what s in a box",
