@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T21:05:18+00:00",
- "started": "2026-12-09T21:05:14+00:00",
+ "updated": "2026-12-09T21:10:22+00:00",
+ "started": "2026-12-09T21:10:17+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T21:05:15+00:00"
+   "checked": "2026-12-09T21:10:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-09T21:05:15+00:00"
+   "hits": 44,
+   "checked": "2026-12-09T21:10:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-09T21:05:16+00:00"
+   "hits": 38,
+   "checked": "2026-12-09T21:10:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T21:05:16+00:00"
+   "checked": "2026-12-09T21:10:19+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T21:05:16+00:00"
+   "checked": "2026-12-09T21:10:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-09T21:05:17+00:00"
+   "checked": "2026-12-09T21:10:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-09T21:05:17+00:00"
+   "checked": "2026-12-09T21:10:20+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T21:05:17+00:00"
+   "checked": "2026-12-09T21:10:20+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T21:05:17+00:00"
+   "checked": "2026-12-09T21:10:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T21:05:17+00:00"
+   "checked": "2026-12-09T21:10:21+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T21:05:18+00:00"
+   "checked": "2026-12-09T21:10:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T21:05:18+00:00"
+   "checked": "2026-12-09T21:10:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T21:05:18+00:00"
+   "checked": "2026-12-09T21:10:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T21:05:18+00:00"
+   "checked": "2026-12-09T21:10:22+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 reveals hidden serial killer mission in port gellhorn",
+   "title": "GTA 6 Reveals Hidden Serial Killer Mission in Port Gellhorn",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50S1NuRnhBcXo0LTZZOVVkN2M3aXFudlN6RE02aXVKVzl2M1A4ZnI3b0lnS0tHcTFkYXZ0V1pJaVprNVJ3TlJhVnNhMUQ0OWFUdEhFUzVXX1YtQ0Q3YTkzX18wWkhWRWxLWGFaZ0JR?oc=5",
+   "outlet": "Demokratis.co.id",
+   "via": "Google News",
+   "published": "2026-12-09T21:00:00+00:00",
+   "seen": "2026-12-09T21:10:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 online reportedly won t be released until summer 2027 at the earliest",
    "title": "GTA 6 Online Reportedly Won't Be Released Until Summer 2027 at the Earliest",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-09T20:45:37+00:00",
    "seen": "2026-12-09T20:50:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi s expansion of vice city is more successful and faithful than gta v s take on los santos",
+   "title": "Grand Theft Auto VI's Expansion of Vice City is More Successful and Faithful Than GTA V's Take on Los Santos",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM3pLRU44dmd4WHlubFA4MEtpa0NkRHFiWHJoTzhxWndXR3NPS3RyancyTTBKcTZWcU0wenlWVm9ZTlEyakFMdlFyNlRIMHUwVkkyWlpBVXhhSkx4MzUtMHlwa3Vmalo1Wm01RnF5YUlGaG1MWWNPMmk5OHFhQ0VuZWJkTGJRWWd2NkJYVHhacTc1X3hRLWpNVjVqdU5TSjZTV2t5RkJkbUV1YmNZcFBxdHRhMlhaWEdUdEh0aDRFbGFWZkRaR2N6OEFBQlczN2Ztd0JIR2lCbVJFS3RLRDNlb0xTVE9IZ9IB8gFBVV95cUxNSW4zS3d2djhtMDJQNFpXbzNSbUxGa3hJbTNrSXRLRXplNUJKUFgyV3gxSHl0MjZxSVRHQWxGeDkzemR1dHA1M0RadWJ1T3J2SHl2OW5GWm1RS3EtVFMyS3pPN19vN0tpYW50U0hEODZSeUdYUUdHaXVjaE5xQTdQaXVfNDhuLVNscEh5UGxZX1EwOTljTEcxRGd5UUdzSmlBMHZxeEtaa0tiWEpsRzE1TnlQaU00SGg2Y0FXZFYxSzA4NzFQNjd2SjB6UUI4S2pQRnR3YVlWWFVxNlJxY3RXemZ1bmRQLXdYQ0J4aEJhdmZYZw?oc=5",
+   "outlet": "MMORPG.com",
+   "via": "Google News",
+   "published": "2026-12-09T20:45:00+00:00",
+   "seen": "2026-12-09T21:10:18+00:00",
    "summary": "",
    "topic": "News",
    "record": false
