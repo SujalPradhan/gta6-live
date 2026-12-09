@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T09:41:06+00:00",
- "started": "2026-12-09T09:41:03+00:00",
+ "updated": "2026-12-09T09:46:12+00:00",
+ "started": "2026-12-09T09:46:08+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-09T09:41:04+00:00"
+   "checked": "2026-12-09T09:46:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-09T09:41:04+00:00"
+   "checked": "2026-12-09T09:46:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-09T09:41:04+00:00"
+   "checked": "2026-12-09T09:46:09+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T09:41:05+00:00"
+   "checked": "2026-12-09T09:46:09+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T09:41:05+00:00"
+   "checked": "2026-12-09T09:46:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T09:41:05+00:00"
+   "checked": "2026-12-09T09:46:10+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T09:41:05+00:00"
+   "checked": "2026-12-09T09:46:10+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-09T09:41:06+00:00"
+   "checked": "2026-12-09T09:46:10+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T09:41:06+00:00"
+   "checked": "2026-12-09T09:46:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-09T09:41:06+00:00"
+   "checked": "2026-12-09T09:46:11+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T09:41:06+00:00"
+   "checked": "2026-12-09T09:46:11+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T09:41:06+00:00"
+   "checked": "2026-12-09T09:46:11+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T09:41:06+00:00"
+   "checked": "2026-12-09T09:46:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T09:41:06+00:00"
+   "checked": "2026-12-09T09:46:12+00:00"
   }
  },
  "items": [
@@ -113,6 +113,18 @@
    "published": "2026-12-09T09:40:07+00:00",
    "seen": "2026-12-09T09:41:05+00:00",
    "summary": "Should you shoot Mendez or take his deal in GTA 6? Here's what happens with both choices in Protective Custody and which option leads to the best ending.",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "should you shoot mendez in gta 6",
+   "title": "Should you shoot Mendez in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeHRRVm5FZ3g2ZTFybW1jaVdBRzNSdDNPcTk0cGZsczdKMkN6RWp6YkoxbjBIVDJvUGJOSk14aTFfdlh3a0c3N01WX0E5V21nM3FvNFNTMGUyZkdoMUViOUNWVW91UGp5RDc2NFN6Mk1aR2FDbE5JVktVOUE2NEE1b3ZaaWFZc2Vv?oc=5",
+   "outlet": "Video Games Chronicle",
+   "via": "Google News",
+   "published": "2026-12-09T09:40:07+00:00",
+   "seen": "2026-12-09T09:46:08+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
@@ -148,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-09T09:30:01+00:00",
    "seen": "2026-12-09T09:31:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "boyfriend obsessed with gta 6 this woman has found a way to make him run her errands",
+   "title": "Boyfriend obsessed with GTA 6? This woman has found a way to make him run her errands",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeVY1dC1hLWtlVmJ5M1BuMFZvZTQ3UVp6TTkxeFpwRDVaUUZQQ3k4dmVCOUxvZUEyZGxUUlgwRUlkWHkxRVdwbmVvRV9KbWlGNzJQb09Da3dVd25sZ2lIVWt5N0lWaEQ4UWlVZjZQazMtQ09VN3Yzb20zU2w5WTZOUTIySS1Md3F0ME1CcmlrMGF0VzMwdXM1aHZaeHdxdlgtekRXM0NoZlR4VmN6eDhkNW5nYWRTTkROVnJGM1RiYXNDdnpPQ21OWU5qY1RTeDFH0gHeAUFVX3lxTFBjMFZyY3cwQ3g1WGxTQzZUSV9Rbi02ZWRzX2ZNemNqUkZGUll2V3RXTGV5dHdqaHI3NHc3MURYOFV2TmJfMlN0S05BNmFrbTlUSS1nb1pWeEs4Z2Y0cE85MlBJbUFKaWtpQUdWd0JJMUhlbldSYnBWUGw0QmxMWEpSV2JaUWZfVTNGbXRRZU16NDlHdFZrdXBPaVZzUlZqNGJ1VVVRTzJRV1JpbExNZU9MY0FmcVRzZTgwd2hGWUNyLWZidmx6UktaUGJkaDZqM2JiT2dpd3RzQWZvOEhqdw?oc=5",
+   "outlet": "IndulgExpress",
+   "via": "Google News",
+   "published": "2026-12-09T09:27:59+00:00",
+   "seen": "2026-12-09T09:46:08+00:00",
    "summary": "",
    "topic": "News",
    "record": false
