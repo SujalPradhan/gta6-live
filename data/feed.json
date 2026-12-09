@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T01:53:20+00:00",
- "started": "2026-12-09T01:53:16+00:00",
+ "updated": "2026-12-09T01:58:28+00:00",
+ "started": "2026-12-09T01:58:25+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-09T01:53:17+00:00"
+   "hits": 100,
+   "checked": "2026-12-09T01:58:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-09T01:53:17+00:00"
+   "hits": 40,
+   "checked": "2026-12-09T01:58:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 35,
-   "checked": "2026-12-09T01:53:18+00:00"
+   "hits": 36,
+   "checked": "2026-12-09T01:58:26+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T01:53:18+00:00"
+   "checked": "2026-12-09T01:58:27+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T01:53:18+00:00"
+   "checked": "2026-12-09T01:58:27+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T01:53:18+00:00"
+   "checked": "2026-12-09T01:58:27+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T01:53:19+00:00"
+   "checked": "2026-12-09T01:58:27+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-09T01:53:19+00:00"
+   "checked": "2026-12-09T01:58:27+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T01:53:19+00:00"
+   "checked": "2026-12-09T01:58:27+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-09T01:53:19+00:00"
+   "checked": "2026-12-09T01:58:28+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T01:53:20+00:00"
+   "checked": "2026-12-09T01:58:28+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T01:53:20+00:00"
+   "checked": "2026-12-09T01:58:28+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T01:53:20+00:00"
+   "checked": "2026-12-09T01:58:28+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T01:53:20+00:00"
+   "checked": "2026-12-09T01:58:28+00:00"
   }
  },
  "items": [
@@ -124,6 +124,30 @@
    "via": "Google News",
    "published": "2026-12-09T01:40:26+00:00",
    "seen": "2026-12-09T01:43:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 can now be played without owning a ps5 or xbox here s how",
+   "title": "GTA 6 Can Now Be Played Without Owning a PS5 or Xbox – Here’s How",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVNMFVidDhZeUVZcWc3d3JGdW5sUk5JVUY5d2NfU0FsRFBhT1g0QVFCeVNWdWk3cnRHM2RpeE81SFpJa2ZUdG5kOGJlOUExUnkxVnhtTW1DOE85cHFLdTdBMTlrOGRnUnlSaGtDVHFYTmg2bzFPbkxwNnQyaUN2ejk3QWg1UkVRSE5QMmV2UkFXMXUyZFpITDJRQmV0Zw?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-09T01:36:26+00:00",
+   "seen": "2026-12-09T01:58:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find the red hulk in gta 6",
+   "title": "Where to Find the Red Hulk in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MRW9uQy1NZlVNWkl2c0tpcWdUY3Y2eHhhOVJ1TXhMSDRTTGNabVFqTzRmaV9JUnZRZTJqNU9uZUc0QXdtRHRXaUpJZW9LRE90Zm1lamE0bW5BNGZLbXdqaE9UYWVPXzFRNjNNandrQS15THc?oc=5",
+   "outlet": "VULKK",
+   "via": "Google News",
+   "published": "2026-12-09T01:35:16+00:00",
+   "seen": "2026-12-09T01:58:26+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -388,6 +412,18 @@
    "via": "Google News",
    "published": "2026-12-08T23:39:00+00:00",
    "seen": "2026-12-08T23:47:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 y hotel tablet free fast travel shortcut",
+   "title": "GTA 6 Y Hotel Tablet: Free Fast Travel Shortcut",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jQzhtSktfN1JyNmlEd3NjMUk4MEU1bW12WGl1X01QTU5EamVkakFSTWZtaWg0NUZ3QTFNcnlYak9pMV82aGF4VVFkQmZSRFRNNk9NM1czSG51bzA0cGNIR2NWX2Z5cTYtdEc1ZEZLY1RES0FNSWpoVExR?oc=5",
+   "outlet": "destroy all fanboys!",
+   "via": "Google News",
+   "published": "2026-12-08T23:35:44+00:00",
+   "seen": "2026-12-09T01:58:26+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1317,6 +1353,18 @@
    "record": false
   },
   {
+   "id": "gta 6 reportedly accomplished something very rare it got americans to turn off the nfl on thanksgiving",
+   "title": "'GTA 6' Reportedly Accomplished Something Very Rare: It Got Americans To Turn Off The NFL On Thanksgiving",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWnpsVU1QLWViOFFWRzZwQkk0dko0Q0lQUnhVcFFXRnZSTGRyNUM0SzItaWRoLUgxY0Rnb2dBTllOSU84a1pfSDhwRkEySy1HQ3JmaVVSMnFydnVVeGxGRHUydWlpZU4wQVJWOFF2a3NoX19RUDdBM1B2WThSb3ZIX0ZLalhKOWFr?oc=5",
+   "outlet": "BroBible",
+   "via": "Google News",
+   "published": "2026-12-08T19:02:40+00:00",
+   "seen": "2026-12-09T01:58:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "grand theft auto vi for pc may be officially announced on december 10 at the game awards 2026",
    "title": "Grand Theft Auto VI for PC may be officially announced on December 10 at The Game Awards 2026.",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMnlSTDAyalQ0RUxsOHJXUkp3TE84WkNjWHVOeXBEVi1XUUcyemVORkJISnBFbklJMm1KRGZnZzVZZkJlcmRha0pZdUhFNE82RW81WGZPQndZNVVHNnVoVVZBMUdQWHZGeG5kRGdKbHU2MnU0SDR5RlVuMEVjeUlDbUltZFRWQ0pUcjhFMjVyZHNqWF9SS291YktXZHRPd1VQY0JWb3lVM2dkcTZOMDdTakppTHNnRTZIcFF0eFJSRTZ3aWs?oc=5",
@@ -1516,6 +1564,18 @@
    "via": "Google News",
    "published": "2026-12-08T18:40:14+00:00",
    "seen": "2026-12-08T19:05:45+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "you can now play gta 6 on samsung smart tvs without a console here s how",
+   "title": "You can now play GTA 6 on Samsung Smart TVs without a console, here's how",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc3E0VHE0aU81d1hWLXZUdFZScUFXa0VRaUE1bFRMQVBHczBSczI5UjM4UDR2Rnhrb2tXVVJaQkxtMnIwMGRUY1dOd0UyVC1HM2NpeXp1a0Z4Qm9aX2NmN051R2YwSUNKMXFXOFdIVDJvYUVUNmFudEJ0SDdYMkUwdlZGUmZtMUtpZFNocjdTM0RuUVBQLXVwRDEzSE03NjZHN2c?oc=5",
+   "outlet": "Neowin",
+   "via": "Google News",
+   "published": "2026-12-08T18:40:02+00:00",
+   "seen": "2026-12-09T01:58:26+00:00",
    "summary": "",
    "topic": "News",
    "record": false
