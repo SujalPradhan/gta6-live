@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T09:36:06+00:00",
- "started": "2026-12-09T09:36:03+00:00",
+ "updated": "2026-12-09T09:41:06+00:00",
+ "started": "2026-12-09T09:41:03+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-09T09:36:03+00:00"
+   "checked": "2026-12-09T09:41:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-09T09:36:04+00:00"
+   "checked": "2026-12-09T09:41:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-09T09:36:04+00:00"
+   "checked": "2026-12-09T09:41:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T09:36:04+00:00"
+   "checked": "2026-12-09T09:41:05+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-09T09:36:04+00:00"
+   "hits": 8,
+   "checked": "2026-12-09T09:41:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T09:36:04+00:00"
+   "checked": "2026-12-09T09:41:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T09:36:05+00:00"
+   "checked": "2026-12-09T09:41:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-09T09:36:05+00:00"
+   "checked": "2026-12-09T09:41:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T09:36:05+00:00"
+   "checked": "2026-12-09T09:41:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-09T09:36:05+00:00"
+   "checked": "2026-12-09T09:41:06+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T09:36:05+00:00"
+   "checked": "2026-12-09T09:41:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T09:36:05+00:00"
+   "checked": "2026-12-09T09:41:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T09:36:05+00:00"
+   "checked": "2026-12-09T09:41:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T09:36:06+00:00"
+   "checked": "2026-12-09T09:41:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 should you shoot mendez in gta 6",
+   "title": "GTA 6: Should you shoot Mendez in GTA 6?",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-should-you-shoot-mendez-in-gta-6/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-12-09T09:40:07+00:00",
+   "seen": "2026-12-09T09:41:05+00:00",
+   "summary": "Should you shoot Mendez or take his deal in GTA 6? Here's what happens with both choices in Protective Custody and which option leads to the best ending.",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 ps5 vs xbox series x series s 2026 comparison",
+   "title": "GTA 6: PS5 Vs. Xbox Series X & Series S (2026 Comparison)",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OSmFmaGNpcVRYM0c4bGFVLV9Jbno3Q3hLWGV4OVg4by00SlJCUktROFl4eDVjYkVRNFU4QTROdjB6TnMtaWdLVGpnOVRNRTlxWWNzX2FZa05Eekx5SDhtX1BwZkE?oc=5",
+   "outlet": "theoptimist.news",
+   "via": "Google News",
+   "published": "2026-12-09T09:35:01+00:00",
+   "seen": "2026-12-09T09:41:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 stash bag money exploit is patched after 19 days",
    "title": "GTA 6 Stash Bag Money Exploit Is Patched After 19 Days",
@@ -124,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-09T09:30:01+00:00",
    "seen": "2026-12-09T09:31:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 god mode glitch how to become invincible",
+   "title": "GTA 6 God Mode Glitch – How to Become Invincible",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12MERrc0JSeDRnVE9qdGQ2aGNGN2pmOExva1lCRFZ4dzNteXFWTWZSWGsyNWk3S1dlT1NGVFB0RkVZTGZMVTlrSWVFa2JrU3RwYkN2UF9FOGkzTXN0MFd4cDhUZ19qV283RExFVXRKbFBRY3I2LWc?oc=5",
+   "outlet": "PlayDayOne",
+   "via": "Google News",
+   "published": "2026-12-09T09:26:07+00:00",
+   "seen": "2026-12-09T09:41:04+00:00",
    "summary": "",
    "topic": "News",
    "record": false
