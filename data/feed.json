@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T02:58:48+00:00",
- "started": "2026-12-09T02:58:44+00:00",
+ "updated": "2026-12-09T03:03:50+00:00",
+ "started": "2026-12-09T03:03:47+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-09T02:58:45+00:00"
+   "hits": 100,
+   "checked": "2026-12-09T03:03:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-09T02:58:45+00:00"
+   "hits": 42,
+   "checked": "2026-12-09T03:03:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-12-09T02:58:45+00:00"
+   "hits": 35,
+   "checked": "2026-12-09T03:03:48+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T02:58:46+00:00"
+   "checked": "2026-12-09T03:03:49+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T02:58:46+00:00"
+   "checked": "2026-12-09T03:03:49+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T02:58:46+00:00"
+   "checked": "2026-12-09T03:03:49+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T02:58:46+00:00"
+   "checked": "2026-12-09T03:03:49+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-09T02:58:47+00:00"
+   "checked": "2026-12-09T03:03:49+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T02:58:47+00:00"
+   "checked": "2026-12-09T03:03:49+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-09T02:58:47+00:00"
+   "checked": "2026-12-09T03:03:50+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T02:58:47+00:00"
+   "checked": "2026-12-09T03:03:50+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T02:58:48+00:00"
+   "checked": "2026-12-09T03:03:50+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T02:58:48+00:00"
+   "checked": "2026-12-09T03:03:50+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T02:58:48+00:00"
+   "checked": "2026-12-09T03:03:50+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 details that blew our minds",
+   "title": "GTA 6 Details That Blew Our Minds",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XWkVqNHNtZ1VfYURPR05Hc3JrTFMyekFHLThYVkNKbVM0Rm1hWHlSV0xKZ3d5cnN4M29KV0gtYTI1MHRqdmw3Z3JmdkdnMTJJNVN3S0ZXamhreUhMVk1EX2tCMDVEd1Z3bFZaSQ?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-09T02:31:13+00:00",
+   "seen": "2026-12-09T03:03:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how to find and throw the easter egg in gta 6",
    "title": "How to Find and Throw the Easter Egg in GTA 6",
@@ -844,6 +856,18 @@
    "via": "Google News",
    "published": "2026-12-08T20:50:17+00:00",
    "seen": "2026-12-08T21:01:36+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 guide how family savings work",
+   "title": "GTA 6 Guide: How Family Savings Work",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSzBnR1o2Zi1ubDhHTHllWnFubnpidmJlWDZSc0ZnQUV2ZnRKaUlWRjdOdDJ6QThNRmFTTXRsbjk4bk5SU1RHc1RCbFBsZ1NKUzdYcWVwdGRsX3JSeG5XT21uYmN3eFg2bnZRVnY5RlNoWThuYU4zZklIUkY3a3o5OHNOZw?oc=5",
+   "outlet": "games.gg",
+   "via": "Google News",
+   "published": "2026-12-08T20:50:10+00:00",
+   "seen": "2026-12-09T03:03:48+00:00",
    "summary": "",
    "topic": "News",
    "record": false
