@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-09T13:02:20+00:00",
- "started": "2026-12-09T13:02:16+00:00",
+ "updated": "2026-12-09T13:07:19+00:00",
+ "started": "2026-12-09T13:07:15+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-09T13:02:17+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-09T13:07:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-09T13:02:17+00:00"
+   "hits": 39,
+   "checked": "2026-12-09T13:07:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-09T13:02:17+00:00"
+   "checked": "2026-12-09T13:07:17+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T13:02:18+00:00"
+   "checked": "2026-12-09T13:07:17+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T13:02:18+00:00"
+   "checked": "2026-12-09T13:07:17+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T13:02:18+00:00"
+   "checked": "2026-12-09T13:07:17+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-09T13:02:19+00:00"
+   "checked": "2026-12-09T13:07:18+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T13:02:19+00:00"
+   "checked": "2026-12-09T13:07:18+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T13:02:19+00:00"
+   "checked": "2026-12-09T13:07:18+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T13:02:19+00:00"
+   "checked": "2026-12-09T13:07:18+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T13:02:20+00:00"
+   "checked": "2026-12-09T13:07:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T13:02:20+00:00"
+   "checked": "2026-12-09T13:07:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T13:02:20+00:00"
+   "checked": "2026-12-09T13:07:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T13:02:20+00:00"
+   "checked": "2026-12-09T13:07:19+00:00"
   }
  },
  "items": [
+  {
+   "id": "i went to a parents should know before you buy gta 6 talk this weekend",
+   "title": "I Went To A 'Parents Should Know Before You Buy GTA 6' Talk This Weekend",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV2VJeFh3ZVlCaXVEODJTV0M1MmRJR2xDU1k4SEVNZmMyNTlhRlJBUC1fWjd2cGc3YnpZYWlpUVVlR2JEOVpvZTk0TlV3Vzl3a2RqVlM3YndkUXZCVHBoLXJSLVB3dXVpa25semlEQnhUUXZ1TWpHT09XaUpvUlBnNkN6aXZJLVRNV0ppTFhKVEU?oc=5",
+   "outlet": "Kotaku",
+   "via": "Google News",
+   "published": "2026-12-09T13:00:22+00:00",
+   "seen": "2026-12-09T13:07:16+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "can you save karim in gta 6 vcia takedown explained",
+   "title": "Can You Save Karim in GTA 6? VCIA Takedown Explained",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92dElZVnBRYlczWUJ2RmRTRm00MzAyN1QwWHR2QTZ1ZnRKb3ZqQXF3bGFockdJbldfRVpxdkc0VjA3N3RYQjFnb0djeVlkSFJDR0dSTm9jN2JwSXF3ZjRFLUhYaThwNmNpZ3lvUA?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-09T12:55:47+00:00",
+   "seen": "2026-12-09T13:07:16+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
   {
    "id": "xbox reveals way to save hundreds and play gta 6 with no console at all",
    "title": "Xbox reveals way to save hundreds and play GTA 6 with no console at all",
@@ -125,6 +149,18 @@
    "published": "2026-12-09T12:48:04+00:00",
    "seen": "2026-12-09T12:57:15+00:00",
    "summary": "These apparent changes aren't quite as new as you might expect",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "iraq bans grand theft auto vi over harmful content",
+   "title": "Iraq bans Grand Theft Auto VI over 'harmful' content",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjVvQmhPUzZycENYc3BKdlJ5b1A4ckxXRnRlVGhrWW1oWkVfM25rR3dEXzhKQkdkM2lTY3YxS2wwXzdwSG1EQmo2UkE3a0N2UzJIdDV3Z2ZGbjI0SnV0MDVNNm9WS2g5Um5HSFl2M1ZldE92UHJUZUhPTlFPMW1Ua29PWFp2emRZb2Qwb21nR1VDa1pCbVc1UWNFbXlldTDSAbIBQVVfeXFMTlFHY0NYZncxQW9lYVZGVW9KczI4VTRoZkV5WlE0Zl9xY0hvYUliMFE0TTl3WmZZZzJBYXZfOW9PTlJSQ1VuQTFYaVVNdk0zdWJBZ3lMSFlsODZQbHp6THh5UndFNmlIeEo5Ym9VVW9WbGo3VHkyaHlHcmdZdi1MSks2bVVVWVdYUmJiSUx3Wi10bFhkRkR5S3RBcGE5T3h3SzdyQlk1MGJJU0l1V1ZQMUw1QQ?oc=5",
+   "outlet": "Gulf News",
+   "via": "Google News",
+   "published": "2026-12-09T12:46:05+00:00",
+   "seen": "2026-12-09T13:07:16+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
