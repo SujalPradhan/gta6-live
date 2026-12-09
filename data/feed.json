@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T01:08:04+00:00",
- "started": "2026-12-09T01:08:00+00:00",
+ "updated": "2026-12-09T01:13:06+00:00",
+ "started": "2026-12-09T01:13:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-09T01:08:01+00:00"
+   "checked": "2026-12-09T01:13:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 40,
-   "checked": "2026-12-09T01:08:01+00:00"
+   "checked": "2026-12-09T01:13:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-12-09T01:08:02+00:00"
+   "hits": 37,
+   "checked": "2026-12-09T01:13:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T01:08:02+00:00"
+   "checked": "2026-12-09T01:13:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T01:08:02+00:00"
+   "checked": "2026-12-09T01:13:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T01:08:02+00:00"
+   "checked": "2026-12-09T01:13:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T01:08:03+00:00"
+   "checked": "2026-12-09T01:13:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-09T01:08:03+00:00"
+   "checked": "2026-12-09T01:13:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T01:08:03+00:00"
+   "checked": "2026-12-09T01:13:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-09T01:08:03+00:00"
+   "checked": "2026-12-09T01:13:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T01:08:04+00:00"
+   "checked": "2026-12-09T01:13:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T01:08:04+00:00"
+   "checked": "2026-12-09T01:13:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T01:08:04+00:00"
+   "checked": "2026-12-09T01:13:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T01:08:04+00:00"
+   "checked": "2026-12-09T01:13:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 sales after 3 weeks nearly 60 million copies sold us leads by a mile",
+   "title": "GTA 6 Sales After 3 Weeks: Nearly 60 Million Copies Sold, US Leads by a Mile",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDRwS3lUOW9yT2VSeWdFS1RtMXVmN2RQMTJhZVh3dHliWFNQOUg3OUExNHRsbFN0dm1IMFZlTjY0SEZ4bjNJM0U1cDZpbUJrOW1RRFR5VG1GUUlxVmtnX0NtQmIwV3BQeDgzZndYaGdWZEg0bkpBYVJPeUxSNXAyZTJ4blowdE9IaVhqd3g5S1U3MDVEdmNyYUNvOEQ1ZVRSSVlyMkRPTQ?oc=5",
+   "outlet": "Flickonclick",
+   "via": "Google News",
+   "published": "2026-12-09T01:06:12+00:00",
+   "seen": "2026-12-09T01:13:03+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "gta vi archive 5 open questions before 2027 access",
    "title": "GTA VI Archive: 5 Open Questions Before 2027 Access",
@@ -125,6 +137,18 @@
    "published": "2026-12-09T01:00:00+00:00",
    "seen": "2026-12-09T01:03:00+00:00",
    "summary": "They will appreciate this. Lucia appreciates it when you do the little things for her in GTA 6 , but wouldn’t it be nice if your real-life partner went the extra mile as well? Now an industrious – and seemingly neglected – software developer has come up with a solution: the GTA 6 Missions App . Read the full article on pushsquare.com",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "5 best easter eggs in gta 6 ranked",
+   "title": "5 Best Easter Eggs In GTA 6, Ranked",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQcms5alllRy1PbXlnODdxNE0wZERzY1ozelRSc3FvaEhTNnJqc19EQTRGamI5aDlkU0JfTnlqN1VxR0pZVk5BazdHR2JNeFpFOXFHVlpyZmhSc0EtNUh3VlVxX0VZa05CS1E?oc=5",
+   "outlet": "www.svg.com",
+   "via": "Google News",
+   "published": "2026-12-09T01:00:00+00:00",
+   "seen": "2026-12-09T01:13:02+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
