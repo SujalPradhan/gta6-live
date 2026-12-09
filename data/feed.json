@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T17:54:11+00:00",
- "started": "2026-12-09T17:54:08+00:00",
+ "updated": "2026-12-09T17:59:08+00:00",
+ "started": "2026-12-09T17:59:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T17:54:09+00:00"
+   "checked": "2026-12-09T17:59:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-09T17:54:09+00:00"
+   "hits": 43,
+   "checked": "2026-12-09T17:59:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-09T17:54:10+00:00"
+   "hits": 38,
+   "checked": "2026-12-09T17:59:07+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T17:54:10+00:00"
+   "checked": "2026-12-09T17:59:07+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T17:54:10+00:00"
+   "checked": "2026-12-09T17:59:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T17:54:10+00:00"
+   "checked": "2026-12-09T17:59:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-09T17:54:10+00:00"
+   "checked": "2026-12-09T17:59:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T17:54:10+00:00"
+   "checked": "2026-12-09T17:59:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-09T17:54:10+00:00"
+   "checked": "2026-12-09T17:59:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T17:54:10+00:00"
+   "checked": "2026-12-09T17:59:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T17:54:11+00:00"
+   "checked": "2026-12-09T17:59:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T17:54:11+00:00"
+   "checked": "2026-12-09T17:59:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T17:54:11+00:00"
+   "checked": "2026-12-09T17:59:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T17:54:11+00:00"
+   "checked": "2026-12-09T17:59:08+00:00"
   }
  },
  "items": [
@@ -124,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-09T17:51:00+00:00",
    "seen": "2026-12-09T17:54:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s new patch here s what third update since release addresses",
+   "title": "GTA 6’s new patch: Here’s what third update since release addresses",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUW5Eek1ENzZoWWNybTk2YUI5aEdWeXotck84clItLVJQTTc4U2hoSUk1X3g0TXN6N2RKQThtNjBVRG1KcE1GcVRRMldJbmFCRVFKblFvdkljbk8weFlaYWJiU3EwN1FfTkdURHZ4VGZfVjNkUFJwdTV1U05aanRSNjRfNm9oeWwzYVlHb29KcGU2d0xuOE94RWRELV9iS3pnRGczUFJySDBfQVlWQ2xhUGdwemY?oc=5",
+   "outlet": "SILive.com",
+   "via": "Google News",
+   "published": "2026-12-09T17:49:00+00:00",
+   "seen": "2026-12-09T17:59:06+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -196,6 +208,18 @@
    "via": "Google News",
    "published": "2026-12-09T17:22:00+00:00",
    "seen": "2026-12-09T17:33:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "miami pardons pigs named after gta vi characters for noche buena",
+   "title": "Miami pardons pigs named after GTA VI characters for Noche Buena",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNem51Nnd1NllaZ2xVa2pVMW1PelI3cFkyUDFaZVN4X1R5UHlfbm5sd1hYRXVFampiWVo4SVljZmt5Y21RRGtxT1FXX1lXelRTUDhoUDZWSTVWMmxvQVVNcWI3UkE1WGZEUDdGWXE0VTYteWJJSE8tenVQR3FfWHBwWmRzXzVfd2pWWVJxa0RFSFQ2cDZidkFKeWdBd3FfczZwUXdrWkhzOGtiUjhTWThUcFQzVHdXQ0VSaUxr?oc=5",
+   "outlet": "USA Today",
+   "via": "Google News",
+   "published": "2026-12-09T17:17:00+00:00",
+   "seen": "2026-12-09T17:59:06+00:00",
    "summary": "",
    "topic": "News",
    "record": false
