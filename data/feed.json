@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T06:20:00+00:00",
- "started": "2026-12-09T06:19:56+00:00",
+ "updated": "2026-12-09T06:24:52+00:00",
+ "started": "2026-12-09T06:24:49+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-09T06:19:57+00:00"
+   "checked": "2026-12-09T06:24:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-09T06:19:57+00:00"
+   "hits": 40,
+   "checked": "2026-12-09T06:24:50+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-09T06:19:58+00:00"
+   "hits": 37,
+   "checked": "2026-12-09T06:24:50+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T06:19:58+00:00"
+   "checked": "2026-12-09T06:24:50+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T06:19:58+00:00"
+   "checked": "2026-12-09T06:24:50+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T06:19:58+00:00"
+   "checked": "2026-12-09T06:24:51+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T06:19:58+00:00"
+   "checked": "2026-12-09T06:24:51+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-09T06:19:59+00:00"
+   "checked": "2026-12-09T06:24:51+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T06:19:59+00:00"
+   "checked": "2026-12-09T06:24:51+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-09T06:19:59+00:00"
+   "checked": "2026-12-09T06:24:51+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T06:20:00+00:00"
+   "checked": "2026-12-09T06:24:52+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T06:20:00+00:00"
+   "checked": "2026-12-09T06:24:52+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T06:20:00+00:00"
+   "checked": "2026-12-09T06:24:52+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T06:20:00+00:00"
+   "checked": "2026-12-09T06:24:52+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi pc port hits 33 fps on gtx 1080 ti no upscaling",
+   "title": "GTA VI PC Port Hits 33 FPS on GTX 1080 Ti, No Upscaling",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaUlhYjlfTjZzb1BWR3h2dU9fWW16bE5sOUZuTEp5N2R3dWFuWko2VWFESURVTFdkZ2tKTTB4c05PZGtQUlpUYlBTV3BaWWpEaFlxZXo0NU9lLWRkQ1FVTER1U0NsRUFKbVVySmR4TFFIajFNNDhrcnNRX1VDdTdLMUdwWHpwTnNIYlFHNnh3?oc=5",
+   "outlet": "shattered.io",
+   "via": "Google News",
+   "published": "2026-12-09T06:22:55+00:00",
+   "seen": "2026-12-09T06:24:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "grand theft auto vi launched on a tesla s in car screen via pc streaming",
+   "title": "Grand Theft Auto VI launched on a Tesla's in-car screen via PC streaming.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGI2YVNQOGd5R21MbUdXVWNKd0dWeHl3ZTNHX3loLTdCWndHSjNwOXR3aUVkbmFyQk9YZHhzNThEbzRuX3Y2VFh3S1ZPTG9VOWdKelMzZnotUkQyakd5dEEybkltNkw3MElMeUpVTURpUHZPcThaVVNpYTRlcHdPR1YxWHJ4NlhsdjRoZHU0bkt1UDhaZEo0cEZ1dC1EVC1VOGJ1d1lGNlphY0dYdWhUZjBqWGZScHVIZGJlSXd5Si0?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-09T06:21:49+00:00",
+   "seen": "2026-12-09T06:24:49+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
   {
    "id": "61 secret codes in grand theft auto vi only work after the credits and disable saving",
    "title": "61 secret codes in Grand Theft Auto VI only work after the credits and disable saving.",
@@ -138,6 +162,18 @@
    "seen": "2026-12-09T05:39:37+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta vi comes to samsung tvs in india here s how to play without an xbox console cnbc tv18",
+   "title": "GTA VI comes to Samsung TVs in India; here's how to play without an Xbox console - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcW92VFVSdXFLMnMtb0pSTENlMUR5d0gzNnBUMzFfcFBkUmlvQVRHNUczcVpwbDN2RWpMaDZ6TEdKWWlXTC0yb3dMQ2RFY29ybURiTmRqcWs2NUFadDJtUWZFWTU0ZU44dkI0S2U2NHhLQzZLeVFrSUZud1NPY0RyamNWZ0RDT19QUFFEb1ljZlJHVHJzaHM2ZG41X2xGSkhfaHVMR08tLVRmdDFoSEF1cEN3SXJRemVj?oc=5",
+   "outlet": "LinkedIn",
+   "via": "Google News",
+   "published": "2026-12-09T05:26:04+00:00",
+   "seen": "2026-12-09T06:24:49+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
