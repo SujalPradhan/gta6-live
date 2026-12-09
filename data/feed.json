@@ -1,106 +1,106 @@
 {
- "updated": "2026-12-09T10:41:33+00:00",
- "started": "2026-12-09T10:41:31+00:00",
+ "updated": "2026-12-09T10:46:29+00:00",
+ "started": "2026-12-09T10:46:26+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-09T10:41:31+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-09T10:46:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-09T10:41:31+00:00"
+   "checked": "2026-12-09T10:46:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-09T10:41:32+00:00"
+   "checked": "2026-12-09T10:46:28+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T10:41:32+00:00"
+   "checked": "2026-12-09T10:46:28+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T10:41:32+00:00"
+   "checked": "2026-12-09T10:46:28+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T10:41:32+00:00"
+   "checked": "2026-12-09T10:46:28+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T10:41:32+00:00"
+   "checked": "2026-12-09T10:46:28+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-09T10:41:32+00:00"
+   "checked": "2026-12-09T10:46:29+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T10:41:32+00:00"
+   "checked": "2026-12-09T10:46:29+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-09T10:41:33+00:00"
+   "checked": "2026-12-09T10:46:29+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T10:41:33+00:00"
+   "checked": "2026-12-09T10:46:29+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T10:41:33+00:00"
+   "checked": "2026-12-09T10:46:29+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T10:41:33+00:00"
+   "checked": "2026-12-09T10:46:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T10:41:33+00:00"
+   "checked": "2026-12-09T10:46:29+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-09T10:34:39+00:00",
    "seen": "2026-12-09T10:36:23+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi download surge exposes broadband network bottlenecks youfibre reports",
+   "title": "GTA VI download surge exposes broadband network bottlenecks, YouFibre reports",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUZKbV9jVXptWjVtYmpkai1CSXVHTURzTmI3TnFEOHJOeWFNOGlpMnU3QTVxVDhVQjVLSUFWNkRwbk5GMzVMV3o4MmR2OFpBanRlMnNnajdVTnp6RUgxMFBfVmxBM1ozME82OEw4dXNhTDVvb0hqM2szR0MzUEkwUWxZUFRfcUdPdXZ4SG1SVzc2S1N3QlYwanZOX2RuWE02N3piTm9oT1p3eXpqZUVyVDZOWWJmMXhyT0NYV0FZdHprTlZ3YVNiM19B?oc=5",
+   "outlet": "IOT Insider",
+   "via": "Google News",
+   "published": "2026-12-09T10:30:50+00:00",
+   "seen": "2026-12-09T10:46:27+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -136,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-09T10:23:46+00:00",
    "seen": "2026-12-09T10:26:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi could still drop to 30 fps on high end pc hardware due to asset decompression as fast open world travel risks hammering ",
+   "title": "Grand Theft Auto VI Could Still Drop To 30 FPS On High-End PC Hardware Due To Asset Decompression, As Fast Open-World Travel Risks Hammering CPU Threads",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUN3dTMzZTVCVENhV0lqdXJwb2s4bnRRU2w3TEROU3RkcE55N0ZsaGJKRmE1cTVFMDRkaVRCNzdlcnZfWVktX205cHJoclFQdF8wMXF3UnY3WkU4d2NNaWdFYUprMjlIMTNaaEZiZnFPM2xOYmVOVnIycExXZ1c5QTFfV0lNM1pOR293ZThB0gGTAUFVX3lxTE9SU2M0RUdBb25lNWFEdHlkYjhsWFFveXBGZ2ZnYkNNenlRRWU1SThJZzFHZmNSbGlLamo3X2RfWXFMbTA4OUx2RTFOS3I1WVVlVFRFUnNVZDNDc1daYmU0anlHVDZ2cTk5N2dlRHBzbDlrb0RFeXhNc2NCLW9uMTFmd08xUUZxOWEtekRvb1IxaFRQSQ?oc=5",
+   "outlet": "Wccftech",
+   "via": "Google News",
+   "published": "2026-12-09T10:23:43+00:00",
+   "seen": "2026-12-09T10:46:27+00:00",
    "summary": "",
    "topic": "News",
    "record": false
