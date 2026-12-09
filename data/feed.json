@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T15:18:10+00:00",
- "started": "2026-12-09T15:18:07+00:00",
+ "updated": "2026-12-09T15:23:20+00:00",
+ "started": "2026-12-09T15:23:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T15:18:07+00:00"
+   "checked": "2026-12-09T15:23:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-09T15:18:08+00:00"
+   "hits": 42,
+   "checked": "2026-12-09T15:23:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2026-12-09T15:18:08+00:00"
+   "hits": 38,
+   "checked": "2026-12-09T15:23:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T15:18:08+00:00"
+   "checked": "2026-12-09T15:23:19+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T15:18:08+00:00"
+   "checked": "2026-12-09T15:23:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T15:18:09+00:00"
+   "checked": "2026-12-09T15:23:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 9,
-   "checked": "2026-12-09T15:18:09+00:00"
+   "hits": 8,
+   "checked": "2026-12-09T15:23:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T15:18:09+00:00"
+   "checked": "2026-12-09T15:23:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-09T15:18:09+00:00"
+   "checked": "2026-12-09T15:23:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T15:18:09+00:00"
+   "checked": "2026-12-09T15:23:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T15:18:09+00:00"
+   "checked": "2026-12-09T15:23:20+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T15:18:10+00:00"
+   "checked": "2026-12-09T15:23:20+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T15:18:10+00:00"
+   "checked": "2026-12-09T15:23:20+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T15:18:10+00:00"
+   "checked": "2026-12-09T15:23:20+00:00"
   }
  },
  "items": [
+  {
+   "id": "adam silver addresses grand theft auto vi impact on nba as new video game sets records",
+   "title": "Adam Silver Addresses Grand Theft Auto VI Impact on NBA as New Video Game Sets Records",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMzJFeTVDaTJDQ3RtUlMwZkRTemQxN2hZN3BHWHhRaVRDbnJOcGFNNVRXakFiUGhyeGdFUnNyOTdoQWxGdXFHTTYwUGpXempHMUdhWjR4RGVBUGlmNTRlYXktbWdGVzUwZ0YxTDBQbVJxTzdBdW1JYjNrUGt2VTBQQ25ZMThMa3VjeU5sQ0sxUklrWVJBWmNOZjJfSHQ2NnJPY1FmNU1QOURTc2R3cWx2T0tkQ2x0ODJKcUxOVGYzV2tvdmc?oc=5",
+   "outlet": "Bleacher Report",
+   "via": "Google News",
+   "published": "2026-12-09T15:18:34+00:00",
+   "seen": "2026-12-09T15:23:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 zelda ocarina of time and football manager 27 debut on the german charts for november 2026",
+   "title": "GTA 6, Zelda: Ocarina of Time, and Football Manager 27 Debut on the German Charts for November 2026",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PaTFTM0g4NHAwWkdIQVBuWHBzSU5MZGVwWDFVZk5tc3pOMnVnRG1rN3kxdE0wbE90dnY3T090aUg0VFpSYi1nNF9hRmNEOUFaYm85Ql9Jd2ZFdTNMT1RmVEdhdzlZUG1CSWd0SnY5VFNIYkZkY0RHWnNB?oc=5",
+   "outlet": "VGChartz",
+   "via": "Google News",
+   "published": "2026-12-09T15:15:51+00:00",
+   "seen": "2026-12-09T15:23:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why the vapid sandking is the all in one truck you need in gta vi",
+   "title": "Why The Vapid Sandking Is The All-In-One Truck You Need In GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMDBDY2E4ZkxJZVV0TEZhUGkzRFNDZ3lPejV6U3NVaWxvaWhvUUhIMlA2TlpVUzN1WUpCNkVYVk95dEdrcktoTEs2dDB3ZlRWQzJUR1RJVnJfUVNzN3ktTE83ZkoyZUV4UEdydEZJN0ota2FkcGJWVWk4b1VQd0ZqRm9lZVQyei04WXc?oc=5",
+   "outlet": "HotCars",
+   "via": "Google News",
+   "published": "2026-12-09T15:15:15+00:00",
+   "seen": "2026-12-09T15:23:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 s stephen root reflects on being in the biggest game ever and working on it for three years",
    "title": "GTA 6's Stephen Root Reflects On Being In The Biggest Game Ever And Working On It For Three Years",
