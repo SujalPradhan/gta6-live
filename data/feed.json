@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T15:28:17+00:00",
- "started": "2026-12-09T15:28:11+00:00",
+ "updated": "2026-12-09T15:33:18+00:00",
+ "started": "2026-12-09T15:33:13+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T15:28:11+00:00"
+   "checked": "2026-12-09T15:33:14+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-09T15:28:12+00:00"
+   "hits": 40,
+   "checked": "2026-12-09T15:33:14+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-12-09T15:28:12+00:00"
+   "checked": "2026-12-09T15:33:15+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T15:28:12+00:00"
+   "checked": "2026-12-09T15:33:15+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-09T15:28:13+00:00"
+   "hits": 4,
+   "checked": "2026-12-09T15:33:16+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T15:28:15+00:00"
+   "checked": "2026-12-09T15:33:16+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T15:28:16+00:00"
+   "checked": "2026-12-09T15:33:16+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T15:28:16+00:00"
+   "checked": "2026-12-09T15:33:16+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-09T15:28:16+00:00"
+   "checked": "2026-12-09T15:33:17+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T15:28:16+00:00"
+   "checked": "2026-12-09T15:33:17+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T15:28:17+00:00"
+   "checked": "2026-12-09T15:33:18+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T15:28:17+00:00"
+   "checked": "2026-12-09T15:33:18+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T15:28:17+00:00"
+   "checked": "2026-12-09T15:33:18+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T15:28:17+00:00"
+   "checked": "2026-12-09T15:33:18+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 activities master of none trophy and achievement guide",
+   "title": "GTA 6 Activities: Master of None trophy and achievement guide",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-12-09T15:32:59+00:00",
+   "seen": "2026-12-09T15:33:16+00:00",
+   "summary": "Every activity for the Master of None trophy and achievement in Grand Theft Auto 6",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi streaming on samsung smart tvs via xbox cloud gaming",
    "title": "‘Grand Theft Auto VI’ Streaming on Samsung Smart TVs via Xbox Cloud Gaming",
@@ -136,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-09T15:22:39+00:00",
    "seen": "2026-12-09T15:28:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "should you kill or spare kyle in gta 6",
+   "title": "Should you kill or spare Kyle in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GVFZDU1U3bkx6SjVKUkRqdXBvSVdFT183SnRvOXhQOGwzLVd6Yk1NdkFBNFpnQmdJVU9xZlJadlFybWxZZjZsVTRnVHdNekpYSV9GVHNCTkJNc2MyNXBmZ1ZhYXZTTGw2YjVlLU1DM0NLenc?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-12-09T15:21:53+00:00",
+   "seen": "2026-12-09T15:33:14+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -256,6 +280,18 @@
    "via": "Google News",
    "published": "2026-12-09T15:00:18+00:00",
    "seen": "2026-12-09T15:08:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "samsung smart tv owners can now play gta 6 without buying an xbox ps5 gaming console",
+   "title": "Samsung Smart TV Owners Can Now Play GTA 6 Without Buying an Xbox, PS5 Gaming Console",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwRmNYVVV5M1kxckRybk11UFhVbGllSzNaR0NqWHdsSlFBUnRtemhwa1VQWmZPakdBYnF0VTRVZVpBN05rMHhTYkRObkVVQUVvR3lCOTlFaEhJVllNUVk0ZDQwajE3TnNzWXVCdEtNUzc3czBsbnNLMnp4RDI?oc=5",
+   "outlet": "www.techtimes.co.uk",
+   "via": "Google News",
+   "published": "2026-12-09T15:00:14+00:00",
+   "seen": "2026-12-09T15:33:15+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -475,6 +511,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 s biggest loser isn t netflix it s disney the prof g pod",
+   "title": "GTA 6's Biggest Loser Isn't Netflix. It's Disney+.｜The Prof G Pod",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EWnRna2U5bFVSNlkzMm1wVHdsSTBjcWtDekpPYjhJb1FMSXdLVlFlYTU0U3NzYXVySE5ma3RQU2JRZEtvMVRkeEtiR0U3Ti1jcjBRam03UlYtOFhjaDBN?oc=5",
+   "outlet": "finance.biggo.com",
+   "via": "Google News",
+   "published": "2026-12-09T14:17:49+00:00",
+   "seen": "2026-12-09T15:33:14+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta 6 saw easter egg where to find and complete the jigsaw challenge",
