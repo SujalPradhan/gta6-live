@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T22:20:45+00:00",
- "started": "2026-12-09T22:20:41+00:00",
+ "updated": "2026-12-09T22:25:47+00:00",
+ "started": "2026-12-09T22:25:43+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T22:20:41+00:00"
+   "checked": "2026-12-09T22:25:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-09T22:20:42+00:00"
+   "hits": 47,
+   "checked": "2026-12-09T22:25:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-09T22:20:42+00:00"
+   "hits": 40,
+   "checked": "2026-12-09T22:25:45+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T22:20:43+00:00"
+   "checked": "2026-12-09T22:25:45+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T22:20:43+00:00"
+   "checked": "2026-12-09T22:25:45+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-09T22:20:43+00:00"
+   "checked": "2026-12-09T22:25:45+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-09T22:20:43+00:00"
+   "checked": "2026-12-09T22:25:46+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T22:20:44+00:00"
+   "checked": "2026-12-09T22:25:46+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T22:20:44+00:00"
+   "checked": "2026-12-09T22:25:46+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T22:20:44+00:00"
+   "checked": "2026-12-09T22:25:46+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T22:20:45+00:00"
+   "checked": "2026-12-09T22:25:47+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T22:20:45+00:00"
+   "checked": "2026-12-09T22:25:47+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T22:20:45+00:00"
+   "checked": "2026-12-09T22:25:47+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T22:20:45+00:00"
+   "checked": "2026-12-09T22:25:47+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar games has delayed the launch of grand theft auto vi online until mid 2027",
+   "title": "Rockstar Games has delayed the launch of Grand Theft Auto VI Online until mid-2027.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaF9SMzVyMXZyN0lDUDlLZHY3SVNzMXJSVWNOQ2F6c0IyZVBOcFNudzBSc0ljczk2a1NCQkNYcnYtQjhIcWJpUENqbGVaemRLZDZZaUpMTl8tcGtGc0F4Vm1aLWI2T2htbWVTSzBEV2x4dDByWTZPb29KVVJPN21OczZGM2JiemtBTHNvSEhoQUlmNEVKai1ackVGMWQtVEtKRERBSXVRajctLVBMYVhkNUMzUQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-09T22:22:06+00:00",
+   "seen": "2026-12-09T22:25:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 christine easter egg where to find stephen king s iconic horror car",
    "title": "GTA 6 Christine Easter Egg – Where to Find Stephen King’s Iconic Horror Car",
@@ -1420,6 +1432,18 @@
    "via": "Google News",
    "published": "2026-12-09T16:27:50+00:00",
    "seen": "2026-12-09T21:55:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how adam silver is using gta 6 as an inspiration to overhaul nba tv broadcasts",
+   "title": "How Adam Silver is using GTA 6 as an inspiration to overhaul NBA TV broadcasts",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejdLSk5PaGJnTXI4dEd4OTdxRFB4cXFUblIzdkd1THFIaGFlSzhLOE9XT1ZmSF91eEQ3UXVpMVdfbHY1cVBKWVhiRlVUT0lZeGc0OHlzR3lPY1pXUG9zWDBnMDctczVZQnNxUXNEdUFKRWtQbFlRRmQxcF9uQmVwTUlpTHRDUkotLUJSNFNHRDBrZGdXTFZPVm9uRTNSaUJ6UEkzN1M5VWd6WXp2cWlYVGIybXhOYm42T2FCRkpn?oc=5",
+   "outlet": "ClutchPoints",
+   "via": "Google News",
+   "published": "2026-12-09T16:27:25+00:00",
+   "seen": "2026-12-09T22:25:44+00:00",
    "summary": "",
    "topic": "News",
    "record": false
