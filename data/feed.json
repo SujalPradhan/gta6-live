@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T20:30:11+00:00",
- "started": "2026-12-09T20:30:08+00:00",
+ "updated": "2026-12-09T20:35:08+00:00",
+ "started": "2026-12-09T20:35:04+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T20:30:09+00:00"
+   "checked": "2026-12-09T20:35:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-09T20:30:09+00:00"
+   "checked": "2026-12-09T20:35:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-09T20:30:10+00:00"
+   "hits": 37,
+   "checked": "2026-12-09T20:35:05+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T20:30:10+00:00"
+   "checked": "2026-12-09T20:35:05+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T20:30:10+00:00"
+   "checked": "2026-12-09T20:35:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-09T20:30:10+00:00"
+   "checked": "2026-12-09T20:35:06+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-09T20:30:10+00:00"
+   "checked": "2026-12-09T20:35:06+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T20:30:10+00:00"
+   "checked": "2026-12-09T20:35:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T20:30:10+00:00"
+   "checked": "2026-12-09T20:35:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T20:30:11+00:00"
+   "checked": "2026-12-09T20:35:07+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T20:30:11+00:00"
+   "checked": "2026-12-09T20:35:07+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T20:30:11+00:00"
+   "checked": "2026-12-09T20:35:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T20:30:11+00:00"
+   "checked": "2026-12-09T20:35:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T20:30:11+00:00"
+   "checked": "2026-12-09T20:35:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 online is reportedly still pretty far away from releasing but that might actually be a good thing",
+   "title": "GTA 6 Online Is Reportedly Still Pretty Far Away from Releasing, but That Might Actually Be a Good Thing",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sclpNemVfamtBWU1UVWphd3pSMWo5dEZET0VVYjk5UXYwWEpHUDNfa0NfcGV6RDJHVnUtSFRwdlJqaktsMk5TZ2NYc0VVTURTZDRKdVlidlN0TjZENkNfXzF3bVRpTW4zaXJrbkJhSlNWYllMV2FkZFo1ZnQ?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-09T20:29:54+00:00",
+   "seen": "2026-12-09T20:35:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how red dead redemption 2 became the proving ground for gta 6",
+   "title": "How Red Dead Redemption 2 Became the Proving Ground for GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU1FTeE1HajBycHJyTURUU2J0c0lCRFRla0Y4MjRNMTR5WF94SzdWUXl5eEYzOTJrcVRISUtYMEYyVXhjUE9IWUxPSDJZUHlnZlYzQS1ac0oyVENfMHhkam93cHNpWFNpYzdHd0VKWEhBSUxEejNQU2d3U3JQMXlfM2ZKRkdmSUNpdWFpWHJ3MWFYQQ?oc=5",
+   "outlet": "RDR2.org",
+   "via": "Google News",
+   "published": "2026-12-09T20:29:36+00:00",
+   "seen": "2026-12-09T20:35:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 lucia nude searches drove gta up 8 600 on pornhub this year",
    "title": "‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year",
@@ -186,6 +210,18 @@
    "seen": "2026-12-09T20:04:56+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi the festival review cardi b travis scott and more",
+   "title": "'Grand Theft Auto VI': The Festival Review: Cardi B, Travis Scott, and more",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazMtVEV6Rkc0dzY4YkktNFM0RXotd0VQR0NHWnpTZV9jVXBKZ194SERjcV9ydVRaRUtFVUdTOFZCbUNHOEd4VnFzLXlVS1hXaGwteXdfdFBmNnFOMlpleDB6NldaNjkycUJhYTA1bjllU2VTN3NpOUVHakQ5cTdmYjNQa3VxS3ZFdERDa2o3SzByQjF5VVlEcFcxa2xTRUNvTFZicF9BUQ?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-12-09T19:56:28+00:00",
+   "seen": "2026-12-09T20:35:04+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
