@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T21:50:32+00:00",
- "started": "2026-12-09T21:50:29+00:00",
+ "updated": "2026-12-09T21:55:37+00:00",
+ "started": "2026-12-09T21:55:33+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-09T21:50:30+00:00"
+   "hits": 100,
+   "checked": "2026-12-09T21:55:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-09T21:50:30+00:00"
+   "hits": 45,
+   "checked": "2026-12-09T21:55:34+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-09T21:50:31+00:00"
+   "checked": "2026-12-09T21:55:34+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T21:50:31+00:00"
+   "checked": "2026-12-09T21:55:34+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T21:50:31+00:00"
+   "checked": "2026-12-09T21:55:35+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-09T21:50:31+00:00"
+   "checked": "2026-12-09T21:55:35+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-09T21:50:31+00:00"
+   "checked": "2026-12-09T21:55:35+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T21:50:32+00:00"
+   "checked": "2026-12-09T21:55:35+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T21:50:32+00:00"
+   "checked": "2026-12-09T21:55:35+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T21:50:32+00:00"
+   "checked": "2026-12-09T21:55:36+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T21:50:32+00:00"
+   "checked": "2026-12-09T21:55:36+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T21:50:32+00:00"
+   "checked": "2026-12-09T21:55:36+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T21:50:32+00:00"
+   "checked": "2026-12-09T21:55:36+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T21:50:32+00:00"
+   "checked": "2026-12-09T21:55:37+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar updates suggest gta 6 steam launch could be sooner than anticipated",
+   "title": "Rockstar Updates Suggest GTA 6 Steam Launch Could Be Sooner Than Anticipated",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcGgtNmxuejZpNTdJQTFDZUpQS015cHc3VnlKVUt2S3k0NGdGdTUxazhCUWJvR3lWRHdDcFgyWEJ5MVNWS3RBdnlFTWVQeU9Vb2dtSHR2d0NHQVFCT3lVdmVyd0JDRFpFcXcwVWdhNzczUjYybHFheHl4U3dOUXdaak1DU3hOcEMwVUpFTDdxRk5LRjA3Tk0zX19YUHI4b2thaVhhZFZoUk1jejAwZHZ1WdIBtgFBVV95cUxOcV9PdVlXVzhOaVJrelZsekh6WWNPYU45eTVEZmFGQ09KYVY2cFhPbmo5MVd4dVBhTUZ2VUh3UDlkZVpzbVhYNFJRQk1lWm01dnh5WDRoaFJiMkF5eWRLYXhSWjRIUzVldVVIdWFQbmNSdXpYa05VeDVJNlU3TnQ3X3FQcXZBTm9uODBod2hBam92QTJiOEMwUEl5ZFpCNm5KZW4yWTFYME0yTzFvS3kwem1lSEhXUQ?oc=5",
+   "outlet": "TechPowerUp",
+   "via": "Google News",
+   "published": "2026-12-09T21:40:59+00:00",
+   "seen": "2026-12-09T21:55:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 can now stream to samsung smart tvs as xbox cloud gaming relaxes restrictions",
    "title": "GTA 6 Can Now Stream to Samsung Smart TVs, as Xbox Cloud Gaming Relaxes Restrictions",
@@ -172,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-09T21:17:58+00:00",
    "seen": "2026-12-09T21:20:17+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "us switch 2 accounted for 45 of total 2026 black friday week hardware sales thanks to gta vi hardware shortages",
+   "title": "US: Switch 2 accounted for 45% of total 2026 Black Friday week hardware sales thanks to GTA VI hardware shortages",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaE1kMnI4aWJxM2x6YjVXc2pISEpIb3hBazJHNUxOUGVldVdvS1JkalpINjdHOEJNV0ZoeS00ZUE1MXc1MUh1dDJzVUR2UjhVaWdTRHg0N0hncmM4UGI0b3E2R2VjeEVfTVlxcmdGLVZ6LUktNmdIVm1HR0UxM0JJUGpfU3JvZzRpdEg4V0dDQ1YwZzRsbWprYjBCdmk5RERaVjNPU09Ka0luSk1aVmt0WktjLUdnM3NsSi1ocjhLN0tJSGN3Uk54aGRia2hKTy1VY01TcVRMbmw?oc=5",
+   "outlet": "My Nintendo News",
+   "via": "Google News",
+   "published": "2026-12-09T21:15:57+00:00",
+   "seen": "2026-12-09T21:55:34+00:00",
    "summary": "",
    "topic": "Sales",
    "record": false
@@ -1264,6 +1288,18 @@
    "via": "Google News",
    "published": "2026-12-09T16:29:43+00:00",
    "seen": "2026-12-09T16:33:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 sound4sound studio walkthrough",
+   "title": "GTA 6 Sound4Sound Studio walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzUkozdEJNeGltVGV1MUVnY3ZUNGdtNUo1bGNpdXBpT0JQTzBjSk53cUV1alVKQ3Z2OUlnSVJvbFdPWmxYbWx4YnFrVURLSkR6bnc1RlpCdUtzdno1VlEzWlZhNHN1WmxIdkhYNTBWaTk0QQ?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-09T16:27:50+00:00",
+   "seen": "2026-12-09T21:55:34+00:00",
    "summary": "",
    "topic": "News",
    "record": false
