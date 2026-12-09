@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T14:27:52+00:00",
- "started": "2026-12-09T14:27:49+00:00",
+ "updated": "2026-12-09T14:32:55+00:00",
+ "started": "2026-12-09T14:32:52+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,149 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-09T14:27:50+00:00"
+   "checked": "2026-12-09T14:32:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 42,
-   "checked": "2026-12-09T14:27:50+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-09T14:32:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-12-09T14:27:51+00:00"
+   "hits": 37,
+   "checked": "2026-12-09T14:32:54+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T14:27:51+00:00"
+   "checked": "2026-12-09T14:32:54+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-09T14:27:51+00:00"
+   "checked": "2026-12-09T14:32:54+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T14:27:51+00:00"
+   "checked": "2026-12-09T14:32:54+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T14:27:52+00:00"
+   "checked": "2026-12-09T14:32:54+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T14:27:52+00:00"
+   "checked": "2026-12-09T14:32:54+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T14:27:52+00:00"
+   "checked": "2026-12-09T14:32:54+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T14:27:52+00:00"
+   "checked": "2026-12-09T14:32:55+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T14:27:52+00:00"
+   "checked": "2026-12-09T14:32:55+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T14:27:52+00:00"
+   "checked": "2026-12-09T14:32:55+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T14:27:52+00:00"
+   "checked": "2026-12-09T14:32:55+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T14:27:52+00:00"
+   "checked": "2026-12-09T14:32:55+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 studio s placeholder steam listings spark hope for pc release happening soon rumor",
+   "title": "GTA 6 Studio’s Placeholder Steam Listings Spark Hope for PC Release Happening Soon – Rumor",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGJMMHJDcnlLQnlwRHpIb1Rsa0YxVVFuNGRhZXg4VXRMZ25sOXBLa0Jjak9hcF9udGR6SUlDSTdkb0lEMXRobXRQMHNyNDRzZlV5eDhIZ0JMcm1wSjJ1NE44OXlUWl9yeExJRFFGX2x3LURTNnR1cUQxLTBmblc4aTJ3MldacFBzb25POE5iNUV6elZnRE56ZndDZUNKVHBLY0doQ1hVN2VZVW00cjhj?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-09T14:31:29+00:00",
+   "seen": "2026-12-09T14:32:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi update 1 0 3 1 fixes three mission blockers and lingering autosave errors",
+   "title": "GTA VI update 1.0.3.1 fixes three mission blockers and lingering autosave errors",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdWR4eDdqeFVub3BKSGR0N2tuaXpHVWdCbzBsTGpXNktyTFVsWHM1Vy1hcThwdlNfNHF6Vjh2QzFGd3lzTjFTSlZiUnpwbEQ1MHk2N1NzaG1nTGZQVHJqaXZoNV8yNjdIT1JrdE1Fb3ZRYW5CMnZlMmxWbm1nUmcyakp6YjlCR1ZZNFIzRUF4QXctcWNOQTB6dlBFb0JfRm9scXFxWkQ4cDY2c090ZU9mZy1MWWdCamp5cFIzZ2dGaVo5NGI2elJUMDJiMmNRdw?oc=5",
+   "outlet": "finchannel",
+   "via": "Google News",
+   "published": "2026-12-09T14:29:42+00:00",
+   "seen": "2026-12-09T14:32:53+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "gta vi s economics dwarf the biggest franchises that hollywood could ever produce so where does that leave disney",
+   "title": "GTA VI’s Economics “Dwarf the Biggest Franchises That Hollywood Could Ever Produce.” So Where Does That Leave Disney?",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbVFWbkhQS3paWTRXRUFQeWUyUjE4TjV0b1lmMlNpcVd1MnQzZjlQQUtDcnVrU3BCTXFIaC1DdDdCbk1waURjdTVMcmJzOWlhbHhSQnQ2VGp5ZG1oQl9INlpScWluZ3hjdFdUMExRdTVCTjN4R3ZPMFFaOThNNHVGaXprQ09RRHNqNHhHUGxKeWhRSHhzd2FHSVZueURoWXljeU4tUHBEV1VvRjFIdlZCSmtNTUtvNWFYS05nWjNBRHhQUW14cU9aajhnajZTVDFqUndVdXRB?oc=5",
+   "outlet": "TIKR.com",
+   "via": "Google News",
+   "published": "2026-12-09T14:29:25+00:00",
+   "seen": "2026-12-09T14:32:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "should you buy eddie s nft in gta 6",
+   "title": "Should you buy Eddie's NFT in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX1F2emx5X3dNSWJXbTF4UVZGYW9lbzlMYVdDZ3FuYXludERFYWdRYVpwekJ6MjBiUlpJbm9lbDZtVnBIbW9Wd2pNREVEbEpoZ1JnWTFfaG0zYjZlNGp5V01lX1Jtc1FJRzZvYm9BRFJaS1VscVNEZmlHaU9aZEV6b29sdUlWczNPOUNiRVZBQTRyYmhtbTlHSWFXRXg?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-12-09T14:22:58+00:00",
+   "seen": "2026-12-09T14:32:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "with gta 6 rockstar intentionally avoided 6 7 memes and covid references",
    "title": "With GTA 6, Rockstar Intentionally Avoided 6-7 Memes And COVID References",
@@ -366,6 +414,18 @@
    "seen": "2026-12-09T13:37:34+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "no xbox or ps5 gta 6 now streams directly on these samsung tvs",
+   "title": "No Xbox Or PS5? GTA 6 Now Streams Directly On These Samsung TVs",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMWRqdmMtY19LNHBsZVJhdjV6Zll4bVRsWXd4UjRRWERkSXhELXpBdFh6RUV5WHhEYTIyVVZZVjJQOWFvTnh6VGdDWk9OT0VGTGRkV2IyYnBodHE3NUpIcHdITVdnYVo3V2pUUXc1Njg4aWpINUh5Q2ZIRTVPQmNveA?oc=5",
+   "outlet": "HotHardware",
+   "via": "Google News",
+   "published": "2026-12-09T13:28:00+00:00",
+   "seen": "2026-12-09T14:32:53+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
