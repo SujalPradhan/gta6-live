@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-09T06:55:25+00:00",
- "started": "2026-12-09T06:55:04+00:00",
+ "updated": "2026-12-09T07:00:08+00:00",
+ "started": "2026-12-09T07:00:04+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-09T06:55:09+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-09T07:00:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-09T06:55:15+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 39,
+   "checked": "2026-12-09T07:00:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-09T06:55:24+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 37,
+   "checked": "2026-12-09T07:00:05+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T06:55:24+00:00"
+   "checked": "2026-12-09T07:00:05+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-09T06:55:24+00:00"
+   "checked": "2026-12-09T07:00:06+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-09T06:55:24+00:00"
+   "checked": "2026-12-09T07:00:06+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-09T06:55:24+00:00"
+   "checked": "2026-12-09T07:00:06+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-09T06:55:24+00:00"
+   "checked": "2026-12-09T07:00:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-09T06:55:25+00:00"
+   "checked": "2026-12-09T07:00:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-09T06:55:25+00:00"
+   "checked": "2026-12-09T07:00:07+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-09T06:55:25+00:00"
+   "checked": "2026-12-09T07:00:07+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-09T06:55:25+00:00"
+   "checked": "2026-12-09T07:00:07+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-09T06:55:25+00:00"
+   "checked": "2026-12-09T07:00:07+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-09T06:55:25+00:00"
+   "checked": "2026-12-09T07:00:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "larpcity 1 3 0 fixes grand theft auto vi crashes on nvidia graphics cards",
+   "title": "LarpCity 1.3.0 fixes Grand Theft Auto VI crashes on NVIDIA graphics cards",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdDI5Tmo5SnI5OWNXUVI1V2RyWDJMQ3R5U2Z5dVBJMnoxNDVRdDlVOFhTdjlpVlZrejFSRFpPbks2a2ZRWkJkYVZlLUNYajZBcGYzcENqd3l6U0ZMVjRCcktmdTZCV0hLVFhaR2tReW1sU2xNbS15ZE1US0F1Z3NudURRbXpGMTMyLVdjTmJSQ19EMU5RLUl1ZXl1Y1NlN1RpWmc3cEg4SVkwemNQQ3ViNXdwNEw?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-09T06:49:46+00:00",
+   "seen": "2026-12-09T07:00:04+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
   {
    "id": "an unofficial port of grand theft auto vi was benchmarked on a pc with a geforce rtx 2060 6gb graphics card",
    "title": "An unofficial port of Grand Theft Auto VI was benchmarked on a PC with a GeForce RTX 2060 6GB graphics card.",
