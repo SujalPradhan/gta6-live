@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-10T05:33:28+00:00",
- "started": "2026-12-10T05:33:00+00:00",
+ "updated": "2026-12-10T05:38:05+00:00",
+ "started": "2026-12-10T05:38:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-10T05:33:10+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-10T05:38:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-10T05:33:16+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 49,
+   "checked": "2026-12-10T05:38:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-10T05:33:25+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-10T05:38:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T05:33:26+00:00"
+   "checked": "2026-12-10T05:38:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T05:33:26+00:00"
+   "checked": "2026-12-10T05:38:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T05:33:26+00:00"
+   "checked": "2026-12-10T05:38:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-10T05:33:27+00:00"
+   "checked": "2026-12-10T05:38:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-10T05:33:27+00:00"
+   "checked": "2026-12-10T05:38:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T05:33:27+00:00"
+   "checked": "2026-12-10T05:38:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T05:33:27+00:00"
+   "checked": "2026-12-10T05:38:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T05:33:27+00:00"
+   "checked": "2026-12-10T05:38:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T05:33:27+00:00"
+   "checked": "2026-12-10T05:38:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T05:33:27+00:00"
+   "checked": "2026-12-10T05:38:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T05:33:28+00:00"
+   "checked": "2026-12-10T05:38:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "how to open vaults in gta 6",
+   "title": "How to open vaults in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zSkNjZVVSTG5LQUE3NFRhQXZnYTdYc0VIdmRnRHE2bjlhZEhzaGRsa1VtclQtWnMwZFNNQUs5V0lxX3ZxVU5ubnV5WFNzeEZ2TVBkc2JhemJzQmF0NV9HSy1DSlJEVUQ2QjJQdWpmVmQzZw?oc=5",
+   "outlet": "Shacknews",
+   "via": "Google News",
+   "published": "2026-12-10T05:30:00+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 capital offense trophy blue banshee showroom location",
+   "title": "GTA 6 Capital Offense Trophy: Blue Banshee Showroom Location",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmdINEhMbkxIcHNCcjJDaklwVmVoRWNuNTI1TFo1XzQ4Tk5LSlIzWkY0dTRDVUE1ZmlKYmZibWIwMnEwd1FSU0lmZ0NhZDJpalVKYTMzc1dGckpGRGU0RHA4ZWhiOEJNM3lQOVM3dnNDbWM0NFlCUzFrSjVha1lhYUUxc3dTclNlSTR0SDQyUk80ZVdJS0xOazZLeXdDQno0cENBSw?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-10T04:57:41+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi draws 9 game awards nominations after record launch",
    "title": "GTA VI Draws 9 Game Awards Nominations After Record Launch",
@@ -129,6 +153,18 @@
    "record": false
   },
   {
+   "id": "where to buy masks in gta 6",
+   "title": "Where to buy masks in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pOU1WWFJla2xIQjVBQnVfSFFGN1Iyd0tGaS1nRzN4UmNrVnBqejdQNTZrYVhqc003RmFrQUdZamtITlZiZVhtdFEweUFfSUlBUGtUbzNnM0FjVjdmSDJIWmk0Tl9aaDZwdFdGUmY2dnRpZw?oc=5",
+   "outlet": "Shacknews",
+   "via": "Google News",
+   "published": "2026-12-10T04:45:00+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 goes into the game awards as the biggest game on the planet but online players will have to wait",
    "title": "GTA 6 Goes Into The Game Awards as the Biggest Game on the Planet — But Online Players Will Have to Wait",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdURQV2dGS3dpZEJiNWlVdDJISDFFMzEtVmNieElYeGpxMHVmM1VqRE9CM2s0bWd5WDMwNkUzYjBnaEFsdENMM2JvakY2bXplM0JJV3FEUWpsTGtLV2FodUphNnBPYTQ3UHQ4NVhqSXFIZjJnX1NfNTI3R2FDVFBXdkp6NDJPc2liUnR3bW5rQUwtYlNhLTc1ZTlKWDh2Q25td1ZhVlBBa2dwR25wY1hrbjdiMjFnOGtONzdnU21RblhpOFVuUHMw?oc=5",
@@ -139,6 +175,18 @@
    "summary": "",
    "topic": "Players",
    "record": true
+  },
+  {
+   "id": "gta 6 ghost girl location and haunted car walkthrough",
+   "title": "GTA 6: Ghost Girl Location and Haunted Car Walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0E2dkxOemhyS2dkOTNpX19mUGRKeFlKdG5CZ1NGVTVGUkR4czd1M3ZISXBZWm04M1JFaXlHQWhUekY2UkNFZkU1TjFrRDJnYm1Gc1JnVTVWZ19LOEs4TzFndFRBSGVubFU5S0gyOXBXSHJKcTRvNGRZWV9wRGVVQ2hDUURrYVd4b2EtT19xcWtNN3RSSUFwakhWM0k?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-10T04:26:30+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "iraq bans gta 6 and threatens sellers with heavy fines",
@@ -196,6 +244,18 @@
    "via": "Google News",
    "published": "2026-12-10T03:45:37+00:00",
    "seen": "2026-12-10T03:52:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 mission list",
+   "title": "GTA 6 mission list",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12MjJKcFNabUg1UWUxZTF2MVozNFdRcTRBMTF3RnZMOFI0N3FXU3hHUWZVRUVXZk92V3VVV004dGcyQm9TSGtwTDZTdlBNM0lnWTRtVFZHMHhpOHBLc0g1Ul96UVRDV19CeGc?oc=5",
+   "outlet": "Shacknews",
+   "via": "Google News",
+   "published": "2026-12-10T03:45:00+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -273,6 +333,18 @@
    "record": false
   },
   {
+   "id": "how to raise tyrone and yasmani s cuts in gta 6",
+   "title": "How to Raise Tyrone and Yasmani’s Cuts in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPazYyalJZVjNfSFhoOWJrSTFuSmR0aVhmeXBYbFVVZEV4Z3hfREtOUkFmNzZlNnZFVjQwZVN6UFkzc0w3ZXVTRXJqZlpDX05xTm1IZzZROThpa3FFVU1OdU01bUtQYWh3dk5XRHRXT0ZyT3lUUXFPSWxPa3dwbmEzcG9aRkxiSXJQVGRNbWJPU2RRd3c?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-10T02:59:50+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "5 biggest missed opportunities in gta 6",
    "title": "5 Biggest Missed Opportunities In GTA 6",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fdGhwM0l4d3RzZi1HNklrZHJvS2R0Y0FKdk5sbVZZZ212RDVPd3lJZTczWVRWRHhkOUlWdll1bnhqYm5LN05UNDVFOXJYMjNySmVfazBTcDJMcWtiZ3RYSHd2bU0yandmRjdGTFNCQ2E?oc=5",
@@ -333,6 +405,18 @@
    "record": false
   },
   {
+   "id": "gta 6 lucia actress reportedly spotted on travis scott s video set",
+   "title": "GTA 6 Lucia Actress Reportedly Spotted on Travis Scott's Video Set",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdVFVd0RCbUZlVDZJcS1ELUltMGF2cUZoenBvcjRDRV8zSXE4SjFMZy1vNVhBVDRnbGdYRnNkSUJMcWxXZDNUTnd5SUhZWVV2UlJIbzgzd1ZiYzVBOWpfaDRDNnc2ZE1Ua1g4aHJHMERXYUt6SUtuOU1mTkRhMUpsX3VkelpYZXIyaWdYay1rY0I0ZW5JRExkM2tpS1pVQzk2Z2JtU2paU1c?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-10T02:22:52+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 all find cars for wyman full quest",
    "title": "GTA 6 - All Find Cars for Wyman FULL QUEST",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE43RmVMMmprdVVEcjR2N1JtTGt0eEpVTl9tWnl6U3hhR09fdFYzMEMwSEp5VGR4TkNoV1JNeFpTYnNHUQ?oc=5",
@@ -352,6 +436,18 @@
    "via": "Google News",
    "published": "2026-12-10T01:28:59+00:00",
    "seen": "2026-12-10T01:36:52+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 jason s house missables six things to do before tourist trap in chapter 1",
+   "title": "GTA 6 Jason's House Missables: Six Things To Do Before \"Tourist Trap\" in Chapter 1",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd3ZFZ2Z6NjlKT2FpbXNpN0xval9ncFktSDhzZ3IxWU0zSXc1LWpWXzZWYk1md2JyQWU2aS02X2RiMGs2b25CcWdTUHIzU0dHdkVLMnM0Tl83SFVHbXZPdEZhbXVFc1N1VERFYW5SamEzWXpmX29LSkZKckQxWGdySG41YVY3UHhUeXQxYzJvRnBBSGZaVy1ac0tjZHdUWUNJdmE1Yw?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-10T01:20:45+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -400,6 +496,18 @@
    "via": "Google News",
    "published": "2026-12-10T00:59:18+00:00",
    "seen": "2026-12-10T02:32:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "travis scott films gta 6 music video with lucia actress manni l perez",
+   "title": "Travis Scott Films GTA 6 Music Video With Lucia Actress Manni L. Perez",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VdkgtWmJ2RWpaQXY4cGtVSkltal9DU0V0RFd5cDlXV1psbDNjcFRXRFQyVVdSWmhqR0pOQ3o4VWlZMXZtY0JYQkZaSFdWZzVYUXROXw?oc=5",
+   "outlet": "Cosmic Book News",
+   "via": "Google News",
+   "published": "2026-12-10T00:49:03+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -544,6 +652,18 @@
    "via": "Google News",
    "published": "2026-12-09T23:48:45+00:00",
    "seen": "2026-12-10T00:01:16+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "travis scott shoots music video with actress who voiced lucia in gta vi",
+   "title": "Travis Scott Shoots Music Video With Actress Who Voiced Lucia in 'GTA VI'",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUl9icmE4UUtWWXVydWg2Z1lDRHRmaGVwb3RFeGd4SS1rRDRoNmhSMnFfVjIyQmFMM2VDVGxSdGFpVVBLbnlaYWZwbVQ4NFJwbkphc3dMa1dISkRMRmdfQkxPOGZzeEd6a2UyRVNOSEMyUzh3WjlpYjhJYlhGZmQzd2RWLUIyLWs?oc=5",
+   "outlet": "TMZ",
+   "via": "Google News",
+   "published": "2026-12-09T23:45:02+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -885,6 +1005,18 @@
    "record": false
   },
   {
+   "id": "gta 6 all bulletproof cars locations",
+   "title": "GTA 6 - All Bulletproof Cars Locations",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeDFYZVNRU18tMXNIQmdSVEdJejdxMkt4SHdUUTgxSGtPU2RmRUMxcU4zMjQ5ZFgybDR3a0hZY1BjTzB2OXhlaUtOZUxPN0ZFcjNfSW5kT1VXRDRnbnRGMFlqS2xFMll5dDlYN1JwNDRxTk0wUmNaNUdidFAwakwxejFCY2ZXcHRjY3Nwbzh5YlBZY0RHaEZvTlBjUHQwdnVS?oc=5",
+   "outlet": "Xbox Achievements",
+   "via": "Google News",
+   "published": "2026-12-09T21:43:20+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "rockstar updates suggest gta 6 steam launch could be sooner than anticipated",
    "title": "Rockstar Updates Suggest GTA 6 Steam Launch Could Be Sooner Than Anticipated",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcGgtNmxuejZpNTdJQTFDZUpQS015cHc3VnlKVUt2S3k0NGdGdTUxazhCUWJvR3lWRHdDcFgyWEJ5MVNWS3RBdnlFTWVQeU9Vb2dtSHR2d0NHQVFCT3lVdmVyd0JDRFpFcXcwVWdhNzczUjYybHFheHl4U3dOUXdaak1DU3hOcEMwVUpFTDdxRk5LRjA3Tk0zX19YUHI4b2thaVhhZFZoUk1jejAwZHZ1WdIBtgFBVV95cUxOcV9PdVlXVzhOaVJrelZsekh6WWNPYU45eTVEZmFGQ09KYVY2cFhPbmo5MVd4dVBhTUZ2VUh3UDlkZVpzbVhYNFJRQk1lWm01dnh5WDRoaFJiMkF5eWRLYXhSWjRIUzVldVVIdWFQbmNSdXpYa05VeDVJNlU3TnQ3X3FQcXZBTm9uODBod2hBam92QTJiOEMwUEl5ZFpCNm5KZW4yWTFYME0yTzFvS3kwem1lSEhXUQ?oc=5",
@@ -1029,6 +1161,18 @@
    "record": false
   },
   {
+   "id": "gta 6 multiplayer reportedly still months away eyeing summer 2027 or later",
+   "title": "GTA 6 multiplayer reportedly still months away, eyeing Summer 2027 or later",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVFJNmM1MEJGQmRXTmJST0Eya0tHVHZqdTBpOFhQVy1Ua2pja3NLQ2E0ZmlwMFFpMWdQWXBfZWVTdnZ6QWp1M25iQ3FHbU5CWHlSeEVHbDdvWkpBVS1GUG0zbklGMklLOUlZbjlqMUZhNFRlTjVISkRqb3l3WFBib2RyUEVjR1pTcjZibFFiNk5DTllaZGV5M1NpN3h3d0lqZV9NM2RB?oc=5",
+   "outlet": "Neowin",
+   "via": "Google News",
+   "published": "2026-12-09T21:06:01+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 reveals serial killer quest in port gellhorn",
    "title": "GTA 6 Reveals Serial Killer Quest in Port Gellhorn",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHSW1sVFBQemc2MjVzSDY0WG12eV92U3pXSFIzWVJxLTJBRHBXODFLZ0hPaUYxZHVNbzRRaWUya1BTMDNTZzg2RlVsR3VzdUwyMnNoVUR0dUszOU12ck1mWkljdWl3MVRJMFlsRG93?oc=5",
@@ -1060,6 +1204,30 @@
    "via": "Google News",
    "published": "2026-12-09T21:00:00+00:00",
    "seen": "2026-12-09T21:10:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 report claims new version of gta online is still nowhere close to release",
+   "title": "GTA 6 Report Claims New Version of GTA Online Is Still Nowhere Close to Release",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObjdBT1lTNlMwQ0Q5eGE3VTdDMFRrUzVlbkNCbHZOTFNULWxNeGF4eDRQZVpKb3NtZEhOWXNVdUUwbDN0MVdYY0FWRkg4OHRBY2VtRE9Ma1RxdjBqZUt6cFQxUzV0T0ljWmNlclZZVUtuLXdjZi1vQm5SckE4V3NCUUpR?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-09T20:57:22+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "does the new gta 6 pc report back up the q1 2027 release window",
+   "title": "Does the New GTA 6 PC Report Back Up the Q1 2027 Release Window?",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd25sSVl2NTBSV3kxQ3hzTlRPWk5QbEpDUUcxLTFTZUpXQmZxVVIzbVZ5M3dLRFJ6SDVSSFIxeW16NmZzOWZWSkowZU1XV1Zwd0U3dUlJaEwydDR2ZHJ4N3dWT2xDSFJ0OGwxN21abjgwOUQ4aHZBUEJjOVliWGxHUUxSdVdGTW5HWGJQd2x4TUs4d0dPZFl2Vkl0azhJa3ZVREt2aGFPZUhpOGdxMWo4UGh5SkJiUGZWR1k3Yw?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-09T20:53:15+00:00",
+   "seen": "2026-12-10T05:38:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
