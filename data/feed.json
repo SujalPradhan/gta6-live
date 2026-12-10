@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T10:52:18+00:00",
- "started": "2026-12-10T10:52:14+00:00",
+ "updated": "2026-12-10T10:54:58+00:00",
+ "started": "2026-12-10T10:54:55+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T10:52:15+00:00"
+   "checked": "2026-12-10T10:54:55+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-10T10:52:15+00:00"
+   "checked": "2026-12-10T10:54:55+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-10T10:52:16+00:00"
+   "hits": 42,
+   "checked": "2026-12-10T10:54:56+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T10:52:16+00:00"
+   "checked": "2026-12-10T10:54:56+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T10:52:16+00:00"
+   "checked": "2026-12-10T10:54:56+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T10:52:17+00:00"
+   "checked": "2026-12-10T10:54:56+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-10T10:52:17+00:00"
+   "checked": "2026-12-10T10:54:56+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-10T10:52:17+00:00"
+   "checked": "2026-12-10T10:54:57+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T10:52:17+00:00"
+   "checked": "2026-12-10T10:54:57+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T10:52:18+00:00"
+   "checked": "2026-12-10T10:54:57+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T10:52:18+00:00"
+   "checked": "2026-12-10T10:54:57+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T10:52:18+00:00"
+   "checked": "2026-12-10T10:54:58+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T10:52:18+00:00"
+   "checked": "2026-12-10T10:54:58+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T10:52:18+00:00"
+   "checked": "2026-12-10T10:54:58+00:00"
   }
  },
  "items": [
@@ -138,6 +138,30 @@
    "seen": "2026-12-10T10:49:53+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi will change the way we watch the nba",
+   "title": "GTA VI will change the way we watch the NBA",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORVdaS0pfY2tfZ0ZGZ2R0bWpWelQwazE2Yl9waUtPYXZMS1VvN29fUnFyY05RVEhlazI2d0NlVjczY24ydWpTc20yXzd1Tnd4bkdOWFJ6N29odmhiUW9UTF9keWhUcXJuV0x4ekx1TFFOMUg4ZGJBTm9HZkw4RWxjd0dma2Q3eWdUQUJRWHNlTQ?oc=5",
+   "outlet": "Dunkest",
+   "via": "Google News",
+   "published": "2026-12-10T10:35:05+00:00",
+   "seen": "2026-12-10T10:54:55+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi online could debut in beta form in summer 2027 but red dead online s beta left players with bugs and a near predatory ec",
+   "title": "Grand Theft Auto VI Online Could Debut in Beta Form in Summer 2027, but Red Dead Online’s Beta Left Players With Bugs and a Near-Predatory Economy",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVpmOHlYMW9UMmNpN3RXUXRaYm1CRV9mM05VdDFiQVM1RXV4d3VXc0NHdmFqazZjQktTVFVnRWh4c0tBNjNnN28tblhmeXdKeGxHSHNLSDlOQ0EzTjVGczhtMnBFU0FUak9uRll5YXVwTGlHM1FCRS04VGJOWERUWmZ1XzNodVpr0gGOAUFVX3lxTE5nZmNYZFZVRTRtdEZZYllkWWIzOXlveXBCeHMyZlRnSi1PVHNNUS14TmZiLVB1enRCYnRDeWRTLTYwYUo5U2FQbEQ2SktuZmdselBFbUFKeXdLWnpMN3p2U1Q5T09WQTAydUVmT19SOVMzME1mVVhhTVVNdWxpdkFtOGV0eVh2SHhrZ3VSb2c?oc=5",
+   "outlet": "Wccftech",
+   "via": "Google News",
+   "published": "2026-12-10T10:15:37+00:00",
+   "seen": "2026-12-10T10:54:55+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -246,6 +270,18 @@
    "seen": "2026-12-10T10:14:40+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "canada goose location gta 6",
+   "title": "Canada Goose Location GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1wNXhwQ2ozOGZHQURyakNkYW85amV2ZkZlU2JhSDBSVzlkMWIyTjdlLW42MnhKYWVBYWFvYm40UWVJQQ?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-12-10T09:15:09+00:00",
+   "seen": "2026-12-10T10:54:55+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
