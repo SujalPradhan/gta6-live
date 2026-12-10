@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T18:12:51+00:00",
- "started": "2026-12-10T18:12:46+00:00",
+ "updated": "2026-12-10T18:17:56+00:00",
+ "started": "2026-12-10T18:17:52+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-10T18:12:47+00:00"
+   "checked": "2026-12-10T18:17:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-10T18:12:47+00:00"
+   "hits": 43,
+   "checked": "2026-12-10T18:17:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-10T18:12:48+00:00"
+   "hits": 47,
+   "checked": "2026-12-10T18:17:54+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T18:12:48+00:00"
+   "checked": "2026-12-10T18:17:54+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T18:12:48+00:00"
+   "checked": "2026-12-10T18:17:54+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-10T18:12:49+00:00"
+   "checked": "2026-12-10T18:17:54+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-10T18:12:49+00:00"
+   "checked": "2026-12-10T18:17:55+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-10T18:12:49+00:00"
+   "checked": "2026-12-10T18:17:55+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-10T18:12:50+00:00"
+   "checked": "2026-12-10T18:17:55+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T18:12:50+00:00"
+   "checked": "2026-12-10T18:17:56+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T18:12:50+00:00"
+   "checked": "2026-12-10T18:17:56+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T18:12:51+00:00"
+   "checked": "2026-12-10T18:17:56+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T18:12:51+00:00"
+   "checked": "2026-12-10T18:17:56+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T18:12:51+00:00"
+   "checked": "2026-12-10T18:17:56+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-10T18:06:29+00:00",
    "seen": "2026-12-10T18:07:45+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi features designs from virginia tattoo artist",
+   "title": "‘Grand Theft Auto VI’ features designs from Virginia tattoo artist",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQktGdWcxZlYwNF9vWmJWMnFnYjlTR18wUExzYXNEMmFhU0hxWkNYdktGT1NlbDUwNVV5RkptWDlwTEN6djgwSVRVZVNTLW9oNEVCVV9nVmdiV1JGOG55ZkVsRlNJWFJYRGZCSWJERjJOcldZeDRxM1JrLVR5VzRrd21sdmlvV0JLUnFvS2NKdnR2UzRSOFpJ0gGcAUFVX3lxTE5uM3Q5dWZUc2dRZjNUYnlWX1ozNnBQM096Q0VWY2ljTzlpRFczY1RhNkZBSWtsUjdIVEdZdmFQcTh2ajhLN2NuUU4zREF6bzA3aFppV0x3VU5EaEFTNWpDSm5sdEw4eURkZWpzeHBkeEhxMDhySHdGbEJGZGVWU3VqcTE1VjZNOGY2LVo5QVZJTjJ1SW9TQmVxYnM2VQ?oc=5",
+   "outlet": "NewsNation",
+   "via": "Google News",
+   "published": "2026-12-10T17:58:36+00:00",
+   "seen": "2026-12-10T18:17:53+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -223,6 +235,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 breaks another financial milestone as the game s sales now reach 60 million copies worldwide",
+   "title": "GTA 6 Breaks Another Financial Milestone, as the Game's Sales Now Reach 60 Million Copies Worldwide",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOclc5QmstNWJQQ1dUV0VMbkY2cGZHYWhVaW5rYmh5NW91ZnpmbEY1a0lBSGlQT2ZKUUY0UWFsQWRneVBfTlFHNWY5RW90Z3dGa3ptMGE4clgwZ1gzamNBd3JVUVR0RV9YQUw1bk9LMUVyZUtaUDFwT1B0Y2pTcFhZNFk4bEFQdUVjdktCUnRCcWx4anM0NGo0dFBsdw?oc=5",
+   "outlet": "EGW.News",
+   "via": "Google News",
+   "published": "2026-12-10T17:12:50+00:00",
+   "seen": "2026-12-10T18:17:54+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
   },
   {
    "id": "gta vi streams on samsung smart tvs without a console what it actually costs",
