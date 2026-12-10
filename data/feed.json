@@ -1,106 +1,106 @@
 {
- "updated": "2026-12-10T13:10:58+00:00",
- "started": "2026-12-10T13:10:54+00:00",
+ "updated": "2026-12-10T13:16:07+00:00",
+ "started": "2026-12-10T13:16:03+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 100,
-   "checked": "2026-12-10T13:10:54+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-10T13:16:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-10T13:10:55+00:00"
+   "hits": 48,
+   "checked": "2026-12-10T13:16:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-10T13:10:55+00:00"
+   "hits": 42,
+   "checked": "2026-12-10T13:16:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T13:10:56+00:00"
+   "checked": "2026-12-10T13:16:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-10T13:10:56+00:00"
+   "checked": "2026-12-10T13:16:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T13:10:56+00:00"
+   "checked": "2026-12-10T13:16:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T13:10:56+00:00"
+   "checked": "2026-12-10T13:16:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T13:10:57+00:00"
+   "checked": "2026-12-10T13:16:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T13:10:57+00:00"
+   "checked": "2026-12-10T13:16:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T13:10:57+00:00"
+   "checked": "2026-12-10T13:16:06+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T13:10:58+00:00"
+   "checked": "2026-12-10T13:16:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T13:10:58+00:00"
+   "checked": "2026-12-10T13:16:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T13:10:58+00:00"
+   "checked": "2026-12-10T13:16:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T13:10:58+00:00"
+   "checked": "2026-12-10T13:16:07+00:00"
   }
  },
  "items": [
@@ -1713,6 +1713,18 @@
    "record": false
   },
   {
+   "id": "gta 6 disturbing side quest by invitation only explained",
+   "title": "GTA 6 Disturbing Side Quest: By Invitation Only Explained",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGpYaVB4clRUWFdnUHlQYnBzRTVkTWxsbVJCNWhZMF9tM0UySnZ3a1VDSDdtejZLbm9rSUtnLWhkeUMyb0p3SG4tdzJ3dWtVYUItX2hUck5HNkJnUk9VY196OXFrRmJtaDBzVEdXUGh3R2dWWUtjWE1RQ0xyd0ROQVIwVDdLZmpJTV9qZ0x3?oc=5",
+   "outlet": "JournalArta",
+   "via": "Google News",
+   "published": "2026-12-10T00:42:00+00:00",
+   "seen": "2026-12-10T13:16:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "lucia and gta 6 spark viral women only gta subreddit",
    "title": "Lucia and GTA 6 Spark Viral Women-Only GTA Subreddit",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbWJpZEo1WWpSQ3c4VnNfQTMyUjdfMzJNczF1SWVNZ2psUFFiM1hhcXh4ZjlOczRERU1tX2t3WkF5WGRlQS1nbTNpdUVzSnhkekh5MWpQX0k3NGgtT3dYV0tYTVF4NG5CRUYwX1AwZUxSTkVQNjlta3NqYmtjbmE2bEd5aWZCTm8?oc=5",
@@ -2980,6 +2992,18 @@
    "via": "Google News",
    "published": "2026-12-09T18:40:49+00:00",
    "seen": "2026-12-09T18:44:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "is gta 6 banned in china or just missing from official stores",
+   "title": "Is GTA 6 Banned in China or Just Missing From Official Stores?",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0pnTGVQY1B4SU55c2lPUXBReFdfRXpobTJVXzBNQ2FGT0o0bGJiMWQzakJVWGwzOEJteFppTWliOC00ZGstZFhWeXZYR2xMNk5tOGFmSl9OU0owaVlObjN1SGlZenBuRTlMNE1pdmt1UVdrZmtWOEFkSjI3Sk95andobzZNblpMT1ZYMGdiTjhyUVZoNFE?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-09T18:35:25+00:00",
+   "seen": "2026-12-10T13:16:04+00:00",
    "summary": "",
    "topic": "News",
    "record": false
