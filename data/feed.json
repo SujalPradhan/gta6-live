@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T13:26:06+00:00",
- "started": "2026-12-10T13:26:01+00:00",
+ "updated": "2026-12-10T13:31:04+00:00",
+ "started": "2026-12-10T13:31:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T13:26:02+00:00"
+   "checked": "2026-12-10T13:31:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-10T13:26:02+00:00"
+   "hits": 47,
+   "checked": "2026-12-10T13:31:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-10T13:26:03+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 46,
+   "checked": "2026-12-10T13:31:02+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T13:26:03+00:00"
+   "checked": "2026-12-10T13:31:02+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-10T13:26:03+00:00"
+   "checked": "2026-12-10T13:31:02+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T13:26:04+00:00"
+   "checked": "2026-12-10T13:31:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T13:26:04+00:00"
+   "checked": "2026-12-10T13:31:03+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T13:26:04+00:00"
+   "checked": "2026-12-10T13:31:03+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T13:26:04+00:00"
+   "checked": "2026-12-10T13:31:03+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T13:26:05+00:00"
+   "checked": "2026-12-10T13:31:03+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T13:26:05+00:00"
+   "checked": "2026-12-10T13:31:04+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T13:26:05+00:00"
+   "checked": "2026-12-10T13:31:04+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T13:26:05+00:00"
+   "checked": "2026-12-10T13:31:04+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T13:26:06+00:00"
+   "checked": "2026-12-10T13:31:04+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi s lucia actress spotted filming travis scott music video in miami",
+   "title": "GTA VI’s Lucia Actress Spotted Filming Travis Scott Music Video In Miami",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFhhYm1hbHFfcVFzTmlnUDNvTzB1bGxfcWdjTFlsV3RCRnpfRHRTamx0WmVxSVBWWTR0V3FvNXZvaDhGRFNrVHUxbVU0RzYyMThGOGE2ZzloaGwyZUlGZlhwaUQ1ZGI0dzlITnMtbVdxRUxYOHpLaE9HZ2s0bEJydWRuRmJhQXdQZGctNFloVFYyOUItWGNIVFJwLUg0OEk?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-10T13:28:37+00:00",
+   "seen": "2026-12-10T13:31:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "a leak points to another release date for gta 6 online is rockstar losing its way in development",
    "title": "A leak points to another release date for GTA 6 Online: Is Rockstar losing its way in development?",
@@ -381,6 +393,18 @@
    "record": false
   },
   {
+   "id": "the six bike of gta vi all ride the same and you can t keep any of them",
+   "title": "The six bike of GTA VI all ride the same and you can't keep any of them",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNlBKbUpQVE10MFM2M0NTMXd4WHVEaUlxSC1LYW1scUQ1VFZBT0dfMEZCQkM2RzZRYldZeUZlaHlndU5MSWE1eGxZVEpmQkpkQ3IzdF8tM2VJczk2VjdCdzNXMHF5dlJQX1o1blA4bkIxSXZVSkVfeTZvanJuWHRQVDRQeldZRFZWQ1VFaEhaakdKaWhGN0JVM1NsVGlZUEp4ZGVjZWpobDVFdEd6T3ZuVGg4RTRKS056ZFdCNnZMRDl0Ni1lTkhtSnNUNXhCSTBnLWk2X0FNb0paM1AzQTV2clpueWJaWjVaWVdRamNCV1E?oc=5",
+   "outlet": "Cycling Weekly",
+   "via": "Google News",
+   "published": "2026-12-10T11:34:13+00:00",
+   "seen": "2026-12-10T13:31:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 gym when and where can you start working out",
    "title": "GTA 6 gym: when and where can you start working out?",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUxCTGRVUHJhV09BaUs0RV9aRk9xV1VhQ00xRnA5WG1NU2MzaUgzV1NHQ3JWQm5BTFhDY1QwWkFBelNoV3Z2MndhdkduQWVEU1JTWjlzUFQ1T2tkemRhZlhmQWxKSVZJYlRPbzgwUDMyMVBiM2RVVTBabWNlR0JaRXc0RUFTVzhvbG9ESFRsQkZnUXlMaXhOX1pOVW1ncWw2eVk4OHhCWlcxMC1PMGN0UG1WUnRlWEE?oc=5",
@@ -450,6 +474,18 @@
    "seen": "2026-12-10T11:30:11+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "golden fox and eastern diamondback rattlesnake location gta 6",
+   "title": "Golden Fox and Eastern Diamondback Rattlesnake Location GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8tUnRzcG9CUkd2Ul9UakNHTUVZSWFEVjNXWmIyQWZjdGJYMGtSbkRYaHoyOFEzTmN5aVctaU9QanpfUQ?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-12-10T11:16:15+00:00",
+   "seen": "2026-12-10T13:31:01+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
@@ -952,6 +988,18 @@
    "via": "Google News",
    "published": "2026-12-10T08:06:03+00:00",
    "seen": "2026-12-10T08:08:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "xbox unveiling alternative way to play gta vi without a console",
+   "title": "Xbox unveiling alternative way to play 'GTA VI' without a console",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXhFajBDUzAtR1FXMllRVkFJZkdBZnNTVjR3cll6TmtPdFFIWVlfVUpjMnNzUHlZNGxvbjFjaERjT3ZUUGF2VnRRcDJyVlFvMzNrTUF0NmR1N3BhSWNRa2ZWUGtOMGhCaXJpRnlwVk9BdlFkRk5YcDNqb1BJdXlGbENyWHN5OGNiZE9QMA?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-12-10T08:02:45+00:00",
+   "seen": "2026-12-10T13:31:01+00:00",
    "summary": "",
    "topic": "News",
    "record": false
