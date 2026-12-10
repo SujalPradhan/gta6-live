@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T18:32:56+00:00",
- "started": "2026-12-10T18:32:53+00:00",
+ "updated": "2026-12-10T18:37:58+00:00",
+ "started": "2026-12-10T18:37:55+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-10T18:32:54+00:00"
+   "checked": "2026-12-10T18:37:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-10T18:32:54+00:00"
+   "checked": "2026-12-10T18:37:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-10T18:32:55+00:00"
+   "hits": 46,
+   "checked": "2026-12-10T18:37:57+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T18:32:55+00:00"
+   "checked": "2026-12-10T18:37:57+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T18:32:55+00:00"
+   "checked": "2026-12-10T18:37:57+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-10T18:32:55+00:00"
+   "checked": "2026-12-10T18:37:57+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-10T18:32:55+00:00"
+   "checked": "2026-12-10T18:37:57+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-10T18:32:56+00:00"
+   "checked": "2026-12-10T18:37:57+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-10T18:32:56+00:00"
+   "checked": "2026-12-10T18:37:57+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T18:32:56+00:00"
+   "checked": "2026-12-10T18:37:58+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T18:32:56+00:00"
+   "checked": "2026-12-10T18:37:58+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T18:32:56+00:00"
+   "checked": "2026-12-10T18:37:58+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T18:32:56+00:00"
+   "checked": "2026-12-10T18:37:58+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T18:32:56+00:00"
+   "checked": "2026-12-10T18:37:58+00:00"
   }
  },
  "items": [
@@ -112,6 +112,30 @@
    "via": "Google News",
    "published": "2026-12-10T18:31:33+00:00",
    "seen": "2026-12-10T18:32:54+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi returns with hoopla",
+   "title": "GTA VI returns with hoopla",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42N3d2Umo1Y1JmQTlQcUgzWEk5T0NtemNaMWt2aFlHMnpIRTV1U2tZbm5UX0hMUXlyV085azB5QWFfcjh0RTNxYlptTHRqc3M4Y3ZMZGIweXM3aWhQT3Y2THRiOWdpUHpHblh5TE5R?oc=5",
+   "outlet": "Northwest Asian Weekly",
+   "via": "Google News",
+   "published": "2026-12-10T18:28:03+00:00",
+   "seen": "2026-12-10T18:37:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "should you kill or spare felipe in gta 6",
+   "title": "Should you kill or spare Felipe in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0UF9tR3p1S1pueXdGSXpjUHUzaGh6Q01EMVZGRWg2S0pJY0ltdTNoQjRITXQ0S3VYUkh2eG9NR0pkaG1OMGl4X09pQWNjTktEQmJVY2dZTU9IQTJqRXdYdzluMGtoVXYxNVo1d2YySUF2ek9FWEctRW5B?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-12-10T18:26:36+00:00",
+   "seen": "2026-12-10T18:37:56+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1831,6 +1855,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 has the biggest amount of goty awards this year so far 67",
+   "title": "GTA 6 Has the Biggest Amount of GOTY Awards This Year So Far - 67",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjZNUVQwWUt5ZHFsT3BXRzFwM0lZcU1hX05WVmtjMElKcXJ2R3E1MDd2QlBXNGYzUWFpXzFxNVA4bXdmRDc3eGwwUS11UXBQaVVobUs5LUpqNVE1WlVvaDRpREFoNldVa01kcTZ1ZUpEcU5BVHRiZkhxemN2MU5ya0Z0T283OTduTG44b1FIZlJGbFR1SVBUUVR6TQ?oc=5",
+   "outlet": "EGW.News",
+   "via": "Google News",
+   "published": "2026-12-10T09:21:30+00:00",
+   "seen": "2026-12-10T18:37:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta vi online won t release until summer 2027 at the earliest report",
