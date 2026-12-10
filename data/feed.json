@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T12:40:49+00:00",
- "started": "2026-12-10T12:40:45+00:00",
+ "updated": "2026-12-10T12:45:46+00:00",
+ "started": "2026-12-10T12:45:43+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T12:40:45+00:00"
+   "checked": "2026-12-10T12:45:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-10T12:40:46+00:00"
+   "hits": 49,
+   "checked": "2026-12-10T12:45:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-10T12:40:46+00:00"
+   "hits": 42,
+   "checked": "2026-12-10T12:45:45+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T12:40:47+00:00"
+   "checked": "2026-12-10T12:45:45+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-10T12:40:47+00:00"
+   "checked": "2026-12-10T12:45:45+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-10T12:40:47+00:00"
+   "checked": "2026-12-10T12:45:45+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-10T12:40:47+00:00"
+   "checked": "2026-12-10T12:45:45+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T12:40:47+00:00"
+   "checked": "2026-12-10T12:45:45+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T12:40:48+00:00"
+   "checked": "2026-12-10T12:45:45+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T12:40:48+00:00"
+   "checked": "2026-12-10T12:45:46+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T12:40:48+00:00"
+   "checked": "2026-12-10T12:45:46+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T12:40:49+00:00"
+   "checked": "2026-12-10T12:45:46+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T12:40:49+00:00"
+   "checked": "2026-12-10T12:45:46+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T12:40:49+00:00"
+   "checked": "2026-12-10T12:45:46+00:00"
   }
  },
  "items": [
+  {
+   "id": "man accused of lyft carjacking and burglary claimed he was a gta 6 character",
+   "title": "Man Accused of Lyft Carjacking and Burglary Claimed He Was a GTA 6 Character",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZVJpQ0RvMnlYeUhQeExtZmRXZFZYd0U2NTdrSndTVk1vQjFSREx4MW5wQkNoS0p4Q08zX2pEOXp6bWgxdDEycXhEQjg1dkdqNUFPRTV3a1F2YXptbzBaMjlLV0tiTC1NVEVnMmQ0WGI0ZklvaEl3cUdLdFU0aTBMVE9zYXZLeVpOWEhPXzlsX0tMektvUWYwUHhVT1VUMGFaSlIyVWppMnYtQ25WU3c?oc=5",
+   "outlet": "Men's Journal",
+   "via": "Google News",
+   "published": "2026-12-10T12:40:00+00:00",
+   "seen": "2026-12-10T12:45:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi retirement home gaming sessions giving residents escape from loneliness",
+   "title": "GTA VI retirement home gaming sessions giving residents escape from loneliness",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGcGJUaHMyeVdFemVJOERUandPWGFkdWJjRlJLNG1TWHJFX0t6NzhFNGJ3VWlYRG9HWFVrbkNlRFdMNnNTOE1BRVhxTjVnd0t0OUlSWVM5cGR5c2pvbDIw0gFcQVVfeXFMTXZYd2J4LXNnYXNsazB3Wi1YdnlRQ3hlSUhmMTRlazVXNm5KWHAyOVYwZzVZWUpvcEZPWmJnTnBrU0pydWdVdWJxdU1LRlkyOVNIN1dFMTdTX05vSlM?oc=5",
+   "outlet": "Modern Ghana",
+   "via": "Google News",
+   "published": "2026-12-10T12:40:00+00:00",
+   "seen": "2026-12-10T12:45:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 has a creepy side quest straight out of the x files",
    "title": "'GTA 6' has a creepy side quest straight out of 'The X-Files'",
@@ -136,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-10T12:30:01+00:00",
    "seen": "2026-12-10T12:35:45+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "music noah kahan gives away tv he bought to play gta 6 at paris concert",
+   "title": "Music: Noah Kahan Gives Away TV He Bought to Play GTA 6 at Paris Concert",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZGw1NFVLb3ZDX1plU0dHMzV6Q0Z2cy1UMDNsVFF5Q0JWRmlQaEJwNFp2UldPelFOUjBOUGpJY2M0STU4R09Qdm5xckQtQTlIaEs5a3NjMGhzUlJOcndvdGxFTUw5YnU1M1lKTExkaTBjcC04bEMtMklpdVlzdDJsWlctUVU3TVFQU0poSklTTzdhTkFERV8wOER5SEhsNGJ2bk1LSXdFcGJBSEwyMVdvTjNZeG1aT1FuN2fSAcIBQVVfeXFMTnBMelIzRDVNOTVsQThudFlkSDh0NXZ3VHVIellQOU1OWkkxWDlYbTJJZUhqRURrNVllNHRRM1U3dXJEZnRrQ2Rja0hpQS1Na1lQQnBtbE1Wa09Nb2szdHJLNTg5MzdobjN1T3hmUTA5VjdhWEp6MG1ueG5tSmYtRTMtY2F2TnNtbmhvQnh6ZEM0cjVtU0JuUkhWWW5DeHhFa01vVnh4bGlUWWJFSExaTl91enVva2NZQ1RFcVdkdGNpVFE?oc=5",
+   "outlet": "94.5 The Buzz",
+   "via": "Google News",
+   "published": "2026-12-10T12:27:00+00:00",
+   "seen": "2026-12-10T12:45:44+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -201,6 +237,18 @@
    "record": false
   },
   {
+   "id": "the real life inspiration behind gta 6 s plot as lead developer explains personal connection",
+   "title": "The real-life inspiration behind GTA 6’s plot, as lead developer explains personal connection",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZE1Pa0lRcm81MXlMMmhhSEs5N1lyeXJvel9DY3d4RlFhdDAzQ2hTTzl5d29HTjg3Z0Via3ZEQlBaTXc5NnJlWGRKSm5FY0tobzMzVmJuUWdfSi1hTllfSEZJNmVMelZ4MldaQ0NoNkNRVy0tUC1ZYkRtUU9PMk5ZVk5fc0cxUC02TEsyTnk3NDRMbG85RzFJckRJekVBUV8zSWg2VS1VRnJlY0RnLWJ5T3VBSWlISWVrNS1BbFJn?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-10T11:49:00+00:00",
+   "seen": "2026-12-10T12:45:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "where to find a gta 6 gauntlet hellfire",
    "title": "Where to find a GTA 6 Gauntlet Hellfire",
    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-gauntlet-hellfire/",
@@ -246,6 +294,30 @@
    "seen": "2026-12-10T12:05:26+00:00",
    "summary": "Comedian Bobby Lee says he didn’t get paid a whole lot for his role in Grand Theft Auto 6, even though the game has made around $5 billion at this point.",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "rockstar reveals the parts left out of gta 6 to stop the game getting annoying",
+   "title": "Rockstar reveals the parts left out of GTA 6 to stop the game getting ‘annoying’",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1hrWmxOWkJQMU1fU2Q0RE4zTkFucXRxMlVZUF9FR04wTGJEekNpRXZqbGhYOFVaRXJmZGVtTHkyb2IxcmtOZEl5MUFCN3NXWHZyYmNIb2dBTnFHamh6Z3JMeHYydEhwSm1FRlRGc0lPekp5dWZJRWxSQy1XRTktR19kWVpXWHl2QUlya1I0NUo5MktlTjJsX3hPUzlYSUlhZzc5VzZ3a2J4ZlhL?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-10T11:24:04+00:00",
+   "seen": "2026-12-10T12:45:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "this glitch in gta 6 means you can max out lucia and jason s relationship in minutes",
+   "title": "This glitch in GTA 6 means you can max out Lucia and Jason’s relationship in minutes",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDNhN0tHQ09hWG1EOU1IOVBuTHE3T3pMUGh2NmhVRnNOa2N5OS1ETE94NG1fQ243eDY0TE5oUHVtZzBQZ0FFMTN5Y0h3NnlxU0ptSktiVTVkZ29sc1puOTJYdUdmOGFqQnVUMGptZldXZF9GYXlndDdsMU1zRHJqNEhSWTZTQ3hhWjdJcHZIYWN2ZzdnejJibHpadDNOLU1VWkxCaTJfZmRmYmJMb1lOd2ZQWQ?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-10T11:22:37+00:00",
+   "seen": "2026-12-10T12:45:44+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -352,6 +424,18 @@
    "via": "Google News",
    "published": "2026-12-10T10:43:56+00:00",
    "seen": "2026-12-10T10:49:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the crazy number of npcs there are in gta 6 and why they get annoyed so easily",
+   "title": "The crazy number of NPCs there are in GTA 6, and why they get annoyed so easily",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGpRTTFDQW5RMWxaaXYzTWtLTE1wX09MWDJjc05VeG9mR3VEZjFiMG41eExzclVrOW5sRFVSMGFrSDhRbjJvMzFZYm5tNW9ZOEV2QkNXNDFqaXlUeUZqNGlnQ2lNaHpWVVdBaEdPdkNNRGdNRjdLZ2lyWDJMNjBWZGVscS1QNnZ4akVsYnh0ZG9fQjVKdmJ6ay1nc3Z6bkhzMDQxM0QzYUVaS3NZ?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-10T10:43:34+00:00",
+   "seen": "2026-12-10T12:45:44+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -796,6 +880,18 @@
    "via": "Google News",
    "published": "2026-12-10T07:41:14+00:00",
    "seen": "2026-12-10T09:14:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s 8 game awards 2026 nominations every category and who it s up against",
+   "title": "GTA 6's 8 Game Awards 2026 Nominations: Every Category And Who It's Up Against",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX0RpanVfbkRpUVNHUTZpejFBZHhiNHRlYzFxTFVxRlZuYkhDOXBkWEIxUW5ZanpqaHVrek1JYjdDRFJEMmJlTkNjaG1Pdm1qbE45eWN1bFhKcmNvOWdlVGxWaUNJaC1FRlFlRDdTRlNIb1hPR2JBSXVBMmNYckl6M1hRTG55RHAwY3MydHpCdGpQcEFPMVFxQkdzUUUyMTBDeWtCcHZXdkNNOFJaVS1ScnFmSzRzcHduRDFFUFZXMDlVTzlHRnfSAdMBQVVfeXFMTTFkMHBiYVVXRVR6RlpLYVVJYXhjaDVoVER2UEIya0QtVFlGMzQ1UGJhUHR2TnZoVko3NkdBVWxjQUpYNk9kdkxfNUdVQlN6ZDBkbWNuNnpkZVZqd1BjclZxclpOMzI0U29sOE5JaHRUYURCWTQ1Z0Y3anJVU3ZoX043eGNKemVDNWlzalJKY3ZzRjgwalNmRGVIcUxBa0U0S2UtUE41cEdFVzdSQjg3cnBxOGI1UE1sYmlMOEt5SzJwUU5mbzEtTGgzTk1XbDE4b3VOcw?oc=5",
+   "outlet": "Esquire India",
+   "via": "Google News",
+   "published": "2026-12-10T07:30:10+00:00",
+   "seen": "2026-12-10T12:45:45+00:00",
    "summary": "",
    "topic": "News",
    "record": false
