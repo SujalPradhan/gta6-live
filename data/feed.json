@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T07:08:40+00:00",
- "started": "2026-12-10T07:08:37+00:00",
+ "updated": "2026-12-10T07:13:42+00:00",
+ "started": "2026-12-10T07:13:39+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T07:08:37+00:00"
+   "checked": "2026-12-10T07:13:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-10T07:08:37+00:00"
+   "hits": 49,
+   "checked": "2026-12-10T07:13:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-10T07:08:38+00:00"
+   "hits": 45,
+   "checked": "2026-12-10T07:13:40+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T07:08:38+00:00"
+   "checked": "2026-12-10T07:13:40+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T07:08:38+00:00"
+   "checked": "2026-12-10T07:13:40+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T07:08:39+00:00"
+   "checked": "2026-12-10T07:13:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-10T07:08:39+00:00"
+   "checked": "2026-12-10T07:13:41+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-10T07:08:39+00:00"
+   "checked": "2026-12-10T07:13:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T07:08:39+00:00"
+   "checked": "2026-12-10T07:13:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T07:08:40+00:00"
+   "checked": "2026-12-10T07:13:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T07:08:40+00:00"
+   "checked": "2026-12-10T07:13:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T07:08:40+00:00"
+   "checked": "2026-12-10T07:13:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T07:08:40+00:00"
+   "checked": "2026-12-10T07:13:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T07:08:40+00:00"
+   "checked": "2026-12-10T07:13:42+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-10T07:05:00+00:00",
    "seen": "2026-12-10T07:08:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "interview taylor felt s secret sat on a hard drive for years then gta 6 put it on the radio",
+   "title": "Interview: Taylor Felt’s ‘SECRET’ Sat on a Hard Drive for Years. Then GTA 6 Put It on the Radio",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS0Q0R1RVZFdSS2ZXRTlQNlpLejRKRzlNaVZHR0ozZk1IZWYyd3pUc1RVYy13ejRDT2FsNHhOOWlNWnV1UzQ4c3pzcTgxUDlmVGVpV01uYkZ3SWRjLVY0cUVoOUJBSlUzV0dteVU0WGtsNW16MjRNR3NMMnljRDdkbzd4T21Hcm9RNVJNQjBoYk15Q05BWFNETHZCRHdkRlF5elZGZmRuRWltbjNJWDVqQWZkSHBJMlp1UEx6N25VUFZSUQ?oc=5",
+   "outlet": "NAG",
+   "via": "Google News",
+   "published": "2026-12-10T07:03:12+00:00",
+   "seen": "2026-12-10T07:13:39+00:00",
    "summary": "",
    "topic": "News",
    "record": false
