@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T12:15:37+00:00",
- "started": "2026-12-10T12:15:34+00:00",
+ "updated": "2026-12-10T12:20:41+00:00",
+ "started": "2026-12-10T12:20:36+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T12:15:34+00:00"
+   "checked": "2026-12-10T12:20:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-10T12:15:35+00:00"
+   "checked": "2026-12-10T12:20:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-10T12:15:35+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 41,
+   "checked": "2026-12-10T12:20:38+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T12:15:35+00:00"
+   "checked": "2026-12-10T12:20:38+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-10T12:15:36+00:00"
+   "hits": 4,
+   "checked": "2026-12-10T12:20:39+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-10T12:15:36+00:00"
+   "checked": "2026-12-10T12:20:39+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-10T12:15:36+00:00"
+   "checked": "2026-12-10T12:20:39+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T12:15:36+00:00"
+   "checked": "2026-12-10T12:20:40+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T12:15:36+00:00"
+   "checked": "2026-12-10T12:20:40+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T12:15:36+00:00"
+   "checked": "2026-12-10T12:20:40+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T12:15:37+00:00"
+   "checked": "2026-12-10T12:20:41+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T12:15:37+00:00"
+   "checked": "2026-12-10T12:20:41+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T12:15:37+00:00"
+   "checked": "2026-12-10T12:20:41+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T12:15:37+00:00"
+   "checked": "2026-12-10T12:20:41+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 players discover easter egg referencing a real us crime or do they",
+   "title": "GTA 6: Players discover Easter egg referencing a real US crime – or do they?",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSDZBMUNkeFRqVUt2ZkVrOElYYk40ZjRqcktvb0RlbFFndm5acVJ6Ql9OTGctWXc1bmNuRjh2cEpaRzZrZFBJNkNMb2ZHbVRoaHFRUzh5NS1ob2VFYzU1WHo3V21OdzJRdG9saWJEeVRoSHhoSzdaR1ZIdnhIXzBOMmx6YlpLcXcya2lPamVXbDBQVVItSzFjNEpOZzdrME1zMThOaGliTEFubjJJVUpwa1dNM3hPSTQy?oc=5",
+   "outlet": "Notebookcheck",
+   "via": "Google News",
+   "published": "2026-12-10T12:17:00+00:00",
+   "seen": "2026-12-10T12:20:37+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 fastest car truffade thrax vehicle location",
+   "title": "GTA 6 Fastest Car: Truffade Thrax vehicle location",
+   "link": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
+   "outlet": "VGC",
+   "via": "VGC",
+   "published": "2026-12-10T12:16:09+00:00",
+   "seen": "2026-12-10T12:20:39+00:00",
+   "summary": "How to find and register the fastest car in Grand Theft Auto 6, the Truffade Thrax",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "manni l perez lands gta 6 inspired new role recreates lucia s chapter 1 ending aura",
    "title": "Manni L Perez lands GTA 6 inspired new role, recreates Lucia's Chapter 1 ending aura",
@@ -438,6 +462,18 @@
    "seen": "2026-12-10T12:10:34+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "wild boar location gta 6",
+   "title": "Wild Boar Location GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE84Mzd6MXlPRWp1eEpNU0EyVk9aLWdiOURFbnZpUGxUWm56eXZucm91cl9Zal85ZUV2SURqSnJGR29Tdw?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-12-10T09:30:18+00:00",
+   "seen": "2026-12-10T12:20:37+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
