@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T22:19:17+00:00",
- "started": "2026-12-10T22:19:13+00:00",
+ "updated": "2026-12-10T22:24:19+00:00",
+ "started": "2026-12-10T22:24:15+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T22:19:14+00:00"
+   "checked": "2026-12-10T22:24:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-10T22:19:14+00:00"
+   "hits": 42,
+   "checked": "2026-12-10T22:24:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 46,
-   "checked": "2026-12-10T22:19:14+00:00"
+   "checked": "2026-12-10T22:24:16+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-10T22:19:15+00:00"
+   "checked": "2026-12-10T22:24:17+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T22:19:15+00:00"
+   "checked": "2026-12-10T22:24:17+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-10T22:19:15+00:00"
+   "checked": "2026-12-10T22:24:17+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-10T22:19:15+00:00"
+   "checked": "2026-12-10T22:24:17+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-10T22:19:15+00:00"
+   "checked": "2026-12-10T22:24:18+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T22:19:16+00:00"
+   "checked": "2026-12-10T22:24:18+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T22:19:16+00:00"
+   "checked": "2026-12-10T22:24:18+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T22:19:16+00:00"
+   "checked": "2026-12-10T22:24:18+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T22:19:17+00:00"
+   "checked": "2026-12-10T22:24:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T22:19:17+00:00"
+   "checked": "2026-12-10T22:24:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T22:19:17+00:00"
+   "checked": "2026-12-10T22:24:19+00:00"
   }
  },
  "items": [
@@ -148,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-10T21:41:28+00:00",
    "seen": "2026-12-10T21:44:02+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 reaches an estimated 60 million sales in three weeks",
+   "title": "GTA 6 reaches an estimated 60 million sales in three weeks",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEtfbGJtd3FQYjdXemM4RnNTcU5DYUdrV1Q2SXVfRzdYRUoxYjFYUGkxTnpxeTJEbEpaSVBST3VaREwyeDRHUDh4dTVZaUk3MEdEa20yWm5QQUJFWVlsTlk0b3ZEWUhDQS1HZ3ZXNThHNzZmdU9ldWZlMjJoakEzVTBUdXBFR1hoc1lsNjJwZjFSRDVU0gGaAUFVX3lxTFBtV0xmZDdzT3pfLUpiOTR2QUVoVFVmT2FCY1pDVmtURThfellYdG56ZHVhU00xYVpLNlR3TFdNOW5LSjZJU25pYnYxMUpoUWtJY1hxWTdlMDVYeERMbXBBMTllRlVUY0txRHVaal82OWE3QXU2NTdGOVg4aTQ0SEhySGlxanJrUEhMM1BJR2U4R24xa2xBR0JpaFE?oc=5",
+   "outlet": "Gagadget.com",
+   "via": "Google News",
+   "published": "2026-12-10T21:26:01+00:00",
+   "seen": "2026-12-10T22:24:16+00:00",
    "summary": "",
    "topic": "Sales",
    "record": false
