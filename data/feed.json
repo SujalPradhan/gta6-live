@@ -1,106 +1,106 @@
 {
- "updated": "2026-12-10T14:51:52+00:00",
- "started": "2026-12-10T14:51:27+00:00",
+ "updated": "2026-12-10T14:56:35+00:00",
+ "started": "2026-12-10T14:56:31+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-10T14:51:34+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-10T14:56:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-10T14:51:42+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-10T14:56:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-10T14:51:50+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-10T14:56:32+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T14:51:50+00:00"
+   "checked": "2026-12-10T14:56:32+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T14:51:50+00:00"
+   "checked": "2026-12-10T14:56:33+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T14:51:50+00:00"
+   "checked": "2026-12-10T14:56:33+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T14:51:51+00:00"
+   "checked": "2026-12-10T14:56:33+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-10T14:51:51+00:00"
+   "checked": "2026-12-10T14:56:33+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T14:51:51+00:00"
+   "checked": "2026-12-10T14:56:33+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T14:51:52+00:00"
+   "checked": "2026-12-10T14:56:34+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T14:51:52+00:00"
+   "checked": "2026-12-10T14:56:34+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T14:51:52+00:00"
+   "checked": "2026-12-10T14:56:34+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T14:51:52+00:00"
+   "checked": "2026-12-10T14:56:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T14:51:52+00:00"
+   "checked": "2026-12-10T14:56:35+00:00"
   }
  },
  "items": [
@@ -510,6 +510,18 @@
    "seen": "2026-12-10T12:45:44+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 black fur and predator glands target deck full walkthrough",
+   "title": "GTA 6 - Black Fur and Predator Glands Target Deck - Full Walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xWlBKemM3TTgzTTB3WW1mZUF2dEpwX3UzN1hCdXpZeDJ3SXM5ZkhHc1dXRUJlVUZadkQ3SnB1UFhYQQ?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-12-10T12:17:23+00:00",
+   "seen": "2026-12-10T14:56:31+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
@@ -1156,6 +1168,18 @@
    "via": "Google News",
    "published": "2026-12-10T08:43:19+00:00",
    "seen": "2026-12-10T08:44:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "report gta 6 online mode will not launch until summer 2027 or even later",
+   "title": "Report: GTA 6 Online Mode Will Not Launch Until Summer 2027 or Even Later",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QR0tmVVVsNUp2RUJZWEl2VGNQMFlJSFdvYVQ2dnNnUmRoNGFwcVcwVjhxWnRJYV9XRzVHYmU0TmtqcHJOQU82MkVKd2RKakNCQUN5dlNySzl2RWp2UzA1MXBCZFk?oc=5",
+   "outlet": "MP1st",
+   "via": "Google News",
+   "published": "2026-12-10T08:43:08+00:00",
+   "seen": "2026-12-10T14:56:31+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -3821,6 +3845,18 @@
    "published": "2026-12-09T16:42:20+00:00",
    "seen": "2026-12-09T16:48:40+00:00",
    "summary": "Randy might give you a location for the GTA 6 Ascot Paragon, but there are a few places to look",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "nba commissioner adam silver says gta 6 is inspiring new nba broadcast ideas",
+   "title": "NBA Commissioner Adam Silver Says GTA 6 Is Inspiring New NBA Broadcast Ideas",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTjBrQk9VVklBYjMzNG9sTUx4YVZRWmFyMGdYdlVHaDZNNWVIMHVxX3E1aEtVRmVIWDM3Vl92Vnc0dkY5aFhqOGkzbkZLRFdoZnBFWHowNzRDaDVLVjFvWUdiM0U3VERRb0NnQ1hzN25HVkc4cVhvLXFkMm00Y1dQWlJfcU5Edw?oc=5",
+   "outlet": "Wisevoter",
+   "via": "Google News",
+   "published": "2026-12-09T16:42:00+00:00",
+   "seen": "2026-12-10T14:56:32+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
