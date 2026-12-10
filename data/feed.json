@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T19:28:15+00:00",
- "started": "2026-12-10T19:28:12+00:00",
+ "updated": "2026-12-10T19:33:17+00:00",
+ "started": "2026-12-10T19:33:15+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-10T19:28:12+00:00"
+   "hits": 100,
+   "checked": "2026-12-10T19:33:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-10T19:28:12+00:00"
+   "hits": 40,
+   "checked": "2026-12-10T19:33:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-10T19:28:13+00:00"
+   "checked": "2026-12-10T19:33:16+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-10T19:28:13+00:00"
+   "checked": "2026-12-10T19:33:16+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T19:28:13+00:00"
+   "checked": "2026-12-10T19:33:16+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-10T19:28:13+00:00"
+   "checked": "2026-12-10T19:33:16+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-10T19:28:14+00:00"
+   "checked": "2026-12-10T19:33:17+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-10T19:28:14+00:00"
+   "checked": "2026-12-10T19:33:17+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-10T19:28:14+00:00"
+   "checked": "2026-12-10T19:33:17+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T19:28:14+00:00"
+   "checked": "2026-12-10T19:33:17+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T19:28:15+00:00"
+   "checked": "2026-12-10T19:33:17+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T19:28:15+00:00"
+   "checked": "2026-12-10T19:33:17+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T19:28:15+00:00"
+   "checked": "2026-12-10T19:33:17+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T19:28:15+00:00"
+   "checked": "2026-12-10T19:33:17+00:00"
   }
  },
  "items": [
+  {
+   "id": "third party estimate puts gta 6 near 60 million sales in three weeks",
+   "title": "Third-Party Estimate Puts GTA 6 Near 60 Million Sales in Three Weeks",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXBrNGtNTmRVZFR2dDEwWTQ1OTRvdXBja3lQMDFoajV4TkpjZGIxMkdjRS1ZeC1TaGFlZDRFZjdLcjBJRXUxSnAwamt0eDc3d1ZzQzR2S2xTRU1TQWVxZUdlaTBTdVRUWG9qVnJtazhwTkJORkpCNnVQVlBOdHFRTnI5QkZ3R2ZGWlZvbEZ2VGFRbC1tblFIYXktaWh1UQ?oc=5",
+   "outlet": "Gadget Review",
+   "via": "Google News",
+   "published": "2026-12-10T19:19:49+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "gta 6 hides a batman parody across 36 collectible cards",
    "title": "GTA 6 Hides a Batman Parody Across 36 Collectible Cards",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-10T19:17:07+00:00",
    "seen": "2026-12-10T19:23:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "wwe star rhea ripley responds to gta 6 character speculation",
+   "title": "WWE Star Rhea Ripley Responds to GTA 6 Character Speculation",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3cxM3N1eFJfLTJGakZZREZjRHlvdnhheUQ1RW1KcEhpSU9ZYXZmSnZldTFya193OWs5cmVvQ0IyQWk3SUY3NXh0RjEtaHlXN19KTHJrazZxMXpSY0VoRGpVU3dsZ01kN1NiR21YMUZDbnVLYU5kMnJYMzUxVUFzRDd1UUVmcmxYM29uNjM3OU9GOHRxQmVXUU9rRQ?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-10T19:06:03+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -165,6 +189,18 @@
    "record": false
   },
   {
+   "id": "gta 6 all garages locations how to get 25 parking spots",
+   "title": "GTA 6 - All Garages Locations - How to get 25 parking spots",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa2hCRHhOWThkVkxSUGNoSF8teGNSUzBqREpXNlhRMTlxVGxRdTlxRXBjMlg1Z2F4QmxvV3o4NTRPMGZHMTdfMVpaNmY2SG9ISjlIRlAzbnA2NGJ5Y2pJUkwxSVNiRTBwVG44QTlJNHRheU1WcTk3YkFvVWtsRmhrYjAza0FmVTdBaFNUWGVuQm9NbGwzSTJyVl9sUDB0WWZQRVV3dHVjREh4X0ZiY0oxeURfdWYtUQ?oc=5",
+   "outlet": "Xbox Achievements",
+   "via": "Google News",
+   "published": "2026-12-10T18:44:40+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "noah kahan bought a tv to play gta vi then gave it away at a concert",
    "title": "Noah Kahan Bought a TV to Play “GTA VI”, Then Gave It Away at a Concert",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHgxWW9pQldmelJjRnVIUFpmbVd0S3FKbkRFQUxhdGtUQktJYjRmN21LMVJVYUJ3T3RZSmd5ZmhwLV94UV9OTUNiUldhUmV5WFVQZEZrT3NpNlFScUlSNWFPOGd0UkRVTjlOLVFYdmh4VW1Pc01UQTJNLVhXWEVNSl96TVpjeTl2TnBqSXZfQzlSNWQ2b0VN?oc=5",
@@ -201,6 +237,18 @@
    "record": false
   },
   {
+   "id": "gta 6 pc version gets official confirmation as new steam update sparks speculation",
+   "title": "GTA 6 PC Version Gets Official Confirmation as New Steam Update Sparks Speculation",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfRUJoWE5KeEkyTmlhb3pRNG03OGpmUUplSlRPZ3QxT013V1VqZXNxUk5pUkl5elNoM0RYYjlwSTNWZmZyTU03ZkVVZV9zZXBpcE53b0FpSWVNNXo5VlpBdHBFQk1sRVBX?oc=5",
+   "outlet": "NoobFeed",
+   "via": "Google News",
+   "published": "2026-12-10T18:27:19+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "should you kill or spare felipe in gta 6",
    "title": "Should you kill or spare Felipe in GTA 6?",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0UF9tR3p1S1pueXdGSXpjUHUzaGh6Q01EMVZGRWg2S0pJY0ltdTNoQjRITXQ0S3VYUkh2eG9NR0pkaG1OMGl4X09pQWNjTktEQmJVY2dZTU9IQTJqRXdYdzluMGtoVXYxNVo1d2YySUF2ek9FWEctRW5B?oc=5",
@@ -222,6 +270,30 @@
    "seen": "2026-12-10T18:32:54+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "woman uses lucia in gta vi to pull off diabolical prank when her boyfriend isn t around to see if he will notice",
+   "title": "Woman Uses Lucia In ‘GTA VI’ To Pull Off Diabolical Prank When Her Boyfriend Isn’t Around To See If He Will Notice",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjgtVzR2WC10eUVkdzZTRkRWaTM4S2hCdjVUUU5fTmY2ZVlLYU80QTNlR3g1UFVpY1FvbUFuZ2g5ZzNBRGMtQ1pyX29JMG1MSUhJQkhkT1h0NDdKVE1aeUxuMlBhM0NOQWMwb3BQeWp5SVk0UDVtbVNKeXZyWnRfSFpYR2wyVnBmWFdfVTQ4M3ZId1BJX0ZlTQ?oc=5",
+   "outlet": "BroBible",
+   "via": "Google News",
+   "published": "2026-12-10T18:16:16+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "wwe superstar rhea ripley finally weighs in on the burning gta 6 question fans can t stop asking",
+   "title": "WWE Superstar Rhea Ripley Finally Weighs In On The Burning GTA 6 Question Fans Can't Stop Asking",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzcxRTVZZXBPRGpQVXpLZ3d5VVR1V2pvSTlVRGFuS3hON0MtQVdlQTZPX0ozcEpTLVd6RE81QzdZTlJQQThXUzFKY3NxWF9CZHNZMkJ2c3cwQ1VEN3VSVTgwaFJEY1JWRS05cnZsYmJiTVdJNVRHZ3V1bHBrbHFDUE1GaGtObHc?oc=5",
+   "outlet": "ClutchPoints",
+   "via": "Google News",
+   "published": "2026-12-10T18:15:23+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -381,6 +453,18 @@
    "record": false
   },
   {
+   "id": "gta 6 online report leaks multiplayer release date window",
+   "title": "GTA 6 Online Report Leaks Multiplayer Release Date Window",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkhYMHlHbDhNVTU3VVhDdkhRNkFmSnZFNjd2QW0zYndOcFpSbjVocVJ1V2F2bFI5T0JOS1dYOXQtQ3BQc1N3NEk2SFFDTVJ0TlZIT3Y0cDVmeFFwcEFOYXhrNDZDMmdZYjA3RmZyS1hzZW9yRHZRazluc19CaVVNWHdCaENWSmVZX083Z0ZRRHRWd0pJbzBoYkdNVXVmd9IBowFBVV95cUxQMkhMdy13dFY4dFhZRjNZSEZsXzZvWjN0SHhqUTFKdXFkNXJnYnFoS25RRDRHR3dQc3BRQmViTU4tWGw1LXpRbE80Y2gxY3htaE9zNmdlLUVXNVdPb3BySm91TGY3THlsT1J4b3lJWjhMaElaYVVNZUg1YjRBVjNEcjNMMGJPRzhkNkFSZ3RyM2N2UU1JbFJXNHdlMVJCd3cwWUNZ?oc=5",
+   "outlet": "PlayStation LifeStyle",
+   "via": "Google News",
+   "published": "2026-12-10T17:16:10+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 online might not be here for a while report says",
    "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVC04R3RNQXlYdkYzdVVQZEZvd3lGcnBNWTZ2T1dqTmtaQmRPOXlZUV9BMGJYQ2hINmtBcDFvbmVqMjd3Skxsb2tIb1AtaEUtOTlGd3Q3ejZURDZCM1ctNjJHQW5VajNJck5GcGtvQ3V2dTBzUmcxOExCNUJoZ1hZeTluMjVyVzBybjZUOFIybUR5WU0?oc=5",
@@ -486,6 +570,18 @@
    "seen": "2026-12-10T17:19:02+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players are trapped in the uncanny valley and experts warn it s only going to get worse",
+   "title": "GTA 6 players are trapped in the uncanny valley, and experts warn it’s only going to get worse",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTDA5RnhFTmFxUGhjUm84NUM5TjVvMlZUUnY5RnJMdGNoZG53QkRSTnp3LWMxbGlrTHJXOTJ0QVpMN001T09XZ1FndHFia2pVSldwTWxqZGJuT1g5dzBPbjVHRUhzVUpWWTJGb0thVk9iMVVPb1hvV2xRREl2NEVzMy1OWW9YbTdkUG9SazNVakxtNFF2WG5sVWU2Mk5QUzJjYlR1Z2pDYk1NZC1kQTVBNkJLSTZmVGtXRGtDaWY5Zw?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-10T16:54:50+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -645,6 +741,18 @@
    "record": false
   },
   {
+   "id": "how to unlock gta 6 s god mode without cheats invincibility no wanted level",
+   "title": "How to Unlock GTA 6’s God Mode Without Cheats – Invincibility & No Wanted Level",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHdTZnBWMXlvaThWa1BKeUxlSW5SbENvVC13bnVLNXprNnhSdkJnMkZsTXRhbGpPOGROcE5YSU51eHZJTUFVZDBtVExBbW9wMUE3b050WVRSWjlLZkpSSUR5dFIwMTBZYmVUcFpSdkdzVGRZVmxTaDF0VGhDdVVmU3VGeUc5YWtjUUswbW5fUGwtcWV6SHo0ZFdyUnBWNFhEN0ZNYjFvVmRrU0hNN0E0emJ3?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-10T16:10:05+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "noah kahan bought a tv just to play gta 6 on tour then gave it to a fan during concert",
    "title": "Noah Kahan Bought a TV Just To Play GTA 6 on Tour, Then Gave It to a Fan During Concert",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0VKanF2ak93elFFR21xUENRRUl4dUdEYWthdW9YTUh4VXp4ejNxckNlSVZQTzBRcU9VS0d1T0hUM2g0VTNqU0U3SF9DZEJjRHlwaWtJWi1LT3M2WFNSUVppWDA2MUpUX3BKNDF1azA2am1vbkw5bVljclVmUVhzejMxdFJ3TWwwTG5KdDR2cmk2M2trVkNMOG1hVnZYdWVoM3NwdG9MMG9DVTMtbzRRaHFvcE0zblBxaTlB?oc=5",
@@ -652,6 +760,18 @@
    "via": "Google News",
    "published": "2026-12-10T16:07:24+00:00",
    "seen": "2026-12-10T16:11:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "five mandatory cars in gta 6 that guarantee success whether you re escaping cops or robbing",
+   "title": "Five mandatory cars in GTA 6 that guarantee success, whether you're escaping cops or robbing",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYzl5U2VjeVV5ZEVvOGNOYTMtRGpTMURFZ3NqNmw5Q1JHUjZ0SGt3Y2lJaWM2em5VY1E5MldKdlNKWnVBOXYwWXNyNlhJNl9qN1N0N09md0pMSVBqYVlJLWhabDZucG15ZGZjLWJXMXJCRW9nN1I2T2U0Ylg4cW5vSWdBZjhUdkdldllKUWkxcmVEQS1QVmEweWk0ejFkYkZmTXQ4d2tDOGE2VmNZR1VXTVRHbTdhWmdicWN4Uw?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-10T16:01:15+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -748,6 +868,18 @@
    "via": "Google News",
    "published": "2026-12-10T15:47:43+00:00",
    "seen": "2026-12-10T15:52:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "travis scott teams up with gta vi lucia voice actress manni l perez for new music video",
+   "title": "Travis Scott Teams Up With \"GTA VI\" Lucia Voice Actress Manni L. Perez For New Music Video",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWkgxRE9VQzdMbWN4NU5JaWp3MjFHZ3BfNmJJRW8xYTVXak44M1d6Qk1CTUgwVlNLRkJacExjUHNuVUkwUy1MdFA1enN0QmxxTUhwdVlkZjE3RVJiRFh2VkhpN2dSNXJjQlVCNzFKSkdiQ09PVWExWW5fNGtNVDh3NEJiS0VxbUwwMUE?oc=5",
+   "outlet": "HotNewHipHop",
+   "via": "Google News",
+   "published": "2026-12-10T15:44:34+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -909,6 +1041,18 @@
    "record": false
   },
   {
+   "id": "how to get the full money heist costume in gta 6 every item s location",
+   "title": "How to Get the Full Money Heist Costume in GTA 6: Every Item’s Location",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVm42Yy03eWllM0V3ckZnZzAxaS1TVjF4aU13RUhfS2txLWViWG1yZm15RlpPNWFoV3NVMTlLYTJCandiOWRYaE1Wd1pkVVJuLUtJaXktbGJOanhTbDhDZmxzTDFTa3V6eWpYWmhVcm50X2xpNWQ1UnJLbTFnODgyamVRdjZsbEF6QlNKNldPS1B1X0IzMjZPY0F4b18xa1BZMWhtRnMyOA?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-10T15:00:00+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 allows you to play it like older games but asks if you care about its world says rockstar",
    "title": "GTA 6 Allows You to Play it Like Older Games But Asks If You Care About its World, Says Rockstar",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRE9qWGt4NEJYUWxLLXVMUjJTcDJEc1dVdkZIdWtXdXZFN0ZVcS0tT01jNzlRejBhaWUzdUNpQWFYU0t1cjdZeWxkVnVwQ0JZUjdpVURmdG5XRGN3SXZzUXQwcGxDRVZ5S2tGd3paMGpmRUFheFk1UEU0YXROM2IwdVpXMWpSZkJCMUl4SlBhbkxQeVZvWmhrTW10bXVVc1B5QVNHSjFBNS1tMXBZaENKYlllSzU2TTJkVEE?oc=5",
@@ -977,6 +1121,18 @@
    "published": "2026-12-10T14:37:12+00:00",
    "seen": "2026-12-10T14:46:29+00:00",
    "summary": "Here's where to pick up a Piccia Furia, including the purrfect Big Cat special edition",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find a gta 6 piccia furia for randy",
+   "title": "Where to find a GTA 6 Piccia Furia for Randy",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtSzdKUmU2WUxPTlA5cnAzak1rd1UzLTlmaUtFU2xvbEJPQU4wUFJYeWxxREMybDQtbTFHTHRsZjJXbWVEcWhLX3dJZ2w4c1JzQmNKbHhnNFBONmljS0ZJU3FlTUNRbXB2VDZlSUdqNENtQXRaZElLcA?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-10T14:37:12+00:00",
+   "seen": "2026-12-10T19:33:15+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
