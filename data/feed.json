@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T13:41:06+00:00",
- "started": "2026-12-10T13:41:03+00:00",
+ "updated": "2026-12-10T13:46:09+00:00",
+ "started": "2026-12-10T13:46:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,149 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T13:41:03+00:00"
+   "checked": "2026-12-10T13:46:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-10T13:41:03+00:00"
+   "hits": 48,
+   "checked": "2026-12-10T13:46:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-10T13:41:04+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-10T13:46:06+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T13:41:04+00:00"
+   "checked": "2026-12-10T13:46:06+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-10T13:41:04+00:00"
+   "checked": "2026-12-10T13:46:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T13:41:04+00:00"
+   "checked": "2026-12-10T13:46:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T13:41:05+00:00"
+   "checked": "2026-12-10T13:46:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T13:41:05+00:00"
+   "checked": "2026-12-10T13:46:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T13:41:05+00:00"
+   "checked": "2026-12-10T13:46:08+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T13:41:05+00:00"
+   "checked": "2026-12-10T13:46:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T13:41:05+00:00"
+   "checked": "2026-12-10T13:46:09+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T13:41:05+00:00"
+   "checked": "2026-12-10T13:46:09+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T13:41:06+00:00"
+   "checked": "2026-12-10T13:46:09+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T13:41:06+00:00"
+   "checked": "2026-12-10T13:46:09+00:00"
   }
  },
  "items": [
+  {
+   "id": "scott galloway gta vi cost about 1 4 billion to make day one paid it back netflix should worry",
+   "title": "Scott Galloway: GTA VI Cost “About $1.4 Billion to Make.” Day One Paid It Back. Netflix Should Worry",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnVDYjVNVlFjNDFyQnRWc1NLMXFXVGF6RGxBeXJZUDlWV3lMdEVwWld3WTFlTjVOMFFkMFlvdnAxSmFfS0N1LVdoX3BZaXlHUkdGU0NKV25VYUdLemxVc0w5S3ppbHkxSFF4ak1FV3p5Zm1VeVdEaWlIOThaWGMyLXdTdkZjMWJvUF82dGFqLVIwQUJ5MmRKRTNfMXpndFVYTGNQb2tLUXFYUjFiQndhQWNVQTNESGoxQ0NXMnpB?oc=5",
+   "outlet": "TIKR.com",
+   "via": "Google News",
+   "published": "2026-12-10T13:43:02+00:00",
+   "seen": "2026-12-10T13:46:05+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "iraq bans gta vi warns of hefty fine for distribution",
+   "title": "Iraq bans ‘GTA VI,’ warns of hefty fine for distribution",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWnQ0QlB5VjQyRU9zMlpqM0lfZ2w1cUpjY2toMXZXbHkyZk16UV90SUQwWGVYclB0TW5PQnU3SjBWT1ROX25HYUVMNW5RQ0lIQkRiWGF0U3hpamxfdUJUOEpLUWpJajBNYVdOUXhsR1FOWlYzU3NjWGVDZ0tRcUlpaE1RaTFqWkE3blJ2QUJyRmt5M1hsMVFnZkJsVmxfbHBQZUtiMA?oc=5",
+   "outlet": "Kursiv Media",
+   "via": "Google News",
+   "published": "2026-12-10T13:40:37+00:00",
+   "seen": "2026-12-10T13:46:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 online release date rumors explained",
+   "title": "GTA 6 Online Release Date Rumors Explained",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPUl9tdmFDSHVXdm8tT2VwVElhb05ST3NfVzhzazZobkJSNm9LLVBoOUt5RGd2ZldtWU9VNG1XeXVOczRHUUUyQk1zMm92MTBHcGZuc1hzRWNQRFJxOTQwTEpMYjZTVVJIbWM4TDlYZmFTX28?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-10T13:39:20+00:00",
+   "seen": "2026-12-10T13:46:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "travis scott spotted filming new video gta vi lucia actress reportedly set to appear",
+   "title": "Travis Scott Spotted Filming New Video, 'GTA VI' Lucia Actress Reportedly Set to Appear",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmY5cGV4SlB6ZUJZY3Rqc21YRndiOFJHMmFLbjR0SGNhbVpMQzlrWnRyWHNXWGtKYjdqdExTT1I1cl9CMW53ZHBYekN3NlYyalVkR2dzNjNRMU5KTzQxY0R4TFRrc3dGYndMWmhVb0JwR3A3bWU0NS0xNktJTTFicktzSW94R0Z4c0s5Z19INE54aW80XzJz?oc=5",
+   "outlet": "Complex",
+   "via": "Google News",
+   "published": "2026-12-10T13:36:27+00:00",
+   "seen": "2026-12-10T13:46:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi s lucia actress spotted filming travis scott music video in miami",
    "title": "GTA VI’s Lucia Actress Spotted Filming Travis Scott Music Video In Miami",
@@ -784,6 +832,18 @@
    "via": "Google News",
    "published": "2026-12-10T09:28:22+00:00",
    "seen": "2026-12-10T11:04:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 online reportedly not arriving until summer 2027",
+   "title": "GTA 6 Online Reportedly Not Arriving Until Summer 2027",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd2dibTBSVnp1bEdFWVhmWkVHanU5WFhWbzVXUm1US2xKR3J1NHMzRlpuZVBBdXdEbmg2eHdkMW1TZWhRSDFlQTJqQlRwejAxalIxTUhxUFpWeTZ2dFUtTkpqckthY0I0ckRqVjlsSjE2el9GMjF3cFdmamVreHlwag?oc=5",
+   "outlet": "Everything Edinburgh",
+   "via": "Google News",
+   "published": "2026-12-10T09:25:00+00:00",
+   "seen": "2026-12-10T13:46:06+00:00",
    "summary": "",
    "topic": "News",
    "record": false
