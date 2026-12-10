@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T01:41:54+00:00",
- "started": "2026-12-10T01:41:51+00:00",
+ "updated": "2026-12-10T01:47:00+00:00",
+ "started": "2026-12-10T01:46:55+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T01:41:51+00:00"
+   "checked": "2026-12-10T01:46:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-10T01:41:51+00:00"
+   "hits": 46,
+   "checked": "2026-12-10T01:46:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-10T01:41:52+00:00"
+   "hits": 40,
+   "checked": "2026-12-10T01:46:57+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T01:41:52+00:00"
+   "checked": "2026-12-10T01:46:57+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T01:41:52+00:00"
+   "checked": "2026-12-10T01:46:57+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T01:41:52+00:00"
+   "checked": "2026-12-10T01:46:57+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-10T01:41:53+00:00"
+   "checked": "2026-12-10T01:46:58+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-10T01:41:53+00:00"
+   "checked": "2026-12-10T01:46:58+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T01:41:53+00:00"
+   "checked": "2026-12-10T01:46:58+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T01:41:53+00:00"
+   "checked": "2026-12-10T01:46:59+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T01:41:54+00:00"
+   "checked": "2026-12-10T01:46:59+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T01:41:54+00:00"
+   "checked": "2026-12-10T01:46:59+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T01:41:54+00:00"
+   "checked": "2026-12-10T01:46:59+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T01:41:54+00:00"
+   "checked": "2026-12-10T01:47:00+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-10T01:28:59+00:00",
    "seen": "2026-12-10T01:36:52+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "take two interactive software ttwo is bringing grand theft auto vi to smart tvs",
+   "title": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR0c3akRIbGRYZG5FdjZUWUhURGZFd2pFTHNHSXFUZEFtSUVvclVEb19CV3Z4eTd6RjdMeUVNeXN1cjE1WUw3TTZrNnpRcFB6ZjBGZ1c4MUpVSnBUdWZ0SnluRFJUZ2tSQTZOQ3hiR2t5ZERHUTFmRDNzUkFJUzAyNndFY3Q3UzZjM19odk5EaXBrNUhybXh1QVhEam43dk80UFdTSHF3?oc=5",
+   "outlet": "Yahoo Finance",
+   "via": "Google News",
+   "published": "2026-12-10T01:17:00+00:00",
+   "seen": "2026-12-10T01:46:56+00:00",
    "summary": "",
    "topic": "News",
    "record": false
