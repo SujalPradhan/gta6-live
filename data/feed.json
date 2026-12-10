@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T11:00:09+00:00",
- "started": "2026-12-10T11:00:05+00:00",
+ "updated": "2026-12-10T11:05:02+00:00",
+ "started": "2026-12-10T11:04:59+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T11:00:06+00:00"
+   "checked": "2026-12-10T11:04:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-10T11:00:06+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 48,
+   "checked": "2026-12-10T11:05:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-10T11:00:06+00:00"
+   "hits": 40,
+   "checked": "2026-12-10T11:05:00+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T11:00:07+00:00"
+   "checked": "2026-12-10T11:05:00+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T11:00:07+00:00"
+   "checked": "2026-12-10T11:05:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2026-12-10T11:00:07+00:00"
+   "hits": 23,
+   "checked": "2026-12-10T11:05:01+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-10T11:00:07+00:00"
+   "checked": "2026-12-10T11:05:01+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-10T11:00:08+00:00"
+   "checked": "2026-12-10T11:05:01+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T11:00:08+00:00"
+   "checked": "2026-12-10T11:05:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T11:00:08+00:00"
+   "checked": "2026-12-10T11:05:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T11:00:08+00:00"
+   "checked": "2026-12-10T11:05:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T11:00:09+00:00"
+   "checked": "2026-12-10T11:05:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T11:00:09+00:00"
+   "checked": "2026-12-10T11:05:02+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T11:00:09+00:00"
+   "checked": "2026-12-10T11:05:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 can you lose muscle",
+   "title": "GTA 6: Can You Lose Muscle?",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81UHcxSm0xV3N6bjNYeDBkY2prblFZN1lBTlpjTHJjZWhwcWkzTEtpaDhnTk1pdVZiaGdUMGV6Ml9RUUFBam1YN0VlOHdtcmpDRDkwYnh5NUVYcnNUWERudENHQjJnQQ?oc=5",
+   "outlet": "Cultured Vultures",
+   "via": "Google News",
+   "published": "2026-12-10T11:00:47+00:00",
+   "seen": "2026-12-10T11:04:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 finds an unlikely fanbase in a french retirement home and they ve all fallen in love with jason",
    "title": "GTA 6 Finds an Unlikely Fanbase in a French Retirement Home, and They’ve All Fallen in Love With Jason",
@@ -297,6 +309,30 @@
    "record": false
   },
   {
+   "id": "gta vi mission fresh evidence sparks speculation over possible diddy reference x rock 103 9",
+   "title": "‘GTA VI’ Mission ‘Fresh Evidence’ Sparks Speculation Over Possible Diddy Reference - X-Rock 103.9",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS2lOSDVJdkdvTmg4VlVQdWpuNVVKNWR6cXBnV3gwNzVZWkdYQ0JJdVU1ZFRiZEJSUS1wZzRtNkphRVZra0swVU9tdEFaY0NZTnd3akRpWHg3djVmTDZkT0FDVWppX2Z2amQ3RkF5S1BPRTNlZWtwQU5VdVNKRl9NcndZRXhfeUY4VS1kZnFZSWxvNEJnc0dETFVEZ3JjcTlZM3FmcHpHT2x2M1YwbVFKMFdXUEJLZlk?oc=5",
+   "outlet": "X-Rock 103.9",
+   "via": "Google News",
+   "published": "2026-12-10T09:28:22+00:00",
+   "seen": "2026-12-10T11:04:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi online won t release until summer 2027 at the earliest report",
+   "title": "GTA VI Online Won’t Release Until Summer 2027 at The Earliest – Report",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVk4UzgtZVpDNm5BckJZMDl2ekhiN1NJeHd4cGZHR0JGQlRna2Z6bGJ4Y3ZNZERWNVJSZ01CMXlNcXRnTGZCcUpuX0lwcDA3ZkYyV21lZlpWdTl6V282cGxpa3loRjNVRTctOEpMUlhOVUM4UF9jOFc2azRKWDRTQWt0RHJRQVpzUUk1U0V2Ny1xN1JWMHhwbC1rb1p6WkdvU2luLTFzU0ZEc2czazI0?oc=5",
+   "outlet": "Nexus Hub",
+   "via": "Google News",
+   "published": "2026-12-10T09:19:17+00:00",
+   "seen": "2026-12-10T11:04:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "canada goose location gta 6",
    "title": "Canada Goose Location GTA 6",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1wNXhwQ2ozOGZHQURyakNkYW85amV2ZkZlU2JhSDBSVzlkMWIyTjdlLW42MnhKYWVBYWFvYm40UWVJQQ?oc=5",
@@ -378,6 +414,18 @@
    "seen": "2026-12-10T09:54:34+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "american crocodile location gta 6",
+   "title": "American Crocodile Location GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBERlIxVFdBX0JfRGhXQ2RGTHBzaVFZMXdhSk5ZbkpLX3gwa2phcTMxaG5ra0pIY216UElaUUxPbl8tZw?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-12-10T08:45:06+00:00",
+   "seen": "2026-12-10T11:04:59+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
