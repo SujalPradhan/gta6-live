@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T08:39:09+00:00",
- "started": "2026-12-10T08:39:06+00:00",
+ "updated": "2026-12-10T08:44:10+00:00",
+ "started": "2026-12-10T08:44:07+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T08:39:07+00:00"
+   "checked": "2026-12-10T08:44:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-10T08:39:07+00:00"
+   "checked": "2026-12-10T08:44:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-10T08:39:08+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 44,
+   "checked": "2026-12-10T08:44:08+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T08:39:08+00:00"
+   "checked": "2026-12-10T08:44:09+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T08:39:08+00:00"
+   "checked": "2026-12-10T08:44:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T08:39:08+00:00"
+   "checked": "2026-12-10T08:44:09+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-10T08:39:08+00:00"
+   "checked": "2026-12-10T08:44:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-10T08:39:08+00:00"
+   "checked": "2026-12-10T08:44:09+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T08:39:08+00:00"
+   "checked": "2026-12-10T08:44:09+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T08:39:09+00:00"
+   "checked": "2026-12-10T08:44:10+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T08:39:09+00:00"
+   "checked": "2026-12-10T08:44:10+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T08:39:09+00:00"
+   "checked": "2026-12-10T08:44:10+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T08:39:09+00:00"
+   "checked": "2026-12-10T08:44:10+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T08:39:09+00:00"
+   "checked": "2026-12-10T08:44:10+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 online mode will not launch until summer 2027 or even later",
+   "title": "GTA 6 Online Mode Will Not Launch Until Summer 2027 or Even Later",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QR0tmVVVsNUp2RUJZWEl2VGNQMFlJSFdvYVQ2dnNnUmRoNGFwcVcwVjhxWnRJYV9XRzVHYmU0TmtqcHJOQU82MkVKd2RKakNCQUN5dlNySzl2RWp2UzA1MXBCZFk?oc=5",
+   "outlet": "MP1st",
+   "via": "Google News",
+   "published": "2026-12-10T08:43:19+00:00",
+   "seen": "2026-12-10T08:44:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 online reportedly at least six months away",
+   "title": "GTA 6 Online reportedly at least six months away",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTXlzd3lwY0QwNUxIRkdNRFJ4TDFQWmxtcVp0X29JRC1SZDh1TjNNSjhfdVpOTWxXR3I2NUV0aFlCMG13Z21zdDhVeTZVZGtLNnVRMlpaVXlDMDBpLVpTUnZsYk1GRHlNNVNVODlfR2pTalVvTjAzWS1BNXFYTDBwX0p1STE?oc=5",
+   "outlet": "GamesHub",
+   "via": "Google News",
+   "published": "2026-12-10T08:39:03+00:00",
+   "seen": "2026-12-10T08:44:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 re requiem and ocarina of time were some of the most searched games of 2026",
    "title": "GTA 6, RE Requiem and Ocarina Of Time Were Some of The Most Searched Games of 2026",
