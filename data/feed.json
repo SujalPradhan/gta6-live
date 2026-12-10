@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T03:02:23+00:00",
- "started": "2026-12-10T03:02:18+00:00",
+ "updated": "2026-12-10T03:07:23+00:00",
+ "started": "2026-12-10T03:07:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T03:02:19+00:00"
+   "checked": "2026-12-10T03:07:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-10T03:02:19+00:00"
+   "checked": "2026-12-10T03:07:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-10T03:02:20+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 41,
+   "checked": "2026-12-10T03:07:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T03:02:20+00:00"
+   "checked": "2026-12-10T03:07:20+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T03:02:20+00:00"
+   "checked": "2026-12-10T03:07:20+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T03:02:20+00:00"
+   "checked": "2026-12-10T03:07:20+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-10T03:02:21+00:00"
+   "checked": "2026-12-10T03:07:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-10T03:02:21+00:00"
+   "checked": "2026-12-10T03:07:21+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T03:02:21+00:00"
+   "checked": "2026-12-10T03:07:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T03:02:22+00:00"
+   "checked": "2026-12-10T03:07:22+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T03:02:22+00:00"
+   "checked": "2026-12-10T03:07:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T03:02:22+00:00"
+   "checked": "2026-12-10T03:07:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T03:02:22+00:00"
+   "checked": "2026-12-10T03:07:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T03:02:23+00:00"
+   "checked": "2026-12-10T03:07:23+00:00"
   }
  },
  "items": [
+  {
+   "id": "someone imagined what gta 6 would look like if ea made it instead of rockstar bro you finally get into vice city press play and ea asks you ",
+   "title": "🎮😭 Someone imagined what GTA 6 would look like if EA made it instead of Rockstar. Bro, you finally get into Vice City, press PLAY, and EA asks you to renew your SUBSCRIPTION! 😂 At this rate, Lucia will need a premium membership just to get out of bed. W",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxdTB5SFZPSkpsanI0V2N4emd4WDlkR19ObVVueWwwaWlWYzlEUnNOZGJySEhFLUliNjZ4ZFZPajFVVUcyY2szOU9Ld3FkUmE4dm5Rb2liYVJhRG1HaDRsUnFtd0s0dFpYX29VSA?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-10T03:00:02+00:00",
+   "seen": "2026-12-10T03:07:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "5 biggest missed opportunities in gta 6",
+   "title": "5 Biggest Missed Opportunities In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fdGhwM0l4d3RzZi1HNklrZHJvS2R0Y0FKdk5sbVZZZ212RDVPd3lJZTczWVRWRHhkOUlWdll1bnhqYm5LN05UNDVFOXJYMjNySmVfazBTcDJMcWtiZ3RYSHd2bU0yandmRjdGTFNCQ2E?oc=5",
+   "outlet": "www.svg.com",
+   "via": "Google News",
+   "published": "2026-12-10T02:54:00+00:00",
+   "seen": "2026-12-10T03:07:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "iraq bans grand theft auto vi",
    "title": "Iraq bans Grand Theft Auto VI",
