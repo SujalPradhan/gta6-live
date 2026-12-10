@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-10T15:21:41+00:00",
- "started": "2026-12-10T15:21:36+00:00",
+ "updated": "2026-12-10T15:26:43+00:00",
+ "started": "2026-12-10T15:26:39+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-10T15:21:37+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-10T15:26:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-10T15:21:37+00:00"
+   "hits": 45,
+   "checked": "2026-12-10T15:26:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-10T15:21:37+00:00"
+   "hits": 44,
+   "checked": "2026-12-10T15:26:40+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T15:21:38+00:00"
+   "checked": "2026-12-10T15:26:41+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T15:21:38+00:00"
+   "checked": "2026-12-10T15:26:41+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-10T15:21:38+00:00"
+   "checked": "2026-12-10T15:26:41+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T15:21:39+00:00"
+   "checked": "2026-12-10T15:26:42+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-10T15:21:39+00:00"
+   "checked": "2026-12-10T15:26:42+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T15:21:39+00:00"
+   "checked": "2026-12-10T15:26:42+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T15:21:40+00:00"
+   "checked": "2026-12-10T15:26:42+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T15:21:40+00:00"
+   "checked": "2026-12-10T15:26:43+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T15:21:40+00:00"
+   "checked": "2026-12-10T15:26:43+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T15:21:40+00:00"
+   "checked": "2026-12-10T15:26:43+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T15:21:41+00:00"
+   "checked": "2026-12-10T15:26:43+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 south leonida real estate walkthrough",
+   "title": "GTA 6 South Leonida Real Estate walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CLTRRQjRRSUlaaWdJX2huS0JDUFU2b2xtWjRvT1U4N0FZYy1kYkREWUNrVFF1U1FMV2plY0xZMU9qUnE5R05UTTBvN2lXeVBLek92YUNfWDJYc0dydTAyS0J1eVFGSUxnQU5ZX3VmTnRvWmtCZHU5dg?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-10T15:18:10+00:00",
+   "seen": "2026-12-10T15:26:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 cooties walkthrough",
+   "title": "GTA 6 Cooties walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yYW1qWFpETVlmc0JzeERsMERMM3JMQTNub1lId2xhMEw3b2ZTY0ZIYU1kWHV1anN6VlJBa3N1LWU5b1NfOUNUdnphbC14RjBobUExdUpBNnZtbzdDLVRjbA?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-10T15:17:50+00:00",
+   "seen": "2026-12-10T15:26:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 all 15 no flusher tags and how to get andrew node s thrax",
    "title": "GTA 6: All 15 No Flusher Tags and How to Get Andrew Node’s Thrax",
@@ -124,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-10T15:12:00+00:00",
    "seen": "2026-12-10T15:16:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 online may not arrive until summer 2027 at the earliest",
+   "title": "GTA 6 Online May Not Arrive Until Summer 2027 at the Earliest",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOQXdtbEVYMjhWemczeUxzcVRYSFlnODNjeHlQelRSb2Fmc01uNERpM0dXQXVQNHdfX3VyZWhkSmJXRGJRUjBZd0ZoVWprX3FlTDFSbDVtdWE1cGxjV0Vjc0dxVWp4WkxLNWtpMk5nbnJrNjRfZGFrOE1NZG9VY0U?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-10T15:07:15+00:00",
+   "seen": "2026-12-10T15:26:39+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -642,6 +678,18 @@
    "seen": "2026-12-10T12:45:44+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 crocodile meat and cottonmouth glands target deck full walkthrough",
+   "title": "GTA 6 - Crocodile Meat and Cottonmouth Glands Target Deck - Full Walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tNXBnaUd4blZpUENNaTljRU1MSW5Ddmh0bXk5MVBpMjdkN3J6Q2htUmozU3Y1VUxXaGtqZEYtdjluZw?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-12-10T12:19:32+00:00",
+   "seen": "2026-12-10T15:26:39+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
@@ -2718,6 +2766,18 @@
    "seen": "2026-12-09T21:40:26+00:00",
    "summary": "",
    "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "rumor when can we expect gta 6 online to launch in 2027",
+   "title": "RUMOR: When can we expect GTA 6 Online to launch in 2027?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHZnLU1kdl9oekhhT2tOOF9rdWw4NWVQQUJUUHptUWg0WTJlX09FUjVMRWpCS1NqdlhoeVVzUVNSdHQyTnNuTm5vWWk1Ylpna29ZRDFhMGozeTFXdmJWY1pQeEsxc2JQLTRMTm5rSDJzNmZ2MU5RTnhwMWZTZUt2R2ZDSzZHNVNwNHJqbHdKNXNHUnFrZzE5YQ?oc=5",
+   "outlet": "Unboxholics",
+   "via": "Google News",
+   "published": "2026-12-09T21:31:00+00:00",
+   "seen": "2026-12-10T15:26:40+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
