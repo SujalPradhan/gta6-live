@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T21:13:55+00:00",
- "started": "2026-12-10T21:13:50+00:00",
+ "updated": "2026-12-10T21:18:55+00:00",
+ "started": "2026-12-10T21:18:52+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-10T21:13:51+00:00"
+   "checked": "2026-12-10T21:18:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-10T21:13:51+00:00"
+   "hits": 42,
+   "checked": "2026-12-10T21:18:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-10T21:13:52+00:00"
+   "hits": 45,
+   "checked": "2026-12-10T21:18:53+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-10T21:13:52+00:00"
+   "checked": "2026-12-10T21:18:54+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T21:13:52+00:00"
+   "checked": "2026-12-10T21:18:54+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-10T21:13:52+00:00"
+   "checked": "2026-12-10T21:18:54+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-10T21:13:53+00:00"
+   "checked": "2026-12-10T21:18:54+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-10T21:13:53+00:00"
+   "checked": "2026-12-10T21:18:54+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T21:13:54+00:00"
+   "checked": "2026-12-10T21:18:54+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T21:13:54+00:00"
+   "checked": "2026-12-10T21:18:55+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T21:13:54+00:00"
+   "checked": "2026-12-10T21:18:55+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T21:13:55+00:00"
+   "checked": "2026-12-10T21:18:55+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T21:13:55+00:00"
+   "checked": "2026-12-10T21:18:55+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T21:13:55+00:00"
+   "checked": "2026-12-10T21:18:55+00:00"
   }
  },
  "items": [
+  {
+   "id": "from vice city streets to los angeles showrooms inside the real life classic cars inspiring gta 6",
+   "title": "From Vice City streets to Los Angeles showrooms: Inside the real-life classic cars inspiring GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVkNSYWMwN2Y1NGFDRmJKQ0ZDUnFTZjVmT1AwUmJhV1N4aUl5SG9TcEJiMGFVWnVsY0Fwa2lhYkZxSjI1SXBTUFpjR1hueVJ1dTg4d205MVJIa3V5WXgyN3Q0LUpxQUgxWjg3cm4yeHIxcVJYMlpwdWNtWU9qU3kzMnk4b0xpTkhlckhjYTk3bXd3ZzJLRW1vSktPaFBjUUFpaGhKc3lzd05nbnJBeVZGZkFPV2xadVlWbUdVbC01Qnlvc1k?oc=5",
+   "outlet": "Hollywood Times",
+   "via": "Google News",
+   "published": "2026-12-10T21:11:58+00:00",
+   "seen": "2026-12-10T21:18:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to start the serial killer side quest in gta 6",
+   "title": "How to start the serial killer side quest in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lbVR5ajJYOEdCaVZsSm12QXdQWHF5VFB5bjNNRkFrQ1ZsemNJZjQ4NVV2T3hjZkpMT0pCVk9MVTZRcUU5LXllYU5Dd3pSNWsxbnltUGJNV25IdmFlTFdPQ0ppanE1MG1NUFMyTGMza3Z4QkJUblI0Wkp4X3E?oc=5",
+   "outlet": "Shacknews",
+   "via": "Google News",
+   "published": "2026-12-10T21:10:00+00:00",
+   "seen": "2026-12-10T21:18:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "travis scott brings gta 6 to life with new music video featuring lucia s actress",
    "title": "Travis Scott Brings GTA 6 to Life With New Music Video Featuring Lucia’s Actress",
@@ -304,6 +328,18 @@
    "via": "Google News",
    "published": "2026-12-10T19:17:07+00:00",
    "seen": "2026-12-10T19:23:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is hiding a 36 card batman parody called the legends of ratface",
+   "title": "GTA 6 Is Hiding a 36-Card Batman Parody Called The Legends of Ratface",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQlAxRlhrVHp6QUZNYlhpT21mRGVyREFrR2c5VHpyc1FmZ0JxVGtoeVNwUUxhb3d2ZUVNZmRBb0JacjZEZkNJMWljWE96WkxzQ2NVSldZUzZuSmdsZ3RzR1hTN3RCSkNLVHJyc1V2QU1wS1E5R3JITWVqWWFIMjI1TFEzQW1nYmQ2am82M3BsRmZyLXgtNTVES0JDX0lyOTg?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-10T19:17:07+00:00",
+   "seen": "2026-12-10T21:18:53+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -3952,6 +3988,18 @@
    "via": "Google News",
    "published": "2026-12-09T21:58:16+00:00",
    "seen": "2026-12-10T01:51:55+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to get jason s car back in gta 6 after chapter 1 vapid 70 ganado",
+   "title": "How to Get Jason’s Car Back in GTA 6 After Chapter 1 (Vapid ’70 Ganado)",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUE5kZ0twWEgwdmxHQWdPUDRxaE5Od0MxSEI4eGVJNkRPazF1bDI2U2t1ZkJvLXFQdnl6dUFmdVB2alNvZlRFQm43cnMybjg0MllWc2FkbDdaLXA1aks1YTA1eUx3LUdON19iRS1qVTZKbnpQVXhSS3paZ3NnQW9XY0w1QV9ZalhHbThoSVNxdUduTllZU0Z4bWxnSUx5YXlYMTdSYmtFNC0xcXdEbGhN?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-09T21:52:32+00:00",
+   "seen": "2026-12-10T21:18:53+00:00",
    "summary": "",
    "topic": "News",
    "record": false
