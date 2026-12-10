@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T16:32:06+00:00",
- "started": "2026-12-10T16:32:01+00:00",
+ "updated": "2026-12-10T16:37:18+00:00",
+ "started": "2026-12-10T16:37:14+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T16:32:02+00:00"
+   "checked": "2026-12-10T16:37:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-10T16:32:02+00:00"
+   "hits": 43,
+   "checked": "2026-12-10T16:37:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-10T16:32:02+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 43,
+   "checked": "2026-12-10T16:37:15+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T16:32:03+00:00"
+   "checked": "2026-12-10T16:37:16+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-10T16:32:03+00:00"
+   "checked": "2026-12-10T16:37:16+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-10T16:32:03+00:00"
+   "checked": "2026-12-10T16:37:16+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-10T16:32:04+00:00"
+   "checked": "2026-12-10T16:37:17+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-10T16:32:04+00:00"
+   "checked": "2026-12-10T16:37:17+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-10T16:32:05+00:00"
+   "checked": "2026-12-10T16:37:17+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T16:32:05+00:00"
+   "checked": "2026-12-10T16:37:17+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T16:32:06+00:00"
+   "checked": "2026-12-10T16:37:18+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T16:32:06+00:00"
+   "checked": "2026-12-10T16:37:18+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T16:32:06+00:00"
+   "checked": "2026-12-10T16:37:18+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T16:32:06+00:00"
+   "checked": "2026-12-10T16:37:18+00:00"
   }
  },
  "items": [
+  {
+   "id": "why fans think the actors who play lucia and jason in gta 6 are dating in real life",
+   "title": "Why Fans Think the Actors Who Play Lucia and Jason in GTA 6 Are Dating in Real Life",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS2ozLUZpUmMxc0hkdGJVdWMzNFZERmFtRXQ1SjY2LXBkUFN4VS16cjNvNjBVZjZXTWpEeUpwLTcxSHl4Yml6S2EwSERHTUhqMHhXa2t6NF9pYy1HeUwxdXZUcmx3UkUxX1FNaDJUdlBMcjNXOEV5cXBMZDdGT2Z5VG5hRjY3OXpRU3B4andvcnNFZnlycUREOHhLeE0yU1U?oc=5",
+   "outlet": "Cosmopolitan",
+   "via": "Google News",
+   "published": "2026-12-10T16:29:00+00:00",
+   "seen": "2026-12-10T16:37:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "nova auto junkyard safe code in gta 6",
    "title": "Nova Auto Junkyard safe code in GTA 6",
@@ -172,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-10T16:00:45+00:00",
    "seen": "2026-12-10T16:11:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 challenges nfl s hold on thanksgiving as gaming gains ground in us homes",
+   "title": "GTA 6 Challenges NFL’s Hold on Thanksgiving as Gaming Gains Ground in US Homes",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTkJ6VVlmLVl0NUJVaUU2R2J0bl9rS205Nl9tczZyV2JKaXkzR0lKOXFIS2dHMmZGdjJjcUFtTEtqYU1icUYzY2lmOE9OMWFPZEZvRXYyQ0d3THdMMkJSVGZ2eTdtWV9rdGloRmdVY1dEbkY2OW95cUNFUEJQcXJJMzN2TFhqZ2tybE9rcjh2aXlfb1I1Y3ZjYllzMHRueTEyd19heTcydXJCRThXZFZoTzhPc2x6MTJC0gHGAUFVX3lxTE9PTGxEencxNVVmeHFuMmtyazBMMW9tQlZqQURqSThvSDJubmNMWUtUTlZBMFB1eVdyQTViT2V4WGR3bzB0Q2NZUmIwT1N3ZWFMSE96cW1zWld1MkJ5RDFma29xbWI1TDZEV1hrckZBdmFYdmp5eXRkRDhsQ29uMHdUV2lKNGVqWmVsLUtWdHFYSFVfc0J6TThFNUJhQ2FWRG1TZWJ2NXl2bE83TTY4RzJzbzczb0FTdDM1VFU3MU1yRkJUdmJ1QQ?oc=5",
+   "outlet": "Analytics Insight",
+   "via": "Google News",
+   "published": "2026-12-10T16:00:00+00:00",
+   "seen": "2026-12-10T16:37:15+00:00",
    "summary": "",
    "topic": "News",
    "record": false
