@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T14:06:18+00:00",
- "started": "2026-12-10T14:06:14+00:00",
+ "updated": "2026-12-10T14:11:16+00:00",
+ "started": "2026-12-10T14:11:13+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-10T14:06:14+00:00"
+   "checked": "2026-12-10T14:11:14+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-10T14:06:15+00:00"
+   "checked": "2026-12-10T14:11:14+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-10T14:06:15+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-10T14:11:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T14:06:15+00:00"
+   "checked": "2026-12-10T14:11:15+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-10T14:06:16+00:00"
+   "checked": "2026-12-10T14:11:15+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-10T14:06:16+00:00"
+   "checked": "2026-12-10T14:11:15+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T14:06:16+00:00"
+   "checked": "2026-12-10T14:11:15+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-10T14:06:16+00:00"
+   "checked": "2026-12-10T14:11:15+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T14:06:16+00:00"
+   "checked": "2026-12-10T14:11:15+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-10T14:06:17+00:00"
+   "checked": "2026-12-10T14:11:16+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T14:06:17+00:00"
+   "checked": "2026-12-10T14:11:16+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T14:06:17+00:00"
+   "checked": "2026-12-10T14:11:16+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T14:06:18+00:00"
+   "checked": "2026-12-10T14:11:16+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T14:06:18+00:00"
+   "checked": "2026-12-10T14:11:16+00:00"
   }
  },
  "items": [
+  {
+   "id": "the game awards 2026 tonight brings resident evil veronica and a live gta 6 concert",
+   "title": "The Game Awards 2026 tonight brings Resident Evil Veronica and a live GTA 6 concert",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTF9PY05JLWd3Ym5aNkJtb0lLbk5SdElMb1NsR0hFRXhMREhWTktBTEFkeWlSMEpwREZEWll5ZVZ4SWJydzlsTmNEbTJvb3FRdDMxd2htU1BwM3ZfOTZJVDNucXNPYUlRa21mMXBackQxejdXcEdsTDNkaFVoWG9iYl9fZVliaG5vR3I5NlV4QQ?oc=5",
+   "outlet": "www.videogamer.com",
+   "via": "Google News",
+   "published": "2026-12-10T14:10:29+00:00",
+   "seen": "2026-12-10T14:11:14+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "iraq bans grand theft auto vi to protect public morals",
+   "title": "Iraq bans Grand Theft Auto VI to protect ‘public morals’",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZXhIbmdNbVBKcTRUZmNzTndFaTJaczIycDVtbWRVcGg5YS1HSS1DTXdCSmYwX3dUZUNqZEUxZ3NIVXRGWHk1WGFobGUxbnIzVDJrb1ljeG1xWWJHTzRodVFnZzVNd3RKeGNoYldncVFVQ3JucGVpUmsxVS1BWVRWZlp0ZEQ?oc=5",
+   "outlet": "CNN",
+   "via": "Google News",
+   "published": "2026-12-10T14:08:20+00:00",
+   "seen": "2026-12-10T14:11:14+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "ampere gta vi drives 350 000 playstation 5 upgrades in 12 days despite record console prices",
+   "title": "Ampere: 'GTA VI' Drives 350,000 PlayStation 5 Upgrades in 12 Days Despite Record Console Prices",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUh6Z2VQMG9zbXRzUFA2bmhhc3NNb1NOQmk2QkNYbnI0RjI1QXFFd3B1NUFQek5KalJFZTV5MWZ0Nm1icXk0ZHNGZ09IQWhoR1kzZEJuMjgybGtiUVJnS2VFaWhTdmpfak5hcjdYYURneGtzVzVjNmxHZGR0TkhZS1MzengySnNJRGhuOGZObnVsMEZtM0x3UWR2ejJNR2E2ZWN3WF9ZUXVoUnY1SnVCRlNnNkFFWm1vSDl4bVJZOA?oc=5",
+   "outlet": "Media Play News",
+   "via": "Google News",
+   "published": "2026-12-10T14:07:48+00:00",
+   "seen": "2026-12-10T14:11:14+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "gta 6 boss reveals lucia almost had a different story for chapter 2",
    "title": "GTA 6 boss reveals Lucia almost had a different story for Chapter 2",
@@ -113,6 +149,18 @@
    "published": "2026-12-10T14:03:41+00:00",
    "seen": "2026-12-10T14:06:16+00:00",
    "summary": "Rockstar Games boss Rob Nelson has revealed that the start of Chapter 2 and Lucia’s story almost took a different direction in Grand Theft Auto 6.",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "ampere analysis over 350 000 ps4 owners upgraded to ps5 in two weeks following gta 6 launch",
+   "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNkRHc1BuN0lwRWt4bTlyYUttZVZjTm9aSjNKOVV4V0RVYzVMVmpnRlRfSmU3MFVvajVtSWY2YUJvYmFzanBUSGhiNDFpRE13elhudGZwM09VVUZ6YW1ST05UUHJ2bEM1dlhUZXoybjA1amR0NXVPRlpvRDJZbDdRZklDd2E1c0ZrcWhyMXdRQVFWbDVjenFtem1GTGFYTVhiVVdXNS1QTmRsNlcxNUxDLUFLdDJGaS13bC0yQw?oc=5",
+   "outlet": "GamesIndustry.biz",
+   "via": "Google News",
+   "published": "2026-12-10T14:03:00+00:00",
+   "seen": "2026-12-10T14:11:14+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
@@ -138,6 +186,18 @@
    "seen": "2026-12-10T13:56:19+00:00",
    "summary": "Where to find the Benefactor Schafter S in Grand Theft Auto 6",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the game awards 2026 when and how to watch live in india gta 6 nominations and streaming links",
+   "title": "The Game Awards 2026: When and how to watch live in India, GTA 6 nominations and streaming links",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNakJEQXpjbHBacldZSENoTldpQ3JzXzFfQW9kZThIMDV2dnFfMUlnaTNqcVdOTWZ5T18wcWxMa0JyZXhhYkt3Ml81OW15Q1huRGhtSjVnaUhDazZsVmZZNmhqMjhYck4yVmFvZjQwSnp3c2NqWEZiRUtTdEt1VTVjWVpiNlFXNHVaeDIzNTBudmF1Z1g3N2ZUT1ZKbFJ5WkROclpjRmVlZVk0b0Q0R2JDLWt2VjMzUnd5ZnZ2ekExTjU1SW9Qck10R0EtQdIB0AFBVV95cUxNQUFsWXV5Vm55VG0yNFZVelBTVE1iYUhlX0ZuYUhiYjB0YWtJazh5ZjBJMG5HczI2YmtQdzgzVTZIV1dTajFha19IaXQyVkU4dVpPLXpSbllrVHMyaGNhWG9IYVotZXpCSE9sREI2UEk0c2ZDVDNPcUpxVUF4R2hvcVBLdEw1azF6RmlBRUhNcmljZF9ORFpOY0FDS0IwNFJRUGN5Y2xwbldubnNtaVZOVWhvbm1DRnU3Nk1FZ3ZtU0x3YTl1eXhaRnlnRjg1NERk?oc=5",
+   "outlet": "News9live",
+   "via": "Google News",
+   "published": "2026-12-10T13:49:10+00:00",
+   "seen": "2026-12-10T14:11:14+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
