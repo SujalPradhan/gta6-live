@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T19:43:30+00:00",
- "started": "2026-12-10T19:43:27+00:00",
+ "updated": "2026-12-10T19:48:22+00:00",
+ "started": "2026-12-10T19:48:19+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-10T19:43:27+00:00"
+   "hits": 100,
+   "checked": "2026-12-10T19:48:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-10T19:43:27+00:00"
+   "hits": 40,
+   "checked": "2026-12-10T19:48:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-10T19:43:28+00:00"
+   "checked": "2026-12-10T19:48:20+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-10T19:43:28+00:00"
+   "checked": "2026-12-10T19:48:21+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T19:43:28+00:00"
+   "checked": "2026-12-10T19:48:21+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-10T19:43:28+00:00"
+   "checked": "2026-12-10T19:48:21+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-10T19:43:29+00:00"
+   "checked": "2026-12-10T19:48:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-10T19:43:29+00:00"
+   "checked": "2026-12-10T19:48:21+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 0,
-   "checked": "2026-12-10T19:43:29+00:00"
+   "hits": 1,
+   "checked": "2026-12-10T19:48:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T19:43:29+00:00"
+   "checked": "2026-12-10T19:48:22+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-10T19:43:30+00:00"
+   "checked": "2026-12-10T19:48:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-10T19:43:30+00:00"
+   "checked": "2026-12-10T19:48:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-10T19:43:30+00:00"
+   "checked": "2026-12-10T19:48:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-10T19:43:30+00:00"
+   "checked": "2026-12-10T19:48:22+00:00"
   }
  },
  "items": [
+  {
+   "id": "should you pay or refuse eddie acosta in gta 6",
+   "title": "Should You Pay or Refuse Eddie Acosta in GTA 6",
+   "link": "https://insider-gaming.com/pay-or-refuse-eddie-acosta-gta-6/",
+   "outlet": "Insider Gaming",
+   "via": "Insider Gaming",
+   "published": "2026-12-10T19:46:39+00:00",
+   "seen": "2026-12-10T19:48:21+00:00",
+   "summary": "Check out this guide to learn whether you should pay or refuse Eddie Acosta in GTA 6 to escape from the roof. The post Should You Pay or Refuse Eddie Acosta in GTA 6 appeared first on Insider Gaming .",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi s online mode is still a ways out so pump the brakes on your hype",
    "title": "Grand Theft Auto VI’s online mode is still a ways out, so pump the brakes on your hype",
@@ -126,6 +138,18 @@
    "seen": "2026-12-10T19:38:27+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "geforce rtx 3050 ran grand theft auto vi at 1080p with rt and 40 fps frame rate",
+   "title": "GeForce RTX 3050 ran Grand Theft Auto VI at 1080p with RT and 40 FPS frame rate",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX25KeFdKU0hVVHlURFdMZVNZRTJ0WEl4eUM5SzV5MW1KcHd5WlI5SzAzN3NxYmZtZFA5MVhJdEZzTXpBN3hfU25QQkxWcXZfT3c0TjVlV1NRYTdLRE9ZQ3A2Y1NzSzcycWFtanJleTZYVzBxbXN0T3F5TllTLWN0VGt6ak5pMmlnZUxqRkZqdWZXYWxHS0hLdGtvZDhrbTd3b2ZpcThtS1J5ZTZ6YXMxVk5QRGJlaEtCbGJ1M0pFZw?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-10T19:24:02+00:00",
+   "seen": "2026-12-10T19:48:19+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -628,6 +652,18 @@
    "via": "Google News",
    "published": "2026-12-10T16:52:30+00:00",
    "seen": "2026-12-10T17:52:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "let s find the luchador mask in grand theft auto 6",
+   "title": "Let's Find The Luchador Mask In Grand Theft Auto 6",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0ZkcXEyeC05Ul9ybWI4MHFsRTU3cjlva1Y0WTJ3cXBvN3B3QTA5cXhUR3ZvbjEzajI4T0dWTlVDaXdSNWY3N2UtME9IUWloeTRyd3dSMzdZdXZzWmxWNElqM2xDaTRxSEoyWlcyLUszNkExeVFsajh2U3JjeUk5M3lrTS02M2pUVldkNk5NTUJmdFo1VzJsZV9wZU1xRUxYNC1r?oc=5",
+   "outlet": "TheGamer",
+   "via": "Google News",
+   "published": "2026-12-10T16:50:37+00:00",
+   "seen": "2026-12-10T19:48:19+00:00",
    "summary": "",
    "topic": "News",
    "record": false
