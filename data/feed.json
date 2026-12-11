@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T07:42:16+00:00",
- "started": "2026-12-11T07:42:13+00:00",
+ "updated": "2026-12-11T07:47:21+00:00",
+ "started": "2026-12-11T07:47:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 96,
-   "checked": "2026-12-11T07:42:14+00:00"
+   "hits": 97,
+   "checked": "2026-12-11T07:47:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T07:42:14+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 50,
+   "checked": "2026-12-11T07:47:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 50,
-   "checked": "2026-12-11T07:42:14+00:00"
+   "checked": "2026-12-11T07:47:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-11T07:42:14+00:00"
+   "checked": "2026-12-11T07:47:20+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T07:42:15+00:00"
+   "checked": "2026-12-11T07:47:20+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 19,
-   "checked": "2026-12-11T07:42:15+00:00"
+   "checked": "2026-12-11T07:47:20+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T07:42:15+00:00"
+   "checked": "2026-12-11T07:47:20+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T07:42:15+00:00"
+   "checked": "2026-12-11T07:47:20+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T07:42:15+00:00"
+   "checked": "2026-12-11T07:47:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T07:42:15+00:00"
+   "checked": "2026-12-11T07:47:21+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T07:42:16+00:00"
+   "checked": "2026-12-11T07:47:21+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T07:42:16+00:00"
+   "checked": "2026-12-11T07:47:21+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T07:42:16+00:00"
+   "checked": "2026-12-11T07:47:21+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T07:42:16+00:00"
+   "checked": "2026-12-11T07:47:21+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto vi wins game of the year at the game awards 2026",
+   "title": "Grand Theft Auto VI wins Game of the Year at The Game Awards 2026",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmI2S0RQME9qUEpDNF93ZEdwTlFDWlpSa1RyTS1TdVlxcU8wQldUX3g5TW1TN0V4TTRrWmR6cnExUXBNMzNjakRCRTBmYU9NM3E4Vjhpc0pMM2R1cjY0NEk3Z19FNkd2MWRydEFFM0EwMFRlTjZGcTVmMUc2WnBsUGpIdDR3ZS1nRGo4cU13ZGJVZw?oc=5",
+   "outlet": "GamesBeat",
+   "via": "Google News",
+   "published": "2026-12-11T07:44:20+00:00",
+   "seen": "2026-12-11T07:47:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 wins game of the year at 2026 game awards makes history",
+   "title": "GTA 6 wins Game of the Year at 2026 Game Awards, makes history",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkl1QklvX3lETE9UUWhMYkhGMUNGVVRHclRaSlhaX3duZUxzQ2NmVnIzMEJNQk1MUlFobjhFTTVCUzJJLTlsbldDSk9pZnF6b3lNUU9xc0NTYUd0M1phZXN5d2VSeVhjbHl6dEFwb1dCQzFiY1lFZlFMUUJNa1oxa285Y2hidVZNMnR1cEZPdzBGM2ZYbVBwUw?oc=5",
+   "outlet": "samaa tv",
+   "via": "Google News",
+   "published": "2026-12-11T07:42:04+00:00",
+   "seen": "2026-12-11T07:47:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "the game awards 2026 gta 6 takes game of the year full winners list",
+   "title": "The Game Awards 2026: GTA 6 Takes Game Of The Year, Full Winners List",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdXVBNzRTSTJGb2l6djlZalhIZ1dpN2NhMXdhZ0JkZkh3OFdBbHRMX3NZamNHNHk0akRGaTFEc2hkTzZoRkM5VDdrXzdNR3BKd3E0R1VsUS1TLUVxMG1hQ0toUHNXOVdCV0UwcTBHdG8xdjlPWm1mQVpfU0wxU05KTzl0WGYtUW9ISVZEV1QzcVpIbUxFM1BxODZSem5kVlNCOVAtc3JHSmpRX0JBZXV0SURqX3pwZkZVYTNZ0gG7AUFVX3lxTE91dUE3NFNJMkZvaXp2OVlqWEhnV2k3Y2Exd2FnQmRmSHc4V0FsdExfc1lqY0c0eTRqREZpMURzaGRPNmhGQzlUN2tfN01HcEp3cTRHVWxRLVMtRXEwbWFDS2hQc1c5V0JXRTBxMEd0bzF2OU9abWZBWl9TTDFTTkpPOXRYZi1Rb0hJVkRXVDNxWkhtTEUzUHE4NlJ6bmRWU0I5UC1zckdKalFfQkFldXRJRGpfenBmRlVhM1k?oc=5",
+   "outlet": "Pratidin Time",
+   "via": "Google News",
+   "published": "2026-12-11T07:38:52+00:00",
+   "seen": "2026-12-11T07:47:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "why did gta 6 win game of the year weeks after release how game awards voting works and the debate",
    "title": "Why did GTA 6 win Game of the Year weeks after release? How Game Awards voting works, and the debate",
@@ -364,6 +400,18 @@
    "via": "Google News",
    "published": "2026-12-11T06:29:23+00:00",
    "seen": "2026-12-11T07:17:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi is game of the year at the game awards 2026",
+   "title": "‘Grand Theft Auto VI’ is Game of the Year at The Game Awards 2026",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFdjQkFZVkM1VDhIc1BSS2p1dU1LQTlBRzNRemhzSjBKdzBwMDhHd2hKOTl6QkFNQmR2cURmMGdXSWs2MGY5Y19ZcEZFWnlOM1ZKSlF5WGgtaEhYaUtXVlFxSFN2UGFJWGpwR1RrSW9RRXFCUUo2ekJsTHRacjY0UlM3RGxHTjdnRkZ1MA?oc=5",
+   "outlet": "Rappler",
+   "via": "Google News",
+   "published": "2026-12-11T06:17:09+00:00",
+   "seen": "2026-12-11T07:47:18+00:00",
    "summary": "",
    "topic": "News",
    "record": false
