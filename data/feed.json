@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T04:31:19+00:00",
- "started": "2026-12-11T04:31:17+00:00",
+ "updated": "2026-12-11T04:36:20+00:00",
+ "started": "2026-12-11T04:36:16+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 95,
-   "checked": "2026-12-11T04:31:17+00:00"
+   "checked": "2026-12-11T04:36:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-11T04:31:18+00:00"
+   "hits": 48,
+   "checked": "2026-12-11T04:36:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 49,
-   "checked": "2026-12-11T04:31:18+00:00"
+   "checked": "2026-12-11T04:36:17+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:31:18+00:00"
+   "checked": "2026-12-11T04:36:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:31:18+00:00"
+   "checked": "2026-12-11T04:36:18+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 19,
-   "checked": "2026-12-11T04:31:18+00:00"
+   "checked": "2026-12-11T04:36:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T04:31:19+00:00"
+   "checked": "2026-12-11T04:36:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T04:31:19+00:00"
+   "checked": "2026-12-11T04:36:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:31:19+00:00"
+   "checked": "2026-12-11T04:36:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T04:31:19+00:00"
+   "checked": "2026-12-11T04:36:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:31:19+00:00"
+   "checked": "2026-12-11T04:36:20+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T04:31:19+00:00"
+   "checked": "2026-12-11T04:36:20+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:31:19+00:00"
+   "checked": "2026-12-11T04:36:20+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T04:31:19+00:00"
+   "checked": "2026-12-11T04:36:20+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto vi dominates the game awards 2026 zach cregger s resident evil wins best adaptation",
+   "title": "'Grand Theft Auto VI' Dominates The Game Awards 2026; Zach Cregger's 'Resident Evil' Wins Best Adaptation",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSU9CRVN0a2V4OWFuVHBKdC1valp0M09nMFFhOU9xQjJlanQwWXNYTVFLMldRRXNnZTd1azFfbnE4cWFqejZwQ21hcE5zTkhLTEhfamZ2czhGVHJwWlJaTEY3RmpiSUFCanNYUGZHTXBNVTRHX3laUXljU3BZSEhEMGNETmgzRVQyNkJVbFBLZmhGVUlRTFFYdkRPXzBzbW0tQWp1ZFNQZFJjOUMzdGZQak03cU1oN1lvYjM0M0hIZTE1bXVmQnVlMkFlVVpyeUp0VmotRDZjZjlYRGpKU3k4UXlSMWM?oc=5",
+   "outlet": "Bloody Disgusting",
+   "via": "Google News",
+   "published": "2026-12-11T04:30:49+00:00",
+   "seen": "2026-12-11T04:36:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 dominates the game awards 2026 and takes home the event s goty award",
+   "title": "GTA 6 Dominates The Game Awards 2026 and Takes Home the Event’s GOTY Award",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUlrV0JFUDRYbHl6ZDBxUWxCT09wSGxSN2k2SnJkaXhSaFl5clhqNF8tNHVpTnV1TkN3Y2NvclMzbjRCSkJfRjFjbXh5dUxqd250SGwzaVNrRG1Wb1pkVDZzYmh0QWphOEJuSmx6VFhocHR4dm5uSmE0N01NclFOc2w2a0ZjTldTbmdibTNVeWVvTHQ4X09QX0VwUkNMMEJwc3J1STF2VENiQQ?oc=5",
+   "outlet": "levelup.com",
+   "via": "Google News",
+   "published": "2026-12-11T04:26:35+00:00",
+   "seen": "2026-12-11T04:36:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi wins big at the game awards 2026",
    "title": "Grand Theft Auto VI wins big at The Game Awards 2026",
@@ -196,6 +220,18 @@
    "via": "Google News",
    "published": "2026-12-11T04:11:39+00:00",
    "seen": "2026-12-11T04:21:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 is the winner of goty 2026 this is the best game of the year at the game awards",
+   "title": "GTA 6 is the winner of GOTY 2026: This is the Best Game of the Year at The Game Awards",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWi1SYVdhelljQ0FlUk1vdUREMHk1ZHlWUkdvOUROZjg2RUJheTg1NTFUdDZCNGlnajhsUzNUaFhRS0ExcHdabDBPcldlaVJSWUo5UmdQamZMc0QxX19kclJyZFVDd01xNnM2R0NXbVFtYjB1WGRUbU0zRURzcWdsMENfYkZ1RjJJeXk2MGJmTjFSS0lqMDByUnNScVRLVTBpanV3eUFmYmNnTG5tZVk0RXZ4dE9RaFdJMUFSX0NMUU5USHd5ZDM1V09kUdIB3wFBVV95cUxOcTdiZHQ3ejVkQ1lUbkVpajZKbE5oVXZvZlNMWlNwRS1ZU2laTVJMTlRfSWlfWm5EbW9GTVI3UmhVZlRBRk1pdHNSLXFZSkloRE02UklkWWYySHU5eGU3YUJobXpJb0lsYkFfa25QR1NFQVZwS0VidDU4djRMRHV3aDFiQkNweWh1NTN0VkVtOUhSNXZVd1dhTTV5eGVUUTNXNFZiOUlveXpWT0tPM3hNYVcxTnc1ZjdFSlRXLTVJRmNoM0ppcTJKdVpQU3h6U1ZfUU9ZSFlYMnBpUVdBZXRZ?oc=5",
+   "outlet": "Diario AS",
+   "via": "Google News",
+   "published": "2026-12-11T04:11:29+00:00",
+   "seen": "2026-12-11T04:36:17+00:00",
    "summary": "",
    "topic": "News",
    "record": false
