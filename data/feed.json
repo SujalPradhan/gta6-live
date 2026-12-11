@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T16:15:02+00:00",
- "started": "2026-12-11T16:14:58+00:00",
+ "updated": "2026-12-11T16:20:03+00:00",
+ "started": "2026-12-11T16:20:00+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-11T16:14:58+00:00"
+   "checked": "2026-12-11T16:20:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 50,
-   "checked": "2026-12-11T16:14:59+00:00"
+   "checked": "2026-12-11T16:20:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 53,
-   "checked": "2026-12-11T16:14:59+00:00"
+   "hits": 52,
+   "checked": "2026-12-11T16:20:02+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T16:14:59+00:00"
+   "checked": "2026-12-11T16:20:02+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T16:15:00+00:00"
+   "checked": "2026-12-11T16:20:02+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 18,
-   "checked": "2026-12-11T16:15:00+00:00"
+   "checked": "2026-12-11T16:20:02+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-11T16:15:00+00:00"
+   "checked": "2026-12-11T16:20:03+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-11T16:15:01+00:00"
+   "checked": "2026-12-11T16:20:03+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T16:15:01+00:00"
+   "checked": "2026-12-11T16:20:03+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T16:15:01+00:00"
+   "checked": "2026-12-11T16:20:03+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T16:15:02+00:00"
+   "checked": "2026-12-11T16:20:03+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T16:15:02+00:00"
+   "checked": "2026-12-11T16:20:03+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T16:15:02+00:00"
+   "checked": "2026-12-11T16:20:03+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T16:15:02+00:00"
+   "checked": "2026-12-11T16:20:03+00:00"
   }
  },
  "items": [
@@ -126,6 +126,18 @@
    "seen": "2026-12-11T16:10:06+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "florida suspect allegedly told police he thought he was still inside grand theft auto vi after taser arrest",
+   "title": "Florida Suspect Allegedly Told Police He Thought He Was Still Inside Grand Theft Auto VI After Taser Arrest",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWQ2VlROSUhsc1FzNUh0T2RJX3V0am1VQXA5b3hpYWlpZnJqbUdETGJub0YyMnNScEptYktsVUQzZjc3dUVtckNLdVVLbWNSVGg0RnN5aGgtQVBnTnZ1S2V1THlnSDhkUkV2dURyY3Jjb2VHWDgyQ1dfREozNE1NS0pfZThIb0pDaFdJU0lid1Fpa3hublAyTmdPZV80bm1hWkI2ai10Z0tJWDJxOTJWLXJleHAzOWt5NHRTNjJZQVE0bm8tb2YyRDJSWlVLdlVkWUE?oc=5",
+   "outlet": "Gadget Review",
+   "via": "Google News",
+   "published": "2026-12-11T16:04:29+00:00",
+   "seen": "2026-12-11T16:20:01+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
@@ -160,6 +172,18 @@
    "via": "Google News",
    "published": "2026-12-11T15:45:57+00:00",
    "seen": "2026-12-11T15:49:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "kerry king reveals he vetoed bands suggested for grand theft auto vi metal radio station",
+   "title": "Kerry King Reveals He Vetoed Bands Suggested For ‘Grand Theft Auto VI’ Metal Radio Station",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40UWQzM3lXY0hjS25iSlZySnVab1RNS2s3a3htY29ONlZ6RzN6VC00WW1zZlVmUkM4UjU3eHNiVUxUWnJOVFFNUEM1RzBjVWt2a3NpSmlGT01rOXp6ZUc1SUptS0dMUWM5MG5lV09LdVAwdHcxMkE?oc=5",
+   "outlet": "The Mosh Network",
+   "via": "Google News",
+   "published": "2026-12-11T15:45:33+00:00",
+   "seen": "2026-12-11T16:20:01+00:00",
    "summary": "",
    "topic": "News",
    "record": false
