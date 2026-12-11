@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T13:04:03+00:00",
- "started": "2026-12-11T13:03:59+00:00",
+ "updated": "2026-12-11T13:09:05+00:00",
+ "started": "2026-12-11T13:09:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-11T13:03:59+00:00"
+   "checked": "2026-12-11T13:09:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 55,
-   "checked": "2026-12-11T13:04:00+00:00"
+   "checked": "2026-12-11T13:09:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 56,
-   "checked": "2026-12-11T13:04:00+00:00"
+   "hits": 54,
+   "checked": "2026-12-11T13:09:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T13:04:00+00:00"
+   "checked": "2026-12-11T13:09:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T13:04:01+00:00"
+   "checked": "2026-12-11T13:09:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-11T13:04:01+00:00"
+   "checked": "2026-12-11T13:09:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T13:04:01+00:00"
+   "checked": "2026-12-11T13:09:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-11T13:04:01+00:00"
+   "checked": "2026-12-11T13:09:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 1,
-   "checked": "2026-12-11T13:04:01+00:00"
+   "hits": 0,
+   "checked": "2026-12-11T13:09:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T13:04:02+00:00"
+   "checked": "2026-12-11T13:09:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T13:04:02+00:00"
+   "checked": "2026-12-11T13:09:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T13:04:02+00:00"
+   "checked": "2026-12-11T13:09:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T13:04:03+00:00"
+   "checked": "2026-12-11T13:09:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T13:04:03+00:00"
+   "checked": "2026-12-11T13:09:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi ev range test coil raiden hits 76 8 miles",
+   "title": "GTA VI EV Range Test: Coil Raiden Hits 76.8 Miles",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmdPQTRmMkUzVlVISWJyZGI2bnhEX0FkZlY4QTdJU3E3dkZYS0NVX3VoOEtCZENsOWh0LVFBVnh0a1o2Y2tVeGkwdThnbFdpYWpyc1UzSkJJSEJpVTN1ZFU1dlNaU1FnMlBqRHdpYm95QmZjbzVXTXVxR2VJUHlGWGZuQ285aDA?oc=5",
+   "outlet": "shattered.io",
+   "via": "Google News",
+   "published": "2026-12-11T13:00:43+00:00",
+   "seen": "2026-12-11T13:09:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "what we played gta vi stage tour freestyle football 2",
+   "title": "What We Played – GTA VI, Stage Tour & Freestyle Football 2",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUlFPQmZPMHVWSWd0MlUtTFlxRFFXM1lvTXM3VzNPV0dxMWpITVpzQWpKRFB2VmVHZEx0QzZlSTJtSE9FbmdUTjJPb0NfZVhSTVMzNzZ4Nmd2dXBJZjlrNlo0Y1RRWlhjWk93MjVpamt1bnJLRnpIYmZXRHd4Qk80Wkx0QzZGYkFzM1E5dGVSZzZWQmUxYjVPcHFB?oc=5",
+   "outlet": "TheSixthAxis",
+   "via": "Google News",
+   "published": "2026-12-11T13:00:42+00:00",
+   "seen": "2026-12-11T13:09:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 fans should check out florida s funniest crime thrillers",
+   "title": "'GTA 6' Fans Should Check Out Florida’s Funniest Crime Thrillers",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05QlIzV1Flc3hCNjJEUFZsUkVOQmdERERFcDM0Qlpucm1yNGdaMU5EN2UzV2tWWTVpbkp3VWg0ZVM3NHVGV3dfT1NsTnNyU0hNN2R4R0g0aWQwakFRcnQxQS1xU0VJR2ZUSGFpQkdyNWNfbjM1?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-12-11T13:00:18+00:00",
+   "seen": "2026-12-11T13:09:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi crowned game of the year at the game awards",
    "title": "GTA VI Crowned Game of the Year at The Game Awards!",
@@ -174,6 +210,18 @@
    "seen": "2026-12-11T12:38:54+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi has become a hit at a retirement home in france",
+   "title": "Grand Theft Auto VI has become a hit at a retirement home in France",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmb0N3UU5NUlpCckJDUUtVV3dUNjcxUGFFODBMNGJZWjJYOUk0OC1pTjU3Y2QxUE5qNkQtSy1GNExEWTJsczl0d1ZCWjVUNzN4eEQ2akdWakFWZy1Ic0ZR0gFcQVVfeXFMTjViSVhRbmhRcFVSdmVfNUhxN3M0eFR2bXlzN0RQWlVmTWk1Y1FZTDZXTE14VGVfSS05eG8yb0RwbDcyRkV4MHpXbGJJVkJObU1FcDdoQVp4aHo1cXI?oc=5",
+   "outlet": "Modern Ghana",
+   "via": "Google News",
+   "published": "2026-12-11T12:20:00+00:00",
+   "seen": "2026-12-11T13:09:02+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -367,6 +415,18 @@
    "summary": "",
    "topic": "Reviews",
    "record": true
+  },
+  {
+   "id": "gta 6 star manni l perez wins big",
+   "title": "GTA 6 Star Manni L. Perez Wins Big!",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTzh2dDBvSlhvZWdXUTZJbkdiS09BRDRFTVpuM003NHlmVC12cGM4bVQ0enUtSktGU3lvQ0toWkJIRXhKZDFlUThPZkx5M0F1dU16dzVkUVR2cXFEX1hvVGFnWEh2MGhZU1h3VHJLSkdLUHVOenZIUElzaDNqMnRJXzZxcGg2OVdsY3l5dExYSTBnNnpU?oc=5",
+   "outlet": "ClutchPoints",
+   "via": "Google News",
+   "published": "2026-12-11T11:21:40+00:00",
+   "seen": "2026-12-11T13:09:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 star manni l perez wins best performance at game awards",
@@ -763,6 +823,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "this is what 200 burgers does to lucia in gta 6 rockstar brought back the san andreas weight system and it does not mess around somebody get",
+   "title": "This is what 200 burgers does to Lucia in GTA 6. Rockstar brought back the San Andreas weight system, and it does NOT mess around. Somebody get this woman a gym membership 😂 Writer: Julie",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52VmlNV0ljR3lsQVJSSlZabEFNUFlscnJxWTZ2NDhYYlhaTVBWemNIU0lHOGI2MDNKUHBTZjk2Q3VPVHpHOXJLdF9lMzRRRU53SVVPa3F6aW1DN0hDOUJ2Q0oxdjR1UkFhbjV3Uw?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-11T09:45:00+00:00",
+   "seen": "2026-12-11T13:09:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 just won game of the year and took home almost every award at the game awards 2026",
