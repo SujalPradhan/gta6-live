@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T20:01:28+00:00",
- "started": "2026-12-11T20:01:25+00:00",
+ "updated": "2026-12-11T20:06:31+00:00",
+ "started": "2026-12-11T20:06:26+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-11T20:01:25+00:00"
+   "checked": "2026-12-11T20:06:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-11T20:01:26+00:00"
+   "checked": "2026-12-11T20:06:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T20:01:26+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 51,
+   "checked": "2026-12-11T20:06:28+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-11T20:01:26+00:00"
+   "checked": "2026-12-11T20:06:28+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T20:01:27+00:00"
+   "checked": "2026-12-11T20:06:28+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 18,
-   "checked": "2026-12-11T20:01:27+00:00"
+   "checked": "2026-12-11T20:06:29+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-11T20:01:27+00:00"
+   "checked": "2026-12-11T20:06:29+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-11T20:01:27+00:00"
+   "checked": "2026-12-11T20:06:29+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T20:01:27+00:00"
+   "checked": "2026-12-11T20:06:29+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T20:01:27+00:00"
+   "checked": "2026-12-11T20:06:30+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T20:01:28+00:00"
+   "checked": "2026-12-11T20:06:30+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T20:01:28+00:00"
+   "checked": "2026-12-11T20:06:30+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T20:01:28+00:00"
+   "checked": "2026-12-11T20:06:31+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T20:01:28+00:00"
+   "checked": "2026-12-11T20:06:31+00:00"
   }
  },
  "items": [
+  {
+   "id": "it s officially the end of an era for gta 6",
+   "title": "It’s Officially the End of an Era for GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3WjQzUFFlT3ZQYldWaFlCdTZoYV9YZ2VqbS0xRHJkaHF0SW5nakoyd0xYOEtXRUtlYzBWT0ZGOEJSSFhrX2w0YnJlWi03NDJJb3NFV2VRZ2pLdnYtWFBfUmZB?oc=5",
+   "outlet": "GameRant",
+   "via": "Google News",
+   "published": "2026-12-11T20:00:14+00:00",
+   "seen": "2026-12-11T20:06:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "retirees bond playing grand theft auto vi together in retirement home",
    "title": "Retirees bond playing Grand Theft Auto VI together in retirement home",
@@ -1291,6 +1303,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta vi ev range test coil raiden goes 76 8 miles",
+   "title": "GTA VI EV Range Test: Coil Raiden Goes 76.8 Miles",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmdPQTRmMkUzVlVISWJyZGI2bnhEX0FkZlY4QTdJU3E3dkZYS0NVX3VoOEtCZENsOWh0LVFBVnh0a1o2Y2tVeGkwdThnbFdpYWpyc1UzSkJJSEJpVTN1ZFU1dlNaU1FnMlBqRHdpYm95QmZjbzVXTXVxR2VJUHlGWGZuQ285aDA?oc=5",
+   "outlet": "shattered.io",
+   "via": "Google News",
+   "published": "2026-12-11T15:13:11+00:00",
+   "seen": "2026-12-11T20:06:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "how to get all 15 blinged up standout vehicles in gta 6",
