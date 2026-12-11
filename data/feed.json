@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T12:59:01+00:00",
- "started": "2026-12-11T12:58:57+00:00",
+ "updated": "2026-12-11T13:04:03+00:00",
+ "started": "2026-12-11T13:03:59+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-11T12:58:57+00:00"
+   "checked": "2026-12-11T13:03:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 54,
-   "checked": "2026-12-11T12:58:58+00:00"
+   "hits": 55,
+   "checked": "2026-12-11T13:04:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 56,
-   "checked": "2026-12-11T12:58:58+00:00"
+   "checked": "2026-12-11T13:04:00+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T12:58:58+00:00"
+   "checked": "2026-12-11T13:04:00+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T12:58:59+00:00"
+   "checked": "2026-12-11T13:04:01+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-11T12:58:59+00:00"
+   "checked": "2026-12-11T13:04:01+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T12:58:59+00:00"
+   "checked": "2026-12-11T13:04:01+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-11T12:58:59+00:00"
+   "checked": "2026-12-11T13:04:01+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T12:58:59+00:00"
+   "checked": "2026-12-11T13:04:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T12:59:00+00:00"
+   "checked": "2026-12-11T13:04:02+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T12:59:00+00:00"
+   "checked": "2026-12-11T13:04:02+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T12:59:00+00:00"
+   "checked": "2026-12-11T13:04:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T12:59:00+00:00"
+   "checked": "2026-12-11T13:04:03+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T12:59:01+00:00"
+   "checked": "2026-12-11T13:04:03+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi crowned game of the year at the game awards",
+   "title": "GTA VI Crowned Game of the Year at The Game Awards!",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nQU56eTIyTTUzN1k4OEJGTFEwVW85bk84QTNFaF9pZWdRTDVURW45RHVMRGdTUGtwM1hRMDE1RGtTcXZwcklIYzVaV3NPQkNkVWlsUEJHdUR4VjJvaTRzZ1IzQml6akRwdktXYkJCbmM?oc=5",
+   "outlet": "PinkNews",
+   "via": "Google News",
+   "published": "2026-12-11T12:58:22+00:00",
+   "seen": "2026-12-11T13:03:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi s lucia won best performance in a rick owens dress",
    "title": "GTA VI's Lucia Won Best Performance, in a Rick Owens Dress",
@@ -232,6 +244,18 @@
    "via": "Google News",
    "published": "2026-12-11T12:00:14+00:00",
    "seen": "2026-12-11T12:23:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "suki mellow takes aim at gta 6 actress manni l perez after game awards 2026 win",
+   "title": "Suki Mellow Takes Aim At GTA 6 Actress Manni L. Perez After Game Awards 2026 Win",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2ZRVDJKdDRBdkFEckhXYWZDQlBYQ3YzTnl2bGdMaUV5NVJTeGZPQnVzNkdIaHpmQy16RlRsYVdINUpYbUxYQVFUQ1pEYXA1RlFzREJRcnNlbHo1OXpqc0ZxRHQ4ZTVUTGxzWmRrUmlLSElWVW1mUUVtd29yNS02NUdtalAtVG9NZTlfUDNpUlM1RUdIY0JYRjY4NG1OTjdhMFczMzRXc1FKME0wWXVQajJ5LWRrSlFFN2tyY09IN3liYkFla21B?oc=5",
+   "outlet": "NDTV Sports",
+   "via": "Google News",
+   "published": "2026-12-11T11:59:20+00:00",
+   "seen": "2026-12-11T13:04:00+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -439,6 +463,18 @@
    "summary": "",
    "topic": "Sales",
    "record": false
+  },
+  {
+   "id": "who won goty 2026 last night grand theft auto vi wins top prize at the game awards 2026 in eight award sweep",
+   "title": "Who won GOTY 2026 last night? ‘Grand Theft Auto VI’ wins top prize at The Game Awards 2026 in eight-award sweep",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTmxQZEl4SkhkUExIcXU0VWt0Ty1JODV2MFBDVmpMZXJ2RVFHN21WUE1ENHdfUHhrLW5PN1ZpdUQwTUtPYXYzalY4Y0NMamlGc3MyYW9VaGZEU2FZWUU3dTdKbkVwc2RDVlZpQllLZjlaSVI4dTBtcHd0XzFJVnVwYUdCeHhodTFka1BLQVFHbHFXWFJqQzJoR2ZKeDNUM1lYeHo2UXItY014Y3B3Q3FjR3dDdERoZWQwazh1WXdfTThWLXNiOGt4Ym1KRV9SRFJLZjJoNUw0U19Qd1B4NVVoZy01TC1KbTdzdm1sek9B0gHzAUFVX3lxTFBSSXFKRFB5dnNlc3c0UnJzMm5zZzJyVTN1eHkxQURnaWNNOThfRE5jeXg1X3Q2THNGdllyZ1hFa0FkalVNTnZ4Nzl0RnJNRmRmZ3Z0ZmQ1aUVSUjVCSkxGNUJKSFhEV1Z1X0JCZ0JqXy1kQldnaFQ1N19sUGZpUWp6cTlBRTQ4ZmpERU03RF9BOENvamEwVHlzYmd2MHVla0NtYW1qVDBsTzNIYy1TUjJ6eEtVazhaR0x5RG05VGZ1U3BWbHo3Y0hfNlQzeVZjQXlGa0s0c1VUc2F6OUNFUTMwUnE5QkFqbDFja3V1a21MemVwUQ?oc=5",
+   "outlet": "Clarin.com",
+   "via": "Google News",
+   "published": "2026-12-11T11:02:06+00:00",
+   "seen": "2026-12-11T13:03:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "grand theft auto vi exposes broadband standards weaknesses",
@@ -3450,6 +3486,18 @@
    "seen": "2026-12-11T00:55:08+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "the game awards 2026 winners gta 6 dominates with 10 wins full list",
+   "title": "The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeXFfUlg1cHk0UkxibG5FZzVPMzE2d3VKWk5HeDc5dnRBVUQzdXE1bU5kZ2FtZmUzZzl6M0F0dUV6T1F2RXNSRnlKTWlrZWpIbnh6b182c1VCeFd5QTFFcGpHQTFYZzM5OFFNcjJMN3VWLU1CY2VXYnJPbFVvVENIc01TQmRRMDA?oc=5",
+   "outlet": "Variety",
+   "via": "Google News",
+   "published": "2026-12-10T23:30:00+00:00",
+   "seen": "2026-12-11T13:04:00+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
