@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T08:22:39+00:00",
- "started": "2026-12-11T08:22:36+00:00",
+ "updated": "2026-12-11T08:27:30+00:00",
+ "started": "2026-12-11T08:27:26+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-12-11T08:22:36+00:00"
+   "hits": 96,
+   "checked": "2026-12-11T08:27:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 52,
-   "checked": "2026-12-11T08:22:37+00:00"
+   "hits": 51,
+   "checked": "2026-12-11T08:27:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 51,
-   "checked": "2026-12-11T08:22:37+00:00"
+   "hits": 52,
+   "checked": "2026-12-11T08:27:28+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-11T08:22:37+00:00"
+   "checked": "2026-12-11T08:27:28+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T08:22:38+00:00"
+   "checked": "2026-12-11T08:27:28+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 19,
-   "checked": "2026-12-11T08:22:38+00:00"
+   "checked": "2026-12-11T08:27:29+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T08:22:38+00:00"
+   "checked": "2026-12-11T08:27:29+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T08:22:38+00:00"
+   "checked": "2026-12-11T08:27:29+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T08:22:38+00:00"
+   "checked": "2026-12-11T08:27:29+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T08:22:38+00:00"
+   "checked": "2026-12-11T08:27:30+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T08:22:39+00:00"
+   "checked": "2026-12-11T08:27:30+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T08:22:39+00:00"
+   "checked": "2026-12-11T08:27:30+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T08:22:39+00:00"
+   "checked": "2026-12-11T08:27:30+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T08:22:39+00:00"
+   "checked": "2026-12-11T08:27:30+00:00"
   }
  },
  "items": [
@@ -184,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-11T07:44:20+00:00",
    "seen": "2026-12-11T07:47:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "cinna celebrates gta 6 s game of the year win at the game awards 2026 and trolls its haters",
+   "title": "Cinna Celebrates GTA 6’s Game Of The Year Win At The Game Awards 2026 And Trolls Its Haters",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY0c2emZHNGRSY0lFa0ZfeEZYUHd3emdhV2Y2RHZJQlNTN1FfZkFJYlozb0FBeFVGVU93YUVQcDU2dUk0bENFaml4VzdkeTAtYmQ0U0J0Zmd4Z3A5TEFJRGMxemtQUUh2WUlNS1Nqek5QdWNFUUdpLUw1N1pOVHlCSHdIM1dWZjIwaC1FRjJPVS1NNnRJQm1ZLWs3aFBBVlRRcDZROGZ1dldtNHItaGQxZ2hIYjljQTFzUWl0bXdWOVhwQ3YzWEdaTHB1ZlRZenlNazF6MlczTQ?oc=5",
+   "outlet": "NDTV Sports",
+   "via": "Google News",
+   "published": "2026-12-11T07:43:27+00:00",
+   "seen": "2026-12-11T08:27:27+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -415,6 +427,18 @@
    "summary": "",
    "topic": "Players",
    "record": false
+  },
+  {
+   "id": "rhea ripley breaks silence on gta vi stripper rumors kendal grey opens up about kurt angle",
+   "title": "Rhea Ripley Breaks Silence On GTA VI Stripper Rumors, Kendal Grey Opens Up About Kurt Angle",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNGpIWDZJYkpPblV2WkFSdFFUaHJBVm1pZHZ0aTY2NG14VnVqOEt1SVpVZnZfRlFsT2RvMnhfbU9VTlc5X2lfQUhha1NRdUtDT1piaG5pYUJrakFwTjFqRUdPU25yMEVJN3owd2U3WEVwSnR4NDVPX2M0UXhXNzJBTk9zeV9icjRKTnd5NUVYR25lM0NBWm5RcDBOUVJNMUk5V1U3aUhrcm9XTFJCVXY4ZDVtZmFHY0NLZmNqREp2VjB5VF9tQnlEUnZBYUtYdWZDemdiNno0bHZ4VElCSFNDbTEtU2VKdDBuTkt3?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2026-12-11T06:47:09+00:00",
+   "seen": "2026-12-11T08:27:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta vi just won game of the year was there ever really a competition",
