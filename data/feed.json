@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-11T17:11:02+00:00",
- "started": "2026-12-11T17:10:39+00:00",
+ "updated": "2026-12-11T17:15:34+00:00",
+ "started": "2026-12-11T17:15:29+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-11T17:10:45+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-11T17:15:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-11T17:10:53+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 48,
+   "checked": "2026-12-11T17:15:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-11T17:11:00+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 50,
+   "checked": "2026-12-11T17:15:31+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-11T17:11:00+00:00"
+   "checked": "2026-12-11T17:15:31+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T17:11:00+00:00"
+   "checked": "2026-12-11T17:15:32+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 18,
-   "checked": "2026-12-11T17:11:00+00:00"
+   "checked": "2026-12-11T17:15:32+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T17:11:01+00:00"
+   "checked": "2026-12-11T17:15:32+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-11T17:11:01+00:00"
+   "checked": "2026-12-11T17:15:32+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T17:11:01+00:00"
+   "checked": "2026-12-11T17:15:32+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T17:11:01+00:00"
+   "checked": "2026-12-11T17:15:33+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T17:11:01+00:00"
+   "checked": "2026-12-11T17:15:33+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T17:11:02+00:00"
+   "checked": "2026-12-11T17:15:33+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T17:11:02+00:00"
+   "checked": "2026-12-11T17:15:34+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T17:11:02+00:00"
+   "checked": "2026-12-11T17:15:34+00:00"
   }
  },
  "items": [
+  {
+   "id": "the weeknd justice share my only vice from grand theft auto vi",
+   "title": "The Weeknd, Justice share ‘My Only Vice’ from Grand Theft Auto VI",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORUF3YV9EbWdDQzhfOG1XOHRITVNDZFZwd29CdlVzczF1eHExODVfNm9VNjRRcF9UenBvNWhFZnAtcEFRc2NHV1lCVXRSNUk0WUd4QVFQUk9OUHBVZXI5aTBhLUM0b29xV05SY29fVDc5VExpcm1oXzd5ajJwUWJCY1FkX2gxZmJpVEo0Tl9tdUJzTjlOeGVV?oc=5",
+   "outlet": "The Music Universe",
+   "via": "Google News",
+   "published": "2026-12-11T17:06:32+00:00",
+   "seen": "2026-12-11T17:15:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "the weeknd and justice premiere new song in gta vi universe",
    "title": "The Weeknd and Justice Premiere New Song in GTA VI Universe",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-11T17:02:39+00:00",
    "seen": "2026-12-11T17:05:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "share of the week grand theft auto vi",
+   "title": "Share of the Week: Grand Theft Auto VI",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUjMtQnRKTWxqTDFPcWVENjZ6bmdIaFJSQURDdGNlWC1mYlFfSzNpcjJsREFNVENnUXVRVnpROWh1RjRfS0RwRENQc0tmVVBrWXQ5SE5OOTZYSlhEVktXSkMxRS1vd2NNYWNzOGxfcGpMektENnpya3I2RFBPWkNLOUNmZzQ?oc=5",
+   "outlet": "PlayStation.Blog",
+   "via": "Google News",
+   "published": "2026-12-11T17:00:32+00:00",
+   "seen": "2026-12-11T17:15:30+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -127,6 +151,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "5 best jason hairstyles in gta 6 ranked",
+   "title": "5 Best Jason Hairstyles In GTA 6, Ranked",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mVjNudldoVEhwWFdNQ0dGU0gzeWpjbm5VNGFVNnpNOWtPT1RPX3JmWGZzWjh1aXpNVE5SVDNKWHV6aGpLbjY4bXdxRExZU3FvNjZGT2toQnJ2TGtHdEFkUGdSWXl4NXpnS05sTjZRX2I?oc=5",
+   "outlet": "www.svg.com",
+   "via": "Google News",
+   "published": "2026-12-11T17:00:00+00:00",
+   "seen": "2026-12-11T17:15:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "grand theft auto vi snags record for most decorated game in game awards history",
@@ -774,6 +810,18 @@
    "seen": "2026-12-11T17:00:27+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "justice s gta vi score arrives with new collabs game awards spotlight",
+   "title": "Justice’s \"GTA VI\" Score Arrives With New Collabs, Game Awards Spotlight",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmTGFULWZzNk8yanJrVzJ6NVl6dkIxb0p4SXJfdTFWMmIxQV9LRkNSRE5HX21HUjR3QXJDYTI0Y2FxZlo1enJyLTdFWnp0SXFWQjUtVWhzWjA2RWVfcVhHa0FYTG03ZDMtbFhfamhjaW5YZVJsNG5Qa3I4WUJBdEk?oc=5",
+   "outlet": "Hits Daily Double",
+   "via": "Google News",
+   "published": "2026-12-11T14:46:47+00:00",
+   "seen": "2026-12-11T17:15:30+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
