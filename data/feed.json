@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T15:39:50+00:00",
- "started": "2026-12-11T15:39:47+00:00",
+ "updated": "2026-12-11T15:44:53+00:00",
+ "started": "2026-12-11T15:44:49+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-11T15:39:47+00:00"
+   "checked": "2026-12-11T15:44:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 52,
-   "checked": "2026-12-11T15:39:48+00:00"
+   "checked": "2026-12-11T15:44:50+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 55,
-   "checked": "2026-12-11T15:39:48+00:00"
+   "checked": "2026-12-11T15:44:50+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T15:39:48+00:00"
+   "checked": "2026-12-11T15:44:50+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T15:39:48+00:00"
+   "checked": "2026-12-11T15:44:51+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 18,
-   "checked": "2026-12-11T15:39:49+00:00"
+   "checked": "2026-12-11T15:44:51+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-11T15:39:49+00:00"
+   "checked": "2026-12-11T15:44:51+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 9,
-   "checked": "2026-12-11T15:39:49+00:00"
+   "hits": 10,
+   "checked": "2026-12-11T15:44:52+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T15:39:49+00:00"
+   "checked": "2026-12-11T15:44:52+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T15:39:49+00:00"
+   "checked": "2026-12-11T15:44:53+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T15:39:50+00:00"
+   "checked": "2026-12-11T15:44:53+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T15:39:50+00:00"
+   "checked": "2026-12-11T15:44:53+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T15:39:50+00:00"
+   "checked": "2026-12-11T15:44:53+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T15:39:50+00:00"
+   "checked": "2026-12-11T15:44:53+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s mandy actress had no idea about her viral chapter one look",
+   "title": "GTA 6’s Mandy actress had ‘no idea’ about her viral chapter one look",
+   "link": "https://www.dexerto.com/gta/gta-6s-mandy-actress-had-no-idea-about-her-viral-chapter-one-look-3436080/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-11T15:43:57+00:00",
+   "seen": "2026-12-11T15:44:52+00:00",
+   "summary": "The actress behind Mandy in Grand Theft Auto 6, Lexie Shoaibi, says she had no idea that the character would look the way she looks in-game.",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "the weeknd drops new music on gta 6 s new 51 song soundtrack",
    "title": "The Weeknd drops new music on GTA 6’s new 51-song soundtrack",
@@ -165,6 +177,30 @@
    "record": false
   },
   {
+   "id": "gta 6 fresh evidence walkthrough",
+   "title": "GTA 6 Fresh Evidence walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IVzVqZVFBbmwxa3pkYVNMZ1Yxb2ZNSGZPdkkyYUlTaW1kaXZ2WTM5ZFdhNHAwZHMwMkpRcmVYeVpkWVZGa0hZYlpmUlZGb2lValU0dFFBeVZLT3NNRWNsc0hRWjZxRHpNY3c?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-11T15:15:40+00:00",
+   "seen": "2026-12-11T15:44:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 vcia takedown walkthrough",
+   "title": "GTA 6 VCIA Takedown walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsc0Q1dFUyVGh5YU9nVXFmRFEwYzBERHFrajhWemtCenlfOFJuZ09EckRkWlNNY1B0MC1Ec3ZYcHFpRFZsUE1MMVZyQmhPWGNUNnhZaUdSdFBZYkVubGpNSHFNRTRIWHJo?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-11T15:15:40+00:00",
+   "seen": "2026-12-11T15:44:49+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
    "id": "gta 6 original score by justice is out now",
    "title": "GTA 6 Original Score by Justice Is Out Now",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGNDZmI2MHJsdDE5NjU4VlNpbU5MazVyaTJLRksxTm5JNzh4SmZUbHI3U3R1TWQ5VmQ1MGYyYWJqcVplSHk0bW5qU2J3MmFTNjN3UkdyTGZlYThkRTl4cXZ1RmVEVW9Sd09GRVFvQXMxZFNmcEdSWmtSSXBXZlVRMnJZNThxRkds?oc=5",
@@ -174,6 +210,18 @@
    "seen": "2026-12-11T15:24:44+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 players put jason in a fursuit and cops call him extremely dangerous",
+   "title": "GTA 6 players put Jason in a fursuit and cops call him ‘extremely dangerous’",
+   "link": "https://www.dexerto.com/gta/gta-6-players-put-jason-in-a-fursuit-and-cops-call-him-extremely-dangerous-3436071/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-11T15:15:03+00:00",
+   "seen": "2026-12-11T15:44:52+00:00",
+   "summary": "GTA 6 players found a way to dress Jason in a fursuit, and police dispatch warns officers that furry suspects are “extremely dangerous.”",
+   "topic": "Players",
    "record": false
   },
   {
