@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T18:51:08+00:00",
- "started": "2026-12-11T18:51:04+00:00",
+ "updated": "2026-12-11T18:56:08+00:00",
+ "started": "2026-12-11T18:56:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-11T18:51:04+00:00"
+   "checked": "2026-12-11T18:56:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-11T18:51:05+00:00"
+   "checked": "2026-12-11T18:56:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 50,
-   "checked": "2026-12-11T18:51:05+00:00"
+   "checked": "2026-12-11T18:56:06+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-11T18:51:06+00:00"
+   "checked": "2026-12-11T18:56:07+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T18:51:06+00:00"
+   "checked": "2026-12-11T18:56:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 18,
-   "checked": "2026-12-11T18:51:06+00:00"
+   "checked": "2026-12-11T18:56:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-11T18:51:07+00:00"
+   "checked": "2026-12-11T18:56:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-11T18:51:07+00:00"
+   "checked": "2026-12-11T18:56:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T18:51:07+00:00"
+   "checked": "2026-12-11T18:56:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T18:51:07+00:00"
+   "checked": "2026-12-11T18:56:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T18:51:08+00:00"
+   "checked": "2026-12-11T18:56:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T18:51:08+00:00"
+   "checked": "2026-12-11T18:56:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T18:51:08+00:00"
+   "checked": "2026-12-11T18:56:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T18:51:08+00:00"
+   "checked": "2026-12-11T18:56:08+00:00"
   }
  },
  "items": [
@@ -232,6 +232,18 @@
    "via": "Google News",
    "published": "2026-12-11T18:04:41+00:00",
    "seen": "2026-12-11T18:25:54+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "real life lucia from gta vi unleashed insane laugh at awards show that left everyone in shock video",
+   "title": "Real-Life Lucia From GTA VI Unleashed “Insane” Laugh At Awards Show That Left Everyone In Shock [VIDEO]",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeDRNWEVLVWNKR2JPek1xbklublNlR185bE9wR2YxT0FTLWRNcFpWRGRQV2kxekpBSVJMVFZZS3Fhd0wzUlJuVzd1d1lSV0RQbV9mNUVHbHdxQUtIUHlyTVhCLXBqTmE1c3ZYLXlhZFRyMnBQUlNvUXBhX2stTTRLVUFPdjBzcklsU3J0TnZxVEZCdEJ0dnpnbmlyeFFPQ2VpM2ZrbWdST3hRTFBKNWQxZ29Vb0Z6MldPeHNnUTZDbDBIOFlFVlk2MUl1SlYwZmhZMkJkQWdlSmlicmxFVVlOMmZQUEdhSGZaeUlrNlJLQzd3QlBNMmVkVTlR?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2026-12-11T18:04:11+00:00",
+   "seen": "2026-12-11T18:56:05+00:00",
    "summary": "",
    "topic": "News",
    "record": false
