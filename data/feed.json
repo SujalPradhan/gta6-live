@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T04:06:13+00:00",
- "started": "2026-12-11T04:06:09+00:00",
+ "updated": "2026-12-11T04:11:11+00:00",
+ "started": "2026-12-11T04:11:07+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-11T04:06:10+00:00"
+   "checked": "2026-12-11T04:11:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-11T04:06:10+00:00"
+   "checked": "2026-12-11T04:11:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T04:06:10+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 48,
+   "checked": "2026-12-11T04:11:09+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:06:11+00:00"
+   "checked": "2026-12-11T04:11:09+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T04:06:11+00:00"
+   "checked": "2026-12-11T04:11:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 19,
-   "checked": "2026-12-11T04:06:11+00:00"
+   "checked": "2026-12-11T04:11:09+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T04:06:12+00:00"
+   "checked": "2026-12-11T04:11:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T04:06:12+00:00"
+   "checked": "2026-12-11T04:11:10+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T04:06:12+00:00"
+   "checked": "2026-12-11T04:11:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T04:06:12+00:00"
+   "checked": "2026-12-11T04:11:10+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-11T04:06:13+00:00"
+   "checked": "2026-12-11T04:11:10+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T04:06:13+00:00"
+   "checked": "2026-12-11T04:11:10+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:06:13+00:00"
+   "checked": "2026-12-11T04:11:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T04:06:13+00:00"
+   "checked": "2026-12-11T04:11:11+00:00"
   }
  },
  "items": [
+  {
+   "id": "manni l perez lucia in gta 6 rips ai use in viral game awards acceptance speech",
+   "title": "Manni L Perez, Lucia in GTA 6, rips AI use in viral Game Awards acceptance speech",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0NNSHdXNENOUDN5b2dqVkpIelg5bm5iNENXcHNvZEs0cnZiOFZjaTZSSVNIV3RZdlhmTUR5OFJBYTBvTU9UcU9feXp0eXg0cnFmbU1XZnNfeXg1aTRtU092NmhLRzlMQkhoZEItLUVDZDF0YXdUdW9OZU9IMEJJMHMxMndsaGRXSTBITmtNX2c4X1k?oc=5",
+   "outlet": "The Big Lead",
+   "via": "Google News",
+   "published": "2026-12-11T04:05:57+00:00",
+   "seen": "2026-12-11T04:11:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s watches can t be sold so what are they actually used for",
+   "title": "GTA 6's Watches Can't Be Sold – So What Are They Actually Used For?",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mVlkzelpmaGlMX0NUV0Q2YXRVeVlUem1EaUFmS2JlVkJxVFdrdEhfM2RJVjNtRkVnX2E5bm1xVHRYYjFUcFJLdU0zT2FGN24wR2l1aDd5MGY1bWdTLVJOQ1ltZU92Yjg?oc=5",
+   "outlet": "SVG",
+   "via": "Google News",
+   "published": "2026-12-11T04:02:00+00:00",
+   "seen": "2026-12-11T04:11:08+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "rockstar targets ai gta 6 clones ahead of 2027 pc release",
    "title": "Rockstar Targets AI GTA 6 Clones Ahead of 2027 PC Release",
