@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-11T08:02:25+00:00",
- "started": "2026-12-11T08:02:20+00:00",
+ "updated": "2026-12-11T08:07:23+00:00",
+ "started": "2026-12-11T08:07:20+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T08:02:21+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 95,
+   "checked": "2026-12-11T08:07:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 52,
-   "checked": "2026-12-11T08:02:21+00:00"
+   "hits": 51,
+   "checked": "2026-12-11T08:07:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-11T08:02:21+00:00"
+   "hits": 51,
+   "checked": "2026-12-11T08:07:21+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-11T08:02:22+00:00"
+   "checked": "2026-12-11T08:07:22+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T08:02:22+00:00"
+   "checked": "2026-12-11T08:07:22+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 19,
-   "checked": "2026-12-11T08:02:22+00:00"
+   "checked": "2026-12-11T08:07:22+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T08:02:23+00:00"
+   "checked": "2026-12-11T08:07:22+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T08:02:23+00:00"
+   "checked": "2026-12-11T08:07:22+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T08:02:24+00:00"
+   "checked": "2026-12-11T08:07:22+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T08:02:24+00:00"
+   "checked": "2026-12-11T08:07:23+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T08:02:25+00:00"
+   "checked": "2026-12-11T08:07:23+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T08:02:25+00:00"
+   "checked": "2026-12-11T08:07:23+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T08:02:25+00:00"
+   "checked": "2026-12-11T08:07:23+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T08:02:25+00:00"
+   "checked": "2026-12-11T08:07:23+00:00"
   }
  },
  "items": [
+  {
+   "id": "kerry king slayer explains how he selected the metal songs for gta vi radio",
+   "title": "Kerry King (Slayer) explains how he selected the metal songs for GTA VI radio",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3FiWHcxbHFrOXowS3dTOVV0ZzlQb1pEanNFZUtGbFV6ZUtoYWxERzZHdUlqVVlTTnRxVzhDeDBpMVdkdFkxXzd6RDktUjR2M21aMGxmbkFvRkJ4anJ3S2E4UGpsZnh5ajh6Y19WbTl0NHEta3QyLXNtQUlsSlRYZnZxS2xoNkJ6Vk1nRmZqVXhuU240d2tjakg4MmZnRlU?oc=5",
+   "outlet": "Chaoszine",
+   "via": "Google News",
+   "published": "2026-12-11T07:58:06+00:00",
+   "seen": "2026-12-11T08:07:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi dominates game awards with eight wins",
+   "title": "GTA VI Dominates Game Awards With Eight Wins",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObmhSWktqU3prYk04MzlpV2JfQnYtNF9NRktCakI1aFhlek40UWpQd1IzU21FaEFSeFdUTU1KZl9QUVhjM2xIYXhOc3VUeGM0RXg4azNHeC1pMzlEdEROTmdpMVJrMEh4bnd2c01la2xYeXo3RlBIVXB3NHc0SVdLUWxlQ1hqVGVIUGV6WU8zN0Q?oc=5",
+   "outlet": "iHeart",
+   "via": "Google News",
+   "published": "2026-12-11T07:52:30+00:00",
+   "seen": "2026-12-11T08:07:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "where to buy dwnply x eris high top sneakers in gta 6",
    "title": "Where to buy DWNPLY x Eris High Top sneakers in GTA 6",
@@ -151,6 +175,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "vice city butcher approves nickeh30 reacts as gta 6 makes history with game of the year win",
+   "title": "\"Vice City Butcher Approves\"- NickEh30 Reacts As GTA 6 Makes History With Game Of The Year Win",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWFE1cDZZcWlMV0s2RVJaY3JaM2pqaEJIWHREU2JWWThkT0plSlFMOXpWZy13Y0c4N2puazF6dXVkUUZHeTN4THZQaVRGX1Z4NHVDVUVNNk1yS3pYQmxMbnJHVzVlRmZrdmpQTTFoWHI0RjVWemtPa2lma1NBczBUN1h4d1MxUlZYbzNtTy1HU1UwVkhqNkk0cnpMMjNsNFh1QUMxVGxONl9OZXRQeV9PT1VOUGh3R3l2VXlpZFNvTUFKYWhmbjRFYy1IMDB1SEt6YUFDVVcyNA?oc=5",
+   "outlet": "NDTV Sports",
+   "via": "Google News",
+   "published": "2026-12-11T07:37:27+00:00",
+   "seen": "2026-12-11T08:07:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "why did gta 6 win game of the year weeks after release how game awards voting works and the debate",
@@ -628,6 +664,18 @@
    "via": "Google News",
    "published": "2026-12-11T05:30:50+00:00",
    "seen": "2026-12-11T05:41:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi wins game of the year at los angeles ceremony",
+   "title": "Grand Theft Auto VI wins 'Game of the Year' at Los Angeles ceremony",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUkNYTjEyRUdNWGcxMWJiTHhQeGJxalZIeU9KRU11VkJoakpFRVN6MWdwOG95YzFMWVJpeXNObmlhZHpFZkJEZmhtMmVhMlBxb25JWW9BZXhTUEJieHEwdXlQZkNUUUNORFFEbjdhMTRLbmxSZVhIRkxBcTNHSUEwcWFCVzV5ek1ERWNPRnVjNV9Rb2FRRWJtTFhqSU41b2lTWS01OXo4Y1RvVE1mUk5fV2pHNDNrWWhZNV9ZQnVfOXFBeDhpaHVqeUpNdkdJZTJQekdnVlRsV0FDbnB2T25VUWdyMGh5U1hUa0l2VWpNbjJzZ9IB9wFBVV95cUxPTEdPY0I4aFJPa09qRzNNaW1BcnJCMm15Z3lxaHhZWklabnE4aldoX2VDekJBVjB1OGhyWXAxQ3haRGh1a0ZjdGlZa2ZZQ3pGckQ4OVpyUG9LclZxVlJUbUtncFhlRjFUVnU2V05hVk03RjVhRWNpNVc4SzdyYWFGS21PNzlUaHZvcWFnOEJZQmVCd2dGMU1MMjF2ZGg3S3REZjBXUFRpc1RwdjJtel9xV1R3Ynk4SlBLT3B2WWdOdUVUSDNwcURXS2VpVWlWcUpINmg2UE9RVkgzeVVwdUFINnN3Q1A4S3NWaDE4WGNzeVR4SDY3S2Z3?oc=5",
+   "outlet": "The Economic Times",
+   "via": "Google News",
+   "published": "2026-12-11T05:30:43+00:00",
+   "seen": "2026-12-11T08:07:20+00:00",
    "summary": "",
    "topic": "News",
    "record": false
