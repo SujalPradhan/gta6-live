@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-11T04:16:13+00:00",
- "started": "2026-12-11T04:16:09+00:00",
+ "updated": "2026-12-11T04:21:16+00:00",
+ "started": "2026-12-11T04:21:13+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T04:16:10+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 96,
+   "checked": "2026-12-11T04:21:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T04:16:10+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-11T04:21:14+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-11T04:16:11+00:00"
+   "checked": "2026-12-11T04:21:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:16:11+00:00"
+   "checked": "2026-12-11T04:21:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:16:11+00:00"
+   "checked": "2026-12-11T04:21:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 19,
-   "checked": "2026-12-11T04:16:11+00:00"
+   "checked": "2026-12-11T04:21:15+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T04:16:12+00:00"
+   "checked": "2026-12-11T04:21:15+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T04:16:12+00:00"
+   "checked": "2026-12-11T04:21:15+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:16:12+00:00"
+   "checked": "2026-12-11T04:21:15+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T04:16:13+00:00"
+   "checked": "2026-12-11T04:21:16+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:16:13+00:00"
+   "checked": "2026-12-11T04:21:16+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T04:16:13+00:00"
+   "checked": "2026-12-11T04:21:16+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T04:16:13+00:00"
+   "checked": "2026-12-11T04:21:16+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T04:16:13+00:00"
+   "checked": "2026-12-11T04:21:16+00:00"
   }
  },
  "items": [
+  {
+   "id": "justice surprise release two new songs on grand theft auto vi original score album",
+   "title": "Justice Surprise Release Two New Songs On 'Grand Theft Auto VI: Original Score' Album",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ05nT19lSTFwcXV4QXoyWmI0eExYSnZONTRFSDgtSTlLNVFGQjF1b3FORC1nbkVVMm50MURQTTJhblZYSFRjM3VEYk9RUTRXNkZCZkdQNTdCMkkyZHZvVXF6RXFiWXJPdjNBdW5CblIydEdsRWZpaFhSNWQwWEJIbFM5S1RmSVBvQ2E2a2lFaU02cVRpVUVYVXlLaFlsNlFWdzQ4MUx1b2FIcG9kNjdZcUdleWRtV0dUU1EtU0t1YjZsR0NZWkJ3TQ?oc=5",
+   "outlet": "theMusic",
+   "via": "Google News",
+   "published": "2026-12-11T04:17:11+00:00",
+   "seen": "2026-12-11T04:21:13+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 wins game of the year in near sweep at the game awards",
+   "title": "'GTA 6' wins Game of the Year in near sweep at The Game Awards",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVI3Q0tEZk42MkpBamxCQUtWUllfdndZSnRZaWNhS21YdlFSR3FtNkRrTWtTUXFsLW10dm0wblpzdi1zY0VXdzlkdnRFZU41a2tYamlJbE41NGVxSDNZV0hNSUdxdkZ0Sm9KNkhKOEZVdDlRRnctQlhDRHozSXlYZ0taVlJqM1pGTWtJNE9lQ1FpbUl3SUlYVg?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-12-11T04:15:00+00:00",
+   "seen": "2026-12-11T04:21:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "the game awards 2026 winners gta 6 takes home top honors",
    "title": "The Game Awards 2026 Winners: GTA 6 Takes Home Top Honors",
@@ -117,6 +141,30 @@
    "record": true
   },
   {
+   "id": "gta 6 takes home game of the year at the game awards surprising no one",
+   "title": "GTA 6 takes home Game of the Year at The Game Awards, surprising no-one",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aTzZXczdYcGpYbUh2aklKUkFKRnhKbXRIWUg3Y29KbHR5ZTJjSklKTTFFN2hlbjBfVHVKWkNQR3UxRWF0RDk1ZFpjTUpVa2dNQmR4MkxSU1VncWhnZy1OOGpSZkd1UEdUdWJkVEhZR0dsek50M0JDVDA1Zw?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-11T04:14:29+00:00",
+   "seen": "2026-12-11T04:21:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 officially wins game of the year at tga 2026",
+   "title": "GTA 6 Officially Wins Game of the Year At TGA 2026",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DZHB2TUFESkc4RUZqejZ6Z1ZFQmdrRm5Jd3RoVHJrRDdhemhJbU0yY1UtVmdsTFBtQldlQVd5MVlXMUNUajJTWnpGWkdQXzVTUmtEXzB6cWJrRXc0aXlaSElMbF9JOUtHUHlVd3pzeUQ4dw?oc=5",
+   "outlet": "Tech4Gamers",
+   "via": "Google News",
+   "published": "2026-12-11T04:12:03+00:00",
+   "seen": "2026-12-11T04:21:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 wins tga 2026 s game of the year award 2026",
    "title": "GTA 6 Wins TGA 2026’s Game of the Year Award 2026",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMkVoaDA3Zno0dFJrNkhzam5yN3NVTXhSc1F2c3B6MGkta2trbHUtT0c5UkFkd18tY1VnY1p1TkNrX3lKUW15R0ZvYVU0M1owdFNJYVVMaHktNHBvc2RkMGxaRzhtT0RVT0VSLVYwVzZFZlA2RldsTjczSXBQSlpneUk3cTVCR1NTV2ZjblpRbEM2d00?oc=5",
@@ -124,6 +172,18 @@
    "via": "Google News",
    "published": "2026-12-11T04:11:53+00:00",
    "seen": "2026-12-11T04:16:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi takes out competition at the game awards",
+   "title": "Grand Theft Auto VI Takes Out Competition at the Game Awards",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ2tvbWdRcmxIQ2VuZXR1R2NzWUgyVm51NnNfb3RBU3h6RkY1UHhoY0lRTWtsblVqTWs5dFB6RV92bkRIVWtFQkpCM0pkYVVBdkdSUUdUdmxuZlNqQ2J1SloxM0Z5X2NDbktWV0VsY2ctZzhsMVJ2VFFmSXNPa3poM21zRFc?oc=5",
+   "outlet": "The New York Times",
+   "via": "Google News",
+   "published": "2026-12-11T04:11:39+00:00",
+   "seen": "2026-12-11T04:21:13+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -153,6 +213,42 @@
    "record": false
   },
   {
+   "id": "gta vi heists game of year at the 2026 game awards",
+   "title": "‘GTA VI’ Heists Game Of Year At The 2026 Game Awards",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa05zMHNrNllXTXBLaDNjRWNOMWZMZU9ER2RrdVhfT1N1bmVpdEFtRkVOUXctSEJaRF9GcW15c1d0VkhRVG52NTdDbUJjMDRORVV0ZkptaThHVTNoc3dFZktMMFp6V2EyZ0I1b3FwNnNhdmZ0UXFNUGJYV1FhalRSZW1WQy03YjF1MWFYNXlxcEtaSXZJelE?oc=5",
+   "outlet": "Deadline",
+   "via": "Google News",
+   "published": "2026-12-11T04:11:00+00:00",
+   "seen": "2026-12-11T04:21:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 wins game of the year at the game awards 2026",
+   "title": "GTA 6 Wins Game Of The Year At The Game Awards 2026",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mNWwzMEtENmdCQ3l1dXd4OU14bkpoT09hYW16ZkI4RkRpYXVEcmh2R2NyRDBQOVc4RFVCVTY3NVRCY19tQ2xUVGRMZkdVUEwxZUF6QVhFZEZ4emhZOHJKY3c2R2wtdENkQ0hBaXNwVXozLWpTdS1WSnJn?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-11T04:11:00+00:00",
+   "seen": "2026-12-11T04:21:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi breaks the game awards all time record with game of the year victory",
+   "title": "‘Grand Theft Auto VI’ Breaks the Game Awards’ All-Time Record With Game of the Year Victory",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSk84VTlnNFRHNWxUZDlZeldxZ3pjaVRFV0dMWjFxTmRXekpvQ2Nra1NxVVNkWkMteFRfUlhFWEhLLWVGcTFNaDB5YndXMkRCc1hFbWszX2FqSzhpcU9MaDhkTkRfTlRKZUk2XzNMT2piSmo1ZHZ5RWtJcEh6SlZ4V1c3cFNiQmMzUmVwb29uRW95SjVkVV9qb2F4ZXFyWkRXVmNRRzlfdUgtdw?oc=5",
+   "outlet": "Variety",
+   "via": "Google News",
+   "published": "2026-12-11T04:11:00+00:00",
+   "seen": "2026-12-11T04:21:14+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
    "id": "manni l perez lucia in gta 6 rips ai use in viral game awards acceptance speech",
    "title": "Manni L Perez, Lucia in GTA 6, rips AI use in viral Game Awards acceptance speech",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0NNSHdXNENOUDN5b2dqVkpIelg5bm5iNENXcHNvZEs0cnZiOFZjaTZSSVNIV3RZdlhmTUR5OFJBYTBvTU9UcU9feXp0eXg0cnFmbU1XZnNfeXg1aTRtU092NmhLRzlMQkhoZEItLUVDZDF0YXdUdW9OZU9IMEJJMHMxMndsaGRXSTBITmtNX2c4X1k?oc=5",
@@ -174,6 +270,18 @@
    "seen": "2026-12-11T04:11:08+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 cloud gaming rockstar s hit now runs on samsung tvs while the pc version is still on hold",
+   "title": "GTA 6 Cloud Gaming: Rockstar's Hit Now Runs on Samsung TVs, While the PC Version Is Still on Hold",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMzQ0NHd6NmV5NGdNOXB1TlMyOFliNjd4UGhCYUZTN3dRdmwxMWRXTkhHYnA1WmVReUpEWS1kQmc1cnBEY0p0SmV1ZzZ0TTNXZUl4a25pN2NrRFNlUUJZM1VRYlFOU3pmRE5qN1BySTlzQUZHWkFoWDhkWTFOMTVnalE1SVJ2cHZ2cW8zZ2UxY3JDNGd0blFRTUM4eHE0T2VnVDZFT2gxLVFRVkZkcklJUFZzQ20zNVFrWS1WeFU2VUxBM1I5R2Fv?oc=5",
+   "outlet": "Basic Tutorials",
+   "via": "Google News",
+   "published": "2026-12-11T03:59:53+00:00",
+   "seen": "2026-12-11T04:21:13+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -199,6 +307,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "google search trends 2026 claude and gta 6 make it into the top 10",
+   "title": "Google Search Trends 2026: Claude and GTA 6 Make It Into the Top 10",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3pYRDJQQWd1Yjg0V1dwbkZtWU15a2ZOMS1DZC1HMzNTSGptQ1pQM2oxbEhidkdfbGxrbUJfRTVndkowLWQydWRUZEdxcFVlRVlYMDBGa0dGZElWUTdHNXhpTl9DTDFfd3NpTE9ZRGFJdTR1NzJ3VnJDNl9DWnc1SVI0MFlOOGJWVXV4QURVRzhZSlRFaXNNdXFFbFdibXk5c0E?oc=5",
+   "outlet": "Basic Tutorials",
+   "via": "Google News",
+   "published": "2026-12-11T03:45:58+00:00",
+   "seen": "2026-12-11T04:21:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "crossfire s director is happy gta 6 shows that people like building a relationship with an npc",
