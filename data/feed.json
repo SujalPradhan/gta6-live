@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T09:12:42+00:00",
- "started": "2026-12-11T09:12:39+00:00",
+ "updated": "2026-12-11T09:17:48+00:00",
+ "started": "2026-12-11T09:17:43+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-12-11T09:12:40+00:00"
+   "hits": 99,
+   "checked": "2026-12-11T09:17:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 52,
-   "checked": "2026-12-11T09:12:40+00:00"
+   "hits": 51,
+   "checked": "2026-12-11T09:17:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T09:12:40+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 52,
+   "checked": "2026-12-11T09:17:45+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-11T09:12:41+00:00"
+   "checked": "2026-12-11T09:17:45+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T09:12:41+00:00"
+   "checked": "2026-12-11T09:17:45+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 18,
-   "checked": "2026-12-11T09:12:41+00:00"
+   "checked": "2026-12-11T09:17:45+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T09:12:41+00:00"
+   "checked": "2026-12-11T09:17:46+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T09:12:41+00:00"
+   "checked": "2026-12-11T09:17:46+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T09:12:41+00:00"
+   "checked": "2026-12-11T09:17:47+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T09:12:41+00:00"
+   "checked": "2026-12-11T09:17:47+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T09:12:42+00:00"
+   "checked": "2026-12-11T09:17:47+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T09:12:42+00:00"
+   "checked": "2026-12-11T09:17:48+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T09:12:42+00:00"
+   "checked": "2026-12-11T09:17:48+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T09:12:42+00:00"
+   "checked": "2026-12-11T09:17:48+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi dominates the game awards 2026",
+   "title": "GTA VI dominates the Game Awards 2026",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc09uRGdsVy1nM09OSVlNRS1tU05uaW9WQy1LR1FYNjRoRlhEbU5zYTE1c1JqWnB6dlY3bzJFNHgxMWtMdUpLUW1jS21MUHBob3pmbFlLY0p0NlNzTjV0VE9lalhmV0NoMTBxVFZ6VXU4cFE1MjRhQlYxR2V0T3RDRDdhOA?oc=5",
+   "outlet": "Technobaboy",
+   "via": "Google News",
+   "published": "2026-12-11T09:10:21+00:00",
+   "seen": "2026-12-11T09:17:45+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi wins game of the year at 2026 game awards how 25 outlets framed it",
    "title": "Grand Theft Auto VI Wins Game of the Year at 2026 Game Awards: how 25 outlets framed it",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-11T08:55:23+00:00",
    "seen": "2026-12-11T08:57:35+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi the game delayed yet again discover the new trailer",
+   "title": "GTA VI: the game delayed yet again... Discover the new trailer!",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSHp0TkVqUjVOa01LMVIzZl9FdkJzRXYtOWZhVHRYdW9Sd2FoMUtYLXBfX0JfcmQ0Sk0yTU1KOVFCdFVYSWdHMUNEOEk1aWhuQkprVml4REJiYlJpaWpDSGRPR05Xb2VZVTVCMUhheGVCcklSYXF5UjhXRTFjblYtZHNobVhqZDlmX19EWF96eVFDbEdvclB3aFFOVHdtMnlyVVowQmVOZmx2OW5WUGxsdXVNMHRZS1R4bkIxWEpFQVhvMDJYX3c?oc=5",
+   "outlet": "Sortir à Paris",
+   "via": "Google News",
+   "published": "2026-12-11T08:51:20+00:00",
+   "seen": "2026-12-11T09:17:44+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -844,6 +868,18 @@
    "via": "Google News",
    "published": "2026-12-11T05:51:37+00:00",
    "seen": "2026-12-11T07:12:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "megahit gta vi wins game of the year at game awards",
+   "title": "Megahit ‘GTA VI’ wins Game of the Year at Game Awards",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHRsVzZibkF3ME1adlpvWEE2VHRqaWpHYl82M3JncjIySjVDUFpGeFlKU1YxNk9Gd0w1M3ZTdHN0Y3BmTzZ5QlFPY1EzTk5oQXJHaXgxYlMzVHVUdmZvOFVMLVNIT2ZrWU5IZVNhOTlpOGVNU085WnVlVEZ5a1p6Uld2R1Fwa2hFYnBjMGF2V2pxM0J3bFJj?oc=5",
+   "outlet": "Newswav",
+   "via": "Google News",
+   "published": "2026-12-11T05:42:55+00:00",
+   "seen": "2026-12-11T09:17:44+00:00",
    "summary": "",
    "topic": "News",
    "record": false
