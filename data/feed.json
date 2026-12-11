@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-11T22:52:55+00:00",
- "started": "2026-12-11T22:52:31+00:00",
+ "updated": "2026-12-11T22:57:32+00:00",
+ "started": "2026-12-11T22:57:28+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-11T22:52:38+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-11T22:57:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-11T22:52:45+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-11T22:57:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-11T22:52:54+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 52,
+   "checked": "2026-12-11T22:57:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T22:52:54+00:00"
+   "checked": "2026-12-11T22:57:30+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T22:52:55+00:00"
+   "checked": "2026-12-11T22:57:30+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 18,
-   "checked": "2026-12-11T22:52:55+00:00"
+   "checked": "2026-12-11T22:57:30+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-11T22:52:55+00:00"
+   "checked": "2026-12-11T22:57:30+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-11T22:52:55+00:00"
+   "checked": "2026-12-11T22:57:31+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T22:52:55+00:00"
+   "checked": "2026-12-11T22:57:31+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T22:52:55+00:00"
+   "checked": "2026-12-11T22:57:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T22:52:55+00:00"
+   "checked": "2026-12-11T22:57:32+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T22:52:55+00:00"
+   "checked": "2026-12-11T22:57:32+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T22:52:55+00:00"
+   "checked": "2026-12-11T22:57:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T22:52:55+00:00"
+   "checked": "2026-12-11T22:57:32+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 dominates the game awards 2026 here are all the winners",
+   "title": "GTA 6 Dominates The Game Awards 2026, Here Are All the Winners",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTdBUXh4WHpfMmVITWo4QmVDSkhFWmE4ZS0wX1NoLS1jZ3Njck11VHFPQkpQOVdsVU54ZzlLZkZvX0dxclZ4VUh5ZHNvU0xHVTA5R3BaMEt4UTFIeTY1VEthYmlhcEpfMDNaczY0TjhkbHlZb0xIeEVFN09mcVBpb3FmMGFhS2ZsbmcydHpWbmdtY0JETXpMTHB5NHpCYkNuS3NCbV9Xekxwb2xrQXdQbzNR?oc=5",
+   "outlet": "TechPowerUp",
+   "via": "Google News",
+   "published": "2026-12-11T22:48:59+00:00",
+   "seen": "2026-12-11T22:57:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "cheryl stern on playing peggy in gta vi and the power of perseverance",
    "title": "Cheryl Stern on Playing Peggy in ‘GTA VI’ and the Power of Perseverance",
