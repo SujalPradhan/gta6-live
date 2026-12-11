@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T12:03:45+00:00",
- "started": "2026-12-11T12:03:42+00:00",
+ "updated": "2026-12-11T12:08:47+00:00",
+ "started": "2026-12-11T12:08:44+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-11T12:03:43+00:00"
+   "checked": "2026-12-11T12:08:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 54,
-   "checked": "2026-12-11T12:03:43+00:00"
+   "checked": "2026-12-11T12:08:45+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 55,
-   "checked": "2026-12-11T12:03:43+00:00"
+   "hits": 53,
+   "checked": "2026-12-11T12:08:45+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-11T12:03:44+00:00"
+   "checked": "2026-12-11T12:08:45+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T12:03:44+00:00"
+   "checked": "2026-12-11T12:08:45+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-11T12:03:44+00:00"
+   "checked": "2026-12-11T12:08:46+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-11T12:03:44+00:00"
+   "checked": "2026-12-11T12:08:46+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-11T12:03:44+00:00"
+   "checked": "2026-12-11T12:08:46+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T12:03:45+00:00"
+   "checked": "2026-12-11T12:08:46+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T12:03:45+00:00"
+   "checked": "2026-12-11T12:08:46+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T12:03:45+00:00"
+   "checked": "2026-12-11T12:08:47+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T12:03:45+00:00"
+   "checked": "2026-12-11T12:08:47+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T12:03:45+00:00"
+   "checked": "2026-12-11T12:08:47+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T12:03:45+00:00"
+   "checked": "2026-12-11T12:08:47+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 wins game of the year at tga 2026 now among the most awarded in its history",
+   "title": "GTA 6 Wins Game of the Year at TGA 2026, Now Among The Most Awarded in Its History",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0dDNFN4OUdQTG1ubXJwYzVGdTZvZGtHbU5fWURTSjVRV1o0Y2lwODcySnpObmUzeWlNQ1N6N09hMmxIbFdtQldJS0taSFBIVmR6enFjQk5ZOXF4TVNQbk0zZm9mR0FZQ1VZNkZtcUt0ZnRjd0hDMmh3cWI2Si0wUUU0N1I2VUJuR3o5Qk10LUg4WkRnbXh3Rm9TZ0hVd2d3SVpXaE0tUQ?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-11T12:04:23+00:00",
+   "seen": "2026-12-11T12:08:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "kirk cameron challenges young men playing gta 6 to do this instead",
+   "title": "Kirk Cameron Challenges Young Men Playing GTA 6 to Do This Instead...",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLWpReXdnNmhneDB2ZElNWDk1bnViMDNoZ3FLZ3ZPQnFKN3daZGI1azdQbDhFTEN5TkJQdXU0MTI0WWwzYmgtNUl0VG9vTXdHdGQteVNCSGlxSGJhVkFwdXJzOTlPMURqUkJITFRDcEFFcFRQeEZvdHdudFo0RjRLUXpwVTJDRGlETGIzSGU2YW9xWEx3N2xNU3MxTTBBcjF2MDM2Ulh0VQ?oc=5",
+   "outlet": "Movieguide",
+   "via": "Google News",
+   "published": "2026-12-11T12:04:01+00:00",
+   "seen": "2026-12-11T12:08:44+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "got gta vi for my x box having a blast playing on my projector screen team bhp",
+   "title": "Got GTA VI for my X-Box: Having a blast playing on my projector screen - Team-BHP",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNTZJRnZCdVVoNXowUG1fbldSYzBPYzVpR2I5Yi10M2NvTlRwek5KUFpQcW9xRXZHRklvYWgyVEdZTWptSDJpMXRpXzF5UmhsZVFUWndfcVRGcW1BLXpLa1dhQmw3eDZLbnZrSzdZZl9DdmFReVhDanJ3aUlWcHdWdURXWVBXdUJQUzU0N3BUcjZ4NXJE0gGaAUFVX3lxTE9wTmZLVnltSWRtWFhoMmx0MFpUYk5taU5ZSExycjh2RFdha3FEQzZ1YkR3ZmlLQjlGWUczQW5NbGxMM1hIWGJtZzdybUsyTFA2QVhuc01feWduVGExbjNxdDJpcndGX2Y5TG43NUk1Y1FFQ3pCSEtfRTR5LXVkS3VkcnNOQkF4czNkemNhTmJLTWE2YWVjMEtSVUE?oc=5",
+   "outlet": "Team-BHP",
+   "via": "Google News",
+   "published": "2026-12-11T12:00:22+00:00",
+   "seen": "2026-12-11T12:08:44+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "should you kill felipe in gta 6",
    "title": "Should you kill Felipe in GTA 6?",
