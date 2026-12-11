@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T13:14:07+00:00",
- "started": "2026-12-11T13:14:02+00:00",
+ "updated": "2026-12-11T13:19:14+00:00",
+ "started": "2026-12-11T13:19:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-11T13:14:02+00:00"
+   "hits": 100,
+   "checked": "2026-12-11T13:19:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 55,
-   "checked": "2026-12-11T13:14:03+00:00"
+   "checked": "2026-12-11T13:19:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T13:14:03+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 55,
+   "checked": "2026-12-11T13:19:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T13:14:03+00:00"
+   "checked": "2026-12-11T13:19:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T13:14:04+00:00"
+   "checked": "2026-12-11T13:19:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-11T13:14:05+00:00"
+   "checked": "2026-12-11T13:19:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T13:14:06+00:00"
+   "checked": "2026-12-11T13:19:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-11T13:14:06+00:00"
+   "checked": "2026-12-11T13:19:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T13:14:06+00:00"
+   "checked": "2026-12-11T13:19:13+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T13:14:06+00:00"
+   "checked": "2026-12-11T13:19:14+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T13:14:07+00:00"
+   "checked": "2026-12-11T13:19:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T13:14:07+00:00"
+   "checked": "2026-12-11T13:19:14+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T13:14:07+00:00"
+   "checked": "2026-12-11T13:19:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T13:14:07+00:00"
+   "checked": "2026-12-11T13:19:14+00:00"
   }
  },
  "items": [
@@ -160,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-11T12:58:22+00:00",
    "seen": "2026-12-11T13:03:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 dominates the game awards 2026 with 8 wins check full winners list",
+   "title": "GTA 6 Dominates The Game Awards 2026 With 8 Wins: Check Full Winners List",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSmFsWE90WGo5emZnU3lFSG5NMm9CclhnYmVTRTVZMnUwZHNfUHN6dnZ2U1d5UmVyT0txNzRYZ1VJamNXSjBMZ3pRU195UDhxV2dJdl9Qelc5RDlXLUVETXJrN2VtRWs5TnMwR2d5YXhqdUh5ZmF4bzBqRWw4RlI1VjR6RkE2YXZHbWNfYXk4MXl2cWxCcG5XTUFaOTFKMi1jU0hKUVhBYzBWZU0tX2c0eS1INGhEZC15cUYtNndtYzlLY0FudV8wT2p1YmptcENQWDJ5aTREUi1VNVZlQU0zaXVzek9rZzVlQW5ScmNLa0RGZE5WcFZz0gH-AUFVX3lxTE52VDAwMzktcWFDakFQZ1VBSk04eElXZlV0Nl9FcmJMS1dkT0EyQW1IQ2xlcW5HN0x6V01KVVJhWWJIVFA4bENJVFZHa0N3YjluNWkwcWVHYjV6NF9iR2k2RUdMbUtiM0dncDcyMUR4TGNhZnNOY3l4TkI0WXh0WHY5bkZ0SEE0ZnV0NnZDc3FnaHNPZFFXR3lPckNER2FiMUhyRlFWYXh5Rk1uWmRMNW5UdlRjd3F6eVk5QW9VUlFoTVQzVGJsT2NDQzA5WURJMW52NkVQaURvQktQX2hOeDUxZjFOVVhPel93SEU4clBqOGNROFBLdTczSmxyYUVR?oc=5",
+   "outlet": "The Daily Jagran",
+   "via": "Google News",
+   "published": "2026-12-11T12:51:00+00:00",
+   "seen": "2026-12-11T13:19:12+00:00",
    "summary": "",
    "topic": "News",
    "record": false
