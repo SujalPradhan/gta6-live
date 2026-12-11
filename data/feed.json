@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T10:08:01+00:00",
- "started": "2026-12-11T10:07:57+00:00",
+ "updated": "2026-12-11T10:13:01+00:00",
+ "started": "2026-12-11T10:12:58+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-11T10:07:58+00:00"
+   "checked": "2026-12-11T10:12:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 52,
-   "checked": "2026-12-11T10:07:58+00:00"
+   "checked": "2026-12-11T10:12:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 51,
-   "checked": "2026-12-11T10:07:58+00:00"
+   "hits": 52,
+   "checked": "2026-12-11T10:12:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-11T10:07:59+00:00"
+   "checked": "2026-12-11T10:12:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T10:07:59+00:00"
+   "checked": "2026-12-11T10:13:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-11T10:07:59+00:00"
+   "checked": "2026-12-11T10:13:00+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T10:07:59+00:00"
+   "checked": "2026-12-11T10:13:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-11T10:08:00+00:00"
+   "checked": "2026-12-11T10:13:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T10:08:00+00:00"
+   "checked": "2026-12-11T10:13:00+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T10:08:00+00:00"
+   "checked": "2026-12-11T10:13:00+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T10:08:00+00:00"
+   "checked": "2026-12-11T10:13:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T10:08:00+00:00"
+   "checked": "2026-12-11T10:13:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T10:08:01+00:00"
+   "checked": "2026-12-11T10:13:01+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T10:08:01+00:00"
+   "checked": "2026-12-11T10:13:01+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 sales estimated to have hit 60 million copies within three weeks",
+   "title": "GTA 6 Sales Estimated to Have Hit 60 Million Copies Within Three Weeks",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmh2QjdfZVRJSmxjREpER25BTEFlQmV5SmUwd2syNW5ya0FqNTJrTURDUFNqVnpJR0NwbVVCaUpNZzJhMTlIODF2RjNMVHlTcWxyY0RHT1RINTJzLVJDVVJNbVFFNjNkYXRlWXNBZURMSzZLeTAyanp3M04tUDRyTnl3aDlWYkpDamhIazNjS0NZTkswa0d1aWZDUkQ5bkRtcDQtSjNKak9CMW1fdmxjLVZORFhQTVE?oc=5",
+   "outlet": "IGN India",
+   "via": "Google News",
+   "published": "2026-12-11T10:11:53+00:00",
+   "seen": "2026-12-11T10:12:59+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "group fights for bears in real life and maybe on gta 6 leader says daytona beach news journal",
+   "title": "Group fights for bears in real life and maybe on GTA 6, leader says - Daytona Beach News-Journal",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcXY4bFpQVmxkbVB2dXlQMEowY3gyWG5wcjRGbkxfYkRlVWZUT2FwNnVCV2FNQUZ6ZUZUd3JoMlZpeDVBZGlJa2ZfRTE1R2kxeWdfc25weFVrNjAzVzZ4cEZzd1cwNDlGOW52OWExc1hIX0tiYkx4ZHY1LU5tV1g3djF2dlpPSGpybnZpdlJqV3FjX3dTZ0stR2pXMWJSSGRfQnkyUUZMNEt3UEZIN0VHSWhvcHFmbXhOS0dxVkpPUjFBVUU?oc=5",
+   "outlet": "Daytona Beach News-Journal",
+   "via": "Google News",
+   "published": "2026-12-11T10:05:00+00:00",
+   "seen": "2026-12-11T10:12:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 won game of the year but these two other titles deserve your attention",
    "title": "GTA 6 won Game of the Year – but these two other titles deserve your attention",
@@ -177,6 +201,18 @@
    "record": false
   },
   {
+   "id": "records set by game of the year winner gta 6 at the game awards",
+   "title": "Records Set By Game Of The Year Winner ‘GTA 6’ At The Game Awards",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcXNjMlQ4a3dDMTRBbDlCUXhQTzRyTjBGaVNOc3g2V1dFRTBzQjdEZ2N6b0psRWl4M3phcS1QcTZGWjZuam9FdEdYTHhfV2w1akVEdjJfQ05hRXVMRVlxaERUWXZ5MHptOVZNbXA4Xzc0OE1rSlZfbEhpWnA4blBWaHNUcTBLTU5Rb2hqTG9EMTdKcmI4bnFJ0gGXAUFVX3lxTE5xc2MyVDhrd0MxNEFsOUJReFBPNHJOMEZpU05zeDZXV0VFMHNCN0RnY3pvSmxFaXgzemFxLVBxNkZaNm5qb0V0R1hMeF9XbDVqRUR2Ml9DTmFFdUxFWXFoRFRZdnkwem05Vk1tcDhfNzQ4TWtKVl9sSGlacDhuUFZoc1RxMEtNTlFvaGpMb0QxN0pyYjhucUk?oc=5",
+   "outlet": "AugustMan Singapore",
+   "via": "Google News",
+   "published": "2026-12-11T09:19:07+00:00",
+   "seen": "2026-12-11T10:12:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
    "id": "gta 6 wins game of the year at game awards just three weeks after release",
    "title": "‘GTA 6’ wins game of the year at Game Awards — just three weeks after release",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaVFVOE5lR2hBQUZRTFUwS2F0YkVxdVB6cVdaMHhwalRLN2drNnRneThaeWdkV3B5b3JYWWVva1RDUk04TXlOYmxUbkpmVVJfVnVxbkt6SEFZZEYwTURSMVlaX0pFWS1takdKa1dMekhZbDNTQmpoZUwtWExVZ1lmV1Znd2h1TlRRS2c0a2NrcFZTZlZVVm8tTlNxZzZrZVlxWmRMZjUycHdXaXM0cXJtMC16bGZqblJuV2c?oc=5",
@@ -220,6 +256,18 @@
    "via": "Google News",
    "published": "2026-12-11T09:10:21+00:00",
    "seen": "2026-12-11T09:17:45+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the game awards 2026 recap grand theft auto vi dominates the show to little surprise",
+   "title": "The Game Awards 2026 Recap: Grand Theft Auto VI Dominates the Show to Little Surprise",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeXgzejJBSVdTQjgyVmRzWFA0ZEpYSjJRWm11eTVXVWZJaTdkTHJWLUgwME1BS3pVX0g4Z3U2NGlmLV9qdGw3aW9CZ2gxZUc3TFVud1FJRDJCaHIyNHZJZ3kxdnZiS3FVUU1CRTNOeTJ6OVF1am0tampWUEdUZXJmSmhSTDRkUDJidy00TU1SVnpuVXhoQXFfVUpXRk5hUlFKUmJMQ1ZZZFRzdGVXUVc2UUVidkdPeTItTmfSAboBQVVfeXFMTXl4M3oyQUlXU0I4MlZkc1hQNGRKWEoyUVptdXk1V1VmSWk3ZExyVi1IMDBNQUt6VV9IOGd1NjRpZi1fanRsN2lvQmdoMWVHN0xVbndRSUQyQmhyMjR2SWd5MXZ2YktxVVFNQkUzTnkyejlRdWptLWpqVlBHVGVyZkpoUkw0ZFAyYnctNE1NUlZ6blV4aEFxX1VKV0ZOYVJRSlJiTENWWWRUc3RlV1FXNlFFYnZHT3kyLU5n?oc=5",
+   "outlet": "mxdwn Games",
+   "via": "Google News",
+   "published": "2026-12-11T09:08:45+00:00",
+   "seen": "2026-12-11T10:12:58+00:00",
    "summary": "",
    "topic": "News",
    "record": false
