@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T01:25:19+00:00",
- "started": "2026-12-11T01:25:17+00:00",
+ "updated": "2026-12-11T01:30:22+00:00",
+ "started": "2026-12-11T01:30:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-11T01:25:17+00:00"
+   "checked": "2026-12-11T01:30:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-11T01:25:17+00:00"
+   "hits": 44,
+   "checked": "2026-12-11T01:30:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-11T01:25:18+00:00"
+   "hits": 48,
+   "checked": "2026-12-11T01:30:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T01:25:18+00:00"
+   "checked": "2026-12-11T01:30:20+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 5,
-   "checked": "2026-12-11T01:25:18+00:00"
+   "hits": 4,
+   "checked": "2026-12-11T01:30:20+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-11T01:25:18+00:00"
+   "checked": "2026-12-11T01:30:20+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T01:25:19+00:00"
+   "checked": "2026-12-11T01:30:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T01:25:19+00:00"
+   "checked": "2026-12-11T01:30:21+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-11T01:25:19+00:00"
+   "checked": "2026-12-11T01:30:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-11T01:25:19+00:00"
+   "checked": "2026-12-11T01:30:21+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-11T01:25:19+00:00"
+   "checked": "2026-12-11T01:30:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T01:25:19+00:00"
+   "checked": "2026-12-11T01:30:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T01:25:19+00:00"
+   "checked": "2026-12-11T01:30:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T01:25:19+00:00"
+   "checked": "2026-12-11T01:30:22+00:00"
   }
  },
  "items": [
+  {
+   "id": "manni l perez wins best performance for gta 6 s lucia at the game awards",
+   "title": "Manni L. Perez Wins Best Performance for GTA 6’s Lucia at The Game Awards",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOckd3TXpzaGFaQ1Y1OThTVkU2RkFZMDd4eDVjbDlIQlBubHZXa09fbVNnZmE2X1hWYXU3ZTRXRmlzSFczOENqZm4xbURXWXdoSmtIam85ZGhvYkdYSGd5b094WVNQLTB3aG84Y3VRWXc5dm9UVkpGYXh2Yk9NMjNVb1k0ZTkxV0FhT1hydHkyM1FEZUlSOW1JVTRKTnctM0lLZmc?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-11T01:24:44+00:00",
+   "seen": "2026-12-11T01:30:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "michael mcdonald joins gta 6 soundtrack with starting from zero",
    "title": "Michael McDonald Joins GTA 6 Soundtrack With Starting From Zero",
@@ -127,6 +139,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "michael mcdonald records gta 6 song with his son",
+   "title": "Michael McDonald Records GTA 6 Song With His Son",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9veDd5MmcwUk5wV0pFSmUtLTB0cWphbGM0V21zMHVkRk9UUzlpVW9EM3VpRzFCUVpKMnNqNkdkOE55c3MxSlp4ZC11RmJvck1KUXRCM1JNbGttbFV4YVQ0blRYeUZPRWc?oc=5",
+   "outlet": "Limapagi",
+   "via": "Google News",
+   "published": "2026-12-11T01:18:12+00:00",
+   "seen": "2026-12-11T01:30:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta 6 stars sign with uta after record breaking release",
