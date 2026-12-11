@@ -1,109 +1,181 @@
 {
- "updated": "2026-12-11T05:01:25+00:00",
- "started": "2026-12-11T05:01:23+00:00",
+ "updated": "2026-12-11T05:06:37+00:00",
+ "started": "2026-12-11T05:06:33+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T05:01:23+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 97,
+   "checked": "2026-12-11T05:06:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-11T05:01:23+00:00"
+   "hits": 43,
+   "checked": "2026-12-11T05:06:34+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T05:01:24+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 50,
+   "checked": "2026-12-11T05:06:34+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T05:01:24+00:00"
+   "checked": "2026-12-11T05:06:35+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T05:01:24+00:00"
+   "checked": "2026-12-11T05:06:35+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 19,
-   "checked": "2026-12-11T05:01:24+00:00"
+   "checked": "2026-12-11T05:06:35+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-11T05:01:24+00:00"
+   "hits": 4,
+   "checked": "2026-12-11T05:06:35+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T05:01:24+00:00"
+   "checked": "2026-12-11T05:06:35+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T05:01:24+00:00"
+   "checked": "2026-12-11T05:06:35+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T05:01:24+00:00"
+   "checked": "2026-12-11T05:06:36+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T05:01:25+00:00"
+   "checked": "2026-12-11T05:06:36+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T05:01:25+00:00"
+   "checked": "2026-12-11T05:06:36+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T05:01:25+00:00"
+   "checked": "2026-12-11T05:06:36+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T05:01:25+00:00"
+   "checked": "2026-12-11T05:06:37+00:00"
   }
  },
  "items": [
+  {
+   "id": "justice releases 49 track gta vi score with new collabs featuring the weeknd djo stream it now",
+   "title": "Justice Releases 49-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3dmSUU4azRiRFhZbHR0Vm81WmNyYVZwQVFXTW1YWWdRQjJRYTc0aENXa0VrMkNVUFc3Ml9LQVFTOEwxYnhwZ1BsRE5NcGtLR3BHZG95YnFfem4xNmVERnh2a0dhdmhRTzBBRlcwMzlxTlhJRENlSFdwZFJRalQwbFI1djhLWjdOQ3k1NFotVDJ5V3B6eloyckdOUTkwOXIxUm92VGxR?oc=5",
+   "outlet": "Billboard",
+   "via": "Google News",
+   "published": "2026-12-11T05:02:47+00:00",
+   "seen": "2026-12-11T05:06:33+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "justice s grand theft auto vi original score arrives in full featuring collabs with the weeknd and djo",
+   "title": "Justice's 'Grand Theft Auto VI: Original Score' Arrives in Full Featuring Collabs With The Weeknd and Djo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQzVvWGk3TVh1UjdHNkEtcUhpOW5wb0ZUQ0xGSndMLTJwUVZ5MzczRTdMM0FqM3ZuVEZoeUdkWW5DeGg4MFgteXkyd3FmQ0ZJRkxNLWxFa3QyT29MMGF0eGdPcmZhWGtQWVp6Zm9WenFuTHNmdDhZS0FSQUw0VWtzVFNYTXNDUDZPWE40amJCUW5fNmZ4WUhQRC1DbHBvZEsxTmc0RTNzbUZDMXA2RXQtU0xOOWZhM1pCTXZn?oc=5",
+   "outlet": "Hypebeast",
+   "via": "Google News",
+   "published": "2026-12-11T05:00:57+00:00",
+   "seen": "2026-12-11T05:06:33+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "justice release grand theft auto vi original score album with the weeknd djo stream",
+   "title": "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wNm8wSHd2M1VJUzNlUy1TWXh4Y1FXcmZlREdXQVBTNFBEN05rRUxTbGFlSGlPMEI1R1dZM0FEeTIyNkYtY2NfTlpJRUJKaTNSWWRPZmcyM1pVWVUtWXNxUzlBVXFkSjA2MjhSaFMzelJUSlltWlNHdVRRUkhtUQ?oc=5",
+   "outlet": "Consequence of Sound",
+   "via": "Google News",
+   "published": "2026-12-11T05:00:31+00:00",
+   "seen": "2026-12-11T05:06:33+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "ocarina of time reclaims metacritic lead as gta 6 faces review dispute",
+   "title": "Ocarina of Time Reclaims Metacritic Lead as GTA 6 Faces Review Dispute",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAweDZBSmR2T0wzczZhbHI2Y29uckVBcHZWanpaSTM0blpDY0lUQ19MdHBvQ0lJeW9rVDJ4dldEVUZ5YnhPeGpvV2hSbDYtd2M5a1AzY2FxYjJsV0lpbXFkQ2w1NHpfRXNXNXpsdw?oc=5",
+   "outlet": "SuaraGarut.ID",
+   "via": "Google News",
+   "published": "2026-12-11T04:56:36+00:00",
+   "seen": "2026-12-11T05:06:34+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 sets metacritic record amid user review manipulation",
+   "title": "GTA 6 Sets Metacritic Record Amid User Review Manipulation",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95OVJHZ3dNUXBzVUVXWm9xd0hRdnlWalNKa2JSNTlJa3J6Qk05dGxUYWJEZUlLY1RHMWxQZW10VEliYVJjSnl5X0ZVcmk3U1lBVjFHQWRJbWVGeDUtcXpUV0djVUc3NzcxRFE?oc=5",
+   "outlet": "Demokratis.co.id",
+   "via": "Google News",
+   "published": "2026-12-11T04:56:28+00:00",
+   "seen": "2026-12-11T05:06:34+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": true
+  },
+  {
+   "id": "gta 6 boss says players still want single player experiences of all shapes and sizes",
+   "title": "GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\"",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-11T04:56:16+00:00",
+   "seen": "2026-12-11T05:06:35+00:00",
+   "summary": "Rockstar all but sweeped the evening",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "zelda ocarina of time regains metacritic top spot as gta 6 faces review controversy",
    "title": "Zelda Ocarina of Time Regains Metacritic Top Spot as GTA 6 Faces Review Controversy",
@@ -213,6 +285,18 @@
    "record": false
   },
   {
+   "id": "the game awards 2026 gta 6 competes for game of the year india streaming time nominees and platforms",
+   "title": "The Game Awards 2026: GTA 6 Competes for Game of the Year - India Streaming Time, Nominees and Platforms",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTFYQTdINXdWSlVMaXhoV3VjeDhGWGl6cmF2b1Q1U3gzVFFYQjQ2dzRaZklSLU5Hc1ZObGQ3T0dETkV6eUJnZE50ZzVvUXA1TG83NXY5eWxqZGZYRkpLQUpXT0I1UXFsTDV1NnIzSWtvdUdDZGVxZlZneWxjb3NwVDA1aUxxeFlvZ1VpWkswQ2dhYUlUZ0hONGhlWjd1dndBZVlTVGVab21udXVyYVd3cDVDLTlaOFlfU0E?oc=5",
+   "outlet": "Sakshi Post",
+   "via": "Google News",
+   "published": "2026-12-11T04:33:02+00:00",
+   "seen": "2026-12-11T05:06:34+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
+  {
    "id": "gta 6 is the biggest winner at the game awards 2026 with 7 awards",
    "title": "GTA 6 Is the Biggest Winner at The Game Awards 2026 With 7 Awards",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRHFyejVuc2l6aTBvYlJfZHdVeHRUSXp1dzBxYmQyMF80Vjh6dVFLYnBYSmk0S3lRTUdqODA0TE9NRGtUb2k0T1Q4YkQzM044dkpUcDAwZE9CaEtIaGZZYnhwRkNVM2tOVXB0UEtqM0RCRXJBWmxBeHdEa0Roa1JyVEJ4RUtWOFRRMk1VZDlkb2NVenByd1gwVU9maw?oc=5",
@@ -268,6 +352,18 @@
    "via": "Google News",
    "published": "2026-12-11T04:30:00+00:00",
    "seen": "2026-12-11T04:41:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 how to get the only bulletproof dodge challenger",
+   "title": "GTA 6: How To Get The Only Bulletproof Dodge Challenger",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVHBqM0FmeUlLN0kxTkVZUmZKYW9XNEU5U0FfT21qR3lpX0ZEbklGbE5sanByVHFBYy0yRk92ekViMm5RMW9kcEZSTkhhT1Q1bkJHWFBZaWoySnZOV3RseThIRUNPOTgwR0hzeVBSbi1xaEJkN2daeUZET0trbVBKUg?oc=5",
+   "outlet": "HotCars",
+   "via": "Google News",
+   "published": "2026-12-11T04:30:00+00:00",
+   "seen": "2026-12-11T05:06:33+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1060,6 +1156,18 @@
    "via": "Google News",
    "published": "2026-12-11T01:16:33+00:00",
    "seen": "2026-12-11T01:20:18+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "the game awards 2026 kicked off with a gta 6 spoiler which should be illegal",
+   "title": "The Game Awards 2026 Kicked Off With A GTA 6 Spoiler, Which Should Be Illegal",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWURLaldQcjUwLUVxZFlQZ2hJS1ZWUTlya0J4dktvQmo2WG5IUmQwNTJjM0hVOWV0ZmszSl9OZFI0cGtUMFZLNlRydUtMWjhFcFBWTGVuTklzcTFmQzZmZkliWktMQmFDZlFtZkdjUE40UUJRV3hWQnoxbS14Ui03anVBVUtjcFZLZ1U2a3J0bmdlYkpoTFhaNXU2R3U4dVNwMjl4SkRaY0JXbE00czRHaVE3N1lkZw?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-11T01:16:33+00:00",
+   "seen": "2026-12-11T05:06:33+00:00",
    "summary": "",
    "topic": "Streaming",
    "record": false
