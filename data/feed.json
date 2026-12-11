@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-11T05:26:38+00:00",
- "started": "2026-12-11T05:26:34+00:00",
+ "updated": "2026-12-11T05:31:42+00:00",
+ "started": "2026-12-11T05:31:38+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-11T05:26:35+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 96,
+   "checked": "2026-12-11T05:31:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-11T05:26:35+00:00"
+   "checked": "2026-12-11T05:31:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 52,
-   "checked": "2026-12-11T05:26:35+00:00"
+   "hits": 51,
+   "checked": "2026-12-11T05:31:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T05:26:36+00:00"
+   "checked": "2026-12-11T05:31:40+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T05:26:36+00:00"
+   "checked": "2026-12-11T05:31:40+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 19,
-   "checked": "2026-12-11T05:26:36+00:00"
+   "checked": "2026-12-11T05:31:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-11T05:26:37+00:00"
+   "checked": "2026-12-11T05:31:41+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-11T05:26:37+00:00"
+   "checked": "2026-12-11T05:31:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T05:26:37+00:00"
+   "checked": "2026-12-11T05:31:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-11T05:26:37+00:00"
+   "checked": "2026-12-11T05:31:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T05:26:37+00:00"
+   "checked": "2026-12-11T05:31:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-11T05:26:38+00:00"
+   "checked": "2026-12-11T05:31:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-11T05:26:38+00:00"
+   "checked": "2026-12-11T05:31:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-11T05:26:38+00:00"
+   "checked": "2026-12-11T05:31:42+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto vi sweeps game awards with eight wins including game of the year",
+   "title": "‘Grand Theft Auto VI’ sweeps Game Awards with eight wins, including game of the year",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORUNHWWp6UGFvZFo2eEVMRzZkYlc0UFZWQlh4Y3J3anR0STZRbnM2b3ZpdWF2Vk9kMTlUODdjMjlNcExxYldXOGJ3ODF0WHdrUjNweHJtc0J3Tl83TUFqWEpwbFdidlBueEY5TEl5ZGNaUVdJNDNkLWoyenVGT2ppZm1CNHRadmJkQVV1S25DY3lhbUwxbVBmSURSNmNBSy1nTUgwTQ?oc=5",
+   "outlet": "NBC News",
+   "via": "Google News",
+   "published": "2026-12-11T05:21:00+00:00",
+   "seen": "2026-12-11T05:31:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 won the most awards at the game awards 2026 including players voice",
    "title": "GTA 6 Won the Most Awards at The Game Awards 2026, Including Players’ Voice",
@@ -114,6 +126,30 @@
    "seen": "2026-12-11T05:26:35+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi caps record breaking run with top game awards win",
+   "title": "'Grand Theft Auto VI' caps record-breaking run with top Game Awards win",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0ZLSTk3eUh2eExuSFkwbVN3NVBycUdfdDU3UnBqMkRVeTI2Z1lPeUkxNHAtTFIxUXNUV1hpOVI3dmJDM19EUy0yOE9laGk3TGpmTmpUTnlOUDh2RWFZY2x6ZkxEelJJczgzcDJoLUU2ZXFkY1FaT3VHLTJDd1VJUTAwNGtVN1M0ZVpJdVl2SnY5SFViNld5Zjk5Mkp1ckJrVHMxVzF3d3N4ZTlwVzhMbGl5OUJmVHhKWlA3czlvQnd3RUZqWkhz?oc=5",
+   "outlet": "Reuters",
+   "via": "Google News",
+   "published": "2026-12-11T05:19:46+00:00",
+   "seen": "2026-12-11T05:31:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "rockstar delays gta 6 online and skips december dlc",
+   "title": "Rockstar Delays GTA 6 Online and Skips December DLC",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Zb25zVDU1SlhVU056UnQ4bEpFNlVNdG9tMGYtbkVVSlhhcDdYdHJLdzFzNEpTUWx5bDhQMVQyT2FRejlKbFBGRk9oelBBOHZMMU1YRmRQZHVnTXhnMHlzQVFwLTV1Y1BYMlV0Ul9IYU9nR3RudjJaSE5n?oc=5",
+   "outlet": "BeritaJejaring.co.id",
+   "via": "Google News",
+   "published": "2026-12-11T05:16:11+00:00",
+   "seen": "2026-12-11T05:31:39+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -148,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-11T05:02:47+00:00",
    "seen": "2026-12-11T05:06:33+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "justice releases 51 track gta vi score with new collabs featuring the weeknd djo stream it now",
+   "title": "Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3dmSUU4azRiRFhZbHR0Vm81WmNyYVZwQVFXTW1YWWdRQjJRYTc0aENXa0VrMkNVUFc3Ml9LQVFTOEwxYnhwZ1BsRE5NcGtLR3BHZG95YnFfem4xNmVERnh2a0dhdmhRTzBBRlcwMzlxTlhJRENlSFdwZFJRalQwbFI1djhLWjdOQ3k1NFotVDJ5V3B6eloyckdOUTkwOXIxUm92VGxR?oc=5",
+   "outlet": "Billboard",
+   "via": "Google News",
+   "published": "2026-12-11T05:02:47+00:00",
+   "seen": "2026-12-11T05:31:39+00:00",
    "summary": "",
    "topic": "Streaming",
    "record": false
