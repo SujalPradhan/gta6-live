@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T13:21:31+00:00",
- "started": "2026-12-12T13:21:28+00:00",
+ "updated": "2026-12-12T13:26:31+00:00",
+ "started": "2026-12-12T13:26:27+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2026-12-12T13:21:28+00:00"
+   "checked": "2026-12-12T13:26:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-12-12T13:21:29+00:00"
+   "checked": "2026-12-12T13:26:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-12T13:21:29+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 42,
+   "checked": "2026-12-12T13:26:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T13:21:29+00:00"
+   "checked": "2026-12-12T13:26:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T13:21:29+00:00"
+   "checked": "2026-12-12T13:26:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-12T13:21:30+00:00"
+   "checked": "2026-12-12T13:26:30+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-12T13:21:30+00:00"
+   "checked": "2026-12-12T13:26:30+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-12T13:21:30+00:00"
+   "checked": "2026-12-12T13:26:30+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-12T13:21:30+00:00"
+   "checked": "2026-12-12T13:26:30+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T13:21:30+00:00"
+   "checked": "2026-12-12T13:26:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T13:21:30+00:00"
+   "checked": "2026-12-12T13:26:31+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-12T13:21:31+00:00"
+   "checked": "2026-12-12T13:26:31+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T13:21:31+00:00"
+   "checked": "2026-12-12T13:26:31+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-12T13:21:31+00:00"
+   "checked": "2026-12-12T13:26:31+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s overlooked car mechanic is perfect for cinematic takedowns",
+   "title": "GTA 6's Overlooked Car Mechanic Is Perfect for Cinematic Takedowns",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSThjWWlxekxQQ2hRZFBSRE5ycXpuTGdGZFNybk93TWpHdjhsWUtUMUFTMlRRdHVRNC1PYmxNSUtLa1lpWGw5b2kzb2FZSGx6Q0Z3cFdSX0t4aTRtMXc1dzFvRkJhRUpiTTc2Q0RmWk1BRHRHazQ0MkpFSWJvRkU1Q1drRGNtbEVOWk1WSDdELTk5M2FUS19VajJEbUhXS2Fq?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-12T13:19:34+00:00",
+   "seen": "2026-12-12T13:26:28+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "ishowspeed ranked most watched gta 6 streamer of 2026 in fan account s post",
+   "title": "IShowSpeed Ranked Most-Watched GTA 6 Streamer of 2026 in Fan Account's Post",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNREVRYVhkek1zRDl1YXZVd2d0MzdGNmFJRjJTNm5CUUc3WW5mcGJJcFVmb215WlFHM0pNY2ZabnMtbHUtSW9oeDh1MTNKYnpsMVJzM3JUN3NQWkRJbGp1Z0xyTkVSdjRWa19ta3NHSVRRZTBfUVRyQ2N5WDFlZ1JRb1pUb19HQ2xwR3c?oc=5",
+   "outlet": "Wisevoter",
+   "via": "Google News",
+   "published": "2026-12-12T13:11:00+00:00",
+   "seen": "2026-12-12T13:26:29+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": true
+  },
+  {
+   "id": "i ship them hasanabi reacts to gta 6 stars manni perez and dylan rourke s rumored relationship in new livestream clip",
+   "title": "\"I Ship Them\": HasanAbi Reacts To GTA 6 Stars Manni Perez And Dylan Rourke's Rumored Relationship In New Livestream Clip",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTzRqRE1TY1Z4SVBRZWRnZVpwU1RtQ3BaZXRRcktqREk2MnJ1NFVoRTZ5dzUzX3d2SnhXRHhsdkc0NGxEcl82b3MzUnNmMUhiTFZvQWZkX05DdVpPYmdvZGlMelJKQ3BLeW4weE8wOHJydGFlSHd1em1fTHJ4b1dGN005UU5ELWp2MndqWlFPRXdVckJNT3NybWlyNUZjV3RJbHdYT24yMjhlbktldFUxWmdwRGphaEozQS1WbEY5c2tGdzdpWUxESUN2RXlpbmhwVlZQYlpyams1b3hrOUJLWHpqTDk0cnF0S1VRU193LUFhZjhuZmZSVw?oc=5",
+   "outlet": "NDTV Sports",
+   "via": "Google News",
+   "published": "2026-12-12T13:00:07+00:00",
+   "seen": "2026-12-12T13:26:28+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
   {
    "id": "f1 champion kimi antonelli squeezes in gta 6 session on flight to fia awards",
    "title": "F1 champion Kimi Antonelli squeezes in \"GTA 6\" session on flight to FIA Awards",
@@ -112,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-12T12:59:18+00:00",
    "seen": "2026-12-12T13:06:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 online release date rumours rockstar fans face a long wait",
+   "title": "GTA 6 online release date rumours: Rockstar fans face a long wait",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1duLUFqYWhYeGhYMHlCanJLSDBhOTd5REd0cDNnMmRFQ3Z4Nml0V0lsMmRRQ0FFaGxWeXAwQzNiQ2t2WFhfUXJIbVQ5Rk5RWU5DNFNGUmJDdEpuSWJ3cnZZcHpMZ3VtZHh3bmljTHRHUDN6OVdtQTF1anF4XzNGVXdhd05wWF9ic0s5MnI2aGlTekxiY1lOTThFU3JkeHYta0VoSkJERDU?oc=5",
+   "outlet": "Indiablooms",
+   "via": "Google News",
+   "published": "2026-12-12T12:53:39+00:00",
+   "seen": "2026-12-12T13:26:28+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -655,6 +703,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "the game awards 2026 winners gta 6 makes history with goty and eight wins",
+   "title": "The Game Awards 2026 Winners: GTA 6 Makes History With GOTY and Eight Wins",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LV2dNc3ZRXzMzVDBNLUxLdm90YmRlT0F0QWJ1ZHEzbFR1MFd0OW1ocllzRHFXSkpXTXhBRTN1NDBrRmxGMENuWkVJc2loZXVxczliaXRBNWROcFRidldLMlF6cFFBd2Yzc2wwcndJLVViNmRXZWNR?oc=5",
+   "outlet": "Sportsdunia",
+   "via": "Google News",
+   "published": "2026-12-12T07:52:11+00:00",
+   "seen": "2026-12-12T13:26:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta 6 score by justice full 51 track soundtrack details",
