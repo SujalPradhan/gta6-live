@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T10:30:48+00:00",
- "started": "2026-12-12T10:30:44+00:00",
+ "updated": "2026-12-12T10:35:51+00:00",
+ "started": "2026-12-12T10:35:49+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 96,
-   "checked": "2026-12-12T10:30:44+00:00"
+   "hits": 97,
+   "checked": "2026-12-12T10:35:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 40,
-   "checked": "2026-12-12T10:30:45+00:00"
+   "checked": "2026-12-12T10:35:50+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-12T10:30:45+00:00"
+   "checked": "2026-12-12T10:35:50+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T10:30:45+00:00"
+   "checked": "2026-12-12T10:35:50+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T10:30:46+00:00"
+   "checked": "2026-12-12T10:35:50+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 18,
-   "checked": "2026-12-12T10:30:46+00:00"
+   "checked": "2026-12-12T10:35:50+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-12T10:30:46+00:00"
+   "checked": "2026-12-12T10:35:50+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-12T10:30:46+00:00"
+   "checked": "2026-12-12T10:35:50+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-12T10:30:46+00:00"
+   "checked": "2026-12-12T10:35:50+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T10:30:47+00:00"
+   "checked": "2026-12-12T10:35:51+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T10:30:47+00:00"
+   "checked": "2026-12-12T10:35:51+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-12T10:30:47+00:00"
+   "checked": "2026-12-12T10:35:51+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T10:30:48+00:00"
+   "checked": "2026-12-12T10:35:51+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-12T10:30:48+00:00"
+   "checked": "2026-12-12T10:35:51+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 wins game of the year 2026 smashes record with 10 trophies",
+   "title": "GTA 6 Wins Game of the Year 2026, Smashes Record With 10 Trophies",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ1Q2SThZYzctdjJ1T3JTelVlNmNGQ2daWmxIQ0tJNDF5Zk10UlVKdUM5dlcyLWIteTd5Q1R5cF9sSG5HcVVqbFJBeENQSTNPUWdCSEdCYTQ5cllBdEMzODRvbnJ6TmpYMUpxTWtBVGlteTdxc2lPR0h2WGJKcm9PVHVldjBnSnJOd2JOQ0RQTXEyVnZVYVlfMktldHcwc1RKQnpzX3BGWUpzSjVLYUk4ZXJhQXhmM25Ed0dUb2pyaV9Kcmp0eWJNZ1JjWF9KTUtUd1BhdW9TT0Fvd2hwRDd0NEdGdjNUWW13alJ4Mlk4TVE0R1E?oc=5",
+   "outlet": "Dailyhunt",
+   "via": "Google News",
+   "published": "2026-12-12T10:30:39+00:00",
+   "seen": "2026-12-12T10:35:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "saturday longforms gaslighting ai replacing docs misinformation telehealth and gta 6",
    "title": "Saturday Longforms: Gaslighting, AI replacing docs, misinformation, telehealth and GTA 6",
@@ -136,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-12T10:01:47+00:00",
    "seen": "2026-12-12T10:15:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi mandy is my lucia",
+   "title": "'Grand Theft Auto VI': Mandy Is My Lucia",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaG41Z05fOW1sUXd6OV9LWmY5M2QtQ3drV0lzQ2dfWTB0dGNnYlpnZUlsMWZRTzZaRDlPSDY2Y2VvM21KZUFRa0NwVC1oMktNWnM2THlpRkV4LW55bUpfbUhFUG1MNnhBdmJiVm9JUklLNG5UbU9Pc1ZGU0k3M1pfMXhUUWNhZw?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-12T10:00:07+00:00",
+   "seen": "2026-12-12T10:35:49+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -280,6 +304,18 @@
    "via": "Google News",
    "published": "2026-12-12T08:18:25+00:00",
    "seen": "2026-12-12T09:00:14+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "can you have sex with aliens in gta 6",
+   "title": "Can You Have Sex With Aliens in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwU1dST0hjcUg2cEh4aWVVZ1dSa0dSZHdEUkhqSlFoNTlXVWZTbjhaTEJLNzVuRjA4eVgwOXJ4RkJCM0t4OG9fQlJpSXpNTE1LelNKLU90T0pULUliV1NiNU0yZ0lXNlJnSmhhRlFLbFBJSk16?oc=5",
+   "outlet": "PlayDayOne",
+   "via": "Google News",
+   "published": "2026-12-12T08:17:06+00:00",
+   "seen": "2026-12-12T10:35:49+00:00",
    "summary": "",
    "topic": "News",
    "record": false
