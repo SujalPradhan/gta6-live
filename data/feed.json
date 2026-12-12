@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T17:17:40+00:00",
- "started": "2026-12-12T17:17:36+00:00",
+ "updated": "2026-12-12T17:22:42+00:00",
+ "started": "2026-12-12T17:22:38+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-12-12T17:17:36+00:00"
+   "hits": 96,
+   "checked": "2026-12-12T17:22:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-12T17:17:37+00:00"
+   "hits": 46,
+   "checked": "2026-12-12T17:22:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-12T17:17:37+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 48,
+   "checked": "2026-12-12T17:22:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T17:17:37+00:00"
+   "checked": "2026-12-12T17:22:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T17:17:38+00:00"
+   "checked": "2026-12-12T17:22:40+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-12T17:17:38+00:00"
+   "checked": "2026-12-12T17:22:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-12T17:17:38+00:00"
+   "checked": "2026-12-12T17:22:40+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-12T17:17:38+00:00"
+   "checked": "2026-12-12T17:22:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-12T17:17:38+00:00"
+   "checked": "2026-12-12T17:22:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T17:17:39+00:00"
+   "checked": "2026-12-12T17:22:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T17:17:39+00:00"
+   "checked": "2026-12-12T17:22:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-12T17:17:40+00:00"
+   "checked": "2026-12-12T17:22:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T17:17:40+00:00"
+   "checked": "2026-12-12T17:22:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-12T17:17:40+00:00"
+   "checked": "2026-12-12T17:22:42+00:00"
   }
  },
  "items": [
+  {
+   "id": "retirees at a care home near paris play gta vi and love it",
+   "title": "Retirees at a care home near Paris play GTA VI and love it",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORFdha21FRUVwaFptdlpPbkRmWWhKa2tqYzlUOEpfTjNXem5KYUp1WWpac095eXpGNTl4ME02UXBESzFvQjJTX3pMV1k2WmVua3J3a0E4SVZrX0M1T1ExTUNRNXc4N0gtX3dlXzFkNGNvbkxlcWJHYU9KNTFtYWFsYTZsWGc3NkhWQzlzd2FXOHNoUzVnV1J2M1RVMWFVWWpR?oc=5",
+   "outlet": "Around Prague",
+   "via": "Google News",
+   "published": "2026-12-12T17:12:22+00:00",
+   "seen": "2026-12-12T17:22:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "5 best lucia hairstyles in gta 6 ranked",
+   "title": "5 Best Lucia Hairstyles In GTA 6, Ranked",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EN3ZuME83bzNTbTh0N0ItQWg3dkJqSzZwWEFuRmdSUzBFQXZPdmV1WkR0LUNraTlndlgwZllmUnhEWTNsV1pSOUZOcTdDVUtyMWZDTHJLbzNoVzVYRnNBQUVubW1VOVdBLVA1SmJ0THY?oc=5",
+   "outlet": "SVG",
+   "via": "Google News",
+   "published": "2026-12-12T17:00:00+00:00",
+   "seen": "2026-12-12T17:22:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 metacritic score does it still rank second all time after a 7 10 review",
    "title": "GTA 6 Metacritic Score: Does It Still Rank Second All Time After a 7/10 Review?",
