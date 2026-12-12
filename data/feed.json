@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T20:48:41+00:00",
- "started": "2026-12-12T20:48:36+00:00",
+ "updated": "2026-12-12T20:53:39+00:00",
+ "started": "2026-12-12T20:53:35+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 95,
-   "checked": "2026-12-12T20:48:37+00:00"
+   "hits": 97,
+   "checked": "2026-12-12T20:53:36+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-12T20:48:37+00:00"
+   "hits": 47,
+   "checked": "2026-12-12T20:53:36+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 49,
-   "checked": "2026-12-12T20:48:38+00:00"
+   "checked": "2026-12-12T20:53:37+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T20:48:38+00:00"
+   "checked": "2026-12-12T20:53:37+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T20:48:38+00:00"
+   "checked": "2026-12-12T20:53:37+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-12-12T20:48:39+00:00"
+   "checked": "2026-12-12T20:53:38+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-12T20:48:39+00:00"
+   "checked": "2026-12-12T20:53:38+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-12T20:48:39+00:00"
+   "checked": "2026-12-12T20:53:38+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-12T20:48:39+00:00"
+   "checked": "2026-12-12T20:53:38+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T20:48:40+00:00"
+   "checked": "2026-12-12T20:53:38+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T20:48:40+00:00"
+   "checked": "2026-12-12T20:53:39+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-12T20:48:41+00:00"
+   "checked": "2026-12-12T20:53:39+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T20:48:41+00:00"
+   "checked": "2026-12-12T20:53:39+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-12T20:48:41+00:00"
+   "checked": "2026-12-12T20:53:39+00:00"
   }
  },
  "items": [
@@ -282,6 +282,18 @@
    "seen": "2026-12-12T19:23:13+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "hasan piker reacts to growing romance rumors surrounding gta 6 stars manni perez and dylan rourke",
+   "title": "Hasan Piker reacts to growing romance rumors surrounding GTA 6 stars Manni Perez and Dylan Rourke",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQakNWTzdPYUlDbHN0ZWxRdHp0YlZYRHZqY0tpR2Z5WG1HdlB6RU05WUM1OEZlUk9YcUVub0FIZVRpcllpR2hEQjZrRWZNR2d3c3l2U3QyWW9INzBfNlcwNi1MV0RsV2dpR2pRVHZoMmZpRDU1dEhLbGdTV1pneWhxQ2dWU0J4dmoyNnlOMmJic3p4YzFQcUxvOVIwWUFwaGxOQkdEcGlBYVAyWDl5cmxOS0lFb2JCc25uWjhZM0VCWHN3SGNYUUFlYS1KbG5DOG93TGxROGdHQzFxTVF5TWFBekRCUTlfa3NycloySXhYajcxdm1zSWhCWG9leDB4ZEZKNG94SDdTMFBpZ9IBjwJBVV95cUxOSEdJTmItS0luNXhQbW5TeWZFenFXRXlMdE1WdFFmaFZhQXFSb3lrbHpBMGVpZkpNOF85TWxlZlJrNE1SaG53WXVvNVdSRVV3ZVdsdHFMTHUzVUhEb19KYm8tY25tLTM4UXlDa0JJMF83QzdKZUFnS0VhcTRTQW43RF93QXR6Z3JBWlF0UmRULTRIdHduSWVjeVBkUWxrc1ZWLXlfbklZVGpBa0RpVnF2SHZlSGdxaV82eGttMzdXOEpwMDZjcmxXd1d1UWt6b2Q5dE1qd3lPUW12VWZna1BKMm9TalF1MEpqQy15UndKeklwem9xNXR1Ykd2SmY3dktGV2RlcE9MUFEzWG9mVDk0?oc=5",
+   "outlet": "The Times of India",
+   "via": "Google News",
+   "published": "2026-12-12T19:07:00+00:00",
+   "seen": "2026-12-12T20:53:36+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
