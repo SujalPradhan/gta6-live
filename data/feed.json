@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T11:21:00+00:00",
- "started": "2026-12-12T11:20:56+00:00",
+ "updated": "2026-12-12T11:25:59+00:00",
+ "started": "2026-12-12T11:25:56+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 95,
-   "checked": "2026-12-12T11:20:56+00:00"
+   "hits": 97,
+   "checked": "2026-12-12T11:25:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-12T11:20:57+00:00"
+   "checked": "2026-12-12T11:25:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-12T11:20:57+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 43,
+   "checked": "2026-12-12T11:25:58+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T11:20:57+00:00"
+   "checked": "2026-12-12T11:25:58+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T11:20:57+00:00"
+   "checked": "2026-12-12T11:25:58+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-12T11:20:58+00:00"
+   "checked": "2026-12-12T11:25:58+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-12-12T11:20:58+00:00"
+   "hits": 5,
+   "checked": "2026-12-12T11:25:58+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-12T11:20:58+00:00"
+   "checked": "2026-12-12T11:25:59+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-12T11:20:58+00:00"
+   "checked": "2026-12-12T11:25:59+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T11:20:59+00:00"
+   "checked": "2026-12-12T11:25:59+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T11:20:59+00:00"
+   "checked": "2026-12-12T11:25:59+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-12T11:20:59+00:00"
+   "checked": "2026-12-12T11:25:59+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T11:20:59+00:00"
+   "checked": "2026-12-12T11:25:59+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-12T11:21:00+00:00"
+   "checked": "2026-12-12T11:25:59+00:00"
   }
  },
  "items": [
@@ -160,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-12T10:55:50+00:00",
    "seen": "2026-12-12T11:00:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "first deal hits grand theft auto vi on ps5 now nearly 15 off",
+   "title": "First deal hits Grand Theft Auto VI on PS5, now nearly 15% off",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjhXTjZwaEJCaWR5RFNyZHNqSk40WXBUaW1hWnJVMHRIamZQdVlPMlo0bXg2ZUs0N3ZNdzhPR25tMWtSd3BmbC1HMUZCeFF1enF0dmpxTGtCV01oQXhKOWNKYzYyTlRWMnBZN25rbmk3OVdsN0RmRFJ2V1daV1o3OEZB?oc=5",
+   "outlet": "9to5Toys",
+   "via": "Google News",
+   "published": "2026-12-12T10:55:00+00:00",
+   "seen": "2026-12-12T11:25:57+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -292,6 +304,18 @@
    "via": "Google News",
    "published": "2026-12-12T09:50:28+00:00",
    "seen": "2026-12-12T09:55:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how long does it take to download gta vi in croatia",
+   "title": "How long does it take to download GTA VI in Croatia?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT1dXczJ1RThhN1gxRlBmM3U2WXpWZWVCTTdkZVBMMzUwSml6Mlo3alNGbmczVHVPY0hBbFFzM0JSQ0V3R1ZsWExiZGpYTEtNQUJoYTdpUERvYkZUUHl3b2w1NTBoRE54bV9yX2F2bkVpVDQ3UUdQLVNMMlRvM3NkcTFMSEVLOGlOSkE?oc=5",
+   "outlet": "virus.hr",
+   "via": "Google News",
+   "published": "2026-12-12T09:48:48+00:00",
+   "seen": "2026-12-12T11:25:57+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -2721,6 +2745,18 @@
    "record": false
   },
   {
+   "id": "christmas gifts for men hand picked by guys from gta 6 to darts and golf",
+   "title": "Christmas gifts for men hand-picked by guys from GTA 6 to darts and golf",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFFXRm9JVmNweWZDZVMyVFpkX2VNbjd1cFBXeXJ0S0dGcGpEYWxValhtei1wSWs4dUF0R0drbGF1WTZtazg4LS0tSHZXY3NBVmg0R01nNXo1RmM4VGVJcTZqUENxV0xEb2RJR2UxX1paUlJuOTlqdlNWeUVEbHh3clNmRlFaazBFVDBR0gGQAUFVX3lxTE4yaUJTZWE5Tnk5NXFPYm1Zc2hudHczY1hidWU5Z2ROcjJuNmNTbjRGWkZBaWdNUFdseTZlb29ENmkyQUZQNzFfQm56MjJFMkpiS2w4RVBwU3BqbUlZdHIxb1FOb0NCVHZiVXdhbkRhM1pudUJSc1d0NzFQbWhZTzBvX3hyWDZ6dW1PbWFXc0F3Ug?oc=5",
+   "outlet": "The Mirror",
+   "via": "Google News",
+   "published": "2026-12-11T15:36:00+00:00",
+   "seen": "2026-12-12T11:25:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta vi and the 90 bet inside the manifold market on a post 2023 top 10 game",
    "title": "GTA VI and the 90% Bet: Inside the Manifold Market on a Post-2023 Top 10 Game",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTEJZOFhScXcxV0lBN203d2Q2OW8wUWJuMDdXMzAySk5hNlJjOWJRTDg4NU9haVNtWWZQQ21XVGJZTVk0UWJELWlnTXYwZ1RBdFBYUWdOOUJaX2JyUVE3eWlfbDhWaGpjSnUyaUZrdlN4cE1lUVhSTjRRVlVaa2pNM0dkQWU?oc=5",
@@ -3966,6 +4002,18 @@
    "seen": "2026-12-11T13:34:07+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s manni l perez wins best performance at game awards",
+   "title": "GTA 6's Manni L. Perez Wins Best Performance at Game Awards",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUkItYXNIcERNRU9DNGd4eEd0azZLZ0FUUkE5dWFJNHhpOEt0cGdjVWF1ZGpFOFFXcGF4bzFtZF9Mc09RXzhBOHNnTHdubmhhS0MtbEVXNmVqUXgzeU9yMklheF9CLTN6czVBNjZ1a0t4Z0xRSWh5bG9wOU9XWkVTV3hVZ0ZPNExVczl3aDRhaTZBeURXVUE?oc=5",
+   "outlet": "https://streamlinefeed.co.ke/",
+   "via": "Google News",
+   "published": "2026-12-11T11:33:42+00:00",
+   "seen": "2026-12-12T11:25:57+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
