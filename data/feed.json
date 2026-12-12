@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-12T13:46:38+00:00",
- "started": "2026-12-12T13:46:34+00:00",
+ "updated": "2026-12-12T13:51:40+00:00",
+ "started": "2026-12-12T13:51:37+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 96,
-   "checked": "2026-12-12T13:46:35+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-12T13:51:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-12-12T13:46:35+00:00"
+   "checked": "2026-12-12T13:51:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-12T13:46:36+00:00"
+   "hits": 41,
+   "checked": "2026-12-12T13:51:38+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T13:46:36+00:00"
+   "checked": "2026-12-12T13:51:38+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T13:46:36+00:00"
+   "checked": "2026-12-12T13:51:38+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-12T13:46:37+00:00"
+   "checked": "2026-12-12T13:51:38+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-12T13:46:37+00:00"
+   "checked": "2026-12-12T13:51:39+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-12T13:46:37+00:00"
+   "checked": "2026-12-12T13:51:39+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-12T13:46:37+00:00"
+   "checked": "2026-12-12T13:51:39+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T13:46:38+00:00"
+   "checked": "2026-12-12T13:51:40+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T13:46:38+00:00"
+   "checked": "2026-12-12T13:51:40+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-12T13:46:38+00:00"
+   "checked": "2026-12-12T13:51:40+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T13:46:38+00:00"
+   "checked": "2026-12-12T13:51:40+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-12T13:46:38+00:00"
+   "checked": "2026-12-12T13:51:40+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 loses its all time metacritic score record due to one review",
+   "title": "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlZ3RmxUdGxQZUNTbmlERE1WNkcxWXkwZzBHMmRjSENiWHl4WVZGQm9hTWdIZnNhdjl1X2Z1VHdoc1hmT0lkRXdEa2IzSF9FVUZxRjNvLVR1bmtJT25FWUtZWnZpZzM2YWRtNWY0TXFIRTl5VEdsd3htNU40VFRXNDhZSzRUWjJEU2JENWJ2LWFwSXljRnhWaDNKUFo3QjFqZWhVYmRzWDJRdk4wdU9tcDBuTDdWUHpF?oc=5",
+   "outlet": "Forbes",
+   "via": "Google News",
+   "published": "2026-12-12T13:48:35+00:00",
+   "seen": "2026-12-12T13:51:37+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": true
+  },
+  {
+   "id": "gta 6 lost its highest rated game status on metacritic its score is now 98",
+   "title": "GTA 6 Lost Its Highest-Rated Game Status on Metacritic; Its Score Is Now 98",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFBrdFFDZlZscFlBYTNkUWxRcHdYR01qZmQ2U293Vm0wM0FyMVJVUFNCblhsX25haHBFQS16cW9mWDZhYkRTUnhIOElSWXhIV1g3aEo1THVFMzY3UHJNSVV3dmJBSm9LSXlpTWRORmc0c1pGejZTaTJMYVB1NmRXaHlGdVp5UlNET0RxdmZMNHliQ1czZHYyNWVfVQ?oc=5",
+   "outlet": "EGW.News",
+   "via": "Google News",
+   "published": "2026-12-12T13:40:18+00:00",
+   "seen": "2026-12-12T13:51:38+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": true
+  },
   {
    "id": "grand theft auto vi takes home 8 trophies and an all time record at the game awards",
    "title": "‘Grand Theft Auto VI’ Takes Home 8 Trophies and an All-Time Record at The Game Awards",
