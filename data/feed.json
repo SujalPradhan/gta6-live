@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T02:38:32+00:00",
- "started": "2026-12-12T02:38:28+00:00",
+ "updated": "2026-12-12T02:43:32+00:00",
+ "started": "2026-12-12T02:43:28+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-12T02:38:28+00:00"
+   "checked": "2026-12-12T02:43:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-12T02:38:29+00:00"
+   "checked": "2026-12-12T02:43:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-12T02:38:29+00:00"
+   "hits": 50,
+   "checked": "2026-12-12T02:43:30+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
-   "hits": 1,
-   "checked": "2026-12-12T02:38:29+00:00"
+   "hits": 0,
+   "checked": "2026-12-12T02:43:30+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T02:38:30+00:00"
+   "checked": "2026-12-12T02:43:30+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 18,
-   "checked": "2026-12-12T02:38:30+00:00"
+   "checked": "2026-12-12T02:43:30+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-12T02:38:30+00:00"
+   "checked": "2026-12-12T02:43:30+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-12T02:38:30+00:00"
+   "checked": "2026-12-12T02:43:31+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T02:38:30+00:00"
+   "checked": "2026-12-12T02:43:31+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T02:38:31+00:00"
+   "checked": "2026-12-12T02:43:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T02:38:31+00:00"
+   "checked": "2026-12-12T02:43:31+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-12T02:38:32+00:00"
+   "checked": "2026-12-12T02:43:31+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T02:38:32+00:00"
+   "checked": "2026-12-12T02:43:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-12T02:38:32+00:00"
+   "checked": "2026-12-12T02:43:32+00:00"
   }
  },
  "items": [
+  {
+   "id": "the game awards 2026 all winners revealed and gta 6 is crowned game of the year",
+   "title": "The Game Awards 2026 - All winners revealed and GTA 6 is crowned Game of the Year",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHJHWXVaaWFQNkJzemxUaHhuMUY3R0Z3WnRSSlVCbU9GNHd5Q016OHFQOFNWdklRUDhWQjlXVzd0c0M3ZnBlX2NFMGstcjEyRm1sQkw2TTNHM2VKRW9waVN3VlV1MjdpclJCa0x5UGV0em9CTUZqNnN2anRFaVNPRUJScGlhbnFoQ1JfUVlvUnRvamd1czktRUdsSFY3ckRBSG5meEhqNHZVLUJEUThkdnVUaw?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-12T02:34:50+00:00",
+   "seen": "2026-12-12T02:43:29+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "gta 6 ufo side quest walkthrough location and solutions",
    "title": "GTA 6 UFO Side Quest Walkthrough: Location and Solutions",
@@ -4207,6 +4219,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "the game awards 2026 winners gta 6 named game of the year and wins eight awards",
+   "title": "The Game Awards 2026 winners: GTA 6 named Game of the Year and wins eight awards",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92NHJueTJrRHdCU1YyQWVwRmNNMHdtT0htSUtUR3FRNmxqcEQyb1c4NGVSMnA3YVdmN0VBLTNta3c3bGpTNDlOcXEtM0xFUXVXaHBvU1lXS0tadmszR2ZGRlYyd9IBY0FVX3lxTE92NHJueTJrRHdCU1YyQWVwRmNNMHdtT0htSUtUR3FRNmxqcEQyb1c4NGVSMnA3YVdmN0VBLTNta3c3bGpTNDlOcXEtM0xFUXVXaHBvU1lXS0tadmszR2ZGRlYydw?oc=5",
+   "outlet": "Mezha",
+   "via": "Google News",
+   "published": "2026-12-11T07:03:00+00:00",
+   "seen": "2026-12-12T02:43:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 wins game of the year at game awards",
