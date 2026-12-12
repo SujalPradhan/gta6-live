@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T14:06:42+00:00",
- "started": "2026-12-12T14:06:38+00:00",
+ "updated": "2026-12-12T14:11:43+00:00",
+ "started": "2026-12-12T14:11:39+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2026-12-12T14:06:39+00:00"
+   "checked": "2026-12-12T14:11:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-12T14:06:39+00:00"
+   "checked": "2026-12-12T14:11:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-12T14:06:40+00:00"
+   "checked": "2026-12-12T14:11:41+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T14:06:40+00:00"
+   "checked": "2026-12-12T14:11:41+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T14:06:40+00:00"
+   "checked": "2026-12-12T14:11:41+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-12T14:06:40+00:00"
+   "checked": "2026-12-12T14:11:41+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 5,
-   "checked": "2026-12-12T14:06:41+00:00"
+   "hits": 6,
+   "checked": "2026-12-12T14:11:42+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-12T14:06:41+00:00"
+   "checked": "2026-12-12T14:11:42+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-12T14:06:41+00:00"
+   "checked": "2026-12-12T14:11:42+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T14:06:42+00:00"
+   "checked": "2026-12-12T14:11:43+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T14:06:42+00:00"
+   "checked": "2026-12-12T14:11:43+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-12T14:06:42+00:00"
+   "checked": "2026-12-12T14:11:43+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T14:06:42+00:00"
+   "checked": "2026-12-12T14:11:43+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-12T14:06:42+00:00"
+   "checked": "2026-12-12T14:11:43+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 left rob nelson frustrated during 100 hour playthroughs as he couldn t do or see everything",
+   "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-12T14:04:53+00:00",
+   "seen": "2026-12-12T14:11:42+00:00",
+   "summary": "\"Some people have been waiting a long time for this, and it isn't something that's meant to be rushed through.\"",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi original score is justice s biggest triumph",
    "title": "'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph",
@@ -115,6 +127,18 @@
    "summary": "",
    "topic": "Reviews",
    "record": true
+  },
+  {
+   "id": "how to get cars to randy in perfect condition in gta 6",
+   "title": "How to get cars to Randy in perfect condition in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTHVSVmJDX29PR0Q5VEV1UkFLVFYtbVQ3WEJwaGJsYndLSk9VdnMzckd1MHVLcGFFZWRLU0FvN0NMWWtNT2pkblhBRmx0djhZYVJDYmk3ckNXa1B1MFhHVFkyYVZUaE5BTTZndnoyRm1DZnF4Z1d6aUR2ZUNFcUp6NXdqaw?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-12T14:00:00+00:00",
+   "seen": "2026-12-12T14:11:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "dragon gate furia gta 6 location how to get a free supercar in chapter 4",
