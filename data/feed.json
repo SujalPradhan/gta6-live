@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T14:41:52+00:00",
- "started": "2026-12-12T14:41:47+00:00",
+ "updated": "2026-12-12T14:46:54+00:00",
+ "started": "2026-12-12T14:46:50+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-12-12T14:41:48+00:00"
+   "hits": 96,
+   "checked": "2026-12-12T14:46:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-12T14:41:48+00:00"
+   "checked": "2026-12-12T14:46:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-12T14:41:49+00:00"
+   "hits": 41,
+   "checked": "2026-12-12T14:46:52+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T14:41:49+00:00"
+   "checked": "2026-12-12T14:46:52+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T14:41:49+00:00"
+   "checked": "2026-12-12T14:46:52+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 17,
-   "checked": "2026-12-12T14:41:49+00:00"
+   "checked": "2026-12-12T14:46:52+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-12T14:41:50+00:00"
+   "checked": "2026-12-12T14:46:53+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-12T14:41:50+00:00"
+   "checked": "2026-12-12T14:46:53+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-12T14:41:51+00:00"
+   "checked": "2026-12-12T14:46:53+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T14:41:51+00:00"
+   "checked": "2026-12-12T14:46:53+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-12T14:41:51+00:00"
+   "checked": "2026-12-12T14:46:54+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-12T14:41:51+00:00"
+   "checked": "2026-12-12T14:46:54+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-12T14:41:52+00:00"
+   "checked": "2026-12-12T14:46:54+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-12T14:41:52+00:00"
+   "checked": "2026-12-12T14:46:54+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 is nothing like gta 5 and i love it for that",
+   "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkRtNC13RjY3YXpPV2s3eGRfRDU5SWxWd2VGY0tGdE12N1N3eHVyTEJaYi1jaXNwLWNDUmZ5dnpGYjdfZEp3cmVSSnV5WmNVZTRhR2xzVnExbE9qVXhMSkROeGYwQU9ER1JHbWhZOUw5eDJOLXZZVjJKY3R3N2xnN2M4aG5iTlR1XzZyWmZiNklGM0tNU3M4ejlrRnRrYmtwVGc?oc=5",
+   "outlet": "IGN Nordic",
+   "via": "Google News",
+   "published": "2026-12-12T14:43:41+00:00",
+   "seen": "2026-12-12T14:46:51+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 permanent stat boosts for both characters how to upgrade jason and lucia",
    "title": "GTA 6 Permanent Stat Boosts for Both Characters – How to Upgrade Jason and Lucia",
