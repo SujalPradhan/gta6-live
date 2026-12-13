@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T22:31:15+00:00",
- "started": "2026-12-13T22:31:11+00:00",
+ "updated": "2026-12-13T22:36:17+00:00",
+ "started": "2026-12-13T22:36:13+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-13T22:31:12+00:00"
+   "checked": "2026-12-13T22:36:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 27,
-   "checked": "2026-12-13T22:31:12+00:00"
+   "hits": 26,
+   "checked": "2026-12-13T22:36:14+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 37,
-   "checked": "2026-12-13T22:31:13+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-13T22:36:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-13T22:31:13+00:00"
+   "checked": "2026-12-13T22:36:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-13T22:31:13+00:00"
+   "checked": "2026-12-13T22:36:15+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-13T22:31:13+00:00"
+   "checked": "2026-12-13T22:36:15+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-13T22:31:14+00:00"
+   "checked": "2026-12-13T22:36:15+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-13T22:31:14+00:00"
+   "checked": "2026-12-13T22:36:15+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T22:31:14+00:00"
+   "checked": "2026-12-13T22:36:16+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T22:31:15+00:00"
+   "checked": "2026-12-13T22:36:16+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T22:31:15+00:00"
+   "checked": "2026-12-13T22:36:16+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-13T22:31:15+00:00"
+   "checked": "2026-12-13T22:36:17+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-13T22:31:15+00:00"
+   "checked": "2026-12-13T22:36:17+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-13T22:31:15+00:00"
+   "checked": "2026-12-13T22:36:17+00:00"
   }
  },
  "items": [
+  {
+   "id": "why millions are in meltdown over this photo of grand theft auto vi s biggest stars",
+   "title": "Why millions are in meltdown over this photo of Grand Theft Auto VI’s biggest stars",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMW5GakRTMVlSOThhcXFNVHkwajc0RDFLTTM0YklTdWtGajFvcXNmbEYzOGN0ZUsxN0djUjQ5R280d0NZbGhZSUJyZzZlekVvV0I3clRJdE12emIzZDF5MzE2LTdSRUJsLTlkNVNaWkRldl80RkNGNm1Uc05QQ0VLdmNNYzE5TlpuN0NSbzNpaS1ndEU3SzNhRldKd1FSX0JYdVgyTy1fRTZ3QlBtZWphRkNHYTJCYjViNEs3aVhrNTZicWE4M1pGMHRudVVSUm5NQXF6cg?oc=5",
+   "outlet": "Nine.com.au",
+   "via": "Google News",
+   "published": "2026-12-13T22:33:10+00:00",
+   "seen": "2026-12-13T22:36:13+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": true
+  },
   {
    "id": "grand theft auto vi wins eight of nine",
    "title": "Grand Theft Auto VI wins eight of nine",
@@ -114,6 +126,18 @@
    "seen": "2026-12-13T22:26:13+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi players report xbox suspensions tied to a crude chapter 2 achievement",
+   "title": "Grand Theft Auto VI Players Report Xbox Suspensions Tied To A Crude Chapter 2 Achievement",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQVFaM3FPN0ZyNFhpU24yQ3NKNG5oTndjNGx2MENaTkxGcEZxVHhyMlFTN2Y4cXoza0NnQ1VwTEt5MTFDTUd5NTVtZi0tMTVvU3NLRUtZRHdKdUJPT3lmVDM3WU5fSFNmRmpQRDFrS2NuNm9ZMWtvY0R2V2pzSzcxbkZzZGw0a25ybDBQMW1VUUNwSUJKVjN0dm9VQjU4NHV3OHRsLVdJU1JsYURnWnoyUjBubml5ZFB3WEF4aDlIX0FFT3BEMmtsX3NCWTN2TWh3UGh0aFBCNnlaTHpUMFFkSEdid01RYUE4S0hwd21PdFpTenZNMlNUSTgxdUU?oc=5",
+   "outlet": "GameFragger.com",
+   "via": "Google News",
+   "published": "2026-12-13T22:07:00+00:00",
+   "seen": "2026-12-13T22:36:13+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
