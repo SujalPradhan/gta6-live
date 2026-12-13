@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T01:50:12+00:00",
- "started": "2026-12-13T01:50:07+00:00",
+ "updated": "2026-12-13T01:55:10+00:00",
+ "started": "2026-12-13T01:55:07+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-13T01:50:08+00:00"
+   "hits": 99,
+   "checked": "2026-12-13T01:55:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-13T01:50:08+00:00"
+   "checked": "2026-12-13T01:55:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 51,
-   "checked": "2026-12-13T01:50:09+00:00"
+   "hits": 50,
+   "checked": "2026-12-13T01:55:08+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T01:50:09+00:00"
+   "checked": "2026-12-13T01:55:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T01:50:09+00:00"
+   "checked": "2026-12-13T01:55:08+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-12-13T01:50:09+00:00"
+   "checked": "2026-12-13T01:55:09+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-13T01:50:10+00:00"
+   "checked": "2026-12-13T01:55:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-13T01:50:10+00:00"
+   "checked": "2026-12-13T01:55:09+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-13T01:50:10+00:00"
+   "checked": "2026-12-13T01:55:09+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T01:50:11+00:00"
+   "checked": "2026-12-13T01:55:10+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T01:50:11+00:00"
+   "checked": "2026-12-13T01:55:10+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-13T01:50:11+00:00"
+   "checked": "2026-12-13T01:55:10+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T01:50:12+00:00"
+   "checked": "2026-12-13T01:55:10+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-13T01:50:12+00:00"
+   "checked": "2026-12-13T01:55:10+00:00"
   }
  },
  "items": [
+  {
+   "id": "ios 27 in gta vi pocket ios runs safari 3 games",
+   "title": "iOS 27 in GTA VI: Pocket-iOS Runs Safari, 3 Games",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRXFjMFZLMnRrXzBSZUZtVU5MYWJTSjZXY1dEQnhLZEI0cGRCY0ZyTGRBeXJJTE1YSVVnVDBsdEZ6RjFSa1V0MEhoREZxckh3anYtY3ZrSkp3V0dOeWludjNYMDRhbnNUSkpRY2FTSzVUOXpRbVBrUTdIZUJNWVNYcnBMNmx0Z05iQ3VXN1RJOHk0SS1oNkMxUFd3?oc=5",
+   "outlet": "shattered.io",
+   "via": "Google News",
+   "published": "2026-12-13T01:50:53+00:00",
+   "seen": "2026-12-13T01:55:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "2028 is a long time man feels like waiting for gta 6 all over again witcher iv fans brace for the wait",
    "title": "“2028 Is a Long Time Man, Feels Like Waiting for GTA 6 All Over Again”: Witcher IV Fans Brace for the Wait",
@@ -126,6 +138,18 @@
    "seen": "2026-12-13T01:09:56+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "ios a browser and a playstation 2 emulator launched inside gta vi playing gta vice city and more",
+   "title": "iOS, a browser, and a PlayStation 2 emulator launched inside GTA VI — playing GTA: Vice City and more",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNnM4ZE9Ub1E0ZUhoSF9Hejg4T29LclplT2dZaVU4MG9qd1BIU3JBdEJtc0JGMFR5YVBMQVpsODI4NkxLbFNmQWVyU3ZCODRaU3NFMXdMNkhrVGRpZFBCcGJXZGhzeUNvNlNyOWNHc0w2NktROGdaQzFObDVleEJHb2NNcXNnblFjd0xCZnVlT1Z5T0Rfd2NvdEM5LU94U05HcTk1WEVCRmlsRk1tMXBmcDZYS1ZXTXVqQV9GM2hNSFNmNDhldDRBTnMwNHNGU1hoeHk5MHpKNkVOZW_SAdsBQVVfeXFMTzZzOGRPVG9RNGVIaEhfR3o4OE9vS3JaZU9nWWlVODBvandQSFNyQXRCbXNCRjBUeWFQTEFabDgyODZMS2xTZkFlclN2Qjg0WlNzRTF3TDZIa1RkaWRQQnBiV2Roc3lDbzZTcjljR3NMNjZLUThnWkMxTmw1ZXhCR29jTXFzZ25RY3dMQmZ1ZU9WeU9EX3djb3RDOS1PeFNOR3E5NVhFQkZpbEZNbTFwZnA2WEtWV011akFfRjNoTUhTZjQ4ZXQ0QU5zMDRzRlNYaHh5OTB6SjZFTmVv?oc=5",
+   "outlet": "iXBT.games",
+   "via": "Google News",
+   "published": "2026-12-13T00:52:00+00:00",
+   "seen": "2026-12-13T01:55:07+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
