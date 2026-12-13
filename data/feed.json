@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T05:36:20+00:00",
- "started": "2026-12-13T05:36:16+00:00",
+ "updated": "2026-12-13T05:41:19+00:00",
+ "started": "2026-12-13T05:41:16+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-13T05:36:17+00:00"
+   "checked": "2026-12-13T05:41:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-13T05:36:17+00:00"
+   "hits": 45,
+   "checked": "2026-12-13T05:41:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-13T05:36:17+00:00"
+   "checked": "2026-12-13T05:41:17+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T05:36:18+00:00"
+   "checked": "2026-12-13T05:41:17+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T05:36:18+00:00"
+   "checked": "2026-12-13T05:41:17+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-12-13T05:36:18+00:00"
+   "checked": "2026-12-13T05:41:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-13T05:36:19+00:00"
+   "checked": "2026-12-13T05:41:18+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-13T05:36:19+00:00"
+   "checked": "2026-12-13T05:41:18+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-13T05:36:19+00:00"
+   "checked": "2026-12-13T05:41:18+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T05:36:19+00:00"
+   "checked": "2026-12-13T05:41:18+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T05:36:20+00:00"
+   "checked": "2026-12-13T05:41:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-13T05:36:20+00:00"
+   "checked": "2026-12-13T05:41:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T05:36:20+00:00"
+   "checked": "2026-12-13T05:41:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-13T05:36:20+00:00"
+   "checked": "2026-12-13T05:41:19+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto vi launched on linux via proton in the new vodka v0 7 0 update",
+   "title": "Grand Theft Auto VI launched on Linux via Proton in the new Vodka v0.7.0 update.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1VDZzZYRzJMWUN4NnV0Q0Y1REJ6eFgwTEV2d21nd0hjekhpRFZwYTI4RGF0SXpDZnNuNEdWLUM3bGxHUjZVMjE1Q0Mzc0p6RTFKT0ZXbW9Vcm9peERMQm1wTGhiWG03dTFsTno1emR6empON2hZTXNlbHVaa0pjQUVEMXF2d1MyUW9QOVhmc2M2djVqdUJZOVhaOEFVNzdXSXZIT0dvMkdqZW5lRjY0NDY1MU5wNlc2?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-13T05:35:28+00:00",
+   "seen": "2026-12-13T05:41:16+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 wins game of the year 2026 sets record with 10 game awards trophies",
    "title": "GTA 6 Wins Game of the Year 2026, Sets Record With 10 Game Awards Trophies",
