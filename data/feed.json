@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-13T07:01:42+00:00",
- "started": "2026-12-13T07:01:39+00:00",
+ "updated": "2026-12-13T07:06:44+00:00",
+ "started": "2026-12-13T07:06:40+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-13T07:01:39+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-13T07:06:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 46,
-   "checked": "2026-12-13T07:01:39+00:00"
+   "checked": "2026-12-13T07:06:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-13T07:01:40+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 48,
+   "checked": "2026-12-13T07:06:42+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T07:01:40+00:00"
+   "checked": "2026-12-13T07:06:42+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T07:01:40+00:00"
+   "checked": "2026-12-13T07:06:42+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-12-13T07:01:41+00:00"
+   "checked": "2026-12-13T07:06:42+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-13T07:01:41+00:00"
+   "checked": "2026-12-13T07:06:43+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-13T07:01:41+00:00"
+   "checked": "2026-12-13T07:06:43+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-13T07:01:41+00:00"
+   "checked": "2026-12-13T07:06:43+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T07:01:41+00:00"
+   "checked": "2026-12-13T07:06:43+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T07:01:42+00:00"
+   "checked": "2026-12-13T07:06:44+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-13T07:01:42+00:00"
+   "checked": "2026-12-13T07:06:44+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T07:01:42+00:00"
+   "checked": "2026-12-13T07:06:44+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-13T07:01:42+00:00"
+   "checked": "2026-12-13T07:06:44+00:00"
   }
  },
  "items": [
+  {
+   "id": "i spend all my free time playing gta 6 but i don t neglect real life chores thanks to this one hidden feature",
+   "title": "I spend all my free time playing GTA 6, but I don’t neglect real-life chores thanks to this one hidden feature",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzVHTUNNdVVud1R4cTJPTnAxZzQwX2g1bXd2eFphSU9IMU5hTUdkcnpsVGpwSGtuYmsxd1IzYmRyVXFYSERqUDhubWU1Z216TGlYaUxndmY4bGNQdlVPRHIzOFNtbnlmbW5jb3pIdGFGRWJWRkZNSDdkcUwzb1hLRko3YWZpRUtkWWZtVmZfc2otMTNXYWNZT25UVEpSZU91QkF0Q2hBN2tkclk5Yml5Ny15Z1hSclFzb0JreWpucWwzYUlsYVNsYjlSY01YbGFGWnY3ZHJrQVI?oc=5",
+   "outlet": "Tom's Guide",
+   "via": "Google News",
+   "published": "2026-12-13T07:00:00+00:00",
+   "seen": "2026-12-13T07:06:41+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 sells 60 million copies in 21 days as online multiplayer faces 2027 delay",
    "title": "GTA 6 Sells 60 Million Copies in 21 Days as Online Multiplayer Faces 2027 Delay",
