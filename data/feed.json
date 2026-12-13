@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T11:48:03+00:00",
- "started": "2026-12-13T11:48:00+00:00",
+ "updated": "2026-12-13T11:53:04+00:00",
+ "started": "2026-12-13T11:53:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-13T11:48:01+00:00"
+   "checked": "2026-12-13T11:53:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 44,
-   "checked": "2026-12-13T11:48:01+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-13T11:53:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-13T11:48:01+00:00"
+   "hits": 47,
+   "checked": "2026-12-13T11:53:02+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T11:48:01+00:00"
+   "checked": "2026-12-13T11:53:02+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T11:48:02+00:00"
+   "checked": "2026-12-13T11:53:02+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-12-13T11:48:02+00:00"
+   "checked": "2026-12-13T11:53:02+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-13T11:48:02+00:00"
+   "checked": "2026-12-13T11:53:03+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-13T11:48:02+00:00"
+   "checked": "2026-12-13T11:53:03+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T11:48:02+00:00"
+   "checked": "2026-12-13T11:53:03+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T11:48:02+00:00"
+   "checked": "2026-12-13T11:53:03+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T11:48:03+00:00"
+   "checked": "2026-12-13T11:53:03+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-13T11:48:03+00:00"
+   "checked": "2026-12-13T11:53:03+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T11:48:03+00:00"
+   "checked": "2026-12-13T11:53:03+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-13T11:48:03+00:00"
+   "checked": "2026-12-13T11:53:04+00:00"
   }
  },
  "items": [
@@ -268,6 +268,18 @@
    "via": "Google News",
    "published": "2026-12-13T10:59:46+00:00",
    "seen": "2026-12-13T11:22:54+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "still live first deal hits grand theft auto vi on ps5 now nearly 15 off",
+   "title": "Still live: First deal hits Grand Theft Auto VI on PS5, now nearly 15% off",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTzFXbG8xQ0lUR3EwMVJQZUswNFhaUlotY2xZUDZSM21SQ3EtcEJEYWpZc3hTcExZbW9oanRGa0wxRWIzTEpnSHhPQmVmYW9KclhGU2JOWmlPU3RRZ3BqaFliZEozOWJvdHQ1b0FXU1RyMmdfYWVnZVFmOXNzbTM4cHF3?oc=5",
+   "outlet": "9to5Toys",
+   "via": "Google News",
+   "published": "2026-12-13T10:55:00+00:00",
+   "seen": "2026-12-13T11:53:01+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -942,6 +954,18 @@
    "seen": "2026-12-12T23:54:39+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 money glitch working after patch",
+   "title": "GTA 6 Money Glitch (Working After Patch)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTzBDbmJSNzhKbGV1YVR6N0ozSW5NS3JXaXRkeHpEbHJROEhtSEdUb2ZpeTlKdDNIVjJjTHJVVWhaWFQweE1OZE0yaXQyMGQwZGV2Z1czYk1JUlNVaVFzT2VGZXVYbXNlUm5ELUs5d1JCenZYVFNYR09nTTlZVm5fTnI5YkFtSzA?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-12T23:32:23+00:00",
+   "seen": "2026-12-13T11:53:01+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
