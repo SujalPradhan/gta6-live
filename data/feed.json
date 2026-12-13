@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T21:56:11+00:00",
- "started": "2026-12-13T21:56:08+00:00",
+ "updated": "2026-12-13T22:01:05+00:00",
+ "started": "2026-12-13T22:01:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-12-13T21:56:09+00:00"
+   "hits": 98,
+   "checked": "2026-12-13T22:01:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-13T21:56:09+00:00"
+   "checked": "2026-12-13T22:01:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-13T21:56:09+00:00"
+   "hits": 37,
+   "checked": "2026-12-13T22:01:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-13T21:56:10+00:00"
+   "checked": "2026-12-13T22:01:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-13T21:56:10+00:00"
+   "checked": "2026-12-13T22:01:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-13T21:56:10+00:00"
+   "checked": "2026-12-13T22:01:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-13T21:56:10+00:00"
+   "checked": "2026-12-13T22:01:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-13T21:56:10+00:00"
+   "checked": "2026-12-13T22:01:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-13T21:56:10+00:00"
+   "checked": "2026-12-13T22:01:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T21:56:11+00:00"
+   "checked": "2026-12-13T22:01:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-13T21:56:11+00:00"
+   "checked": "2026-12-13T22:01:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-13T21:56:11+00:00"
+   "checked": "2026-12-13T22:01:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-13T21:56:11+00:00"
+   "checked": "2026-12-13T22:01:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-13T21:56:11+00:00"
+   "checked": "2026-12-13T22:01:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 is hiding a disturbing serial killer mystery in one of its wealthiest neighbourhoods",
+   "title": "GTA 6 is hiding a disturbing serial killer mystery in one of its wealthiest neighbourhoods",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcE5INm5VQzVPZ0ZfTEJ3aG1KeW96NU5hZk41T0xNYmZFMW1mbURtUnJvelUwbHFyUWxITDdtVjBrVkVJbE51Qk1yVDdPY2RhUlZHY0FrYWN1ZTEwNS1rci1sblNIbGd6Ml9HalQ3MjhZQ09Ma1pndkxDc0d2ckpSU1FWN19ZQ3JZRldJdDEwQVhibEFIMGF0WGpxNGs1Zw?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-13T22:00:00+00:00",
+   "seen": "2026-12-13T22:01:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "10 things to do after beating gta 6",
    "title": "10 Things to do After Beating GTA 6",
@@ -175,6 +187,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "i explored the biggest race track in gta 6 youtube",
+   "title": "I Explored The Biggest Race Track in GTA 6 - YouTube",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1YS1JxS0ZiX2kwVnF4elVCeG9VTlEyQnlJSVlIaXJjX1llR2xDWkhkQlh4UnI0eFkybnNJ?oc=5",
+   "outlet": "Howl.Link",
+   "via": "Google News",
+   "published": "2026-12-13T20:15:32+00:00",
+   "seen": "2026-12-13T22:01:03+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": true
   },
   {
    "id": "gta 6 online may not arrive until summer 2027 don t idle the getaway car",
@@ -2118,6 +2142,18 @@
    "seen": "2026-12-13T03:55:49+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 mod lets players replace lucia with mandy",
+   "title": "GTA 6 mod lets players replace Lucia with Mandy",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRXJqTVprVzU4VkNmSmo5dlc5bnNwZFRMakZfX196bVBCMG5oaXJMYk52SGlqQW9EMWdRNVVEckpWM1o1b0d2N29jTFVpU3owQWp6OFk4am9BbDd2NlBsblc4VEg5bURSMy1qeHFaME9mX05SWUM0V1VaekVPM1FXOTE0Z3hDdw?oc=5",
+   "outlet": "samaa tv",
+   "via": "Google News",
+   "published": "2026-12-13T03:27:42+00:00",
+   "seen": "2026-12-13T22:01:04+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
