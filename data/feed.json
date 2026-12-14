@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-14T16:52:35+00:00",
- "started": "2026-12-14T16:52:09+00:00",
+ "updated": "2026-12-14T16:57:13+00:00",
+ "started": "2026-12-14T16:57:04+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-14T16:52:15+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-14T16:57:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-14T16:52:25+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 38,
+   "checked": "2026-12-14T16:57:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-14T16:52:34+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 41,
+   "checked": "2026-12-14T16:57:05+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-12-14T16:52:34+00:00"
+   "hits": 3,
+   "checked": "2026-12-14T16:57:06+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T16:52:34+00:00"
+   "checked": "2026-12-14T16:57:06+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T16:52:34+00:00"
+   "checked": "2026-12-14T16:57:06+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T16:52:35+00:00"
+   "checked": "2026-12-14T16:57:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T16:52:35+00:00"
+   "checked": "2026-12-14T16:57:11+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T16:52:35+00:00"
+   "checked": "2026-12-14T16:57:11+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T16:52:35+00:00"
+   "checked": "2026-12-14T16:57:12+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T16:52:35+00:00"
+   "checked": "2026-12-14T16:57:12+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T16:52:35+00:00"
+   "checked": "2026-12-14T16:57:13+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T16:52:35+00:00"
+   "checked": "2026-12-14T16:57:13+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T16:52:35+00:00"
+   "checked": "2026-12-14T16:57:13+00:00"
   }
  },
  "items": [
+  {
+   "id": "purple drank emerus gta 6 location how to get best handling supercar",
+   "title": "Purple Drank Emerus GTA 6 Location – How to Get Best Handling Supercar",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1dkhpa3l2R3hmMHBzalVsc3UyOHQ0eVYyRlVzQnBJa0hjSldNV2lya2FUeUhraV82aWNpSnZHYzUzd2MwdUtTTko1a21WZ01rNk81VzEtUlRNYkZDZ3NwSnQxSldKRi1uZWZHaEROYjB6ZFExMUE?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-14T16:54:54+00:00",
+   "seen": "2026-12-14T16:57:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "someone is playing pok mon inside gta 6 s in game phone",
+   "title": "Someone Is Playing Pokémon Inside GTA 6’s In-Game Phone",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQVFocTVfUmg4T2hCd0h0MDFUclVKNW45RTNmaTVKdFVHamZyVWoxTktCUmRCSGJscUpVSzZCaUZrNTZyNk5uTmpBOGk4aHRhcGVRc3hxbC11NlFnM0QxRTFPUm1GdlFBbW5Wc0R5SGJHekFEZ2RGemJlel9fNVFSWjY0OVZFdlczUENzQw?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-14T16:45:43+00:00",
+   "seen": "2026-12-14T16:57:05+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "rockstar boss calls gta 6 romance a rebellious act in more grounded story",
    "title": "Rockstar Boss Calls ‘GTA 6’ Romance a ‘Rebellious Act’ in More Grounded Story",
@@ -141,6 +165,18 @@
    "record": false
   },
   {
+   "id": "florida man busted for burglary says he was trying to recreate gta 6 crimes in real life to make money",
+   "title": "Florida man busted for burglary says he was trying to recreate GTA 6 crimes in real life to make money",
+   "link": "https://www.dexerto.com/gta/florida-man-busted-for-burglary-says-he-was-trying-to-recreate-gta-6-crimes-in-real-life-to-make-money-3436554/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-14T16:36:50+00:00",
+   "seen": "2026-12-14T16:57:11+00:00",
+   "summary": "A Florida man was arrested after trying to reenact crimes from GTA 6, telling police he was tired of being poor after robbing banks in game.",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "should you help mattia or not in gta 6",
    "title": "Should you help Mattia or not in GTA 6?",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa1RQNFUxb1JpTnZpYTBCeEJ4aXhSOTRJV2dLZTZ2V1FPNWd5bl9CdzB6cUNKOHNCazhjVTZ0U0JNdEVabXkwbHRlSjFLY3lSWFNRUjl5YV9JZENfNWw4VkhOLTlSVVkwUXRobDlUQXUxZGFLVWNhelBLV2xPZzFWSQ?oc=5",
@@ -160,6 +196,30 @@
    "via": "Google News",
    "published": "2026-12-14T16:31:00+00:00",
    "seen": "2026-12-14T16:37:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 how do you open the safe on the stranded belpoint yacht",
+   "title": "GTA 6: How do you open the safe on the stranded Belpoint yacht?",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMi1IQXBySGpHSWYxWTZXLUliM29vSjVVRkpqQ01HNDNndnMzeHBCOHo4aGY4akZwRGl3V2R0cmk3RC1JaTJJb1R2dTRTLUNVWjlkbjlOMC1mbG1Yb01Cckt3MU5aNFlPYkUxSkt0UGxRTDNsREE1RGVxUjZ6NTBOM2lMcjhqaGt3Q3lXc3ZZTmVLYzVfUlN2TkdZQ3Eydm5JZ2hPN00xVkdPdl84S05VREtoeFZJQ2xwUjlNR1RISlBER3VFdC1lZ2V3?oc=5",
+   "outlet": "Sortir à Paris",
+   "via": "Google News",
+   "published": "2026-12-14T16:23:34+00:00",
+   "seen": "2026-12-14T16:57:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 how to unlock the 2 secret radio stations where to find the 5 posters",
+   "title": "GTA 6: How to unlock the 2 secret radio stations? Where to find the 5 posters?",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWkpvRzRMMXAxdDd5ZEZ1Y292Mi1IbnhxcG5TOHluZXRMcWFPMC0weENpY3pDbVZjWGxXOU5fV1J3b2xveWhpQ0hZMWVNamctRUtSd3FMb3kzYUZzeklrQmtETVM1SElaeGFTVk5WcUh3VUtLRk01M1hPTF9zTTItcTJsTnlFSG9EUTRCTVdIZ3RvQURuejVRNnNjTC1jaFhnRUpNY0lyTXdDNkc2UHViTVdNa0NnemRCQkZFaHQ5Q1R0bWxBRHpEVlI3Yi1ySk5SenpLRHI0VWFVMkdwRXc?oc=5",
+   "outlet": "Sortir à Paris",
+   "via": "Google News",
+   "published": "2026-12-14T16:22:35+00:00",
+   "seen": "2026-12-14T16:57:05+00:00",
    "summary": "",
    "topic": "News",
    "record": false
