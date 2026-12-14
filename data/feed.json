@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T09:44:40+00:00",
- "started": "2026-12-14T09:44:35+00:00",
+ "updated": "2026-12-14T09:49:36+00:00",
+ "started": "2026-12-14T09:49:32+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-14T09:44:35+00:00"
+   "checked": "2026-12-14T09:49:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 35,
-   "checked": "2026-12-14T09:44:36+00:00"
+   "hits": 34,
+   "checked": "2026-12-14T09:49:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 33,
-   "checked": "2026-12-14T09:44:36+00:00"
+   "hits": 34,
+   "checked": "2026-12-14T09:49:34+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T09:44:36+00:00"
+   "checked": "2026-12-14T09:49:34+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-14T09:44:37+00:00"
+   "checked": "2026-12-14T09:49:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-14T09:44:39+00:00"
+   "checked": "2026-12-14T09:49:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T09:44:39+00:00"
+   "checked": "2026-12-14T09:49:35+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-14T09:44:39+00:00"
+   "checked": "2026-12-14T09:49:35+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T09:44:39+00:00"
+   "checked": "2026-12-14T09:49:35+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T09:44:40+00:00"
+   "checked": "2026-12-14T09:49:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T09:44:40+00:00"
+   "checked": "2026-12-14T09:49:36+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T09:44:40+00:00"
+   "checked": "2026-12-14T09:49:36+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T09:44:40+00:00"
+   "checked": "2026-12-14T09:49:36+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T09:44:40+00:00"
+   "checked": "2026-12-14T09:49:36+00:00"
   }
  },
  "items": [
+  {
+   "id": "xbox has suspended certain accounts because of the achievement for gta vi chapter 2",
+   "title": "XBOX has suspended certain accounts... because of the achievement for GTA VI Chapter 2",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeUh0cDF0NlBRd1F1YTFFNGpTbjJCOHVLekhOSjBrVm1kc3VOZndrQVdXZnRkQWU0SHBya0lDNl9OOGU5N2toMlVIUGRPZTZtS2tEYmRBTjUweE16NzRMby1EZkE5YzJGaTZkNmdzLTdLTURMTFc4d0t5MWdNNy1PV0NOai1xcGU0WmhHUmdxQTZNcGc2cTN4WFREYmxRM3NIMDYyNG5vZnVxR1VIdTdQNjU0ZlhVSGg0OGJGUzNKVlNuU1prcUFpR09KRl9Ldk5FZEtSeFhZOWNhUmVQaDdvVzlYNzlyNkM2d3R1Qm4zeUhaaW53c3FzMU56OTUySWM?oc=5",
+   "outlet": "Instant Gaming News",
+   "via": "Google News",
+   "published": "2026-12-14T09:46:43+00:00",
+   "seen": "2026-12-14T09:49:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 featuring taiwan flag blocked on major chinese platforms",
+   "title": "GTA 6 featuring Taiwan flag blocked on major Chinese platforms",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IUDFublVOTnRBeHBuVGJMZURnWnlaay1zUVhEQnlyMFBhMWNmeV9BbmhmTnk2Ym93THlDTzBUZU9VTzBTMmwzX2QwQTlqbWd2TEp1NkV1UktJSEE4VHhNTDJn?oc=5",
+   "outlet": "재경일보",
+   "via": "Google News",
+   "published": "2026-12-14T09:45:04+00:00",
+   "seen": "2026-12-14T09:49:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "best monster trucks in gta 6",
+   "title": "Best Monster trucks in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZS10Smp2TG1kZy1vT3NSWnMzSmJudkppWm81NmhqdEtoSzVxeDVLVkgtOGVNYW1oQ2UtTnhGRnZiay0tNzU4TTFNbnlWWm1IWVRFZmg2UExPRkJjeVczckFCdVBtR1Nh?oc=5",
+   "outlet": "Sportskeeda",
+   "via": "Google News",
+   "published": "2026-12-14T09:42:00+00:00",
+   "seen": "2026-12-14T09:49:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how to get a camera in gta 6 location for hidden item more details",
    "title": "How to get a camera in GTA 6? Location for hidden item & more details",
