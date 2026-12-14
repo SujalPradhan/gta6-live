@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T22:19:01+00:00",
- "started": "2026-12-14T22:18:57+00:00",
+ "updated": "2026-12-14T22:24:09+00:00",
+ "started": "2026-12-14T22:24:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-14T22:18:57+00:00"
+   "hits": 99,
+   "checked": "2026-12-14T22:24:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-14T22:18:58+00:00"
+   "checked": "2026-12-14T22:24:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-14T22:18:58+00:00"
+   "hits": 46,
+   "checked": "2026-12-14T22:24:07+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T22:18:59+00:00"
+   "checked": "2026-12-14T22:24:07+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-14T22:18:59+00:00"
+   "checked": "2026-12-14T22:24:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-14T22:18:59+00:00"
+   "checked": "2026-12-14T22:24:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T22:18:59+00:00"
+   "checked": "2026-12-14T22:24:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T22:18:59+00:00"
+   "checked": "2026-12-14T22:24:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T22:19:00+00:00"
+   "checked": "2026-12-14T22:24:08+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T22:19:00+00:00"
+   "checked": "2026-12-14T22:24:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T22:19:00+00:00"
+   "checked": "2026-12-14T22:24:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T22:19:01+00:00"
+   "checked": "2026-12-14T22:24:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T22:19:01+00:00"
+   "checked": "2026-12-14T22:24:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T22:19:01+00:00"
+   "checked": "2026-12-14T22:24:09+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 exploit lets players farm rare collectible cards",
+   "title": "GTA 6 Exploit Lets Players Farm Rare Collectible Cards",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXhaM1dXcEZ3YWdqZGRYaml0bUk2eXJ6Nk5ZdDRIRjFmYkFVdVRuVHR6cXo2UjlhSFhEZ0RMMm1oRTFPaHdCZU1ja1dIRnVoQjhyZHcwLXc3Y2RhN1VKdlotZnFJOUk0Yk1HZGlIbFpSR2hLRVdmUmdWRkFVTlZrWWdqTTZZX1FCWXoycjNfbkVWUQ?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-14T22:19:12+00:00",
+   "seen": "2026-12-14T22:24:06+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "ff7 revelation pc specs confirm it s bigger than gta 6 in storage ign daily fix",
+   "title": "FF7 Revelation PC Specs Confirm It's Bigger Than GTA 6 (In Storage) - IGN Daily Fix",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlJBYXlhN25DTVhSOFlqN05hVnZGeVA3U1Npa0Zsam9xcVpqQmgtc3ZsUVc5WmRuaHZJYTNhZHBzOFpsWEtYcFZTcjNtRm5NQmdzdWwwUGlsZ1JBNHVfZmhPU1lpVjI5ZFFVTU1fWTdXakRBaFRJdzdERFl2S0hYWHZwaVd1bVlfMG5lZ2tpbnVqNjl0RWpmM2IweXdSSXNvdHVZYmxVd1k?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-14T22:15:00+00:00",
+   "seen": "2026-12-14T22:24:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "senior citizens in france have become obsessed with grand theft auto vi and it s incredible to watch",
+   "title": "Senior citizens in France have become obsessed with 'Grand Theft Auto VI' and it's incredible to watch",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNenNiYlFIeXgyVXVNal9kQTZJcUJrTUoxdmVLTTlHNDUwQXdMWkhSTXhMajRjWldRUnhxLTQ2M0ZqRFQwczJmejZ3cC1GV2dOWHJEbGtnYjF4Q1h0Nmx0TnBXNWZYcjVIcUthNl9PTzQ2Wm11UC0yaFNydzZXTzZBQkxNcjBGQWZLYWxFSDlOTWFQbkdoaXRQazdkWENPb3RqYTN6MkZlUGhYd0FBQmFHb2tGbWFETFBnZVdmUmxZRmRLMFk?oc=5",
+   "outlet": "Upworthy",
+   "via": "Google News",
+   "published": "2026-12-14T22:13:26+00:00",
+   "seen": "2026-12-14T22:24:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi launch accompanied by a rise in sick leave among young workers in berlin and increased holiday requests",
    "title": "GTA VI launch accompanied by a rise in sick leave among young workers in Berlin and increased holiday requests",
