@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T18:47:55+00:00",
- "started": "2026-12-14T18:47:50+00:00",
+ "updated": "2026-12-14T18:53:00+00:00",
+ "started": "2026-12-14T18:52:57+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-14T18:47:50+00:00"
+   "hits": 99,
+   "checked": "2026-12-14T18:52:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-12-14T18:47:51+00:00"
+   "checked": "2026-12-14T18:52:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-14T18:47:51+00:00"
+   "checked": "2026-12-14T18:52:58+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T18:47:52+00:00"
+   "checked": "2026-12-14T18:52:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-14T18:47:52+00:00"
+   "checked": "2026-12-14T18:52:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T18:47:52+00:00"
+   "checked": "2026-12-14T18:52:59+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T18:47:53+00:00"
+   "checked": "2026-12-14T18:52:59+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T18:47:53+00:00"
+   "checked": "2026-12-14T18:52:59+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T18:47:53+00:00"
+   "checked": "2026-12-14T18:52:59+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T18:47:54+00:00"
+   "checked": "2026-12-14T18:53:00+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T18:47:54+00:00"
+   "checked": "2026-12-14T18:53:00+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T18:47:54+00:00"
+   "checked": "2026-12-14T18:53:00+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T18:47:54+00:00"
+   "checked": "2026-12-14T18:53:00+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T18:47:55+00:00"
+   "checked": "2026-12-14T18:53:00+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 got xbox gamers suspended from online accounts and i swear you won t believe why",
+   "title": "GTA 6 got Xbox gamers suspended from online accounts and I swear you won’t believe why",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJIYk5IMmZLcmxzdWg5X1o5XzVGNW1jVzM1TEZiUjBVSE1faTBjNklYcWdGZU9odUw1b1FVY080UHVHV2tjZ0xPb1dBSGstcDh2ODdNQlBvWEgtLVQyX0RlaWlwdG9aZVBMbXp2cGtUMWZ4UHVMWjB4MU5LWnpyYVNrbUEtSlBjSC1ON0lSanpzX2NPSE4xdlJZWjJCUm42d0Q4bGF3N1lEZHhUUjhJV05B?oc=5",
+   "outlet": "Stuff",
+   "via": "Google News",
+   "published": "2026-12-14T18:47:59+00:00",
+   "seen": "2026-12-14T18:52:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "a modder just added star wars to gta 6",
    "title": "A Modder Just Added Star Wars To GTA 6",
