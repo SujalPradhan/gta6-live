@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T10:39:52+00:00",
- "started": "2026-12-14T10:39:48+00:00",
+ "updated": "2026-12-14T10:44:52+00:00",
+ "started": "2026-12-14T10:44:49+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-14T10:39:49+00:00"
+   "checked": "2026-12-14T10:44:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 31,
-   "checked": "2026-12-14T10:39:49+00:00"
+   "hits": 34,
+   "checked": "2026-12-14T10:44:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-14T10:39:49+00:00"
+   "checked": "2026-12-14T10:44:50+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T10:39:50+00:00"
+   "checked": "2026-12-14T10:44:50+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T10:39:50+00:00"
+   "checked": "2026-12-14T10:44:50+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T10:39:50+00:00"
+   "checked": "2026-12-14T10:44:51+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T10:39:51+00:00"
+   "checked": "2026-12-14T10:44:51+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T10:39:51+00:00"
+   "checked": "2026-12-14T10:44:51+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T10:39:51+00:00"
+   "checked": "2026-12-14T10:44:51+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T10:39:51+00:00"
+   "checked": "2026-12-14T10:44:52+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T10:39:52+00:00"
+   "checked": "2026-12-14T10:44:52+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T10:39:52+00:00"
+   "checked": "2026-12-14T10:44:52+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T10:39:52+00:00"
+   "checked": "2026-12-14T10:44:52+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T10:39:52+00:00"
+   "checked": "2026-12-14T10:44:52+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-14T10:36:50+00:00",
    "seen": "2026-12-14T10:39:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 banned in iraq why has the country blocked rockstar games controversial blockbuster",
+   "title": "GTA 6 banned in Iraq: Why has the country blocked Rockstar Games' controversial blockbuster?",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWFNEcDJJbTg3SkpCZWdmSlJ6MlhiZ29GQzV1bmE5Y0pURm9jRkpnUDNKNzVYX0prV1huZm9VVVkyM2FKbEdpMm5FdW9OUkFRVUUxX09yQmh5NnUwQURWVTNheUJnTnZlelk0Q1pvU3kwcjVGVEVUZEJ3bTNOMXpTVEZkTURINFZjNk1mN0RiRldkQXlmaXdXOWtZOHgtdFBCeHBOSGZNd25leDZzX2lHeTBVVkhiZEkxejg1aThDR0FOUzlmaHMweWxtZjYzd3NZUmNWQTh3c9IB5AFBVV95cUxOcnM3MVFRNllmMjVhV25jMHpNWEdLNFlUc3NlOTlERHZTNnpTRjF2cGh5djJUOUVxUkZvVU5yQjM3OEpSZ292a3Fld2ZudVRlQWdlSENMcTBUdDM1MFJsaUl1MGdlSVlPQmZvMUE0SW5QVm5HZFNFSXR5ejkyTXpnc3Ywa1ZlR09sVG1nd2V4dS16VjdjZWdDTmdiMVVxSi1vZWZRdGN4dDl0Qmw3YVg4NG52cTlBREpJUWxHU2FrZDZ3LUhtb2VFZG1rMUhMV0w4b3dCQjZzY0Z2UlJTUjF3ZkRtTFk?oc=5",
+   "outlet": "IndulgExpress",
+   "via": "Google News",
+   "published": "2026-12-14T10:31:22+00:00",
+   "seen": "2026-12-14T10:44:49+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -148,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-14T10:12:53+00:00",
    "seen": "2026-12-14T10:19:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 our guide to completing your card collection series by series",
+   "title": "GTA 6: Our guide to completing your card collection, series by series",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSVBJM0NYbjdXcHB2UkhFT0hTRHZDcmF2UjE2SkoyLWFSdHduNzhWelZqbFRLUFlHeTBQaFRRcWdJTVktZkpZN0NWMllqNWdXUmFkNFFqYm9ONEJQYkxjUlFvZHBRWl9QUnp6UlJVY3B5ZzZVOFRqMzl6ZDQ2Zm5WS2ctUzQtVUdlWHFzYXVySzZmRF9NcXpxZ29nNjRZOU5TZXFIZ3JXRkRpTmpwUFhvNHFKZm1lYzNUNDAxNzVsOE5WdDJNOHFJcUt3MktkT0o2ajNsVUpURHJOUQ?oc=5",
+   "outlet": "Sortir à Paris",
+   "via": "Google News",
+   "published": "2026-12-14T10:11:48+00:00",
+   "seen": "2026-12-14T10:44:49+00:00",
    "summary": "",
    "topic": "News",
    "record": false
