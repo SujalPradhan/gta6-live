@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-14T13:46:08+00:00",
- "started": "2026-12-14T13:46:03+00:00",
+ "updated": "2026-12-14T13:51:06+00:00",
+ "started": "2026-12-14T13:51:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-14T13:46:03+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 97,
+   "checked": "2026-12-14T13:51:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-14T13:46:04+00:00"
+   "checked": "2026-12-14T13:51:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-12-14T13:46:04+00:00"
+   "hits": 38,
+   "checked": "2026-12-14T13:51:02+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T13:46:05+00:00"
+   "checked": "2026-12-14T13:51:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T13:46:05+00:00"
+   "checked": "2026-12-14T13:51:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-14T13:46:05+00:00"
+   "checked": "2026-12-14T13:51:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-14T13:46:05+00:00"
+   "checked": "2026-12-14T13:51:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T13:46:05+00:00"
+   "checked": "2026-12-14T13:51:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T13:46:06+00:00"
+   "checked": "2026-12-14T13:51:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T13:46:07+00:00"
+   "checked": "2026-12-14T13:51:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T13:46:07+00:00"
+   "checked": "2026-12-14T13:51:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T13:46:07+00:00"
+   "checked": "2026-12-14T13:51:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T13:46:07+00:00"
+   "checked": "2026-12-14T13:51:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T13:46:08+00:00"
+   "checked": "2026-12-14T13:51:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "microsoft reverses gta 6 xbox bans triggered by profane achievement",
+   "title": "Microsoft reverses GTA 6 Xbox bans triggered by profane achievement",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcGgwTERGS25yRmxCWUM1cGVSYTZIeUd4d2RyNC1IN2RmSk1mZFVSblZRcmVpVGRwYW9oeWx2bGY3U1J2NVVLVWRmMzVOaEFOUmpmNWIzanVrUnJuRlQwZFIzZzFBSVZUN2g5d19YWEpMUkZJcFhZU3N2UjZoaTA0aXpQU0cwQS1aNV8yTFhseFlRdkNOSkJFWFNSUzNvd3RQejlfcjZHY21wTm1MWGlwZTdB?oc=5",
+   "outlet": "Notebookcheck",
+   "via": "Google News",
+   "published": "2026-12-14T13:47:00+00:00",
+   "seen": "2026-12-14T13:51:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi s commitment to deaf low vision and physically disabled gamers sends a message to all game developers",
+   "title": "‘Grand Theft Auto VI’s’ commitment to deaf, low‑vision and physically disabled gamers sends a message to all game developers",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV21Ma3hXaFBxcDJoTklwSVFWdDN3M21HX2ZtTlBveVdpdEh4bWplQkxBeVdaczRrX2VJdWVDd0pFbE9Nazg5NklvTXFDS21mVzV2N2JsaEZlMGFNeERtX3diWWxrVk9MZE5qbkFRQjMzZFlhOXo3SWQtdkwtSGR4SlRnTzJOc2o2OWIxZjhfVk0zNUszN0hXZUtWMy1fVmVfVUJPRlpGWUpwNEJ6eG9oVlZzajhGV2FOd2d0WDhfMV8yMmNSdk0xbGt1OHJYVWViMk1LN1p1aUpnZGYwZldGU0g5VXdaVTNseFFn?oc=5",
+   "outlet": "The Conversation",
+   "via": "Google News",
+   "published": "2026-12-14T13:44:27+00:00",
+   "seen": "2026-12-14T13:51:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 how to get dwnply s car schutzen location and k17 pistol",
+   "title": "GTA 6: How to Get DWNPLY’s Car – Schutzen Location and K17 Pistol",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUxhSmVLZ1JXUkxTV3hWUUNfUHFYR2VNUVUzWFJ5OHRFaGhLMWhrQlpMZVNXV1BoWXJ3dllManJqN2ttc3NuVmdySUpPUjR4RWxNLWxOR3V5RUdwdFlrcDdWb0xKX0hUZVRlaHlYRmZLNkRYb1pYamU4VWhTTjdsVEFqdnNRUnZpLTF0YWZZbW5jZFdBdnEwbkkzV3FvYnNfRlYxcDcyMA?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-14T13:42:49+00:00",
+   "seen": "2026-12-14T13:51:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 all strangers and freaks missions list",
    "title": "GTA 6: All Strangers and Freaks Missions List",
@@ -844,6 +880,18 @@
    "via": "Google News",
    "published": "2026-12-14T10:32:47+00:00",
    "seen": "2026-12-14T11:14:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 draws ocarina of time comparisons after 2026 awards",
+   "title": "GTA 6 Draws Ocarina of Time Comparisons After 2026 Awards",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4YmljVGotNVhhRmZlaEs1S0VTTUlQVzlaNEJQcktpYU40STJBeUtWV25oSGF5anlnbF90RDdsbGw1WVZPb2lTMDJycVdCOXpqOXlNZnU5QzFOUHA2eDYyVzFCMFBueV9FbzRfdkJaZw?oc=5",
+   "outlet": "www.suaralandak.co.id",
+   "via": "Google News",
+   "published": "2026-12-14T10:32:02+00:00",
+   "seen": "2026-12-14T13:51:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1689,6 +1737,18 @@
    "record": false
   },
   {
+   "id": "gta 6 steal the crowex watch yasmani jewelry store safe codes and bigger cut",
+   "title": "GTA 6 Steal the Crowex Watch: Yasmani Jewelry Store Safe Codes and Bigger Cut",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6TlV6QTlKZnUzV3dKTDZSUmlGVS01X19kRG5lNlRPNXhpcVJGMjhORUdKNWlQZnZIVWZnVnRLdUlwa1JjUFoxTHEwbVpRNVNxbmNWT3NzQ2lEVDA5clA3MzFTeUpUS2w5X3FVV3RGZVZ4QVBhelJiV3h2MXg2QQ?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-14T03:34:26+00:00",
+   "seen": "2026-12-14T13:51:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "fake gta vi downloads on github spread three malware strains",
    "title": "Fake GTA VI downloads on GitHub spread three malware strains",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTU9zYjVhUWp5U2RodjQzM0tHc213a09ROThuOVNUSXFOS0p1UHU3WUZGWGF3T1MyMGdaMUFibmY1elNyeGRIX2Jzbm1MY1oxeHhYeThMNWdRamE3VktrS0VVWl9KeFN4RFRta0FESUFwNTdHSUFYd0dpRGt6VEFRSDYyOGx0N3cyb1dpY2tnTGVudEdUN1dHS2ZQRQ?oc=5",
@@ -1770,6 +1830,18 @@
    "seen": "2026-12-14T05:43:13+00:00",
    "summary": "",
    "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "grand theft auto 6 is 80 usd 140 nzd physical editions are really digital only",
+   "title": "Grand Theft Auto 6 is $80 USD, $140 NZD; physical editions are really digital-only",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMGdMYTVVeFdSZDdaOWF6a0l1NVFkeHVMZkZ3dTNUYTRqMGRLNkxWZ3cyanZkdVpaTVNmcGx5dnNPanlEVEdMeW5BU1VJalNtbWQ3dG14bXQ0dUpzLU56b3hBNUlJUXdQS0tKMlMyd0x5T081QThNS0ZOTXRuMlo3WkpXOUtVS0hPVHZZMTdsOXFBMk53TWpWNHBCSkNObVhiM25XUlBKejI1ZVBLTG1maTNndHBrcEMyMm9JNEdHZUZjY29OXzM5R0NLSXhJN1ZpYTRxV2h4Snh4QQ?oc=5",
+   "outlet": "Stevivor",
+   "via": "Google News",
+   "published": "2026-12-14T02:51:37+00:00",
+   "seen": "2026-12-14T13:51:02+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
