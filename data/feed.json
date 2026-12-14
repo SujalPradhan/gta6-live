@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-14T16:02:00+00:00",
- "started": "2026-12-14T16:01:57+00:00",
+ "updated": "2026-12-14T16:06:51+00:00",
+ "started": "2026-12-14T16:06:48+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-14T16:01:57+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-14T16:06:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-14T16:01:58+00:00"
+   "hits": 39,
+   "checked": "2026-12-14T16:06:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-14T16:01:58+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 44,
+   "checked": "2026-12-14T16:06:49+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T16:01:58+00:00"
+   "checked": "2026-12-14T16:06:49+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T16:01:58+00:00"
+   "checked": "2026-12-14T16:06:49+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T16:01:59+00:00"
+   "checked": "2026-12-14T16:06:49+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-14T16:01:59+00:00"
+   "checked": "2026-12-14T16:06:50+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T16:01:59+00:00"
+   "checked": "2026-12-14T16:06:50+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T16:01:59+00:00"
+   "checked": "2026-12-14T16:06:50+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T16:02:00+00:00"
+   "checked": "2026-12-14T16:06:50+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T16:02:00+00:00"
+   "checked": "2026-12-14T16:06:51+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T16:02:00+00:00"
+   "checked": "2026-12-14T16:06:51+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T16:02:00+00:00"
+   "checked": "2026-12-14T16:06:51+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T16:02:00+00:00"
+   "checked": "2026-12-14T16:06:51+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi s depiction of coffee is an indulgence i appreciate",
+   "title": "GTA VI's Depiction Of Coffee Is An Indulgence I Appreciate",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Uam1ZcmxMUjBpM19LNnlpenJrUUlaRzdiRURBNWhRcUpsZ2pZbHNhSzdkaGwtWnVjTEFPcFFWTFNRV3VTMTgwMHdjQlVlclEt?oc=5",
+   "outlet": "Aftermath",
+   "via": "Google News",
+   "published": "2026-12-14T16:02:34+00:00",
+   "seen": "2026-12-14T16:06:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "here s how to pull off a gta 6 bug that breaks the physics",
    "title": "Here’s How To Pull Off a GTA 6 Bug That Breaks the Physics",
@@ -235,6 +247,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "what lessons should the games industry take from gta 6",
+   "title": "What lessons should the games industry take from GTA 6? …",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHRVa2hGTXVxenBfNU5MVm53cHU3VGNUYWhFVjZlZ0xiQUhiUmFGa09JMW5wd0htOHpOamU2NXpLaHhVaDhrbkpUd0s0dUxXRW1XOHhtWC1BVkFCN2dUb3BPTkxfUUkxa3M2WWdyY2ZyX0NUYThhS0gtOFZJYWhWRXR1TFJuMFBpZnktck1NN05tMFVLckxTeEZoSlFKQ1VWSXpZ?oc=5",
+   "outlet": "GameDev.net",
+   "via": "Google News",
+   "published": "2026-12-14T15:30:00+00:00",
+   "seen": "2026-12-14T16:06:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "the three hardest cars to find in gta 6 that are totally worth the effort",
