@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-14T15:31:42+00:00",
- "started": "2026-12-14T15:31:39+00:00",
+ "updated": "2026-12-14T15:36:43+00:00",
+ "started": "2026-12-14T15:36:39+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-14T15:31:39+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-14T15:36:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-14T15:31:39+00:00"
+   "checked": "2026-12-14T15:36:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-14T15:31:40+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 42,
+   "checked": "2026-12-14T15:36:40+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T15:31:40+00:00"
+   "checked": "2026-12-14T15:36:40+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T15:31:40+00:00"
+   "checked": "2026-12-14T15:36:40+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T15:31:40+00:00"
+   "checked": "2026-12-14T15:36:41+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T15:31:41+00:00"
+   "checked": "2026-12-14T15:36:41+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T15:31:41+00:00"
+   "checked": "2026-12-14T15:36:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T15:31:41+00:00"
+   "checked": "2026-12-14T15:36:42+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T15:31:41+00:00"
+   "checked": "2026-12-14T15:36:42+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T15:31:42+00:00"
+   "checked": "2026-12-14T15:36:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T15:31:42+00:00"
+   "checked": "2026-12-14T15:36:43+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T15:31:42+00:00"
+   "checked": "2026-12-14T15:36:43+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T15:31:42+00:00"
+   "checked": "2026-12-14T15:36:43+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 finally happened in 2026 the moments that defined its record breaking year",
+   "title": "GTA 6 Finally Happened In 2026: The Moments That Defined Its Record-Breaking Year",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZEYyZjEtbG5fYk5ESTJmd1JiMTNMaFBaQ0FfT0dZYmpmT3dwRkVBa2tQcnZEV2piSGQtSUZfWHU3c3NGSTdzNHY0YjJhVk5teVktM0U2MDc1RzgybWY2Tm1nMTVWUFhrTkpodF9HODZnQ3lVSG5wMUw4X3N1anZUVlpWLUZDUU5qVGltZmxyenVyQXZIV1I5X0daMjZrVjJSbVpUbEJsSV9Mdw?oc=5",
+   "outlet": "Gizbot",
+   "via": "Google News",
+   "published": "2026-12-14T15:30:28+00:00",
+   "seen": "2026-12-14T15:36:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "what lessons should the games industry take from gta 6 year in review",
+   "title": "What lessons should the games industry take from GTA 6? | Year in Review",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHM0NWJRbGJpTkFCWlZHZU9yd1FQcHpyaFZQN1JYOHRWc0thbHJTWF8zS3ZRUEtpVU5nenNBWjRTNTJJQndueHMtS2VLZzBBSzZnWUtSRFNrWnJYaDY2M1Q2eVJnM0xuYlNSdE1ES2tXQmctQURkWVlWVTExeXhoZ01ibVBzY0p0dDBwS0xFamltVzFGaGc5ODF4b0VXUTNa?oc=5",
+   "outlet": "GamesIndustry.biz",
+   "via": "Google News",
+   "published": "2026-12-14T15:27:00+00:00",
+   "seen": "2026-12-14T15:36:39+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "why did xbox ban players over a gta 6 achievement profiles were reported and xbox is lifting the bans",
    "title": "Why did Xbox ban players over a GTA 6 achievement? Profiles were reported, and Xbox is lifting the bans",
