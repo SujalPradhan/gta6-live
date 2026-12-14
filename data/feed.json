@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T18:22:39+00:00",
- "started": "2026-12-14T18:22:34+00:00",
+ "updated": "2026-12-14T18:27:38+00:00",
+ "started": "2026-12-14T18:27:33+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-14T18:22:35+00:00"
+   "checked": "2026-12-14T18:27:34+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-14T18:22:35+00:00"
+   "checked": "2026-12-14T18:27:34+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-14T18:22:36+00:00"
+   "checked": "2026-12-14T18:27:35+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T18:22:36+00:00"
+   "checked": "2026-12-14T18:27:35+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-14T18:22:36+00:00"
+   "checked": "2026-12-14T18:27:35+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T18:22:37+00:00"
+   "checked": "2026-12-14T18:27:36+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T18:22:37+00:00"
+   "checked": "2026-12-14T18:27:36+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T18:22:37+00:00"
+   "checked": "2026-12-14T18:27:37+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T18:22:37+00:00"
+   "checked": "2026-12-14T18:27:37+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T18:22:38+00:00"
+   "checked": "2026-12-14T18:27:37+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T18:22:38+00:00"
+   "checked": "2026-12-14T18:27:38+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T18:22:39+00:00"
+   "checked": "2026-12-14T18:27:38+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T18:22:39+00:00"
+   "checked": "2026-12-14T18:27:38+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T18:22:39+00:00"
+   "checked": "2026-12-14T18:27:38+00:00"
   }
  },
  "items": [
@@ -126,6 +126,42 @@
    "seen": "2026-12-14T18:12:28+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "xbox lifts wrongful suspensions over gta vi achievement",
+   "title": "Xbox lifts wrongful suspensions over GTA VI achievement",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkYzTjZVRXR6TGVxTjBkc1Q2dU50Z19aa0cwNUh5NkJDOENXczRzOGVhWFkwX0VVSWhHZThpQ3FTdnhRLWtVNkJER1NsX3hJTHc2SGNjNkZaR04yRVVCWjgwM25nV1hhYTdQcl8yZy11SUF0a1g5ZWdMNTN4Z1ktTDY4THRSc2JNXzJLSG9FY24zeVV4NHVCNW5OWU1tSnc?oc=5",
+   "outlet": "Inven Global",
+   "via": "Google News",
+   "published": "2026-12-14T18:08:16+00:00",
+   "seen": "2026-12-14T18:27:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi players may have discovered the lost city of atlantis",
+   "title": "GTA VI Players May Have Discovered the Lost City of Atlantis",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZmRscTBFQXBZT1JEc0R4ZWp6TDFKNnBQc0ZKa0tla3pvQk5VUzB4T0Ntanp5VF9QRTNDcWxYNzNodDgxUkhQeEZHajJzLWxiRDluN3hJZkFhZ3VTdHlNRXdOMDVsYkV2Mk9DMlZaQmFOYm1zU1BEVExqS0FCUlpaNHdKS2ZBQ21Eclp4QS1uS3Y?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-14T18:02:49+00:00",
+   "seen": "2026-12-14T18:27:34+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta vi players discover a new glitch that sends them flying across the map",
+   "title": "GTA VI Players Discover a New Glitch That Sends Them Flying Across the Map",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0NzSUhNR2kzNUlWbmphWWVJcFpYWlBsd3BkOVlLSTAzdEc5dmdnenlhNEFMV2ItTU5FeFlhLURhQmJTYWMxYTI1bzRuX3JBOW1QVkJXaENENFNIVkJoN2U5TWRhM3ozOHpBdU1TcWxzWmNmZVVydWw3eXVfSDFOS3ZpTm9jbFp2WVVYckRLdmtRdWdLSU51bG5Gd09SSDk4N09n?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-14T17:57:57+00:00",
+   "seen": "2026-12-14T18:27:34+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -402,6 +438,18 @@
    "seen": "2026-12-14T17:07:17+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 players discover you can rob stores using a manure spreader",
+   "title": "GTA 6 Players Discover You Can Rob Stores Using a Manure Spreader",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3clZFNlpCZTRMMDNMTlQ2a05WQTVRNGpNdV92WDBoNVFXYTUtNzhydXNfMjlkQUFhVjFnellwVWU3MVVTc3ZsWnk5bVJfTEIwRWdqOVFhSlRwVC1sdkdnVEVlaU96TG1sV2ZBWFB6VXZNLUY2ZlE?oc=5",
+   "outlet": "PlayDayOne",
+   "via": "Google News",
+   "published": "2026-12-14T16:59:56+00:00",
+   "seen": "2026-12-14T18:27:34+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
