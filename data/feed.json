@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-14T11:00:04+00:00",
- "started": "2026-12-14T11:00:01+00:00",
+ "updated": "2026-12-14T11:05:08+00:00",
+ "started": "2026-12-14T11:05:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-14T11:00:01+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-14T11:05:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 34,
-   "checked": "2026-12-14T11:00:02+00:00"
+   "hits": 33,
+   "checked": "2026-12-14T11:05:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-14T11:00:02+00:00"
+   "checked": "2026-12-14T11:05:06+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T11:00:02+00:00"
+   "checked": "2026-12-14T11:05:06+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T11:00:03+00:00"
+   "checked": "2026-12-14T11:05:06+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T11:00:03+00:00"
+   "checked": "2026-12-14T11:05:06+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T11:00:03+00:00"
+   "checked": "2026-12-14T11:05:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-14T11:00:03+00:00"
+   "checked": "2026-12-14T11:05:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T11:00:03+00:00"
+   "checked": "2026-12-14T11:05:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T11:00:04+00:00"
+   "checked": "2026-12-14T11:05:07+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
-   "hits": 0,
-   "checked": "2026-12-14T11:00:04+00:00"
+   "hits": 1,
+   "checked": "2026-12-14T11:05:07+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T11:00:04+00:00"
+   "checked": "2026-12-14T11:05:07+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T11:00:04+00:00"
+   "checked": "2026-12-14T11:05:07+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T11:00:04+00:00"
+   "checked": "2026-12-14T11:05:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "xbox is reversing player bans for earning a gta 6 achievement",
+   "title": "Xbox Is Reversing Player Bans For Earning A GTA 6 Achievement",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSno4aVlydjVBNWJIZ3JqQk5GVVpycVhaSVVFZUsyR1BpemVEWWYteU95aGd1bl9aMEhSV1hFY3BnZGV3dmpBRlIzN3AzVGN4eWlzYWwwb1hudmpGQXI4WS16XzROYW8tbzZzdTBfU0ZCQzhhZXZVYUt6d3FYbThhb2drVFFfbHVWUGdJVnZWeDM1V01aYThKckZ4eVgzazlG?oc=5",
+   "outlet": "Pure Xbox",
+   "via": "Google News",
+   "published": "2026-12-14T11:00:00+00:00",
+   "seen": "2026-12-14T11:05:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "xbox statement after player bans for unlocking gta 6 achievement",
+   "title": "XBOX statement after player bans for unlocking GTA 6 achievement",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNHhtX05GMFBrZ0d3OVBkbW5HN0h0UkU2X3VyVnQ5T3JwMWRfWnVRNnY0bUxXRzNuekFiaXZrTjVTbUg4Rmowa0g2MFVyME41R0YzUXdVVnZab1o2NWQ0bWVSWGVhQXdySHc?oc=5",
+   "outlet": "Indy100",
+   "via": "Google News",
+   "published": "2026-12-14T10:56:09+00:00",
+   "seen": "2026-12-14T11:05:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 boss says focusing story on a romance was a rebellious act",
    "title": "GTA 6 boss says focusing story on a romance was a “rebellious act”",
@@ -124,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-14T10:36:50+00:00",
    "seen": "2026-12-14T10:39:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 pink flamingos where to find leonida s 125 cocaine flamingos",
+   "title": "GTA 6 Pink Flamingos: Where to Find Leonida’s 125 Cocaine Flamingos?",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNUVodExKcUtScDl6WlVNamVjdlpzem5qaVRLYkhxVGx1ZUtqQlZ1MXZid09GSENHSmlOcnpQSVdJZ1BsamVxa0l2RUhIR3h0UWhmUmZ5M011MTBRajZBS09SZmxVaDhEWDdYdlNLZFBhMjBsMDBzUlhfTzNZTVFZdTJhdHFsby14endrTWh3UWxWVUcxR3RsYTZib0VYVjg1ajU1cDB3a1B4YTdwdURnTWwxUHRSYkVzZm44MXJPZWlVOWxKXzdFOWNHVXFBelhsMlpDd2tHeVlIUE1oTkUyNUtn?oc=5",
+   "outlet": "Sortir à Paris",
+   "via": "Google News",
+   "published": "2026-12-14T10:34:41+00:00",
+   "seen": "2026-12-14T11:05:05+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -184,6 +220,18 @@
    "via": "Google News",
    "published": "2026-12-14T10:11:48+00:00",
    "seen": "2026-12-14T10:44:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "m shadows claims kerry king kept avenged sevenfold off gta vi soundtrack music news com",
+   "title": "M. Shadows claims Kerry King kept Avenged Sevenfold off GTA VI soundtrack - Music-News.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd0EzTllNR1ZvcGlpc3c0U1ZGbWU5R2JkVldhejJWdGZqQVJCa2J3Mk42TEFrVzk3NEpSUkVrWll0SU9YT2V5MU9JdDU3d09aWjRYRExDeUcwVTZScTFIb2xoeXVQRnE3dW1sWG01aGVWNUJpMUVCbmJpQWFvSHRvZlhVSnJzNUtYWUVnT1VkWjFGQ1Q1a0F0c3J4OHYwTVZTS1ViWkRCTWxCc3N6TGdfNExzc1c?oc=5",
+   "outlet": "Music-News.com",
+   "via": "Google News",
+   "published": "2026-12-14T10:08:37+00:00",
+   "seen": "2026-12-14T11:05:05+00:00",
    "summary": "",
    "topic": "News",
    "record": false
