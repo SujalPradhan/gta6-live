@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T08:24:15+00:00",
- "started": "2026-12-14T08:24:12+00:00",
+ "updated": "2026-12-14T08:29:13+00:00",
+ "started": "2026-12-14T08:29:08+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-14T08:24:13+00:00"
+   "checked": "2026-12-14T08:29:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 34,
-   "checked": "2026-12-14T08:24:13+00:00"
+   "checked": "2026-12-14T08:29:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 35,
-   "checked": "2026-12-14T08:24:14+00:00"
+   "hits": 36,
+   "checked": "2026-12-14T08:29:10+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T08:24:14+00:00"
+   "checked": "2026-12-14T08:29:10+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-14T08:24:14+00:00"
+   "checked": "2026-12-14T08:29:10+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 15,
-   "checked": "2026-12-14T08:24:14+00:00"
+   "checked": "2026-12-14T08:29:10+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T08:24:14+00:00"
+   "checked": "2026-12-14T08:29:11+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-14T08:24:14+00:00"
+   "checked": "2026-12-14T08:29:11+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T08:24:14+00:00"
+   "checked": "2026-12-14T08:29:11+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T08:24:14+00:00"
+   "checked": "2026-12-14T08:29:12+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T08:24:15+00:00"
+   "checked": "2026-12-14T08:29:12+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T08:24:15+00:00"
+   "checked": "2026-12-14T08:29:12+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T08:24:15+00:00"
+   "checked": "2026-12-14T08:29:12+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T08:24:15+00:00"
+   "checked": "2026-12-14T08:29:13+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 4 and red dead redemption 2 sees rise in player count days after grand theft auto 6 dropped",
+   "title": "GTA 4 and Red Dead Redemption 2 Sees Rise in Player Count Days After Grand Theft Auto 6 Dropped",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYUZpVG9EUnZDT1RtMk1iNW44eGUzSmVLYkdxaTRNOV9oenQxTmwwR2s1dnlXaGxsUVhNdDZGYWsxTGJiM29GQlpLY0xXVkxzX0w5bkxfYTh1SWZ3NjVLaFRzWkoxWE9id0dUNXhiZUM0VVpGMWdDaElNR0xnM29YSUI3V1pTSy1lMnp6elNST20xVWFqVGJSU1dZelJoNW5XU244ekJtMTdwb2pTQU9Ya1dDY2JIQXVNZmEyYUJlVERDdGIyZmc4b24xVWpBX2dGaE1XdWF6bWM?oc=5",
+   "outlet": "IGN India",
+   "via": "Google News",
+   "published": "2026-12-14T08:26:09+00:00",
+   "seen": "2026-12-14T08:29:10+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 pirate ports get closer to release",
    "title": "GTA 6 Pirate Ports Get Closer To Release",
@@ -112,6 +124,42 @@
    "via": "Google News",
    "published": "2026-12-14T08:22:57+00:00",
    "seen": "2026-12-14T08:24:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "insurer finds gta 6 launch brings a spike in sick notes in berlin",
+   "title": "Insurer finds GTA 6 launch brings a spike in sick notes in Berlin",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0dMa1J6dXpXN0V5akRtMVFDN1RiWlE5eUEyTlpkTF9vRU4yOE9HaVlLN042Sms5SDRkWm0zbVVhUG1RTjhBTXY3RmFzY1EteFlLeGM3a2FsQVBoZ29IRm93S29LSE1FQkJFM3FvTkFUSk42YmV4RzJvTXhrRWN3SkVaSzhESFNHQVhv?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-12-14T08:18:46+00:00",
+   "seen": "2026-12-14T08:29:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the 7 cars randy still wants after you finish his gta 6 export list",
+   "title": "The 7 Cars Randy Still Wants After You Finish His GTA 6 Export List",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzNoTUhZNGdKYVhoaDkxamg5TGZPNkpSOEhLaHFKVHRWY1QxZ1ZLVlROczhIQlJaTVE2VnlQR1N1LWFNSTVVZFA2X1o4R3ZHMWhaV2FiUnpEZ1A3N1gyakV0eTNGeTBnZzViZDdNSFM4Ry1KTl8wZFBwUER3c01ScDhlcTdWMHV4WGN3MWN3?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-14T08:15:07+00:00",
+   "seen": "2026-12-14T08:29:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "100 hours is not enough to see everything in gta 6 according to rockstar north s rob nelson",
+   "title": "100 Hours Is Not Enough to See Everything in GTA 6, According to Rockstar North's Rob Nelson",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORE5iYnlrT3lDcWRrZnZEUkNjNG40OFMzdk96WmpsZTEtZUVkekR1djZwUTRXNzNINVo1VVpDNTh0V2I5cXYxbzlvNmlfRXAwZV9ESEExclpKcURQSVhCYktINHJiQUNJN2Z6VkdWRFp3ajZJXzlHWmR0OE5xUEROa1d3ZGtna0VlWWhyZC05UXg0RWtPemtLSkFDZw?oc=5",
+   "outlet": "EGW.News",
+   "via": "Google News",
+   "published": "2026-12-14T08:12:07+00:00",
+   "seen": "2026-12-14T08:29:10+00:00",
    "summary": "",
    "topic": "News",
    "record": false
