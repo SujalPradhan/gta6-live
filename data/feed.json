@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T16:57:13+00:00",
- "started": "2026-12-14T16:57:04+00:00",
+ "updated": "2026-12-14T17:02:10+00:00",
+ "started": "2026-12-14T17:02:06+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-14T16:57:05+00:00"
+   "hits": 98,
+   "checked": "2026-12-14T17:02:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 38,
-   "checked": "2026-12-14T16:57:05+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-14T17:02:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-14T16:57:05+00:00"
+   "hits": 44,
+   "checked": "2026-12-14T17:02:08+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T16:57:06+00:00"
+   "checked": "2026-12-14T17:02:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T16:57:06+00:00"
+   "checked": "2026-12-14T17:02:08+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T16:57:06+00:00"
+   "checked": "2026-12-14T17:02:08+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T16:57:07+00:00"
+   "checked": "2026-12-14T17:02:08+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T16:57:11+00:00"
+   "checked": "2026-12-14T17:02:09+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T16:57:11+00:00"
+   "checked": "2026-12-14T17:02:09+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T16:57:12+00:00"
+   "checked": "2026-12-14T17:02:09+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T16:57:12+00:00"
+   "checked": "2026-12-14T17:02:10+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T16:57:13+00:00"
+   "checked": "2026-12-14T17:02:10+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T16:57:13+00:00"
+   "checked": "2026-12-14T17:02:10+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T16:57:13+00:00"
+   "checked": "2026-12-14T17:02:10+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 players can rob jewellery stores without getting a wanted level using disgusting hidden method",
+   "title": "GTA 6 players can rob jewellery stores without getting a wanted level using disgusting hidden method",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVmw0REhldjE3dnlNaGdkaWRyVTl4RjMtR00tbTFRc2VITjVKVmxSU2JwMXVnZFJXZHZZUjhBMC1Bdjcyb2NFMWlFTkhIR0R5X1pleFVSZmNHUHFBYjRIcWRuaEpWU3lFcUU2ZXBJdVMwdExhaEZSVmdmTFhyLVFWbEJTM0FyTlI4dWdibDM1Ymx5QQ?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-14T17:00:01+00:00",
+   "seen": "2026-12-14T17:02:07+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "modder builds functioning ps2 emulator inside gta 6 s in game console gta vice city stories is among the games you can play on jason s tv",
+   "title": "Modder builds functioning PS2 emulator inside GTA 6's in-game console — GTA: Vice City Stories is among the games you can play on Jason’s TV",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcnYxLVN4eUJ1X1pJS1Z4Vk1ZSi14cWprS2NjZUxFdFd3OFpGdXhvcVpOT3NMZGhJYVJFNDRqWnBaWGFTNm5wQ1M2dlRISTV4R3BpY3NveGlzb1AyOENXQjkyTmZ4X1NtT2VKam9jcTRMSEJ0elQwd0FiU2dTalAwVng0ZGNGZWN5LTZjN0kyLV9CWk9LZ0wzRWJ1bDFvVm52QkhkcTk1NFZZYUVHZ2lfbkRRd0ZMdzdEN3BVR2tFSXpUZTRodFRwNFpRcGdSaW9XeEQ2NjM1T205NW9Ob0FxSURWTkZWNWtQOHJoeXI0T2Z6ZHlmSGZ1NjIwVXhjUE9EZm1UVjZObEUxSlk?oc=5",
+   "outlet": "Tom's Hardware",
+   "via": "Google News",
+   "published": "2026-12-14T16:55:07+00:00",
+   "seen": "2026-12-14T17:02:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "purple drank emerus gta 6 location how to get best handling supercar",
    "title": "Purple Drank Emerus GTA 6 Location – How to Get Best Handling Supercar",
