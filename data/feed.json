@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T14:51:27+00:00",
- "started": "2026-12-14T14:51:23+00:00",
+ "updated": "2026-12-14T14:56:29+00:00",
+ "started": "2026-12-14T14:56:24+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,150 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-14T14:51:24+00:00"
+   "hits": 99,
+   "checked": "2026-12-14T14:56:25+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-14T14:51:24+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 38,
+   "checked": "2026-12-14T14:56:25+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-14T14:51:24+00:00"
+   "hits": 40,
+   "checked": "2026-12-14T14:56:26+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T14:51:25+00:00"
+   "checked": "2026-12-14T14:56:26+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T14:51:25+00:00"
+   "checked": "2026-12-14T14:56:26+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T14:51:25+00:00"
+   "checked": "2026-12-14T14:56:27+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-14T14:51:26+00:00"
+   "checked": "2026-12-14T14:56:28+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T14:51:26+00:00"
+   "checked": "2026-12-14T14:56:28+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T14:51:26+00:00"
+   "checked": "2026-12-14T14:56:28+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T14:51:26+00:00"
+   "checked": "2026-12-14T14:56:28+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T14:51:27+00:00"
+   "checked": "2026-12-14T14:56:29+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T14:51:27+00:00"
+   "checked": "2026-12-14T14:56:29+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T14:51:27+00:00"
+   "checked": "2026-12-14T14:56:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T14:51:27+00:00"
+   "checked": "2026-12-14T14:56:29+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 mushroom trip how to escape the maze and permanently boost stamina",
+   "title": "GTA 6 Mushroom Trip: How to Escape the Maze and Permanently Boost Stamina",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbjBEdzExYzJVeGJQMmhBMVc3X3pOS0ZhaExLV1dVVER4T3dtc3NhUG41TXlrY2x2Q1YxTndPTzd5Q2RNS0FaNk9fdEZIYUJsOVJtQ0t5bEtqc2FfT3kzY2pLNXNQVC1ZZ3VwMEJRQmtPQ1k5cGQyczFjMHRXSGhuTA?oc=5",
+   "outlet": "space4games",
+   "via": "Google News",
+   "published": "2026-12-14T14:54:47+00:00",
+   "seen": "2026-12-14T14:56:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "did kerry king block avenged sevenfold from appearing on gta 6",
+   "title": "Did Kerry King Block Avenged Sevenfold from Appearing on GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOGk0UEg2QUJrazdMOV9QQmM3TGRITmV6Q281X2c2ZkNMRXhUaGc1X1REWWxMeGxiWXlSV1RUUl9SVHdCM2FiN0JFMnE4WVlQN0xaT2M5ZUJ3Q0FwMUhrZ01IZFNiRlpoYjFMX0s5YXA3dS1EcEl4ak9STHZQdXF1MTVuUQ?oc=5",
+   "outlet": "Consequence of Sound",
+   "via": "Google News",
+   "published": "2026-12-14T14:53:31+00:00",
+   "seen": "2026-12-14T14:56:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 no paws clause furry mission walkthrough location and furry dw 9",
+   "title": "GTA 6: No Paws Clause Furry Mission Walkthrough – Location and Furry DW-9",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMlo0RE5CaUluTlJ1OGl4VW5mZEVhTllua2Q5RlpyX0d1ejNBTGhaQnBUZDRHLV9Nd0dIUTBaTnFFdWpwR0p4dC12bVBZOS1SUGYzczdqb243SFlMQVhfMEd2b1hnX2hrcGo2RHZqR2dRQ0hXSGxYN2hDLUhLMTN4elZ0QkFGZ1hMeFZNclo1VDJoeHo4NEZrVTYzdUVqaTN3Y3pCcEk4Y3dGc25ZMGZUNnNFTQ?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-14T14:50:40+00:00",
+   "seen": "2026-12-14T14:56:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "xbox officially responds after gta 6 players were banned over an achievement",
+   "title": "Xbox Officially Responds After GTA 6 Players Were Banned Over an Achievement",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcFRFZ3FjdU50WUF4eUh1U1IzYWJmY3FReFFCXy13ZUFmcEFLaUxhTVZoRUxZMm5xd1ZKYXBhSGZBTUw4WXp6LS1hVHBzRW0xNkN2dzZRVnF2dEFGaW9XWjgxaVE4NzJOZGlUWE5waFY2Qks1UHBwZ0dpR0o0YVhsZw?oc=5",
+   "outlet": "FandomWire",
+   "via": "Google News",
+   "published": "2026-12-14T14:47:35+00:00",
+   "seen": "2026-12-14T14:56:25+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 and cyberpunk 2077 inspired the witcher 4 devs to up their game for their next rpg",
    "title": "GTA 6 and Cyberpunk 2077 inspired The Witcher 4 devs to \"up their game\" for their next RPG",
@@ -129,6 +177,18 @@
    "record": false
   },
   {
+   "id": "here s where to find all 24 liberty city swingers collectible cards in gta 6",
+   "title": "Here’s where to find all 24 Liberty City Swingers collectible cards in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1dUVkFVTFVzNGZxd21VMGlqb0lzcHp1b0hKOG1lWGxiOHFLUXVnT3puRUQwbnlPX0VxSHNGaDM1QUZpRThTaEVuX0dEUzlSS091VzhGQ1RIYjg1ak1yZV9RMEJrV3VYcWRnQng3UFI1ek43WmY3MWNSS3AzUTFYdHlQcFV0YUx4T1JoR0k0NVl2YmJHd2VtUFFWUWpPeFhWQms0ZkNWUUk?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-14T14:42:55+00:00",
+   "seen": "2026-12-14T14:56:25+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "driving in gta 6",
    "title": "Driving In GTA 6",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZmE3VjNfdFhReUF6cXpWZVJSdW90Sjl2a3dFVzhwUURqUEJOdzB5NDh3S0Vrc3FMUC1qR0RPU05zUHI3YldCS3dRZXYzRG9jWDgyMXdGQlM5dw?oc=5",
@@ -136,6 +196,18 @@
    "via": "Google News",
    "published": "2026-12-14T14:40:50+00:00",
    "seen": "2026-12-14T14:46:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "fake gta 6 pc versions used to steal crypto through malware",
+   "title": "Fake GTA 6 PC Versions Used to Steal Crypto Through Malware",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZzdJbUtRZVFCeWVrQVYyLVB5dUdJVl9WZGhYcks0UEFGaTBzT0IzNFNhM05fTlJFZ1F6SlNQNzhHWEJPajNfR1pMZE5hckNVSDVXZEtWWXkwZElneTQzaGFDdnJOS2JYaDJnV3N4dWZaWThxQ2lMXzVMLVpieUN3VWV6TE9ZOVRUM0RINlh0SWlYenBncGlXbnkzUHo?oc=5",
+   "outlet": "CoinCodex",
+   "via": "Google News",
+   "published": "2026-12-14T14:36:00+00:00",
+   "seen": "2026-12-14T14:56:25+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -210,6 +282,18 @@
    "seen": "2026-12-14T14:31:23+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "microsoft confirms xbox bug causing gta 6 players to be banned how to protect your account",
+   "title": "Microsoft Confirms Xbox Bug Causing GTA 6 Players to Be Banned - How to Protect Your Account",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYjJMUEZCajU3Tm9FYkpqNndUR3VuTXozZnQtUzlNaW9ZM1lWVllCdzI2SmxKYkV5Qjl2R2hRenp5cXQ2X2dvdlVKaDNqeFIwYjNSUEFXenZTU1N0SVV0SW9TYVVobVdxeTZJYzcxVkd2Z2J3WFlpSmdlcXJENU1uSVlmd1hSY0piZVBDMXBSZFJva3hqeDFzajFKdkZPc1RhLTJTVWlpYnJNZ0N2WGlHNk1RRHF1UzlmRUNJSUtFNk15SlE?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-14T14:12:43+00:00",
+   "seen": "2026-12-14T14:56:25+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
