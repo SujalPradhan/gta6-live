@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-14T15:16:36+00:00",
- "started": "2026-12-14T15:16:32+00:00",
+ "updated": "2026-12-14T15:21:44+00:00",
+ "started": "2026-12-14T15:21:40+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-14T15:16:32+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-14T15:21:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-12-14T15:16:33+00:00"
+   "checked": "2026-12-14T15:21:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-14T15:16:33+00:00"
+   "checked": "2026-12-14T15:21:42+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T15:16:34+00:00"
+   "checked": "2026-12-14T15:21:42+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T15:16:34+00:00"
+   "checked": "2026-12-14T15:21:43+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T15:16:34+00:00"
+   "checked": "2026-12-14T15:21:43+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T15:16:34+00:00"
+   "checked": "2026-12-14T15:21:43+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T15:16:34+00:00"
+   "checked": "2026-12-14T15:21:43+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T15:16:35+00:00"
+   "checked": "2026-12-14T15:21:43+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T15:16:35+00:00"
+   "checked": "2026-12-14T15:21:43+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T15:16:35+00:00"
+   "checked": "2026-12-14T15:21:44+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T15:16:36+00:00"
+   "checked": "2026-12-14T15:21:44+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T15:16:36+00:00"
+   "checked": "2026-12-14T15:21:44+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T15:16:36+00:00"
+   "checked": "2026-12-14T15:21:44+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 post credits scene explained",
+   "title": "GTA 6 post-credits scene explained",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ19nYVZRN193UXkwR1F0QlZVRkZiWFlPRHJKT3NkclkxYXBsY1Rvald5aEJuRDJkSkp0UDJBMjc1X254eE9hNVg5WVJtV3c0U2ZTMW1GWFA4UVQzNFBROWxQMFotMnpzZktkYUtlMXVSeTY3MGlMM0k4UFFNQ2Vkd3dTclo?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-14T15:15:31+00:00",
+   "seen": "2026-12-14T15:21:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "as gta 6 and the legend of zelda ocarina of time battle out for top spot what are the other games that r",
+   "title": "As GTA 6 and The Legend of Zelda: Ocarina of Time battle out for top spot, what are the other games that r",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNMHFNSXo3cDhvZDNKWUlwLXR6STBMTnlIcUZnZFpVUEJ3Z0oxcDhwUW0xN29kQVlvQkx3TDBHSGgwZVE3UFYxYVg5N0Fpai1DaTg1WHRRX2ZseXN5VjdkTGFiTDZ2cFJJSlpvSmRyTHNsajFlLWJhaFlQX2EwNWRVd1lteXY4NVl3eXlaalFrYng3VzNhZmQ1ckhROWp4eDgxUXZ2MmJVV1BUOU9PRUhxaWsteWRneENOOG9KSVlDemxjRzBTeGFVRDg0bHp3bXNMeUk3MjZlZTQ3ZVR6OE51Z1hZTmJBMWRiSEZUQXJBVTM2STZodk1sbk45V3JhdndycWU3QkRHT0N0djNsOXZNTHlRMDVCV1NCTGZRS2JRME5rUExtaG130gGsAkFVX3lxTE1YbzNtVWZqWkpDTHN1TFZlNmt6UkdPWWQwTnpySEFFdEd1NlpNMWRfRGdlZUoxQWhxa0t6TG1POVJNUEJDNkl5TWNfYVNuYzY1WFR4dTNBUXdPdmNCUkVhTnJmMTlqTEVOaXVWUElTbzBNb1Y0X3NmRDhEUXdCQ1Q2bnVzZWtUV0dZckJLMlp6X3RSRFBJb0NVVFNDTWlJejdYVjE3TUNlaGUxSmUtSlVFODNYX2N4c3R6NXpfbkRxd1J0VDlfZXJkWi1LaFV4UzRodlFiMHFESmlacWpwSkVhZFRsZ2RWZXY2WHdYeEEyQktYcGZGaEdQNWh1STVLMDNyTzVyOXdIc2pBUDd4OUFOLU9xN1NLWjB3TkgxRmlPQ1ozN2VpY0JKRFEySQ?oc=5",
+   "outlet": "The Economic Times",
+   "via": "Google News",
+   "published": "2026-12-14T15:08:38+00:00",
+   "seen": "2026-12-14T15:21:42+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "larpcity v1 4 rc 1 for grand theft auto vi fixed multi second freezes on video cards with 8 gb of memory",
+   "title": "LarpCity v1.4 rc 1 for Grand Theft Auto VI fixed multi-second freezes on video cards with 8 GB of memory.",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm5mTTQ3bGRSeV9sWUl4VDU5cG9iempGYm9ZSzhZcXFlUlFZV1NmcVl2eTlXYUhHRlEwVUw5WFVCb21mdEZoZ3FjMEg0UmpldTN4czhERnozN1Z2WnV4T3p3al9VcjJmWlRJSGNFZnFrdkE3UGRiakFlOU51Z3B5ZHUzTWdjaHR3aDU1M1E2bjdyNUdLcVNuVGluYUdFNFdadHVrNE81VnZUbHJvY1N0S0dUY0JsejlUbHlaLXdfREt6ZmVIVU9ZSGZLV1ljdW1PM1Zj?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-14T15:01:10+00:00",
+   "seen": "2026-12-14T15:21:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "when will gta 6 online come out polymarket odds on the gta 6 online release date",
    "title": "When Will GTA 6 Online Come Out? Polymarket Odds on the GTA 6 Online Release Date",
@@ -165,6 +201,18 @@
    "record": false
   },
   {
+   "id": "the unofficial pc port of gta vi vodka v0 7 2 received an fps boost of up to 14 9 and dlss 5 support",
+   "title": "The unofficial PC port of GTA VI VODKA v0.7.2 received an FPS boost of up to 14,9% and DLSS 5 support.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVVsaGc2LURXZjM3eU03a3F1WjVzeFEzOFN4TzdIdE5JUDQ4RHY0UTVXejRobDE0My1JMHZFcEZnZzFRSUFCaElIMGUxZTR2UHdQTkRsSDhWNjBCaTdKME0wdE9pcmcwUnZmY2RxbmQ5bndNMi0tS1RoNzl6Q1ROMHpMUnZjQkttQmZMSndWMGxzeVRvTWNqaW1xZWNKRzVBSDJjeVhxd1k1dnZVenJUT2ptZUpIdm5oYXpxbmphZnk?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-14T14:52:19+00:00",
+   "seen": "2026-12-14T15:21:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta vi s grossest heist yet player blasts jewelry store with manure scares off security and avoids a wanted level",
    "title": "GTA VI’s Grossest Heist Yet: Player Blasts Jewelry Store With Manure, Scares Off Security and Avoids a Wanted Level",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByM3cyLWE2ZFM2RElvYWJqM3ZxSHUwLVVWdzFKSFdNcmFSQWphcWxaSnpMMVhET0xxdlkzM2pQTUZfbnl3TFZFNHNXbnJRTUE4?oc=5",
@@ -209,6 +257,18 @@
    "published": "2026-12-14T14:46:52+00:00",
    "seen": "2026-12-14T14:51:26+00:00",
    "summary": "A touch of Leonida in Cintra and Kovir, anyone?",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 and cyberpunk 2077 inspired the witcher 4 devs to up their game for their next rpg we re exploring doing better on every front",
+   "title": "GTA 6 and Cyberpunk 2077 inspired The Witcher 4 devs to \"up their game\" for their next RPG: \"We're exploring doing better on every front\"",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeDIxeXRXZXkwTGpjXy1kOFJvUE03b19rLTNqemRNUHp5ODk1Mkh2cVoyd3dtVlZmQlhVVDlzY0ZuYXNsUkdLOUs2SHNtYjAzY2NWWVE5cTZFNU5LZlNaMkFKSE9aUUZzZ3VaZ0hSYU5fZGcycFVKYll1R2NlRDJXVmV3U3MtS0VwdHJ0QjRBNGNKcjNRMldXVzZRM0JQelE2bkhYWHVWRFAyemlmakIyc2JHMFpkT2JoZGNBSU4tLXBiV0I5OGE5a2FrbGtNRHdGUW9ZeWptUWk2T2ZuYWFnVFduVTRUWlRzUVRJdGk2TXVCbXRjNjJZaVBHTExYZFRRUkg2WE9iUFM?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-14T14:46:52+00:00",
+   "seen": "2026-12-14T15:21:41+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
@@ -270,6 +330,18 @@
    "seen": "2026-12-14T14:56:25+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how did boobie get away insulting lucia like this gta 6 youtube",
+   "title": "How Did Boobie Get Away Insulting Lucia Like This? GTA 6 - YouTube",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81dmVyRlRTbG5FZDUxTHhpS1FmWGZMcU9aeWRkT2FoZlNsNzMtNFVPeWprLURJT01rX0xB?oc=5",
+   "outlet": "Howl.Link",
+   "via": "Google News",
+   "published": "2026-12-14T14:32:38+00:00",
+   "seen": "2026-12-14T15:21:41+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
@@ -366,6 +438,18 @@
    "seen": "2026-12-14T14:11:06+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "in grand theft auto vi a setting called high contrast shaders can help players with visual or cognitive disabilities identify allies antagon",
+   "title": "In 'Grand Theft Auto VI,' a setting called 'high contrast shaders' can help players with visual or cognitive disabilities identify allies, antagonists and threats.",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPYzJmVG9ZeXpHeURjQW8zUU1Wcng0VmJwazFHNjZVV3cwaUVnZ2hKV1RtVGg1c21UNGRiQTZxUkhLOXk3aGNRV1E3NnRxMG1tMW9lN1lSVXpYamVsSEZuNmZQUzVEZUxpdkdhTWZvRUtzeTA4c1ItVkxsVUxIclF5SnRoZ3hwZVRmUVo5TGV0Y3U1STk4NW9xS0RURE1ISGJ6X3hsQWN5TG5URkpBbkh6X3JQZzE3UlJfSHpDSm5hSy15VC1YZV8zSGpUY2tERGstN1ZWUmhQa2lTSTlEaWtKZlZBN1lVd3lPZkJOaUtVdlNtS2RpODFzUFltVko2TjhoN0d5WA?oc=5",
+   "outlet": "IslanderNews.com",
+   "via": "Google News",
+   "published": "2026-12-14T14:08:45+00:00",
+   "seen": "2026-12-14T15:21:41+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -724,6 +808,18 @@
    "via": "Google News",
    "published": "2026-12-14T12:20:45+00:00",
    "seen": "2026-12-14T12:30:29+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "xbox reverses account suspensions after gta 6 flag",
+   "title": "Xbox reverses account suspensions after GTA 6 flag",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvWHlCR0pRMEhZWjAxWFpRSGU2dnJyY1VFYXBrLW1RTFpaVmxBSDhHSkN6ZUczc0Zub0NPRG1LZmlWbDdoN0o5T0VobWJPTFppbTBEajJHZUM0YjNfS3lNYzBESldKaUUyNjdibDk2bVJ1SkM0SjdmeEhJTQ?oc=5",
+   "outlet": "Cybernews",
+   "via": "Google News",
+   "published": "2026-12-14T12:19:34+00:00",
+   "seen": "2026-12-14T15:21:41+00:00",
    "summary": "",
    "topic": "News",
    "record": false
