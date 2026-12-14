@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T14:41:25+00:00",
- "started": "2026-12-14T14:41:20+00:00",
+ "updated": "2026-12-14T14:46:33+00:00",
+ "started": "2026-12-14T14:46:29+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-14T14:41:21+00:00"
+   "checked": "2026-12-14T14:46:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
+   "name": "Google News",
+   "ok": true,
+   "error": "",
+   "hits": 38,
+   "checked": "2026-12-14T14:46:30+00:00"
+  },
+  "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests",
    "hits": 0,
-   "checked": "2026-12-14T14:41:21+00:00"
-  },
-  "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
-   "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 39,
-   "checked": "2026-12-14T14:41:21+00:00"
+   "checked": "2026-12-14T14:46:31+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T14:41:22+00:00"
+   "checked": "2026-12-14T14:46:31+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T14:41:22+00:00"
+   "checked": "2026-12-14T14:46:31+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-14T14:41:22+00:00"
+   "checked": "2026-12-14T14:46:31+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-14T14:41:23+00:00"
+   "checked": "2026-12-14T14:46:32+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T14:41:23+00:00"
+   "checked": "2026-12-14T14:46:32+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T14:41:23+00:00"
+   "checked": "2026-12-14T14:46:32+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T14:41:24+00:00"
+   "checked": "2026-12-14T14:46:32+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T14:41:24+00:00"
+   "checked": "2026-12-14T14:46:33+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T14:41:24+00:00"
+   "checked": "2026-12-14T14:46:33+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T14:41:25+00:00"
+   "checked": "2026-12-14T14:46:33+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T14:41:25+00:00"
+   "checked": "2026-12-14T14:46:33+00:00"
   }
  },
  "items": [
+  {
+   "id": "driving in gta 6",
+   "title": "Driving In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZmE3VjNfdFhReUF6cXpWZVJSdW90Sjl2a3dFVzhwUURqUEJOdzB5NDh3S0Vrc3FMUC1qR0RPU05zUHI3YldCS3dRZXYzRG9jWDgyMXdGQlM5dw?oc=5",
+   "outlet": "Kotaku",
+   "via": "Google News",
+   "published": "2026-12-14T14:40:50+00:00",
+   "seen": "2026-12-14T14:46:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "best handling car in gta 6 how to get the perfect getaway vehicle",
    "title": "Best Handling Car in GTA 6 – How to Get the Perfect Getaway Vehicle",
@@ -450,6 +462,18 @@
    "seen": "2026-12-14T13:05:47+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta vi review major past console exclusives on pc the most interesting articles of the week",
+   "title": "GTA VI review, major past console exclusives on PC — the most interesting articles of the week",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSXE4WGhnNlhYdGZxeGY4bTdORkp4MGZwN2pXNGlxYnZWSzYxZkdhR0t0M2xuWlBRaFZCNlFMcmdnc3BGNEx2UzNCc0Y5eGdTeVdrZVB4UFFON2xVRXRKV2h4M202TWRieWlTWXpnWFczd2l3R29yeFRBQnRLbmJOZ0x5RlpERXBOMzE5ZTBnQkx0ZGh1RnBtWm1wNkxINDhrdEkxMzRYSHhRU0NFUkI5OEhTLTdyaS12TmRFR3RGOFZVWDdXV2FzYXFTWVAzclM3VFo4UdIB1AFBVV95cUxOSXE4WGhnNlhYdGZxeGY4bTdORkp4MGZwN2pXNGlxYnZWSzYxZkdhR0t0M2xuWlBRaFZCNlFMcmdnc3BGNEx2UzNCc0Y5eGdTeVdrZVB4UFFON2xVRXRKV2h4M202TWRieWlTWXpnWFczd2l3R29yeFRBQnRLbmJOZ0x5RlpERXBOMzE5ZTBnQkx0ZGh1RnBtWm1wNkxINDhrdEkxMzRYSHhRU0NFUkI5OEhTLTdyaS12TmRFR3RGOFZVWDdXV2FzYXFTWVAzclM3VFo4UQ?oc=5",
+   "outlet": "iXBT.games",
+   "via": "Google News",
+   "published": "2026-12-14T12:51:00+00:00",
+   "seen": "2026-12-14T14:46:30+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
