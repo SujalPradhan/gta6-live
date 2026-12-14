@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T19:38:09+00:00",
- "started": "2026-12-14T19:38:05+00:00",
+ "updated": "2026-12-14T19:43:08+00:00",
+ "started": "2026-12-14T19:43:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-14T19:38:05+00:00"
+   "hits": 100,
+   "checked": "2026-12-14T19:43:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-14T19:38:06+00:00"
+   "hits": 36,
+   "checked": "2026-12-14T19:43:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-14T19:38:06+00:00"
+   "checked": "2026-12-14T19:43:06+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T19:38:06+00:00"
+   "checked": "2026-12-14T19:43:06+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-14T19:38:07+00:00"
+   "checked": "2026-12-14T19:43:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T19:38:07+00:00"
+   "checked": "2026-12-14T19:43:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-14T19:38:07+00:00"
+   "checked": "2026-12-14T19:43:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T19:38:08+00:00"
+   "checked": "2026-12-14T19:43:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-12-14T19:38:08+00:00"
+   "hits": 1,
+   "checked": "2026-12-14T19:43:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T19:38:08+00:00"
+   "checked": "2026-12-14T19:43:07+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T19:38:09+00:00"
+   "checked": "2026-12-14T19:43:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T19:38:09+00:00"
+   "checked": "2026-12-14T19:43:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T19:38:09+00:00"
+   "checked": "2026-12-14T19:43:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T19:38:09+00:00"
+   "checked": "2026-12-14T19:43:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "xbox confirms accounts being banned due to gta 6 achievement",
+   "title": "XBOX Confirms Accounts Being Banned Due To ‘GTA 6’ Achievement",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMEhTM0tBUFpiYW95SDZrX2xyTG5xTENGblBGa0FMX3lxYy1aZkxiN0RMMS00d214UXh6NUVLLXJ4RGtVN0RtcTY2LXE4R2I3U2d4Qmlzc2pPSXpPeFU5YXhER3JjX29WcGdBSjJZTDEyczhvSFpHcC1EYXNrUHVVdGZuVlBacFR5Ym9ldUxkbmJBWUI5c01n?oc=5",
+   "outlet": "https://103weup.com/",
+   "via": "Google News",
+   "published": "2026-12-14T19:40:58+00:00",
+   "seen": "2026-12-14T19:43:05+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "modders now have vice city stories running inside gta 6",
+   "title": "Modders Now Have Vice City Stories Running Inside GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeVVhanp2cTZVQjFoNU50UENiLTJMZUFwZGJISGZFQ0NaNUZMa2dNcnFJYXp0YUI1TEZsRHBqY3gtRDFjamRmVTQ4T2c3Ti1kZmxkTHRBbHhSbU5IblNCRGJRYmFlZ1lpcnlVeDB6bWEtbVpZb0c2OHN4QjJzRlUtNm5lSDhzdGV6NkNpU3VCdDJhZW8?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-14T19:39:11+00:00",
+   "seen": "2026-12-14T19:43:05+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "who s making nine figures in health care and the hospital scene in gta 6",
+   "title": "Who’s making nine figures in health care, and the hospital scene in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUdMQUxmS3RJemppRUgySkM4ZUlydFdpV1g5WHlWMVpvTlpsa3BDVzVHbVJqeVpkczR3MGc5X3ppOHNrc1Q3eGRvdXJhb3FRRnBCRnRqcDAzTkF5cHBiazctN1NwVVpqclF2MFZTVU83Qy02SDc1UVlGM2N4UHN3VVNZUU44SFV2amtPaWpJQjJ2VkNmRDNjRUQ3RWt5V2NGWlQ1czRGaDMybUJ1aXVibzZaWDcxcW8?oc=5",
+   "outlet": "STAT",
+   "via": "Google News",
+   "published": "2026-12-14T19:39:08+00:00",
+   "seen": "2026-12-14T19:43:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 s mandy on becoming the internet s favorite ex girlfriend i can relate",
    "title": "GTA 6’s Mandy on Becoming the Internet’s Favorite Ex-Girlfriend: ‘I Can Relate’",
@@ -138,6 +174,18 @@
    "seen": "2026-12-14T19:22:59+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "florida man allegedly tried to recreate grand theft auto vi crimes because he was tired of being poor",
+   "title": "Florida Man Allegedly Tried To Recreate 'Grand Theft Auto VI' Crimes Because He Was Tired Of Being Poor",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CcDh4MmNsbXVKVlZvTExWcHUxV0Fmd01IQ1hXUVZzQXpxVTVoVWFralhZWmVBcmhzOXk5bFNPWjNFMXhOVDY5WlR5bHJVaFM3OHRRZjVGbDN2amswcHpBTzRra00zSmQtZDJPRGRMUjVPbnRTSGhzdXR5azhDUQ?oc=5",
+   "outlet": "BroBible",
+   "via": "Google News",
+   "published": "2026-12-14T19:09:54+00:00",
+   "seen": "2026-12-14T19:43:05+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
