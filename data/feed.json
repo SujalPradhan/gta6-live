@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T18:02:29+00:00",
- "started": "2026-12-14T18:02:25+00:00",
+ "updated": "2026-12-14T18:07:31+00:00",
+ "started": "2026-12-14T18:07:28+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-12-14T18:02:26+00:00"
+   "hits": 98,
+   "checked": "2026-12-14T18:07:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-14T18:02:26+00:00"
+   "hits": 38,
+   "checked": "2026-12-14T18:07:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-14T18:02:26+00:00"
+   "checked": "2026-12-14T18:07:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T18:02:27+00:00"
+   "checked": "2026-12-14T18:07:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-14T18:02:27+00:00"
+   "checked": "2026-12-14T18:07:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-14T18:02:27+00:00"
+   "checked": "2026-12-14T18:07:30+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-14T18:02:27+00:00"
+   "checked": "2026-12-14T18:07:30+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-14T18:02:28+00:00"
+   "checked": "2026-12-14T18:07:30+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-14T18:02:28+00:00"
+   "checked": "2026-12-14T18:07:30+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-14T18:02:29+00:00"
+   "checked": "2026-12-14T18:07:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-14T18:02:29+00:00"
+   "checked": "2026-12-14T18:07:31+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-14T18:02:29+00:00"
+   "checked": "2026-12-14T18:07:31+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-14T18:02:29+00:00"
+   "checked": "2026-12-14T18:07:31+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-14T18:02:29+00:00"
+   "checked": "2026-12-14T18:07:31+00:00"
   }
  },
  "items": [
@@ -126,6 +126,18 @@
    "seen": "2026-12-14T18:02:26+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "how to get all 20 retro standout vehicles in gta 6",
+   "title": "How to get all 20 Retro Standout Vehicles in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13ZXQwSnJiM05XZm9wWnlqMmo0aGdGT2k5TlFJa2F1QXJoT0c2RW1kdjVzS0dRWW1qek5fWTlpTENfR2JBc0NhRFVsVXBHaE9EazFOM3Q5cFVuaUNTMVo1NEVWbms3N2F0NGF2cFdBNA?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-14T17:53:50+00:00",
+   "seen": "2026-12-14T18:07:28+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -162,6 +174,18 @@
    "seen": "2026-12-14T17:52:31+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi players got banned on xbox because of an achievement",
+   "title": "GTA VI Players Got Banned on Xbox Because of an Achievement",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVdwZ2FRZ2dhVFZoQ2J5NDlHMmNiZE9tbFFTYjJVaWM0dlNfbzlteURlZmdVOUUwaVhkNHZxa3NRMV9qTGtrTmJReHFIaVotNkJsWDBnSlc1aGFDSHIwZzRyN1haZFNqcG1PcW81TkNjNmFFT2ZIcVR1dXRVMHlMRmptV0hoOE9WcENzMjVPRQ?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-14T17:45:49+00:00",
+   "seen": "2026-12-14T18:07:28+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
