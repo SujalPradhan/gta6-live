@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T11:03:00+00:00",
- "started": "2026-12-15T11:02:56+00:00",
+ "updated": "2026-12-15T11:08:02+00:00",
+ "started": "2026-12-15T11:07:57+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-15T11:02:56+00:00"
+   "checked": "2026-12-15T11:07:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-15T11:02:57+00:00"
+   "hits": 41,
+   "checked": "2026-12-15T11:07:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-15T11:02:57+00:00"
+   "checked": "2026-12-15T11:07:58+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T11:02:57+00:00"
+   "checked": "2026-12-15T11:07:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T11:02:58+00:00"
+   "checked": "2026-12-15T11:07:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 9,
-   "checked": "2026-12-15T11:02:58+00:00"
+   "hits": 10,
+   "checked": "2026-12-15T11:08:01+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-15T11:02:59+00:00"
+   "checked": "2026-12-15T11:08:01+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-15T11:02:59+00:00"
+   "checked": "2026-12-15T11:08:01+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T11:02:59+00:00"
+   "checked": "2026-12-15T11:08:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T11:02:59+00:00"
+   "checked": "2026-12-15T11:08:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T11:02:59+00:00"
+   "checked": "2026-12-15T11:08:02+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T11:03:00+00:00"
+   "checked": "2026-12-15T11:08:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T11:03:00+00:00"
+   "checked": "2026-12-15T11:08:02+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T11:03:00+00:00"
+   "checked": "2026-12-15T11:08:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "final fantasy 7 revelation specs reveal the game needs 250gb or more ssd space 40gb more than even gta 6",
+   "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+   "link": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+   "outlet": "Eurogamer",
+   "via": "Eurogamer",
+   "published": "2026-12-15T11:07:40+00:00",
+   "seen": "2026-12-15T11:08:00+00:00",
+   "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - the final specs have been released. And, like a meteor making contact with the earth",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 belpoint island mystery explained",
    "title": "GTA 6 Belpoint Island mystery explained",
@@ -114,6 +126,30 @@
    "seen": "2026-12-15T10:52:55+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players have found this hilarious and foolproof hack for looting shops using manure",
+   "title": "GTA 6 players have found this hilarious and foolproof hack for looting shops using manure",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa1IzOW9JREpPQ0JDeW9KdmtFUlFkRFlRdUV2eWVuMDVtLUR4YWpIeFBGYk02MG83RUYtSVFMOEtUZkJpTGNvaHNXc2Y5TGtaV1MyaGJBeG11eE1oU3dJRzFZUjFRRHA4RE9HTWMzUDUxNG5oT0V3Z013eUx3WjdpT2ZOUzlvRTVib0VKbVVjOW5PaFptd2laX09SMXg3RElBMTFxeWRaYXZHYjhDVnRLek14cE1ULUd0ZDlV?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-15T10:47:07+00:00",
+   "seen": "2026-12-15T11:07:57+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 boss shares rebellious reason for game s focus on romance as losers complain about it",
+   "title": "GTA 6 boss shares ‘rebellious’ reason for game’s focus on romance, as losers complain about it",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeHlnTTBWT0dHbU95bnFsRU9nNHZPZnhLMFJ5MkZianlLTmczZjcwY2taYkxBb0ZPamhaZmpFeUptSjE0dllRcE9pVlRrY2I3REtueUFXM0pIYlJzaTZFb2lOamYwSU5lRFJYeGZuZW5RQlRsN3ZHSmVrTm9yejdvV3VqcXlLVDBtSXJ1amVqSGxkVlJ6SVUyWi1MQTJBSU5hdUswZW9vRExrTDZZV2xKbC1yOHRDVWN1UWJRTg?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-15T10:46:22+00:00",
+   "seen": "2026-12-15T11:07:57+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -136,6 +172,18 @@
    "via": "Google News",
    "published": "2026-12-15T10:45:00+00:00",
    "seen": "2026-12-15T10:52:54+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "xbox admits to incorrectly banning gta 6 players over explicit in game achievement",
+   "title": "Xbox admits to incorrectly banning GTA 6 players over explicit in-game achievement",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeGV1ZG1EOEVTZEpvV1RBMHNrNHFtUGxBUExFUzNsbUlOb1I5VC04cW1nRVdPZUtIZThxQkE4cXpsNmw5a094S1pLcjJOY0ZlRVlYYTRpVFl1WkxzaFVpbS1mem5hQWVrZzJQX29GemwzRmx2dTBmNEZwaTJGRjBraFlEME1QTWFYOVdxV3Fuam1TM3VaaXZRRXIyWVJMcy03SUs3d3FyYlRwYjVfWElBY21R?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-15T10:44:37+00:00",
+   "seen": "2026-12-15T11:07:57+00:00",
    "summary": "",
    "topic": "Players",
    "record": false
@@ -247,6 +295,18 @@
    "summary": "",
    "topic": "Sales",
    "record": true
+  },
+  {
+   "id": "epic games daniel vogel believes gta vi is a masterpiece that could have been done by ai",
+   "title": "Epic Games' Daniel Vogel believes GTA VI is a masterpiece that could have been done by AI",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWVZ4YVozVmJ4TkJKNkRHNGNhU3F2QmJKZU04TFZmNUhqTXVkajlUb1FIWmtSTTRLTU5PYXZtS1ZucVBFd091cnhfdXRZbHEzWVRoT1dCS3h6cEV3RTVxRWFuell1LVdQa2JHOFBMaGx1ZFlQaG9lSi1PLVFhRzIyQ3c4dk9ESF93R2pCdkJNbXRlUlBlMnpjdmZvZl9TblRBYV92WlM0dlo1bUZnZGJUNnlsVncycnJCM3hNMlBzOE03U2E1NlZuYUgtY3J1ZkIya2lKcQ?oc=5",
+   "outlet": "Instant Gaming News",
+   "via": "Google News",
+   "published": "2026-12-15T09:54:29+00:00",
+   "seen": "2026-12-15T11:07:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 all the radio stations and their playlists the complete list of music in the game",
