@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T19:25:50+00:00",
- "started": "2026-12-15T19:25:47+00:00",
+ "updated": "2026-12-15T19:30:54+00:00",
+ "started": "2026-12-15T19:30:50+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-15T19:25:48+00:00"
+   "checked": "2026-12-15T19:30:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-15T19:25:48+00:00"
+   "hits": 41,
+   "checked": "2026-12-15T19:30:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-15T19:25:49+00:00"
+   "checked": "2026-12-15T19:30:52+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T19:25:49+00:00"
+   "checked": "2026-12-15T19:30:52+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T19:25:49+00:00"
+   "checked": "2026-12-15T19:30:52+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T19:25:49+00:00"
+   "checked": "2026-12-15T19:30:52+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-15T19:25:49+00:00"
+   "checked": "2026-12-15T19:30:52+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-15T19:25:49+00:00"
+   "checked": "2026-12-15T19:30:52+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T19:25:50+00:00"
+   "checked": "2026-12-15T19:30:53+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T19:25:50+00:00"
+   "checked": "2026-12-15T19:30:53+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T19:25:50+00:00"
+   "checked": "2026-12-15T19:30:54+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T19:25:50+00:00"
+   "checked": "2026-12-15T19:30:54+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T19:25:50+00:00"
+   "checked": "2026-12-15T19:30:54+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T19:25:50+00:00"
+   "checked": "2026-12-15T19:30:54+00:00"
   }
  },
  "items": [
+  {
+   "id": "is gta 6 getting story dlc rockstar hasn t announced any but its developers have left the door open",
+   "title": "Is GTA 6 getting story DLC? Rockstar hasn't announced any, but its developers have left the door open",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWM1bzJWZDJZVEZUWG9US09fZTI2U0U4QUszU2hkd2VWcWdjOWQtdW9OTjQ2SU02SGM2cmxTa1ZMb2JhTHlWb2RabWY4c19wS2hBbVR5b0VOZ0NlOThqY3BubWl2bHppQ0dXMF80QlZhZUhwUG9TRWthdlBqaHZuYWFra3psem1GVm5jZUFDc2FyTFZ4dFhUVTVXZ3hVWHExXzlNeGlmVWJpWm8?oc=5",
+   "outlet": "Nacionale",
+   "via": "Google News",
+   "published": "2026-12-15T19:29:51+00:00",
+   "seen": "2026-12-15T19:30:51+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 s forgotten bugatti is rotting in a junkyard just waiting to be saved",
    "title": "GTA 6's Forgotten Bugatti Is Rotting In A Junkyard Just Waiting To Be Saved",
@@ -892,6 +904,18 @@
    "via": "Google News",
    "published": "2026-12-15T15:51:57+00:00",
    "seen": "2026-12-15T15:54:36+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 s crudest achievement is getting xbox players banned",
+   "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYkxpbGhOdUk5alVaNnQ2TkluMTF3STh1UloxNkhGTjVuMG1GWXI4UDNNNHQ4QTExdFczUVc1RmdyWVdSUTRKZGxadlVsdjRkX2ZZcHd5a081QVVSbmRyY05IeGgxcG1xN3dOZkZLSER3Q3RGOVpkUnFZZWNzSXh5aHdISUtWdmE3M3BwV0ZkR3ZiN2tLN3lNT3RFcDI?oc=5",
+   "outlet": "GameSpot",
+   "via": "Google News",
+   "published": "2026-12-15T15:51:57+00:00",
+   "seen": "2026-12-15T19:30:51+00:00",
    "summary": "",
    "topic": "Players",
    "record": false
