@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-15T16:05:09+00:00",
- "started": "2026-12-15T16:04:47+00:00",
+ "updated": "2026-12-15T16:09:52+00:00",
+ "started": "2026-12-15T16:09:48+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-15T16:04:53+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-15T16:09:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-15T16:04:59+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 43,
+   "checked": "2026-12-15T16:09:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-15T16:05:07+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 48,
+   "checked": "2026-12-15T16:09:49+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T16:05:07+00:00"
+   "checked": "2026-12-15T16:09:49+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T16:05:07+00:00"
+   "checked": "2026-12-15T16:09:50+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T16:05:07+00:00"
+   "checked": "2026-12-15T16:09:50+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-15T16:05:08+00:00"
+   "checked": "2026-12-15T16:09:50+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-15T16:05:08+00:00"
+   "checked": "2026-12-15T16:09:50+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T16:05:08+00:00"
+   "checked": "2026-12-15T16:09:51+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T16:05:08+00:00"
+   "checked": "2026-12-15T16:09:51+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T16:05:08+00:00"
+   "checked": "2026-12-15T16:09:52+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T16:05:09+00:00"
+   "checked": "2026-12-15T16:09:52+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T16:05:09+00:00"
+   "checked": "2026-12-15T16:09:52+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T16:05:09+00:00"
+   "checked": "2026-12-15T16:09:52+00:00"
   }
  },
  "items": [
+  {
+   "id": "brock expert says gta vi marks shift for women in games niagara on the lake local",
+   "title": "Brock expert says GTA VI marks shift for women in games - Niagara-on-the-Lake Local",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaUg5MldYSEF3QkRFenRJdTJ2NWk2aUJXdm5sY0xxSkFRVGVmcFZyeHg1TGRLZkxDd1JkbVBKb1ZIUXFnMEs1NEUyNHVYaWNyWjI4bnZFMFZEaU51dENtbms1ODdNYV9JUl82Z0dJNDdxR09JTkswUDUxblVPdDFNMmdjQUl2QndZNUN0MkctX2pBVnU5TUZ1U0RIVExKWjNLRGl3?oc=5",
+   "outlet": "Niagara-on-the-Lake Local",
+   "via": "Google News",
+   "published": "2026-12-15T16:01:53+00:00",
+   "seen": "2026-12-15T16:09:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how to make the most of port gellhorn yard sale in gta 6",
    "title": "How to make the most of Port Gellhorn yard sale in 'GTA 6'",
@@ -160,6 +172,18 @@
    "via": "Eurogamer",
    "published": "2026-12-15T15:43:10+00:00",
    "seen": "2026-12-15T15:44:42+00:00",
+   "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the rockstar employment tribunal when might we hear a verdict what happens next and what could its outcomes mean",
+   "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+   "link": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+   "outlet": "Eurogamer",
+   "via": "Eurogamer",
+   "published": "2026-12-15T15:43:10+00:00",
+   "seen": "2026-12-15T16:09:50+00:00",
    "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
    "topic": "News",
    "record": false
