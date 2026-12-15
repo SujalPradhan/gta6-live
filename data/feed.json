@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T15:24:36+00:00",
- "started": "2026-12-15T15:24:33+00:00",
+ "updated": "2026-12-15T15:29:36+00:00",
+ "started": "2026-12-15T15:29:32+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-15T15:24:34+00:00"
+   "hits": 98,
+   "checked": "2026-12-15T15:29:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-15T15:24:34+00:00"
+   "checked": "2026-12-15T15:29:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 49,
-   "checked": "2026-12-15T15:24:35+00:00"
+   "checked": "2026-12-15T15:29:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T15:24:35+00:00"
+   "checked": "2026-12-15T15:29:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T15:24:35+00:00"
+   "checked": "2026-12-15T15:29:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-15T15:24:35+00:00"
+   "checked": "2026-12-15T15:29:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-15T15:24:35+00:00"
+   "checked": "2026-12-15T15:29:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-15T15:24:35+00:00"
+   "checked": "2026-12-15T15:29:34+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T15:24:36+00:00"
+   "checked": "2026-12-15T15:29:35+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T15:24:36+00:00"
+   "checked": "2026-12-15T15:29:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T15:24:36+00:00"
+   "checked": "2026-12-15T15:29:36+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T15:24:36+00:00"
+   "checked": "2026-12-15T15:29:36+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T15:24:36+00:00"
+   "checked": "2026-12-15T15:29:36+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T15:24:36+00:00"
+   "checked": "2026-12-15T15:29:36+00:00"
   }
  },
  "items": [
@@ -244,6 +244,18 @@
    "via": "Google News",
    "published": "2026-12-15T14:48:38+00:00",
    "seen": "2026-12-15T15:04:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "tim sweeney backs epic coo s controversial claim about ai making gta 6 sized games in months",
+   "title": "Tim Sweeney backs Epic COO's controversial claim about AI making GTA 6-sized games in months",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczNPR3BMLTF0UWpvUGJhamplZ0loWDhyby1Oal9ybzlmWkFnZkg3WE5HT2k3WmMxSHE1NDZlT0J0QlZaUGtHUkhxYlpCaF83Z3V5TnUzYmJTQlQ0MkNRaXdtQy14Z0dQYi16MXZRT3VHREx0SnIzdkppaXA3OW1WSDV3V083cHdWXzhhNTNCbjNwRDFzdlRkNWszZ3pRWHJkaEpVSjhrNURNTi0za3RYdVdJU2RFUVFjRmc?oc=5",
+   "outlet": "Windows Report",
+   "via": "Google News",
+   "published": "2026-12-15T14:38:18+00:00",
+   "seen": "2026-12-15T15:29:32+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1540,6 +1552,18 @@
    "via": "Google News",
    "published": "2026-12-15T07:35:43+00:00",
    "seen": "2026-12-15T07:51:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 releases vintage vice city pack as paid dlc",
+   "title": "GTA 6 Releases Vintage Vice City Pack as Paid DLC",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9COXp0bzZPMnpmTmdCZDRCV2FSLUNnRGdwOWhwbzM3dmNmSXRpTGZlczdORDRWX0RGTGx6UjVGaVlpY0xEUFdGNjZlV0VwUy1pTjJBUmw1LTVudXZsM3FN?oc=5",
+   "outlet": "cwibc.co.id",
+   "via": "Google News",
+   "published": "2026-12-15T07:27:22+00:00",
+   "seen": "2026-12-15T15:29:32+00:00",
    "summary": "",
    "topic": "News",
    "record": false
