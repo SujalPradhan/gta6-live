@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T13:43:57+00:00",
- "started": "2026-12-15T13:43:54+00:00",
+ "updated": "2026-12-15T13:48:59+00:00",
+ "started": "2026-12-15T13:48:55+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-15T13:43:54+00:00"
+   "checked": "2026-12-15T13:48:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-15T13:43:55+00:00"
+   "hits": 43,
+   "checked": "2026-12-15T13:48:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 49,
-   "checked": "2026-12-15T13:43:55+00:00"
+   "checked": "2026-12-15T13:48:57+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T13:43:55+00:00"
+   "checked": "2026-12-15T13:48:57+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T13:43:56+00:00"
+   "checked": "2026-12-15T13:48:57+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-15T13:43:56+00:00"
+   "checked": "2026-12-15T13:48:57+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T13:43:56+00:00"
+   "checked": "2026-12-15T13:48:58+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T13:43:56+00:00"
+   "checked": "2026-12-15T13:48:58+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T13:43:56+00:00"
+   "checked": "2026-12-15T13:48:58+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T13:43:57+00:00"
+   "checked": "2026-12-15T13:48:58+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T13:43:57+00:00"
+   "checked": "2026-12-15T13:48:59+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T13:43:57+00:00"
+   "checked": "2026-12-15T13:48:59+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T13:43:57+00:00"
+   "checked": "2026-12-15T13:48:59+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T13:43:57+00:00"
+   "checked": "2026-12-15T13:48:59+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 ocean floor 13 secrets to find",
+   "title": "GTA 6 Ocean Floor: 13 Secrets to Find",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrVkZ0Mkc1U1YycndwRVdLajVWWFVQUXhiSGxocVJpOGRkNFBXeDlpZGxRREFXaHhld3VneXBjMEE3U1pBcTNuSm5pc0sta1ZCYmdaZERn?oc=5",
+   "outlet": "GameByte",
+   "via": "Google News",
+   "published": "2026-12-15T13:46:35+00:00",
+   "seen": "2026-12-15T13:48:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 twitch viewers fall behind gta 5",
    "title": "GTA 6 Twitch Viewers Fall Behind GTA 5",
@@ -689,6 +701,30 @@
    "published": "2026-12-15T11:07:40+00:00",
    "seen": "2026-12-15T11:08:00+00:00",
    "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - the final specs have been released. And, like a meteor making contact with the earth",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "what is the standard tracker in gta 6",
+   "title": "What Is the Standard Tracker in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NzZzZEpBcnBYRVByY04wSXFwYTR4a0Y1cXFTWDJzYjlCLWRWamNEbzJDb0ZQV1cwSmxia0thclpua1drZGhJdnVxdmx0OWFlcDRHYVJneE1XQQ?oc=5",
+   "outlet": "Nerd's Chalk",
+   "via": "Google News",
+   "published": "2026-12-15T11:00:36+00:00",
+   "seen": "2026-12-15T13:48:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 5 best standout vehicle locations",
+   "title": "GTA 6: 5 Best Standout Vehicle Locations",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EZ3Z6ZE11SzlROVA3S1JYclBVeGZqN0p2OW5aS1lBd25JaHdIdE1VVklfR1JHQk9wTmVGNUxzU2ZlZlAwT3hPc3g0Yk9fSzJxNDBVdFM3OWxuc2FhNURjNWtTaGJDVWNvRXYzUXA5MA?oc=5",
+   "outlet": "HotCars",
+   "via": "Google News",
+   "published": "2026-12-15T11:00:14+00:00",
+   "seen": "2026-12-15T13:48:56+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
