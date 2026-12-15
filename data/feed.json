@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T16:19:48+00:00",
- "started": "2026-12-15T16:19:44+00:00",
+ "updated": "2026-12-15T16:24:57+00:00",
+ "started": "2026-12-15T16:24:53+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-15T16:19:44+00:00"
+   "checked": "2026-12-15T16:24:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-15T16:19:45+00:00"
+   "checked": "2026-12-15T16:24:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 48,
-   "checked": "2026-12-15T16:19:45+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-15T16:24:55+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T16:19:45+00:00"
+   "checked": "2026-12-15T16:24:55+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T16:19:46+00:00"
+   "checked": "2026-12-15T16:24:55+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T16:19:46+00:00"
+   "checked": "2026-12-15T16:24:55+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-15T16:19:46+00:00"
+   "checked": "2026-12-15T16:24:56+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 10,
-   "checked": "2026-12-15T16:19:47+00:00"
+   "hits": 11,
+   "checked": "2026-12-15T16:24:56+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T16:19:47+00:00"
+   "checked": "2026-12-15T16:24:56+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T16:19:47+00:00"
+   "checked": "2026-12-15T16:24:56+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T16:19:48+00:00"
+   "checked": "2026-12-15T16:24:57+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T16:19:48+00:00"
+   "checked": "2026-12-15T16:24:57+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T16:19:48+00:00"
+   "checked": "2026-12-15T16:24:57+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T16:19:48+00:00"
+   "checked": "2026-12-15T16:24:57+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 all burg underwater base locations",
+   "title": "GTA 6 All Burg Underwater Base locations",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mSFNRbUNGZzlUTEloWVhFSzBMeTg3SFZKcWFRTldfNVgwTU5WeTFBaTN3TnQxbkpyQ1FaRUxTUFNzTDRlTTh5NVBwdVhSckdGeDhZdlVvMWUwdmpPdHQycGhUOWtzaXZfYzhvWThlZ19kdzh2?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-15T16:18:50+00:00",
+   "seen": "2026-12-15T16:24:54+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how to whistle in gta 6 explained",
    "title": "How to whistle in GTA 6 explained",
@@ -150,6 +162,18 @@
    "seen": "2026-12-15T15:59:35+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players are reporting video game psychosis a psychologist explains why",
+   "title": "‘GTA 6’ Players Are Reporting ‘Video Game Psychosis’—A Psychologist Explains Why",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN1BGNHNzSHlyNTdQeXJYWUFQWmVlMFdyeWZiYzVpUmlRZU1JZDJlTkpWTmk1SEJGeHZnWnlDVDFWN2o5RlZIR2xrSzU4ZzI4NlVqOTBteXpGb0UzQ3QzdjNoOGpPdE0tLVRkUEw1c1EzZ3VtSGo5Smp5blFVV0ZUQVVhZWNPX2NVbXBHbElOcw?oc=5",
+   "outlet": "Complex",
+   "via": "Google News",
+   "published": "2026-12-15T15:56:49+00:00",
+   "seen": "2026-12-15T16:24:54+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -281,6 +305,18 @@
    "published": "2026-12-15T15:27:13+00:00",
    "seen": "2026-12-15T15:39:31+00:00",
    "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "ex rockstar dev says fan made gta 6 pc ports could speed up official release",
+   "title": "Ex-Rockstar dev says fan made GTA 6 PC ports could speed up official release",
+   "link": "https://www.dexerto.com/gta/ex-rockstar-dev-says-fan-made-gta-6-pc-ports-could-speed-up-official-release-3436910/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-15T15:19:24+00:00",
+   "seen": "2026-12-15T16:24:56+00:00",
+   "summary": "A former Rockstar Games dev says the unofficial PC ports of Grand Theft Auto 6 will “concern” the developers and could speed up the release of the official version.",
    "topic": "News",
    "record": false
   },
