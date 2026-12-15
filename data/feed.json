@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T20:01:07+00:00",
- "started": "2026-12-15T20:01:02+00:00",
+ "updated": "2026-12-15T20:06:06+00:00",
+ "started": "2026-12-15T20:06:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-15T20:01:02+00:00"
+   "checked": "2026-12-15T20:06:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-15T20:01:03+00:00"
+   "checked": "2026-12-15T20:06:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-15T20:01:03+00:00"
+   "hits": 43,
+   "checked": "2026-12-15T20:06:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T20:01:03+00:00"
+   "checked": "2026-12-15T20:06:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T20:01:04+00:00"
+   "checked": "2026-12-15T20:06:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T20:01:04+00:00"
+   "checked": "2026-12-15T20:06:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-15T20:01:05+00:00"
+   "checked": "2026-12-15T20:06:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-15T20:01:05+00:00"
+   "checked": "2026-12-15T20:06:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T20:01:05+00:00"
+   "checked": "2026-12-15T20:06:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T20:01:06+00:00"
+   "checked": "2026-12-15T20:06:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T20:01:06+00:00"
+   "checked": "2026-12-15T20:06:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T20:01:06+00:00"
+   "checked": "2026-12-15T20:06:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-15T20:01:07+00:00"
+   "checked": "2026-12-15T20:06:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T20:01:07+00:00"
+   "checked": "2026-12-15T20:06:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "a grand theft auto vi simulation of a hospital shooting isn t just a game for healthcare workers",
+   "title": "A Grand Theft Auto VI simulation of a hospital shooting isn’t just a game for healthcare workers",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWllUd25zMmYxN1l5c2xQd3BmWFFCSTlhRU5XY3dWUUdOXzhTZE9pMjZXVUNpRy1qUktVaG5KSDladDAzeEZ0YU9yWVpycmxLN3R1bTdOakhJdlBVT0NabE9XcXViYnh2djVNU09GUjBZb0twems0NVB2MkxrNEZ1RDdfNVU0NTNMOWFyamUyYVpoM1k2eEtvT2pXRkF6WXVDbzVFYThBQ2Myc1hBdDJ3MEtkLUtJRi1WQTlsRDJjLWxzNE1IeGF3QTZRWThZaVM4S2R5Y1ln?oc=5",
+   "outlet": "WBEZ Chicago",
+   "via": "Google News",
+   "published": "2026-12-15T20:02:00+00:00",
+   "seen": "2026-12-15T20:06:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi online release date why traders favor 2027",
+   "title": "GTA VI Online Release Date: Why Traders Favor 2027",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX0F0TlNpZ0RCdWtnaDQwcmJBU3ZCZGFITzF0VVRFRzBSUy1fdEVfLTBrS1FBbXV2RW90aFZBc1o0YkJmVEt4MV9FalNWM2JJdGU2TVd5LV9reXhyRGV1ZUNJb1JkZk5YZExtMkM3ZUluUFJBSEF4ckNNdFV5NHpxLVhoZURDM0RTdEFEbHVEVQ?oc=5",
+   "outlet": "Action Network",
+   "via": "Google News",
+   "published": "2026-12-15T20:00:00+00:00",
+   "seen": "2026-12-15T20:06:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 s 70 hour campaign is bloated slow and exhausting",
    "title": "GTA 6’s 70-Hour Campaign Is Bloated, Slow, and Exhausting",
@@ -112,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-15T19:58:27+00:00",
    "seen": "2026-12-15T20:01:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "avenged sevenfold frontman responds after slayer s kerry king reveals he vetoed bands he didn t like for gta 6 radio station",
+   "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNEhSaV82MEE5d1Nab1NtaFJvTTZfQ1Q4TUdLbHlxVXNZMjU2MGExd0l0VWtXZGc5R1U5Tms5MmxhLS1ERmlrZE1FejlrR3lKa0docFBTQTRpMmk4WGQtNktiT19QdzdvTDdjaGlrWlRhQXV0RXFnYl9pc3RCRUpYbG9taUVfalhMQ29XSXc3SGg5WVZ2SWIwcnhvb3ZibFZQQ0xjRXEzUVR6bkNoaGZYSlpwS05kclhwZURwN3k5Q0FVTjZYUU1tU1JMeHBLdHUxa1JpSVEySmJCTkVGZk53U2FXcm4?oc=5",
+   "outlet": "IGN Nordic",
+   "via": "Google News",
+   "published": "2026-12-15T19:58:08+00:00",
+   "seen": "2026-12-15T20:06:03+00:00",
    "summary": "",
    "topic": "News",
    "record": false
