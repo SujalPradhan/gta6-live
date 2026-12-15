@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T13:54:00+00:00",
- "started": "2026-12-15T13:53:56+00:00",
+ "updated": "2026-12-15T13:59:03+00:00",
+ "started": "2026-12-15T13:58:58+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-15T13:53:57+00:00"
+   "checked": "2026-12-15T13:58:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-12-15T13:53:57+00:00"
+   "checked": "2026-12-15T13:58:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-15T13:53:57+00:00"
+   "hits": 48,
+   "checked": "2026-12-15T13:59:00+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T13:53:58+00:00"
+   "checked": "2026-12-15T13:59:00+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T13:53:58+00:00"
+   "checked": "2026-12-15T13:59:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-15T13:53:58+00:00"
+   "checked": "2026-12-15T13:59:00+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T13:53:59+00:00"
+   "checked": "2026-12-15T13:59:01+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T13:53:59+00:00"
+   "checked": "2026-12-15T13:59:01+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T13:53:59+00:00"
+   "checked": "2026-12-15T13:59:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T13:53:59+00:00"
+   "checked": "2026-12-15T13:59:02+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T13:54:00+00:00"
+   "checked": "2026-12-15T13:59:02+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T13:54:00+00:00"
+   "checked": "2026-12-15T13:59:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T13:54:00+00:00"
+   "checked": "2026-12-15T13:59:03+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T13:54:00+00:00"
+   "checked": "2026-12-15T13:59:03+00:00"
   }
  },
  "items": [
+  {
+   "id": "gameriot hit with limited ads on gta 6",
+   "title": "GameRiot Hit With Limited Ads on GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DLXBoMUlHVGEtem04bmRXd2FUUVAwOHNlcG9KTXhaSk1SQktpSF9QUWxKNVNZYnpjdUU3R21rMXpTTndCT1JMWnhQNVo1R3Vkc2RpMU1zZ3RvOWRtNTN4VzZocWVUMW9LV3RpQg?oc=5",
+   "outlet": "GameByte",
+   "via": "Google News",
+   "published": "2026-12-15T13:56:55+00:00",
+   "seen": "2026-12-15T13:58:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "epic games coo blasted after claiming ai could build a gta vi scale game in a few months says he plans to hone the fun of award winning game",
+   "title": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’ — says he plans to ‘hone the fun’ of award-winning game using AI agents and hardware",
+   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQcngyX04yUUpHd1NfWXBQLUFhSDRyTEI3MG5TRjlJN0M4cXdkWGg0b1BKZ2xjYms2XzRBRWx0UUNWNXJFV2daZmVHTlY4dHhUc1Y3QmNVVzkzTkhtc2ZQdHVlVjgwWU5jR3k0bWVrdS14VGptRDlsR2lDUm40aWNuWmI0Y2w1SUtFb2xTQk1oQS1uMDUwT2F4SlVBTkdfSk5MTVUyeDVocjJ6UDJMUk1abVMxUGhDQUN3S3FMWmE0aElLMTNpSExKRjNnTU1WXzRtb0Q0ajZGcGVtRk45NHJ4UHhYRTVJXzV0MU9QcmVTQWxDb3pQRmNKX2tkQUZYa282TWlnU2tpVW14WVdmQmhwZFNKb1JKYzI2Y2VCaEtOcWhENmh0QnJmbDluOHdCQy0xWG5EUHhCOTdVNC16UERVckd3dkVxRFkyRXdWYjNscGRMQzhERGM4?oc=5",
+   "outlet": "Tom's Hardware",
+   "via": "Google News",
+   "published": "2026-12-15T13:54:37+00:00",
+   "seen": "2026-12-15T13:58:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s overlooked item is great for professional robberies",
+   "title": "GTA 6's Overlooked Item Is Great for Professional Robberies",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdFJIS3IyeVAxX3ZCQjFZVkdnNjVNZmNzcVdvenVoT0dXcmp0OFk2UmhXVjlhdjlqVGdTbW1idTI1QzVCSWxmY3hhdGN5SnJmME91cVJuek01VG1xU0poaTRudk9JZHBJX1BObjN2YXdGZloxWDIwQmxoR0xKdUVySEJ6bEpxZ3M0cjk2Tmgtck5Ca3JMYmNN?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-15T13:53:35+00:00",
+   "seen": "2026-12-15T13:58:59+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "gta 6 ocean floor 13 secrets to find",
    "title": "GTA 6 Ocean Floor: 13 Secrets to Find",
@@ -150,6 +186,18 @@
    "seen": "2026-12-15T13:33:57+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 achievement ban returns on xbox as players face suspensions again",
+   "title": "GTA 6 Achievement Ban Returns on Xbox as Players Face Suspensions Again",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oX3NTRnktOFFWb095Zm1iaDNBSHhnM0psLU9mX2J0RWczdUpWNVZ4YVg3NloyaG8tNUpoUU9sY0J1VmhZWHFzSjNjMlBzNVRxWXlrNW9iZDdnc216S2t3WndsbXpYYWh40gFuQVVfeXFMT3lsWkpvdlpKRTRYdXVxbmszWWZLdUZ2al9kOXJEYlp3ZUtsaFdVQWh4WWRsQkoyUWszUlEwVks4R2NMeW8zYzg5ejVjY0c2Rl9oQ3k5YmJOYVNxUUNRZmNNNHFudVktc044aVJBNEE?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-12-15T13:28:25+00:00",
+   "seen": "2026-12-15T13:58:59+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
