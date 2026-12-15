@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-15T23:07:19+00:00",
- "started": "2026-12-15T23:06:52+00:00",
+ "updated": "2026-12-15T23:12:03+00:00",
+ "started": "2026-12-15T23:11:59+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-15T23:07:01+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-15T23:12:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-15T23:07:08+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 39,
+   "checked": "2026-12-15T23:12:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-15T23:07:17+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 44,
+   "checked": "2026-12-15T23:12:01+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T23:07:17+00:00"
+   "checked": "2026-12-15T23:12:01+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T23:07:17+00:00"
+   "checked": "2026-12-15T23:12:01+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T23:07:18+00:00"
+   "checked": "2026-12-15T23:12:01+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-15T23:07:18+00:00"
+   "checked": "2026-12-15T23:12:02+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-15T23:07:18+00:00"
+   "checked": "2026-12-15T23:12:02+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T23:07:18+00:00"
+   "checked": "2026-12-15T23:12:02+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T23:07:19+00:00"
+   "checked": "2026-12-15T23:12:02+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T23:07:19+00:00"
+   "checked": "2026-12-15T23:12:03+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T23:07:19+00:00"
+   "checked": "2026-12-15T23:12:03+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-15T23:07:19+00:00"
+   "checked": "2026-12-15T23:12:03+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T23:07:19+00:00"
+   "checked": "2026-12-15T23:12:03+00:00"
   }
  },
  "items": [
+  {
+   "id": "epic games ceo thinks ai could build a gta 6 sized game within months",
+   "title": "Epic Games CEO Thinks AI Could Build a GTA 6-Sized Game Within Months",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFc3MFFOeEcwSW9IZV9Ld3RqWWxMVW90bW5ncUxGcUY5ekZEVXVJSENsVDN3ekZYTVpGMWU2ZEhZbjFYcm00RUJRYlBoMkdBTUxURHpzcWJ5bXNta29iZU1XcGEwSHhfRHlReFU1UXhMcmF0U0FBNDBzT1UzSEJwb1FvS1VxOTh1TldYYlZkd213M3JFVVJmMFd1VVFERW10WWdWNzFTZ9IBrAFBVV95cUxOaGh1NXdwZUhlMFNycHdnQU5SdHVGSVppSFhsVW0wTk5UZkpBS1ctZnZQWXctNVpBb3V6ejRZMUlNSUR3WENSb3F5UlVJQkxLVlVVcVRBSGxiWTZ2dUVoeTF1ZC1ScTA2VnVuZEtBYTZ4bEtKa0t5eHlBeEloei1OYkVpV01hM0FIZHF5TW12SWVKODMzSTRrbUxaZkJzczdkeUNGdGNPUC12ZVF1?oc=5",
+   "outlet": "TechPowerUp",
+   "via": "Google News",
+   "published": "2026-12-15T22:59:22+00:00",
+   "seen": "2026-12-15T23:12:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 players can t stop hunting down one npc and it s easy to see why",
    "title": "GTA 6 Players Can't Stop Hunting Down One NPC, and It's Easy to See Why",
@@ -114,6 +126,18 @@
    "seen": "2026-12-15T22:26:43+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "epic games exec says ai could make a game like gta vi in just a few months",
+   "title": "Epic Games exec says AI could make a game like GTA VI in just a few months",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHh0b0libUJUVGdCc2dzUjBmUFNnaGdVX3hSclhsYlZKWl9BVmt0U3N5SlRrMmg5bDZxWXZVQzZwcUFpUGMtanRlNWZ6YXBNeUQ5N0lZQmpuZmw2RUR3bTN5bDhnOTMwd29HWjI3ODBMOFZpRC1BOVVrNXFoNjNyc1FQWEs?oc=5",
+   "outlet": "MobileSyrup",
+   "via": "Google News",
+   "published": "2026-12-15T22:15:50+00:00",
+   "seen": "2026-12-15T23:12:00+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
