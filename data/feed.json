@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T17:05:10+00:00",
- "started": "2026-12-15T17:05:05+00:00",
+ "updated": "2026-12-15T17:10:08+00:00",
+ "started": "2026-12-15T17:10:00+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-15T17:05:05+00:00"
+   "checked": "2026-12-15T17:10:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-15T17:05:06+00:00"
+   "checked": "2026-12-15T17:10:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-15T17:05:06+00:00"
+   "hits": 46,
+   "checked": "2026-12-15T17:10:01+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T17:05:07+00:00"
+   "checked": "2026-12-15T17:10:01+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T17:05:07+00:00"
+   "checked": "2026-12-15T17:10:02+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T17:05:07+00:00"
+   "checked": "2026-12-15T17:10:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T17:05:08+00:00"
+   "checked": "2026-12-15T17:10:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-15T17:05:08+00:00"
+   "checked": "2026-12-15T17:10:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T17:05:09+00:00"
+   "checked": "2026-12-15T17:10:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T17:05:09+00:00"
+   "checked": "2026-12-15T17:10:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T17:05:10+00:00"
+   "checked": "2026-12-15T17:10:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T17:05:10+00:00"
+   "checked": "2026-12-15T17:10:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T17:05:10+00:00"
+   "checked": "2026-12-15T17:10:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T17:05:10+00:00"
+   "checked": "2026-12-15T17:10:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 team had to ensure npc encounters wouldn t be as jarring as in red dead redemption 2",
+   "title": "GTA 6 Team Had to Ensure NPC Encounters Wouldn’t be as “Jarring” as in Red Dead Redemption 2",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2twWFZaSGhSUEU5ZHhIMXFmQVpOLW82MXBMSjZiSF9IU3gyemRvbDVsRWZBQTFjTFd1V1dhNVJyNTdIaDZ6WWRieEo1V0dmTXdZTG1jLVM0OFJtdHMtN2ZpejNoTmhXbzNMOGlaWG44NHYwMkVaZFI4UkRRMktMdHA3eWVPUHJpcGw5Z3lma3R6UjBIdDF5ZERvUDEtZFp5MWNQRDBYVU85MUoxR1BTRUZn?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-15T17:08:22+00:00",
+   "seen": "2026-12-15T17:10:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "best early locations for easy cash in gta 6 fast money making explained",
+   "title": "Best Early Locations For Easy Cash in GTA 6—Fast Money-Making, Explained",
+   "link": "https://insider-gaming.com/gta-6-early-game-locations-make-money/",
+   "outlet": "Insider Gaming",
+   "via": "Insider Gaming",
+   "published": "2026-12-15T17:04:03+00:00",
+   "seen": "2026-12-15T17:10:04+00:00",
+   "summary": "In GTA 6, there are a few easy-to-access locations you'll want to take advantage of early to make a good stack of cash. The post Best Early Locations For Easy Cash in GTA 6—Fast Money-Making, Explained appeared first on Insider Gaming .",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 actor reveals extraordinary four year gap between filming two consecutive scenes",
    "title": "GTA 6 actor reveals extraordinary FOUR-YEAR gap between filming two consecutive scenes",
@@ -112,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-15T17:03:26+00:00",
    "seen": "2026-12-15T17:05:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "5 hidden gta 6 gameplay tips the game never tells you",
+   "title": "5 Hidden GTA 6 Gameplay Tips The Game Never Tells You",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xcnZKYU91VmVfSDF5OE9jSER4bl80b2RmMi1EcG15dUpnR3V6aGdXdHR4MHh2QkR6SEtkdXN3aUgtUk1NanJTZ29NLUJLZW1NUlVidFppRlVHbjlINEtsZ2RwNEkwQQ?oc=5",
+   "outlet": "SVG",
+   "via": "Google News",
+   "published": "2026-12-15T17:00:00+00:00",
+   "seen": "2026-12-15T17:10:00+00:00",
    "summary": "",
    "topic": "News",
    "record": false
