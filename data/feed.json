@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T20:16:16+00:00",
- "started": "2026-12-15T20:16:12+00:00",
+ "updated": "2026-12-15T20:21:18+00:00",
+ "started": "2026-12-15T20:21:14+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-15T20:16:13+00:00"
+   "checked": "2026-12-15T20:21:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-15T20:16:13+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 41,
+   "checked": "2026-12-15T20:21:15+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-15T20:16:14+00:00"
+   "checked": "2026-12-15T20:21:16+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T20:16:14+00:00"
+   "checked": "2026-12-15T20:21:16+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T20:16:14+00:00"
+   "checked": "2026-12-15T20:21:16+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T20:16:14+00:00"
+   "checked": "2026-12-15T20:21:16+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-15T20:16:15+00:00"
+   "checked": "2026-12-15T20:21:16+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-15T20:16:15+00:00"
+   "checked": "2026-12-15T20:21:17+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T20:16:15+00:00"
+   "checked": "2026-12-15T20:21:17+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T20:16:15+00:00"
+   "checked": "2026-12-15T20:21:17+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T20:16:16+00:00"
+   "checked": "2026-12-15T20:21:17+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T20:16:16+00:00"
+   "checked": "2026-12-15T20:21:17+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-15T20:16:16+00:00"
+   "checked": "2026-12-15T20:21:17+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T20:16:16+00:00"
+   "checked": "2026-12-15T20:21:18+00:00"
   }
  },
  "items": [
@@ -117,6 +117,18 @@
    "record": false
   },
   {
+   "id": "5 things gta 5 does better than gta 6",
+   "title": "5 Things GTA 5 Does Better Than GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaa2VILW5kZk12WGdNMDdCekpJSHR1OU5pMmFDcWFLN0NBVmJTVDhxaVc2UzlTWHdQZXlEQ2ttaGZua081d2Y0c1FBVDdBcV9lSUdKUzhrWTg1M1RJU2Y2OXEyMDAtMjR5NjZV?oc=5",
+   "outlet": "FandomWire",
+   "via": "Google News",
+   "published": "2026-12-15T20:06:22+00:00",
+   "seen": "2026-12-15T20:21:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "a grand theft auto vi simulation of a hospital shooting isn t just a game for healthcare workers",
    "title": "A Grand Theft Auto VI simulation of a hospital shooting isn’t just a game for healthcare workers",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWllUd25zMmYxN1l5c2xQd3BmWFFCSTlhRU5XY3dWUUdOXzhTZE9pMjZXVUNpRy1qUktVaG5KSDladDAzeEZ0YU9yWVpycmxLN3R1bTdOakhJdlBVT0NabE9XcXViYnh2djVNU09GUjBZb0twems0NVB2MkxrNEZ1RDdfNVU0NTNMOWFyamUyYVpoM1k2eEtvT2pXRkF6WXVDbzVFYThBQ2Myc1hBdDJ3MEtkLUtJRi1WQTlsRDJjLWxzNE1IeGF3QTZRWThZaVM4S2R5Y1ln?oc=5",
@@ -124,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-15T20:02:00+00:00",
    "seen": "2026-12-15T20:06:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 all los santos corkers collectible card locations",
+   "title": "GTA 6 - All Los Santos Corkers Collectible Card Locations",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYVhzZmRwQVNhSFdIQVI5RFA2REs4RVFsSzVJX0haMDdUVFV4OVp3TEtLeU55NWdMQ1oybjhHdkM1Q0ZVSVBvT0JUOEtYMGY4YVJ2UGt6OTFFaTRzT0RWYXYyanBiOTRfM3hMb3JnYS1UMWtpdWVMaVZEdzlKc005RlpLZjVSY3U0MGlzWGVIcEZEZ1FxelhzQ2x0al9vU29lQjVXVmlNSnN2aXlpMjJPTkd0cG5rb3pMNmc?oc=5",
+   "outlet": "Xbox Achievements",
+   "via": "Google News",
+   "published": "2026-12-15T20:00:48+00:00",
+   "seen": "2026-12-15T20:21:15+00:00",
    "summary": "",
    "topic": "News",
    "record": false
