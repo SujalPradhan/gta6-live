@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T12:18:33+00:00",
- "started": "2026-12-15T12:18:29+00:00",
+ "updated": "2026-12-15T12:23:32+00:00",
+ "started": "2026-12-15T12:23:29+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-15T12:18:29+00:00"
+   "checked": "2026-12-15T12:23:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-12-15T12:18:30+00:00"
+   "checked": "2026-12-15T12:23:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-15T12:18:30+00:00"
+   "checked": "2026-12-15T12:23:30+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T12:18:30+00:00"
+   "checked": "2026-12-15T12:23:31+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T12:18:31+00:00"
+   "checked": "2026-12-15T12:23:31+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-15T12:18:31+00:00"
+   "checked": "2026-12-15T12:23:31+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T12:18:32+00:00"
+   "checked": "2026-12-15T12:23:31+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-15T12:18:32+00:00"
+   "checked": "2026-12-15T12:23:31+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T12:18:32+00:00"
+   "checked": "2026-12-15T12:23:32+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T12:18:32+00:00"
+   "checked": "2026-12-15T12:23:32+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T12:18:33+00:00"
+   "checked": "2026-12-15T12:23:32+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T12:18:33+00:00"
+   "checked": "2026-12-15T12:23:32+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-15T12:18:33+00:00"
+   "checked": "2026-12-15T12:23:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T12:18:33+00:00"
+   "checked": "2026-12-15T12:23:32+00:00"
   }
  },
  "items": [
@@ -177,6 +177,18 @@
    "record": false
   },
   {
+   "id": "gta 6 strangers and freaks side missions",
+   "title": "GTA 6 Strangers and Freaks Side Missions",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oTDNIeXR3bGhuaGxYUGJoU3N0UVZ6ZXFNaDhMWHQ2MDctdF9uTU12Q3NUNzNGRVEyaDdVTDNCTmhKa3d3WkpBTXhHUnpyVjJRcmRmNjhUZi1JV2F1T3BVY3FTU25tczVhWGRTadIBckFVX3lxTE1Dd0k1VU1TX0ZzWGswVjVtUFRLbmMwSjBIM1dkVzVGVE1Nc1ItdjhIWk1NbXhidGR0OEtMVUd6c1JmeV9BWnZDNFJXRGYzMDV2cFczbkpzS00wNkRTVXZWS3RlcDRYcHpxWllVc3JUNFV4Zw?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-12-15T12:03:00+00:00",
+   "seen": "2026-12-15T12:23:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "the wines of gta 6 p trus champagne a vice city wine searcher",
    "title": "The Wines of GTA 6: Pétrus, Champagne a Vice City - Wine-Searcher",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDdOYWRYbi03bXl0aURaNGpRQ1l3czF4QndwcG8xVDZ6NmVqdlRuNjBQV0RhckJPd3VQT1RZb0tQMlFJVTFHallBYld4Tkk5MHhEN1NNSWhBbVVFTjVpSzZFcmVyMTBvbTdXYzBJN3N4aUFWd3pIQTBHRVYtZlJHSHA5Q0hhb3p4NDVuenhIcTE?oc=5",
@@ -225,6 +237,30 @@
    "record": false
   },
   {
+   "id": "how to get tsunami zorrusso in gta 6 rare street racer supercar",
+   "title": "How to get Tsunami Zorrusso in GTA 6 (rare street racer supercar)",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVlwWmJKRHRzMnFGZHk0OHBHb0ZHbEpzRDUxbFVEVlI0Wk9GOGVsd1JTbnlaZmRlUzFqUlpKcjlUTFpKOHZJbkptWFVReWpKS2Z1b05LenFZazZVdVhqSUkzczdQVEk4dGlFR0RITmhBa3RnU2JDQVVGTnQzSU5IQV9JRWx6YzVZR0E2cXEyZDJSX0hqbGljSg?oc=5",
+   "outlet": "Sportskeeda",
+   "via": "Google News",
+   "published": "2026-12-15T11:39:00+00:00",
+   "seen": "2026-12-15T12:23:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the series s profile in gta vi on vodka 0 7 3 turned out to be 24 faster than the series x on radeon rx 9070 xt",
+   "title": "The Series S profile in GTA VI on VODKA 0.7.3 turned out to be 24% faster than the Series X on Radeon RX 9070 XT",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOFF5R3pvWklqc1BNWVctQlRhN1BaUEFnWUNEaGRMU1RXZFhjUktLME95YzN3WktGRHdMdDVKQjEwVXJOcl9uU2tscEhZUnJBX1ViYnFIVE5oSXduakxjZ1VVQlF4WU1mcGxhTlUwckZpLVNjRl9tZGRPOXotYWlQMFFXZXhvQVYtZ2lrX3lObjFHMUtIakFQZE1NWFd1ZmZpUFFHWElLWm45SXFITjJ1SlhBU28wU3lxVGpEMmdhZ3BiSDJn?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-15T11:35:48+00:00",
+   "seen": "2026-12-15T12:23:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "microsoft reverses xbox account bans triggered by profane gta vi achievement social posts",
    "title": "Microsoft Reverses Xbox Account Bans Triggered by Profane 'GTA VI' Achievement Social Posts",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTWl1V2d1M1c1OE1iQkpPN0duVW95RnZUNGE2dVk0dEZGR2pvdmRCT0otX05DZWdoUDBTUUVCLUloZmpMNW5xOUtJOV9lZmh2WGpLYmxKYWJyYkgxUUlWYWNNblcwUG1Td0Y1ZFdtU0RfQTFpWUlGQ1ZfRmZUV1lwblFrbGNHTWlPTjc3VTVqOExpMFcwRlFwQjZYU2RtaHI1M3B4NjNib29rTWtBYzVOWUZwbjNmOHl3Y1h2WC01YlZoVkdHNHo1UEt3?oc=5",
@@ -232,6 +268,18 @@
    "via": "Google News",
    "published": "2026-12-15T11:33:48+00:00",
    "seen": "2026-12-15T11:38:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "tired of being poor florida man arrested after allegedly recreating gta 6 crimes",
+   "title": "'Tired of Being Poor': Florida Man Arrested After Allegedly Recreating GTA 6 Crimes",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZi1ONkNSTVN5X0o5d1k4SnhxNkh6ZnJpLWVzaDlvdUdHSzdPQzAzcm1mUS1MNWtscVNrV2s5VEFaVjlKV0ZneTVscjNpSnFFemVuS3FzTWNfMEFTdXZkVGtlVEpwZ29BVmxUZ3MtSmZVZ0pyS0ZMT3ExTkExWll1ZXFBRUQ?oc=5",
+   "outlet": "International Business Times UK",
+   "via": "Google News",
+   "published": "2026-12-15T11:30:31+00:00",
+   "seen": "2026-12-15T12:23:30+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -245,6 +293,18 @@
    "published": "2026-12-15T11:28:50+00:00",
    "seen": "2026-12-15T11:33:09+00:00",
    "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 officially mocks gta 5 s most hated mission in the most hilarious way",
+   "title": "GTA 6 Officially Mocks GTA 5’s Most Hated Mission in the Most Hilarious Way",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1QW9vM2lCNFRjN21VdDMzT0xvNDJ1SGVGM3k1TktpWHZJVzdwd0FDdkUycjZfa3c1VS1vYmpITFQ2cjdkTkZ6RmNfVnNIWFV1a1U4RzNrbEJEamJqRzhwSDM1bFp2RjItQldndjlhU3pHZ1YwZHc?oc=5",
+   "outlet": "FandomWire",
+   "via": "Google News",
+   "published": "2026-12-15T11:26:04+00:00",
+   "seen": "2026-12-15T12:23:30+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
