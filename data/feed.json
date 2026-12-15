@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T21:21:27+00:00",
- "started": "2026-12-15T21:21:23+00:00",
+ "updated": "2026-12-15T21:26:27+00:00",
+ "started": "2026-12-15T21:26:23+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-15T21:21:24+00:00"
+   "hits": 100,
+   "checked": "2026-12-15T21:26:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-15T21:21:24+00:00"
+   "checked": "2026-12-15T21:26:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-15T21:21:25+00:00"
+   "hits": 46,
+   "checked": "2026-12-15T21:26:25+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T21:21:25+00:00"
+   "checked": "2026-12-15T21:26:25+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T21:21:25+00:00"
+   "checked": "2026-12-15T21:26:25+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T21:21:25+00:00"
+   "checked": "2026-12-15T21:26:25+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-15T21:21:26+00:00"
+   "checked": "2026-12-15T21:26:25+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-15T21:21:26+00:00"
+   "checked": "2026-12-15T21:26:26+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T21:21:26+00:00"
+   "checked": "2026-12-15T21:26:26+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T21:21:26+00:00"
+   "checked": "2026-12-15T21:26:26+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T21:21:27+00:00"
+   "checked": "2026-12-15T21:26:26+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T21:21:27+00:00"
+   "checked": "2026-12-15T21:26:26+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-15T21:21:27+00:00"
+   "checked": "2026-12-15T21:26:27+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T21:21:27+00:00"
+   "checked": "2026-12-15T21:26:27+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 a billion dollar triumph in a gaming industry under threat oped",
+   "title": "GTA 6: A Billion-Dollar Triumph In A Gaming Industry Under Threat – OpEd",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2I1eXI4U1VMZWhkb3RuTFIxd2trOC0tS3AtSXJ5UmpHdWU0MGtwYUtiX2VXd3dyY0dIUk1rM1I0WXptNnczMjRndl9BRGNMZkJtWE5uUGxyNTJRcW9kSlNDd3FKc2FhUkJEZGZDamJib1VxWnFtQ2ZJU0RpS1BIR2RianJhcXB4VFdobUV4a01CeWdHelJUVXFYSVMxUHJ6V0xyVVJYUGZjY0lBeVE?oc=5",
+   "outlet": "Eurasia Review",
+   "via": "Google News",
+   "published": "2026-12-15T21:23:27+00:00",
+   "seen": "2026-12-15T21:26:24+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "rutgers theater grads did voice acting in gta 6",
+   "title": "Rutgers Theater Grads Did Voice, Acting In GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUjNOSEt5WGc1X0sxQUE0V1lfX1B6M0FFeTRnRlNiTS1DNmFDNkNuVE81Vy1ienFIckViQU9rZWdURjNWSlFkbjBkT1NRdDU0N0k4R29ibmo1ZjJFeTB5TldINEdVa3JWcUFfOUVvcDFVdlJ4T1NvQlNEYWExc1hKVExWcE4tUEo4ajB3ZnRyRdIBpAFBVV95cUxQSXc3bnQ4ZG1scktGcVotTTFYb3NvdVptLVZqSlBpOE5KeFJUblRmbkNpM3k4Y3dHRF9UQzhLeUpELWczX0tJcHppb0tjbG1fTDhVTHJCT3ZJNWdIQUxPTnAydFRqTkpPSEVmcGV4MlNYZW9YOTFXNUhRTDZCRFozS0R6YnI0LXBTMkxDZEpCRUlseFdlWmxVZm9FTEdaUlJnVVhCSA?oc=5",
+   "outlet": "Patch",
+   "via": "Google News",
+   "published": "2026-12-15T21:21:52+00:00",
+   "seen": "2026-12-15T21:26:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how to get the best ending in gta 6 no spoilers guide",
    "title": "How to Get the Best Ending in GTA 6 (No Spoilers Guide)",
