@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T19:41:02+00:00",
- "started": "2026-12-15T19:40:58+00:00",
+ "updated": "2026-12-15T19:46:02+00:00",
+ "started": "2026-12-15T19:45:58+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-15T19:40:59+00:00"
+   "hits": 99,
+   "checked": "2026-12-15T19:45:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-15T19:40:59+00:00"
+   "hits": 41,
+   "checked": "2026-12-15T19:45:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-15T19:40:59+00:00"
+   "checked": "2026-12-15T19:45:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T19:41:00+00:00"
+   "checked": "2026-12-15T19:45:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T19:41:00+00:00"
+   "checked": "2026-12-15T19:46:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T19:41:00+00:00"
+   "checked": "2026-12-15T19:46:00+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-15T19:41:01+00:00"
+   "checked": "2026-12-15T19:46:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-15T19:41:01+00:00"
+   "checked": "2026-12-15T19:46:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T19:41:01+00:00"
+   "checked": "2026-12-15T19:46:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T19:41:01+00:00"
+   "checked": "2026-12-15T19:46:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T19:41:02+00:00"
+   "checked": "2026-12-15T19:46:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T19:41:02+00:00"
+   "checked": "2026-12-15T19:46:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-15T19:41:02+00:00"
+   "hits": 4,
+   "checked": "2026-12-15T19:46:02+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T19:41:02+00:00"
+   "checked": "2026-12-15T19:46:02+00:00"
   }
  },
  "items": [
@@ -196,6 +196,18 @@
    "via": "Google News",
    "published": "2026-12-15T18:54:23+00:00",
    "seen": "2026-12-15T19:25:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "omg just like the game breakout gta vi star recreates mandy s iconic look in viral instagram video",
+   "title": "“OMG, Just Like The Game” – Breakout ‘GTA VI’ Star Recreates Mandy’s Iconic Look in Viral Instagram Video",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU2VWcEdQRGRJX1ZyeUJBQ1gzNXJlenZMY3VLMjBCNXg5TWd3MTRGdEpCOTB5eWRfR3VWbGttZ2dhY0J1WjBkajZFcmc0Z1Z2ZWVpY0RJemNLR2Z4Rzd4b3JxTC1MLUNKSzlmSjNGR0NZb3hfWlpXZEJGb3VxOVhnX2FMNXNkQ19wZTZDVExnNHcwUWdybHI1Nkg4TDQwRWNINzYtLTlGa2JtY0otN3dKSXFHSmQ5SHpNRVlzT2xXQkRQQ01LNnUycE9xMjJzNjRTak03ZU9SYWFVSXF6cUdrWGM5Z0k3ZGI4YmpNaTZfdE5RSHJEdUoxUg?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2026-12-15T18:47:59+00:00",
+   "seen": "2026-12-15T19:45:58+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -388,6 +400,18 @@
    "via": "Google News",
    "published": "2026-12-15T18:07:08+00:00",
    "seen": "2026-12-15T18:45:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 raymond actor hopes he comes back in dlc",
+   "title": "GTA 6 Raymond Actor Hopes He Comes Back In Dlc",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSbW52OWhzUktaXzZsZ3MzV0I2cFRwN09rLWRDbnFBWFNMb2ZkVnlwNjZOdFB0R1BzbTNhZUZwamRpbm9oQUJzR1pxZmVRdnlJZkNVWE5MZDRGZlB6SjI3NnluMTZfQVk?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-15T18:06:23+00:00",
+   "seen": "2026-12-15T19:45:58+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1398,6 +1422,18 @@
    "seen": "2026-12-15T15:14:21+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why did take two stock fall so hard on monday",
+   "title": "Why Did Take-Two Stock Fall So Hard On Monday?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMGxQMUYxZ2pjc3pUcWVJWjhXOXY0MmgxT2txaFVNUTN0OVlnOWRzaTJBZFM2TnNobDhRbUZ1N2VibFVUWkVITlhjcFp0T0hBZV9oMHhiMVVBdy1fUUd1bnlsMG1lRVVreTlURjFISEc5SnZlaFVtcUNWMzJCS3hray1iVHRqQXplMUJVTU9DeU0?oc=5",
+   "outlet": "Yahoo Finance",
+   "via": "Google News",
+   "published": "2026-12-15T14:07:11+00:00",
+   "seen": "2026-12-15T19:45:59+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
