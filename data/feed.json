@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T20:36:14+00:00",
- "started": "2026-12-15T20:36:09+00:00",
+ "updated": "2026-12-15T20:41:17+00:00",
+ "started": "2026-12-15T20:41:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-15T20:36:10+00:00"
+   "checked": "2026-12-15T20:41:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-15T20:36:10+00:00"
+   "hits": 40,
+   "checked": "2026-12-15T20:41:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-15T20:36:10+00:00"
+   "hits": 46,
+   "checked": "2026-12-15T20:41:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-15T20:36:11+00:00"
+   "checked": "2026-12-15T20:41:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-15T20:36:11+00:00"
+   "checked": "2026-12-15T20:41:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-15T20:36:11+00:00"
+   "checked": "2026-12-15T20:41:14+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-15T20:36:12+00:00"
+   "checked": "2026-12-15T20:41:15+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-15T20:36:12+00:00"
+   "checked": "2026-12-15T20:41:15+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-15T20:36:12+00:00"
+   "checked": "2026-12-15T20:41:15+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T20:36:13+00:00"
+   "checked": "2026-12-15T20:41:16+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-15T20:36:13+00:00"
+   "checked": "2026-12-15T20:41:16+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-15T20:36:13+00:00"
+   "checked": "2026-12-15T20:41:16+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-15T20:36:13+00:00"
+   "checked": "2026-12-15T20:41:16+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-15T20:36:14+00:00"
+   "checked": "2026-12-15T20:41:17+00:00"
   }
  },
  "items": [
@@ -148,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-15T20:06:22+00:00",
    "seen": "2026-12-15T20:21:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 online release date here s what rockstar has actually said",
+   "title": "GTA 6 online release date: Here's what Rockstar has actually said",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRVM1LUxlWE5LZ1ZPdHhwci1GN1BPLU04aGlNak1semlWRU9PdUxVTzZLaTM1WUVJSDB1amtWai1ZR0dFT25zUlNtcnZSSV9YTEdfdUF6UFplVDlGeWpXYy1DbE5PS1hLRDJYMm56dHpxMVRHVWQ0UWNrRzhHQmdya1UyMXR3ay10T1p4bVJBeExYc3NYVFZwTkg5SWc?oc=5",
+   "outlet": "Geo News",
+   "via": "Google News",
+   "published": "2026-12-15T20:03:00+00:00",
+   "seen": "2026-12-15T20:41:13+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -378,6 +390,18 @@
    "seen": "2026-12-15T18:50:35+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "the story behind justice and the weeknd s gta vi single my only vice and its nod to a phil collins classic",
+   "title": "The Story Behind Justice and The Weeknd’s ‘GTA VI’ Single “My Only Vice” and Its Nod to a Phil Collins Classic",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeDJDWE4zZjU4V0VZdzBTX3RlMzVnRXgwbm1ER3NSQzRJdmNUOEdaZVozczQyMXZFUkNrbm9mRWhIVktzb1RUX2JVdm1mRUxBNmlPR0xOZkxPdW5UdUQwODRJS0kyc1h6bXA2MFhsZVFUOFNIb2JOdFcyLTFMc2dOZUZucGR1SnktVHktTE1qVzduRkxPb2xHTTNOcE93T3p1aThUTTM2d3BONm44THN6dHIydUlxSTRJb09RYmpQX2laMllfbmhuQnZOTE1iNTFQR1QzcmFQU1Y?oc=5",
+   "outlet": "Song Meanings at Songfacts",
+   "via": "Google News",
+   "published": "2026-12-15T18:39:08+00:00",
+   "seen": "2026-12-15T20:41:13+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -880,6 +904,18 @@
    "via": "Google News",
    "published": "2026-12-15T17:00:00+00:00",
    "seen": "2026-12-15T17:10:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 car scanning app in real life explained",
+   "title": "GTA 6 car-scanning app in real life explained",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUVZRaFBRRkF0Tm0wU0RLNnliNTllZk9MU1J4RkJOOEI1RXg0Y19LblhoOFl5ZlVPUEkxMVdNNlBGampzNmJDaGJYLUN0TjFiRVAzbldPV3QtZHhQLV9zVTE5VXJ5dGlLa0JzZVZoVlFVeEZ1NjJwWVRlWjFXUDYzTHMzOExRcnZuRG92V2ZuWFl0ZUZVR2NDNEIxa1ZmMmxkUHpHMUtnMFpzcVdSZWNaZi1oclZ6cjFRVzVxVjh3Nm03SEhTUW9hTzh0MGREdTJUZ0FfbFJyRUVUV0RPeG9ES2VDQXk1aU9QNWZ6ZXNORkw?oc=5",
+   "outlet": "Operation Sports",
+   "via": "Google News",
+   "published": "2026-12-15T17:00:00+00:00",
+   "seen": "2026-12-15T20:41:13+00:00",
    "summary": "",
    "topic": "News",
    "record": false
