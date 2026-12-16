@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T12:56:24+00:00",
- "started": "2026-12-16T12:56:18+00:00",
+ "updated": "2026-12-16T13:01:31+00:00",
+ "started": "2026-12-16T13:01:27+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-16T12:56:19+00:00"
+   "checked": "2026-12-16T13:01:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 26,
-   "checked": "2026-12-16T12:56:19+00:00"
+   "hits": 28,
+   "checked": "2026-12-16T13:01:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-12-16T12:56:19+00:00"
+   "checked": "2026-12-16T13:01:28+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T12:56:20+00:00"
+   "checked": "2026-12-16T13:01:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-16T12:56:20+00:00"
+   "checked": "2026-12-16T13:01:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-16T12:56:22+00:00"
+   "checked": "2026-12-16T13:01:29+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T12:56:22+00:00"
+   "checked": "2026-12-16T13:01:29+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T12:56:23+00:00"
+   "checked": "2026-12-16T13:01:30+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T12:56:23+00:00"
+   "checked": "2026-12-16T13:01:30+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T12:56:23+00:00"
+   "checked": "2026-12-16T13:01:30+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T12:56:24+00:00"
+   "checked": "2026-12-16T13:01:30+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T12:56:24+00:00"
+   "checked": "2026-12-16T13:01:31+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-16T12:56:24+00:00"
+   "checked": "2026-12-16T13:01:31+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T12:56:24+00:00"
+   "checked": "2026-12-16T13:01:31+00:00"
   }
  },
  "items": [
@@ -114,6 +114,18 @@
    "seen": "2026-12-16T12:56:22+00:00",
    "summary": "Bud is a star-gazer, a space-dreamer, a UFO-spotter. You find him driving about Lummox and Kelly County, but only after the sun has gone down. I encountered him in a car park near Dawson Dam, perched on top of his pick-up truck, chugging beers and ripping a bong. He was enraptured by the twinklingly perfect night sky. So was I. \"You're plugged into the vibrations,\" he said to me. Bud was right. So",
    "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "grand theft auto 6 is no mockery of weird florida it s a loving homage",
+   "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uanpyazVrdGJUOUtKVVQxdFVQc0NFY0VDX2NvY1VtY0pFNzZLUFEzU2NOWXJBeDZiQ3VpRkFJWlVYN01lcVRNWFRFakd1Z004YVVhc1U3N2lULXFVN0JaZm16TXZfdlhQYjZ3VzZwMlBrTlJOZXdJd2h2aVM?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-16T12:55:30+00:00",
+   "seen": "2026-12-16T13:01:27+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -402,6 +414,18 @@
    "seen": "2026-12-16T12:11:02+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 on ps5 drops to 69 99 at woot save 10",
+   "title": "GTA 6 on PS5 Drops to $69.99 at Woot, Save $10",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2QXNPbm1BQkNOZDRyY0NGZ1UwWjMyQzJwU2dldzNuVEpVTVcwSkp0eGk1U05QTVhXU044MXluT2JEMHNGazRCcl95UU9nY3RDaHNSTDQ5U2VVbDlUYWZHN1JnWkFUaUJhVGxrbHZwZ3hSMEtaZW01M2pwdTY?oc=5",
+   "outlet": "Meteora Web",
+   "via": "Google News",
+   "published": "2026-12-16T11:13:06+00:00",
+   "seen": "2026-12-16T13:01:27+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
