@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-16T17:28:39+00:00",
- "started": "2026-12-16T17:28:13+00:00",
+ "updated": "2026-12-16T17:33:30+00:00",
+ "started": "2026-12-16T17:33:27+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-16T17:28:18+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-16T17:33:27+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-16T17:28:27+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 31,
+   "checked": "2026-12-16T17:33:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-16T17:28:37+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 49,
+   "checked": "2026-12-16T17:33:28+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T17:28:37+00:00"
+   "checked": "2026-12-16T17:33:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T17:28:37+00:00"
+   "checked": "2026-12-16T17:33:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-16T17:28:37+00:00"
+   "checked": "2026-12-16T17:33:29+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-16T17:28:38+00:00"
+   "checked": "2026-12-16T17:33:29+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-16T17:28:38+00:00"
+   "checked": "2026-12-16T17:33:29+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-16T17:28:38+00:00"
+   "checked": "2026-12-16T17:33:29+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T17:28:38+00:00"
+   "checked": "2026-12-16T17:33:30+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T17:28:39+00:00"
+   "checked": "2026-12-16T17:33:30+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T17:28:39+00:00"
+   "checked": "2026-12-16T17:33:30+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-16T17:28:39+00:00"
+   "checked": "2026-12-16T17:33:30+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T17:28:39+00:00"
+   "checked": "2026-12-16T17:33:30+00:00"
   }
  },
  "items": [
+  {
+   "id": "all gta 6 strangers and freaks mission locations",
+   "title": "All GTA 6 Strangers and Freaks mission locations",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQUhJR2JVMExQb3pETjRnamp4bzlyTUZ1dWtBYkNkUU9fZFFic3FaYUd2bFVfSldIYjBJSDMwOU5BZlhmVGluYURDVWw4VnNCRGhCWXNoeXNKWkJvYWg2VVU5Ti1aZkRJZ2FOSHZUdTVrNUVTNVNoYnlLVjQyNndmbUlfVQ?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-16T17:31:22+00:00",
+   "seen": "2026-12-16T17:33:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "president bunker gta 6 location and codes how to get inside",
+   "title": "President Bunker GTA 6 Location and Codes – How to Get Inside",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoRGJfc1RTZ1c1ak9zajFURzhRc19TR2kwMy1MdklHaXJTWEpYcnZEbHl2VG1ZUVRTQW1lOVdLTjVWWC1PTWlvOEtUUVNkWkJiZzU1UG1YNzFhZ2k5TXA5VC1lY2RIZlJTQVdwaGh2QVlWS2VuMnpTbkp3?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-16T17:29:30+00:00",
+   "seen": "2026-12-16T17:33:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 guide what you should do before finishing chapters 3 4 and 5",
+   "title": "GTA 6 Guide – What You Should Do Before Finishing Chapters 3, 4 and 5",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX2hGaU9URXBsOENMN3JSbERkMTdvajhpQWJ6Ymw1WUVKX1M2ZTRKRlhCUi1UVENla25TVG00WXc0Tzk3QlJldGVtaHpiN1VrZDRxSlJ4QTNnbmpnUGduUVF5TnZjWWFrWWdQZmtUS0tJVGV3ZjVMb0o1RlRhdnpfcjhmT19HWlVSMlU0?oc=5",
+   "outlet": "GamingBolt",
+   "via": "Google News",
+   "published": "2026-12-16T17:28:57+00:00",
+   "seen": "2026-12-16T17:33:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "justice talks producing the gta vi score",
+   "title": "Justice Talks Producing the 'GTA VI' Score",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTjNoeUt3eG9Wb0VhWWNfdkVLRE9CQ3pmbDdPdmV0cFFvb195dThXVjJwUnBuWlRQYVIxQkhtQUpaVDdQbGozY1hCQ3h2aDBIYXFwckMzRFg2d3ZGYTBvV1ZJWmc0V1lSOUo3TWRFTkxmYTl5VGp4U2xmTFljYnlqWVVsNFhSZ1pjNlNFZA?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-16T17:10:33+00:00",
+   "seen": "2026-12-16T17:33:27+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "everything you need to know about body armor in gta 6",
    "title": "Everything You Need To Know About Body Armor In GTA 6",
@@ -225,6 +273,18 @@
    "record": false
   },
   {
+   "id": "grand theft auto vi launches on pc with fortnite dances added",
+   "title": "Grand Theft Auto VI launches on PC with Fortnite dances added",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQlFqbXNZTjI5NnpGaWVZV3l2VzJOS1ZaRWhzaDFfMFU5LXVpZlhoRjZSQnJsckdRTkU4VkF1cE9CSE5hOEJFYUxISms2NnkxZzhPM0taUEtsZVQ5NDV4SG5TY2ozTnI0TGQ3VFM5VjBXVUwtTFRnV2hpUzFTNE40RThIU2Y2WTM0VXhXRS1fYmtVRFhZUm5oaUpxODFpWWJJaHpkcQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-16T16:31:03+00:00",
+   "seen": "2026-12-16T17:33:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 rockstar releases real dimez s explicit song makes one version official canon",
    "title": "GTA 6: Rockstar Releases Real Dimez's Explicit Song, Makes One Version Official Canon",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGZNTk82VjZBX0FLOHJFOXhRdUYzQjgzRkMtQldQZm54SUVPWC1UY0F4aXpYS01FRFowNmQ3WjU5dmpHM0ZHRkJvS3hscDJmZXV1LUpUaTZmYm1fSEMyVFRTMnZ5bGJYTGRMYnMzSkhjYmhtWnJSZHItQUpLQ3pMZlVZc05WMGRQcGxRSm56SlItSEpsNUR4Vk9sd0ZtNW9ETnVlaVpTTENUX19CLXRmZw?oc=5",
@@ -304,6 +364,18 @@
    "via": "Google News",
    "published": "2026-12-16T16:16:36+00:00",
    "seen": "2026-12-16T16:17:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 lucia manni l perez age height net worth is she dating dylan rourke",
+   "title": "GTA 6 'Lucia', Manni L. Perez: Age, height, net worth & is she dating Dylan Rourke?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUW92M0lKc3l1VURpQzIzWmFuaW1PQ0hGeFltdS1nRXBGNEVUQjVHQkhZUGFXdVFaR2gyV2x6Q3ZRUmlXOWJTME9Cc0ZXODBVUUxMVG9NSF9kdEN6bVRHRTdjWTR1RDRlNWRpd0duUE96X0VMRzFxcDRwWHgzWThqd2J0NGtCQnloWXp3NlZmX1BlNnZyMWIwc0lDNW1yanNIekE?oc=5",
+   "outlet": "Capital XTRA",
+   "via": "Google News",
+   "published": "2026-12-16T16:15:00+00:00",
+   "seen": "2026-12-16T17:33:27+00:00",
    "summary": "",
    "topic": "News",
    "record": false
