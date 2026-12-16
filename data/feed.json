@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T15:32:19+00:00",
- "started": "2026-12-16T15:32:16+00:00",
+ "updated": "2026-12-16T15:37:24+00:00",
+ "started": "2026-12-16T15:37:19+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-16T15:32:17+00:00"
+   "checked": "2026-12-16T15:37:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-16T15:32:17+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 31,
+   "checked": "2026-12-16T15:37:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-16T15:32:18+00:00"
+   "checked": "2026-12-16T15:37:21+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T15:32:18+00:00"
+   "checked": "2026-12-16T15:37:21+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T15:32:18+00:00"
+   "checked": "2026-12-16T15:37:21+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-16T15:32:18+00:00"
+   "checked": "2026-12-16T15:37:21+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-16T15:32:18+00:00"
+   "checked": "2026-12-16T15:37:22+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-16T15:32:18+00:00"
+   "hits": 6,
+   "checked": "2026-12-16T15:37:22+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-16T15:32:19+00:00"
+   "checked": "2026-12-16T15:37:22+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T15:32:19+00:00"
+   "checked": "2026-12-16T15:37:23+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T15:32:19+00:00"
+   "checked": "2026-12-16T15:37:23+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T15:32:19+00:00"
+   "checked": "2026-12-16T15:37:23+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-16T15:32:19+00:00"
+   "checked": "2026-12-16T15:37:23+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T15:32:19+00:00"
+   "checked": "2026-12-16T15:37:24+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 pc release could happen in march 2027 to help take two meet 8 billion bookings target",
+   "title": "GTA 6 PC Release Could Happen in March 2027 to Help Take-Two Meet $8 Billion Bookings Target",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaU5OT1dRVE1vV2Q3Smx5U2FmSnFKc1hGMUJQRTZCeTJPWVVVZ281dnFBMmpxbTN1Qm4tQUdxUUF0TUZjSjZTeklBRDJ5YTUzNHdHOHBSNUE3V0JYQ3pLQnJKZGxrRXFpUzRkQmh0bVdHU0NuX0lrRXdvbTFkTzBUVk9ZeFZnZ1VDWXBDRWpFOHdRVmlnMFFCYjYyeHJseHA0VEFOenlvekI1cjJWQVZXSWo2XzV6TXZp?oc=5",
+   "outlet": "TechJuice",
+   "via": "Google News",
+   "published": "2026-12-16T15:32:07+00:00",
+   "seen": "2026-12-16T15:37:21+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "kanye asks 10 foot robot clone of wife bianca censori to name his next album in bizarre new york stunt feels like a gta 6 cutscene",
+   "title": "Kanye Asks 10-Foot Robot Clone of Wife Bianca Censori to Name His Next Album in Bizarre New York Stunt: 'Feels Like a GTA 6 Cutscene'",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZWg3TWN2TTZ2VEVXMkFaTzJiRi0zMDQ2WndsTEhmMkNGS24wa1pSUTFWdnBsQ0JDVGN1Y0pzenB0SFBXSWJmOTV5MGpYUEhsZ0lrSXM4THp2QmZoRElMQ0JkMkFIdk1hMlhSWThyRmtnSG10a1p6dzk0MjdGNzFsSnBKbXEzaDcxdmt0V3ZrVlpJNDRqa2RXcTkycVAxOHBXRE9nSVdRYVNTN2loeVZBZktMZllVRnJ2QW5Wbm5QcVJzZVlsalRWbGlqU0NkZWpmTjF3c3JZQ0EwdWgwYi1DY3Y4a0dONzNsM1U1bA?oc=5",
+   "outlet": "The Nerd Stash",
+   "via": "Google News",
+   "published": "2026-12-16T15:30:00+00:00",
+   "seen": "2026-12-16T15:37:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 sparks gatekeeping controversy after heavy metal icon speaks out",
+   "title": "GTA 6 Sparks Gatekeeping Controversy After Heavy Metal Icon Speaks Out",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Bck5aYV8tYm9OZkF1cnNjaXZMQkxJaG5iLTFGZi0xeldxTHB5d0x1NEdZZXBlR1h2YVNwOGdUcE1ua0RYUU1vWV9JYnlBd0RpblM1b3kwQXlUWWpweDdZYl9rRWVUNy1UdFYwN3BVMzhvSUxFNndlNmE3WGUyUQ?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-16T15:29:42+00:00",
+   "seen": "2026-12-16T15:37:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi s black culture debate 5 influences named",
    "title": "GTA VI’s Black Culture Debate: 5 Influences Named",
