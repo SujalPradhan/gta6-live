@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T15:27:15+00:00",
- "started": "2026-12-16T15:27:11+00:00",
+ "updated": "2026-12-16T15:32:19+00:00",
+ "started": "2026-12-16T15:32:16+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,173 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-16T15:27:12+00:00"
+   "checked": "2026-12-16T15:32:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 28,
-   "checked": "2026-12-16T15:27:12+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-16T15:32:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-16T15:27:13+00:00"
+   "hits": 44,
+   "checked": "2026-12-16T15:32:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T15:27:13+00:00"
+   "checked": "2026-12-16T15:32:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T15:27:13+00:00"
+   "checked": "2026-12-16T15:32:18+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-16T15:27:13+00:00"
+   "checked": "2026-12-16T15:32:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-16T15:27:13+00:00"
+   "checked": "2026-12-16T15:32:18+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T15:27:14+00:00"
+   "checked": "2026-12-16T15:32:18+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-16T15:27:14+00:00"
+   "checked": "2026-12-16T15:32:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T15:27:14+00:00"
+   "checked": "2026-12-16T15:32:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T15:27:14+00:00"
+   "checked": "2026-12-16T15:32:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T15:27:14+00:00"
+   "checked": "2026-12-16T15:32:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-16T15:27:14+00:00"
+   "checked": "2026-12-16T15:32:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T15:27:15+00:00"
+   "checked": "2026-12-16T15:32:19+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi s black culture debate 5 influences named",
+   "title": "GTA VI’s Black Culture Debate: 5 Influences Named",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaVVMeU1OMU8zbEI3MVhQcGlHX21jX3F2TkFzYTJDRTdvdXFQT2JWWVF4Q1ZwcGo0aW5XSVZwRXQtSjl3SW5yd3phcGdNemVtenp1aEYwTl9jd1JwcjFVOFhSeHFvOVZONGVESUNjc0pBMXlSWGhjOWtuTjNxc2xJRnBzRWZDYmFEVk8tMWtJT0FvcEFSNFJz?oc=5",
+   "outlet": "shattered.io",
+   "via": "Google News",
+   "published": "2026-12-16T15:29:15+00:00",
+   "seen": "2026-12-16T15:32:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "how to start both no flushers quests in gta 6",
+   "title": "How to Start Both No Flushers Quests in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GYVVLR2Z3dkpqSEV5RlBkSmQ0MzJmN2tnalIyOGpjQmoyNk5fbVoxWkFtRWs0b0tNUGRBUFpXUE42SjFBZnB3RllnamZUTXR6TEpQTmxVQ0E4dTJxallJaF9Ua3dHbFdoeS1FT0NwdFNnMEgxcUVnR0lB?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-16T15:28:51+00:00",
+   "seen": "2026-12-16T15:32:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "taylor felt on getting her song secret into gta vi this song was a little seed in my head and now it s on everyone s ps5 and xbox",
+   "title": "Taylor Felt on getting her song ‘SECRET’ into GTA VI:“ This song was a little seed in my head, and now it's on everyone's PS5 and Xbox”",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmZ1FiTFd2eFNseUN3bFhZU0wzS2Nvc0dzdzF1eUlkOHRxR1luS1FNS0tMdHREWDlqTmppYV9KMThqdEpUd2I4djBwS3FXbm5vT0YzMlY0ejFsVHM5NVg3SzVTSS0tOWFMcS05OQ?oc=5",
+   "outlet": "Headliner Magazine",
+   "via": "Google News",
+   "published": "2026-12-16T15:28:13+00:00",
+   "seen": "2026-12-16T15:32:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 vs the matrix awakens how rockstar beat epic s iconic tech demo",
+   "title": "GTA 6 vs The Matrix Awakens: How Rockstar Beat Epic's Iconic Tech Demo",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYmtsZ0E0MEpmQUlIRUluUzNPdlRuTVJPSUxlTlhpMEgyTzVVOWtMQ3MzU0dwMFVwR2RjUHNfOENzOXgzeGhwQ3JYVnBYS1FHaU56cnBuQUZvYzhyWUpfcHl4bmRFQ2w5NXNVY21odk5YQktvdEtwRDdkdEF2a2RqdkZOcU1ialFZdjBoMHVPS3pYUU9iaXJPb1RYRENnNjB3UnJEa2tuUFFlVmJO?oc=5",
+   "outlet": "Digital Foundry",
+   "via": "Google News",
+   "published": "2026-12-16T15:24:00+00:00",
+   "seen": "2026-12-16T15:32:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "how to get all 6 mudder standout vehicles in gta 6",
+   "title": "How to get all 6 Mudder Standout Vehicles in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MTXI2eDQ5TG5TVFZxdkZqMFhFTHZESTI2LXg0Mm56cGdGaERFR0dNakd4Y2VZTHFKSUc5ZmtGZ2N5WXEyXzlIZzlZdzlLbDZ4Y2hhWkRPTjhpLXFkenNyLVduQjgwWExkS1pwRWx4eWw?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-16T15:21:40+00:00",
+   "seen": "2026-12-16T15:32:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the online mode for gta vi will not arrive before the summer of 2027",
+   "title": "The online mode for GTA VI will not arrive before the summer of 2027",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUHgxVnh6ZGdvRVJHSmVIN3dwUGM2bDNGNXVvUGF5UWR5X0RkaW1ySEYwc1lxcHU2QlA4MXBUbzdLLVcweDdSSVhCY1V1d3Y2b3lYZWxqcU1SN1JJaURFMFYySjEwNVRQdks4NlNuZ1k5VzVTYWt5Z09rbkdtVnhLbm1xQUNnYnpLMmlqWnlqdTdtTVc0TkHSAZQBQVVfeXFMT1dQbW1aRHBjMHV3RnVDWGptZ0dvN0E2Nk1ZbENtT2t1YnFuREJod3Z2bmwyU0RKQWFFMzM1azVmNWlhdGc0Y3pPeGpnQnptVVZzVHJBbnU4SFhKbGE0bi11VTYyY1NRVWlWbllENnllTGEzX0VzcDJOMXZub0dUVTl4c3lqQ01FYzVJWHVuZE53YzRJTQ?oc=5",
+   "outlet": "Українські Національні Новини (УНН)",
+   "via": "Google News",
+   "published": "2026-12-16T15:21:19+00:00",
+   "seen": "2026-12-16T15:32:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "could grand theft auto vi lead to more jewelry crime",
    "title": "Could Grand Theft Auto VI lead to more jewelry crime?",
@@ -388,6 +460,18 @@
    "via": "Google News",
    "published": "2026-12-16T13:48:55+00:00",
    "seen": "2026-12-16T13:56:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "is gta 6 getting new chapters and dlc here s what we know so far",
+   "title": "Is GTA 6 Getting New Chapters And DLC? Here’s What We Know So Far",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYXI2WXduZEhsVWkyNjZjSEpVdEZpU19QcXMySUp1YVNIYkpXalJ1U2g3VzlYSV93Q3hKcmMzY2RMX2RWUXF5WXNFZ0FfWWhfZ1RxT2JrQ2pfZHc0YlZhOTN4UUdheHhOOW9pdGpXaTF1SGwxd0k4T05XUEpxWTZtN1FnbnBNTzRJbV8tWEtkZDBsdw?oc=5",
+   "outlet": "HuffPost UK",
+   "via": "Google News",
+   "published": "2026-12-16T13:48:55+00:00",
+   "seen": "2026-12-16T15:32:17+00:00",
    "summary": "",
    "topic": "News",
    "record": false
