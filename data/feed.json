@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T11:30:54+00:00",
- "started": "2026-12-16T11:30:50+00:00",
+ "updated": "2026-12-16T11:36:04+00:00",
+ "started": "2026-12-16T11:36:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-16T11:30:51+00:00"
+   "checked": "2026-12-16T11:36:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 29,
-   "checked": "2026-12-16T11:30:51+00:00"
+   "hits": 30,
+   "checked": "2026-12-16T11:36:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 43,
-   "checked": "2026-12-16T11:30:52+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-16T11:36:02+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T11:30:52+00:00"
+   "checked": "2026-12-16T11:36:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-16T11:30:52+00:00"
+   "hits": 8,
+   "checked": "2026-12-16T11:36:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-16T11:30:52+00:00"
+   "checked": "2026-12-16T11:36:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T11:30:52+00:00"
+   "checked": "2026-12-16T11:36:03+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T11:30:52+00:00"
+   "checked": "2026-12-16T11:36:03+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T11:30:52+00:00"
+   "checked": "2026-12-16T11:36:03+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T11:30:53+00:00"
+   "checked": "2026-12-16T11:36:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T11:30:53+00:00"
+   "checked": "2026-12-16T11:36:04+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T11:30:53+00:00"
+   "checked": "2026-12-16T11:36:04+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-16T11:30:53+00:00"
+   "checked": "2026-12-16T11:36:04+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T11:30:54+00:00"
+   "checked": "2026-12-16T11:36:04+00:00"
   }
  },
  "items": [
+  {
+   "id": "watch dogs legion to make surprise return in bid to compete with gta 6",
+   "title": "Watch Dogs: Legion to make surprise return in bid to compete with GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3V0YmNab3p6c3hJVnNhUkFveElUb2JkbjFCcFotZHZtMlVPMmtLMnIxdFkydTgyUUhUNXB2MF9TZWRPSHRZSVh4M2dheExDbkE3d2FEY3R3X0lsdUlUMzdKcVRsalV1czg1Z180eG1pWHBaWnRnTjJybm9uUmliQkF4NE9jN3dWdmJNTi16Z3NzMzJRU3lTT09R?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-16T11:34:08+00:00",
+   "seen": "2026-12-16T11:36:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s real dimez release fan favorite nsfw song on streaming",
+   "title": "GTA 6's Real Dimez Release Fan-Favorite NSFW Song on Streaming",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUlZWVJnU2pMbWg4RmZuUjNnQjczd29QLUVqeVlyNllPYjBFazVmdzR2YjZ2a25IdVE5SVBnWW1MMk8zcE1QSXFjQVFXcE4yd052ZTZVbFVfaWtwcEM5UWQ5d2E0ZTNFQlFvTW1sbDlNQXdSRHJvQkRXRGxjWjBjWjZfY0hyQ0staFE3TA?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-16T11:29:38+00:00",
+   "seen": "2026-12-16T11:36:02+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
   {
    "id": "where to find domestobot in gta 6 and how to access his hidden loot",
    "title": "Where to find Domestobot in GTA 6 and how to access his hidden loot",
