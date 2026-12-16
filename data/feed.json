@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T13:01:31+00:00",
- "started": "2026-12-16T13:01:27+00:00",
+ "updated": "2026-12-16T13:06:26+00:00",
+ "started": "2026-12-16T13:06:22+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-16T13:01:27+00:00"
+   "checked": "2026-12-16T13:06:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 28,
-   "checked": "2026-12-16T13:01:28+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-16T13:06:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-16T13:01:28+00:00"
+   "hits": 45,
+   "checked": "2026-12-16T13:06:23+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T13:01:29+00:00"
+   "checked": "2026-12-16T13:06:23+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-16T13:01:29+00:00"
+   "checked": "2026-12-16T13:06:24+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-16T13:01:29+00:00"
+   "checked": "2026-12-16T13:06:24+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T13:01:29+00:00"
+   "checked": "2026-12-16T13:06:25+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T13:01:30+00:00"
+   "checked": "2026-12-16T13:06:25+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T13:01:30+00:00"
+   "checked": "2026-12-16T13:06:25+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T13:01:30+00:00"
+   "checked": "2026-12-16T13:06:25+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T13:01:30+00:00"
+   "checked": "2026-12-16T13:06:26+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T13:01:31+00:00"
+   "checked": "2026-12-16T13:06:26+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-16T13:01:31+00:00"
+   "checked": "2026-12-16T13:06:26+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T13:01:31+00:00"
+   "checked": "2026-12-16T13:06:26+00:00"
   }
  },
  "items": [
+  {
+   "id": "how much money has gta 6 made so far december 2026 sales update",
+   "title": "How Much Money Has GTA 6 Made So Far? December 2026 Sales Update",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rdThaZm9GVnhfeW5NUEdrYkNKZ3F6MnNiVGhYeU5GclZJNFdtQ3FRbkhQdGI1RFVmSWc4bnZnZnlrb2NyaVhhUkh4TEY1T1FpN0pQbWJxOUFndnd3b2hMS3I5T2xJNW5iQ0Rrb2JjRXNEZ3M?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-16T13:01:11+00:00",
+   "seen": "2026-12-16T13:06:22+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "grand theft auto 6 is no mockery of weird florida",
    "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
@@ -189,6 +201,18 @@
    "record": false
   },
   {
+   "id": "gta 6 real dimez song gets official release with a jason easter egg",
+   "title": "GTA 6 Real Dimez Song Gets Official Release With a Jason Easter Egg",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fUVpTSWxIbWRFdGpPR1NDNGlFd2RuZFRvUElnaGkxcEhZLVlsVFJTVWkyek1JcmhMSXFqdkZfX2xIVTA3cXFEek9DbWtFX3YtT29UV1pkX19ON2VmTEU1U3loV2o0aXdHSnfSAW9BVV95cUxNY1c0X1hXYVVPbnJMdlotVldvbXc4SkF0d1o1QnVrWnh5STRUZWxGWlczWTBTLUx2WDdwTk80cUFfT0JpM0RNZ0tsNVgzck5JT1JoUXFJVzRxY3pVSHFfd1lTYUkzRVB6TWN1Nk1IYU0?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-12-16T12:25:55+00:00",
+   "seen": "2026-12-16T13:06:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 march 2027 release vice city dreamin music album confirmed here s what we know about pc version a",
    "title": "GTA 6 March 2027 release: Vice City Dreamin’ music album confirmed. Here's what we know about PC version a",
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQVEZBWDNpbzM3Y2U4UlRJTGVSMXJ0U1l6MTRjMlI0c3JaTEk2UV91d0U5RzVtNHRLVkczek13V3hTOVh1QnFCN2hUQlFSOGtpWkk3XzliVmFYemMydG5RY1dfUVVtbE5xdnFSZjNuZnpSRlMxR1JtbVlYREcwUWQxMG8wblJXUUYzdFExWXJEV3Q1Y0xlQ1ZZWkpnUmhXVmxsdWZwRWpOa3N3Q2dOODdLZUdodjZsc0IyWlVLb01zcXlySmlEcFRiV0c5T2JvVDVkcW9MQ2pvWi1hdE1qXzUyTnFkQjBTeHdTMDh6OEdFcmpRME4ycThUZUtwU1dqWUl4ajN3eVBEdUlYWkF6cUs1Rnc4SkN3Smh3ZDdxMmxmSmQ1aTTSAZwCQVVfeXFMT3BYOGZiSGVVZ0RicWhBZ0FEMThsOWpQQmliUk10RXRuMmpEeWU5WmUya0k4Z29BNVlWUk5USUdwN3VmX012alQtRDlpdVlMQ25rQXZDWVkxcUprQmFaYWhpbDluWEU3VlpfNzV5UjZ5TW5uQlkta0hPY2ZySGRUcXBad2hLOXJqSjBxdVpnVjg2ZGo0ME02aXVyU1lCUXh6Nm1QODBxeFRGQTVOc1NOaDJaZzg3ckY1UHBPSDloQWNLVHhSUTRLcGZ5UVpaT0dqNlA3ZzdvWGdaQmNEc2ZHcXM5VkplNUc1cUFwYkNqYVNDWlBMaXhCR09ZTmRCVzRtU19GbHhWRTQ4NTFuWldEdFFiSHRCUmdiYTh2akI?oc=5",
@@ -208,6 +232,18 @@
    "via": "Google News",
    "published": "2026-12-16T12:20:00+00:00",
    "seen": "2026-12-16T12:26:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "heather alicia actress from gta san andreas played jaylah in gta 6",
+   "title": "Heather Alicia, Actress from GTA: San Andreas, Played Jaylah in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXRGVmFic002MmwybW9GS0xBTXM4c1M4R29Pck1kbDN3aFYxUW5TYXd1dGhGTFlIckI3dmZSbmlzM2xZRXJZdkkxR0VPalFYWU0yTV9wZlIybklDWkl0UW96WUFObTZTQXZDVXFlbi1MVzVRQXpJRU8tTFR1MDR3WFdFeXRlUWhzcHdaZVVDOA?oc=5",
+   "outlet": "EGW.News",
+   "via": "Google News",
+   "published": "2026-12-16T12:14:04+00:00",
+   "seen": "2026-12-16T13:06:23+00:00",
    "summary": "",
    "topic": "News",
    "record": false
