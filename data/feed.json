@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T04:53:50+00:00",
- "started": "2026-12-16T04:53:46+00:00",
+ "updated": "2026-12-16T04:58:45+00:00",
+ "started": "2026-12-16T04:58:42+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-16T04:53:47+00:00"
+   "hits": 100,
+   "checked": "2026-12-16T04:58:42+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-16T04:53:47+00:00"
+   "checked": "2026-12-16T04:58:43+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-16T04:53:48+00:00"
+   "hits": 44,
+   "checked": "2026-12-16T04:58:43+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T04:53:48+00:00"
+   "checked": "2026-12-16T04:58:43+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-16T04:53:48+00:00"
+   "checked": "2026-12-16T04:58:43+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-16T04:53:49+00:00"
+   "checked": "2026-12-16T04:58:44+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T04:53:49+00:00"
+   "checked": "2026-12-16T04:58:44+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-16T04:53:49+00:00"
+   "checked": "2026-12-16T04:58:44+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T04:53:50+00:00"
+   "checked": "2026-12-16T04:58:44+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T04:53:50+00:00"
+   "checked": "2026-12-16T04:58:44+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T04:53:50+00:00"
+   "checked": "2026-12-16T04:58:45+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T04:53:50+00:00"
+   "checked": "2026-12-16T04:58:45+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-16T04:53:50+00:00"
+   "checked": "2026-12-16T04:58:45+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T04:53:50+00:00"
+   "checked": "2026-12-16T04:58:45+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 pc port reaches steamos handhelds as ea moves toward linux support",
+   "title": "GTA 6 PC Port Reaches SteamOS Handhelds as EA Moves Toward Linux Support",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHRfeEZhYTQ2T1JOb0VkaVBUM0NWZjVKQU5vVEl2VW5RbzhsZllsdkdjbHJnNWtZTDZFbmJGSWg2aW1nZmNLLUpSUU9DSWpQR21zMmNGVGQwZ21ZYWV5LTNIMUZmOXo1VnQ1Q3pVanYtVUxLeDNISDBrb2lEckJNcXY1bHY?oc=5",
+   "outlet": "NoobFeed",
+   "via": "Google News",
+   "published": "2026-12-16T04:47:03+00:00",
+   "seen": "2026-12-16T04:58:42+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 all delights dancers collectible cards locations",
+   "title": "GTA 6 - All Delights Dancers Collectible Cards Locations",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMEJlNVB1WDZnSWNnYzVBV2dOTks1TXplSU11TXkwa0N1S29vM0tMTDJpRXIzNTJ2em9NZE9rMUVHOWFhSHNpVGxHWE52X2RwX3F5Ml91UUR0NkRGdHl2US1HWmFSWE0yYmVleWU5RW1RaGRxQUxlaVFob3ptNE9SVWg3YzNHVVFKaHNtaGxYS19YWUdBOHpWODUwQks0V3NENHd5Nnp5RUt1QXFabk5pY2hoUUgwZ3lo?oc=5",
+   "outlet": "Xbox Achievements",
+   "via": "Google News",
+   "published": "2026-12-16T04:44:35+00:00",
+   "seen": "2026-12-16T04:58:42+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 all america s next top hooker collectible cards locations",
    "title": "GTA 6 - All America’s Next Top Hooker Collectible Cards Locations",
@@ -1564,6 +1588,18 @@
    "via": "Google News",
    "published": "2026-12-15T17:00:00+00:00",
    "seen": "2026-12-15T20:41:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 s car scanning app has hit the real world and now social media is ablaze with competition as users take it to a new level",
+   "title": "GTA 6's car-scanning app has hit the real world, and now social media is ablaze with competition as users take it to a new level",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUVZRaFBRRkF0Tm0wU0RLNnliNTllZk9MU1J4RkJOOEI1RXg0Y19LblhoOFl5ZlVPUEkxMVdNNlBGampzNmJDaGJYLUN0TjFiRVAzbldPV3QtZHhQLV9zVTE5VXJ5dGlLa0JzZVZoVlFVeEZ1NjJwWVRlWjFXUDYzTHMzOExRcnZuRG92V2ZuWFl0ZUZVR2NDNEIxa1ZmMmxkUHpHMUtnMFpzcVdSZWNaZi1oclZ6cjFRVzVxVjh3Nm03SEhTUW9hTzh0MGREdTJUZ0FfbFJyRUVUV0RPeG9ES2VDQXk1aU9QNWZ6ZXNORkw?oc=5",
+   "outlet": "Operation Sports",
+   "via": "Google News",
+   "published": "2026-12-15T17:00:00+00:00",
+   "seen": "2026-12-16T04:58:42+00:00",
    "summary": "",
    "topic": "News",
    "record": false
