@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T14:26:55+00:00",
- "started": "2026-12-16T14:26:51+00:00",
+ "updated": "2026-12-16T14:31:58+00:00",
+ "started": "2026-12-16T14:31:53+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-16T14:26:51+00:00"
+   "checked": "2026-12-16T14:31:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 27,
-   "checked": "2026-12-16T14:26:52+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-16T14:31:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 43,
-   "checked": "2026-12-16T14:26:52+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-16T14:31:55+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T14:26:53+00:00"
+   "checked": "2026-12-16T14:31:55+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T14:26:53+00:00"
+   "checked": "2026-12-16T14:31:56+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-16T14:26:53+00:00"
+   "checked": "2026-12-16T14:31:56+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T14:26:53+00:00"
+   "checked": "2026-12-16T14:31:56+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T14:26:54+00:00"
+   "checked": "2026-12-16T14:31:56+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-16T14:26:54+00:00"
+   "checked": "2026-12-16T14:31:57+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T14:26:55+00:00"
+   "checked": "2026-12-16T14:31:57+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T14:26:55+00:00"
+   "checked": "2026-12-16T14:31:58+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T14:26:55+00:00"
+   "checked": "2026-12-16T14:31:58+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-16T14:26:55+00:00"
+   "checked": "2026-12-16T14:31:58+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T14:26:55+00:00"
+   "checked": "2026-12-16T14:31:58+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-16T14:21:09+00:00",
    "seen": "2026-12-16T14:26:51+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "pushing a photographer into the water unlocks a camera in gta vi",
+   "title": "Pushing a Photographer Into the Water Unlocks a Camera in GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hYjdEZm9JbUtaUjIyY0JZdG53Z01fRkFRVm5ld2NUUkxZRVZDLWlSNnRWbWhkcER5aWVUeExEVlBrWVM4OF9BU19aZ2RYcl9sbWlv?oc=5",
+   "outlet": "freeyork",
+   "via": "Google News",
+   "published": "2026-12-16T14:20:05+00:00",
+   "seen": "2026-12-16T14:31:54+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -148,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-16T14:14:36+00:00",
    "seen": "2026-12-16T14:16:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "what is circoloco the ibiza party label behind gta 6 s radio station and vice city dreamin album",
+   "title": "What is CircoLoco? The Ibiza party label behind GTA 6's radio station and Vice City Dreamin' album",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOVdKY1d5Qi1BclhSeWRZVXN1Sl9qeEFmNkJwYnZZV0Zjd3I2SlJSaUQtSW5XSGV1aG5jZkNVemFOdThiVVpOR1lnLTBMRWxLdkFyU25oME5yTkVPQkRQRjRFUmlQMklnSWl6Z2p0VUFzYU5YNGFFeXNoOC1MQThzQkp2bWZfb0VDRENsX0lPNk9lT0xqU3d4VEE1QTJHM1dZRmxmMlo5TWZVV1UtUEc2THdKMA?oc=5",
+   "outlet": "Nacionale",
+   "via": "Google News",
+   "published": "2026-12-16T14:12:03+00:00",
+   "seen": "2026-12-16T14:31:54+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -328,6 +352,18 @@
    "via": "Google News",
    "published": "2026-12-16T12:55:08+00:00",
    "seen": "2026-12-16T14:21:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 jason plays ps2 but you can t yet",
+   "title": "GTA 6 - Jason plays PS2, but you can't yet",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zQkRFaGhycVlDOV9ObTcxZVIwbkhVd3ZrMzZwTU5XdEdpOHBoSGJQVldpVi1PMzhZRGlJWnFrX2d0UGxobTJfeVNXZlFOWlIzd0JqNUZIdjdwMFI5dWtlYTlDa1N5X0M2amRZMUFWUGliMEp5?oc=5",
+   "outlet": "Korben",
+   "via": "Google News",
+   "published": "2026-12-16T12:49:17+00:00",
+   "seen": "2026-12-16T14:31:54+00:00",
    "summary": "",
    "topic": "News",
    "record": false
