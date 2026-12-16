@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T16:12:33+00:00",
- "started": "2026-12-16T16:12:29+00:00",
+ "updated": "2026-12-16T16:17:43+00:00",
+ "started": "2026-12-16T16:17:40+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-16T16:12:30+00:00"
+   "checked": "2026-12-16T16:17:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 29,
-   "checked": "2026-12-16T16:12:30+00:00"
+   "checked": "2026-12-16T16:17:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-16T16:12:31+00:00"
+   "hits": 47,
+   "checked": "2026-12-16T16:17:41+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T16:12:31+00:00"
+   "checked": "2026-12-16T16:17:41+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T16:12:31+00:00"
+   "checked": "2026-12-16T16:17:42+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-16T16:12:31+00:00"
+   "checked": "2026-12-16T16:17:42+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-16T16:12:32+00:00"
+   "checked": "2026-12-16T16:17:42+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-16T16:12:32+00:00"
+   "checked": "2026-12-16T16:17:42+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-16T16:12:32+00:00"
+   "checked": "2026-12-16T16:17:42+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T16:12:32+00:00"
+   "checked": "2026-12-16T16:17:42+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T16:12:33+00:00"
+   "checked": "2026-12-16T16:17:43+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T16:12:33+00:00"
+   "checked": "2026-12-16T16:17:43+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-16T16:12:33+00:00"
+   "checked": "2026-12-16T16:17:43+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T16:12:33+00:00"
+   "checked": "2026-12-16T16:17:43+00:00"
   }
  },
  "items": [
+  {
+   "id": "xbox lifts gta 6 achievement profanity suspensions",
+   "title": "Xbox lifts GTA 6 achievement profanity suspensions",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamhmNG9jeUhEdzlxR25KWnphRDE3NHMxb2s2UGV1bEwyV1duN1kxRV9RMlpQelZIVGZyeV96SEpTSjY2TXM5SEh0cC0wSDgtaGdOMlNxMk9lTVNKdGJmZU9rbDlvVGprN254SG40NkVPTWRUUVBZRXlnNE00bExFUTZ3?oc=5",
+   "outlet": "www.videogamer.com",
+   "via": "Google News",
+   "published": "2026-12-16T16:16:36+00:00",
+   "seen": "2026-12-16T16:17:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar defends single player games as fans eye gta 6 add ons",
+   "title": "Rockstar Defends Single-Player Games as Fans Eye GTA 6 Add-Ons",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1S29xbUJIdWRnYjY3Z2tTU01ydGtJc2pZNW1EZGQxOEY4aUZrVzkxUmM3QmxlM3diUzR4VEFuSkZsWVpoeG94Rnk3UTlKNW1UbGo2MDU3ak1jYXhKYk95WUlyYUFKU3FUV0d4aGZiODJucW0x?oc=5",
+   "outlet": "NoobFeed",
+   "via": "Google News",
+   "published": "2026-12-16T16:13:18+00:00",
+   "seen": "2026-12-16T16:17:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 player discovers unique dialogue for abandoning raul",
+   "title": "GTA 6 Player Discovers Unique Dialogue For Abandoning Raul",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aVFRjVS00QVRQcjAwUFNfNnR0SVh2UUZSSlZVY2wyRnJ5UDVJMEFwUG5tMGFub2dya195ZmRNUEEwRWx4elVTbEpKbTF2Z0xJMDZrTEh4ODFsQTNKTXNmdkNXVDFHb0ZZUkdESVRNLXcxdmxMRElJNE53?oc=5",
+   "outlet": "TheGamer",
+   "via": "Google News",
+   "published": "2026-12-16T16:09:10+00:00",
+   "seen": "2026-12-16T16:17:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 went from a 2022 confirmation to bafta longlist contender",
    "title": "GTA 6 went from a 2022 confirmation to BAFTA longlist contender",
@@ -1650,6 +1686,18 @@
    "seen": "2026-12-16T06:24:07+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 player shares clip of running the game on car display",
+   "title": "GTA 6 Player Shares Clip of Running the Game on Car Display",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0x4LTNXLWE0dGZjaF9aRlNDMVU0UlpDR0VNTXJOT3dTOGpRaXZrTUNuNmE2aTdtQ3dhU3VWT3Z5TmxhS2kzZG00SVlSS1I4M05ZUWlEUHB1ZWVZSHpfM1hnYU9QbVlWUHFhaU54V3pBUGJOSXlVR2JCUHpQcVZ4VjhWMkNnaW0tdk5pRlRXM1ZYcFNDTXJNV3IzVEg0OGk1RXNLUzVFdzFFbkktbHJBUmpCUEFUOVlZejhpeHczMmM1dw?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2026-12-16T06:14:57+00:00",
+   "seen": "2026-12-16T16:17:41+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
