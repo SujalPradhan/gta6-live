@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T12:11:04+00:00",
- "started": "2026-12-16T12:11:02+00:00",
+ "updated": "2026-12-16T12:16:11+00:00",
+ "started": "2026-12-16T12:16:06+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-16T12:11:02+00:00"
+   "checked": "2026-12-16T12:16:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 27,
-   "checked": "2026-12-16T12:11:02+00:00"
+   "hits": 29,
+   "checked": "2026-12-16T12:16:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 45,
-   "checked": "2026-12-16T12:11:03+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-16T12:16:07+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
-   "hits": 1,
-   "checked": "2026-12-16T12:11:03+00:00"
+   "hits": 2,
+   "checked": "2026-12-16T12:16:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-16T12:11:03+00:00"
+   "checked": "2026-12-16T12:16:08+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-16T12:11:03+00:00"
+   "checked": "2026-12-16T12:16:08+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T12:11:04+00:00"
+   "checked": "2026-12-16T12:16:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T12:11:04+00:00"
+   "checked": "2026-12-16T12:16:09+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T12:11:04+00:00"
+   "checked": "2026-12-16T12:16:09+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T12:11:04+00:00"
+   "checked": "2026-12-16T12:16:10+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T12:11:04+00:00"
+   "checked": "2026-12-16T12:16:10+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T12:11:04+00:00"
+   "checked": "2026-12-16T12:16:11+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-16T12:11:04+00:00"
+   "checked": "2026-12-16T12:16:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T12:11:04+00:00"
+   "checked": "2026-12-16T12:16:11+00:00"
   }
  },
  "items": [
+  {
+   "id": "backlash after epic games chief claims ai could make gta 6 in just months",
+   "title": "Backlash after Epic Games chief claims AI could make GTA 6 in just months",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaWwyUEpMaGxwc3AxUkJRUDVoWWtybzgxLTRUR2hkaVNQLVpWcGpESlJmTkRxMGp4bDMzUDNCQWhtcC05Y1QwaWIyV2hscG51UmFBdVRrOG9rWU9aTEZad2dfQVVpLVZMU2FhN1ZaX0dLME03RWlrRWZua3dsNlR4MzAzZThMTl9YT09HZTRYT1czeWJHMjg2OWp6aUI?oc=5",
+   "outlet": "The Independent",
+   "via": "Google News",
+   "published": "2026-12-16T12:12:00+00:00",
+   "seen": "2026-12-16T12:16:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 rockstar patches money glitch players immediately find two new ones",
    "title": "GTA 6: Rockstar patches money glitch – players immediately find two new ones",
@@ -270,6 +282,18 @@
    "seen": "2026-12-16T12:11:02+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi players have learned how to swap lucia s model without hacking the console but risk getting banned",
+   "title": "GTA VI players have learned how to swap Lucia’s model without hacking the console, but risk getting banned",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ3U3dnpobWpzUlZha0ZaOG1RUmxiZXFLODdZX1NualJ4UkRkeWM5ZDBtZEFnTTZfTzRmMUpmSl9MSkhDcEY5TG5LU29CeWhYOWpMQnlNOHVJUlpwLU5vZS1vd3VhaTVWR1NnTGZ4N1ByS2h0SWE5Umw1bDdULXhDWVlVT0M4YmtENkRjcHBZaEV1SUdpYXpreXNabmlLZnR1dHhYRnJRM2p5eWUyNHlKZnlZUFF3azJjNkM3cXJfb0VsUmlHXzVPNGdCRTBNckc0VXV6OWR0MTFSUTRVdl9SV9IB5gFBVV95cUxQTENaeDdqZkpEYTlURHF5R3pLSjd1UkM1TlA5WVVXemF1NUpZUVlDTmtKdHR2QUhHcWtjZTZ6bnR1bTgxUDhSU1c4U2g3VVNIMmFOWmt1cm1KQmlqZ0RyU3RkR2NZUk9iNGd6WFdlVTIxUnlpWjRqVWxpUDQyUzBORG9MQWIweFllUk1rR05IQUdpSlphV2lINTV2NXBjTE1TTlZfZjh1akdoc2tLcEJqVklHeFRHM0YwS0lGblM3QnFxMnFrUzA3cnVpZUNFVzhIX0pldnBZZHBqRnB2OG5ObnR4MGxBQQ?oc=5",
+   "outlet": "iXBT.games",
+   "via": "Google News",
+   "published": "2026-12-16T11:13:00+00:00",
+   "seen": "2026-12-16T12:16:07+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
