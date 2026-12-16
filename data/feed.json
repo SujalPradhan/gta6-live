@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T02:07:53+00:00",
- "started": "2026-12-16T02:07:48+00:00",
+ "updated": "2026-12-16T02:12:53+00:00",
+ "started": "2026-12-16T02:12:48+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-16T02:07:49+00:00"
+   "checked": "2026-12-16T02:12:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 34,
-   "checked": "2026-12-16T02:07:49+00:00"
+   "hits": 35,
+   "checked": "2026-12-16T02:12:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-16T02:07:50+00:00"
+   "hits": 44,
+   "checked": "2026-12-16T02:12:50+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T02:07:50+00:00"
+   "checked": "2026-12-16T02:12:50+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-16T02:07:50+00:00"
+   "checked": "2026-12-16T02:12:50+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-16T02:07:50+00:00"
+   "checked": "2026-12-16T02:12:50+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T02:07:51+00:00"
+   "checked": "2026-12-16T02:12:51+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-16T02:07:51+00:00"
+   "checked": "2026-12-16T02:12:51+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T02:07:51+00:00"
+   "checked": "2026-12-16T02:12:51+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T02:07:52+00:00"
+   "checked": "2026-12-16T02:12:52+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T02:07:52+00:00"
+   "checked": "2026-12-16T02:12:52+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T02:07:52+00:00"
+   "checked": "2026-12-16T02:12:52+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-16T02:07:53+00:00"
+   "checked": "2026-12-16T02:12:53+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T02:07:53+00:00"
+   "checked": "2026-12-16T02:12:53+00:00"
   }
  },
  "items": [
@@ -1780,6 +1780,18 @@
    "via": "Google News",
    "published": "2026-12-15T15:30:14+00:00",
    "seen": "2026-12-15T21:51:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "opinion why it s hard to estimate grand theft auto vi s budget",
+   "title": "Opinion: Why it's hard to estimate Grand Theft Auto VI's budget",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUDQ0YWpHOHE3QzkzRjRMSGNBVGg5allEZ2IxeWZqcXRkQVNJM2ppc0FiQldWeUdyOHpRMDRLdHE1YUhXQTZjbWhZUFd4cXdPTFB6M1h3NzZaVm1BQ0k3VnBaRjRKUVZiVXJqdlQwOTJrS1VlM1FoaGNiZlZDd2x6aG5peTdwX0ljb0g5R2l6RFRwbUlMMmNHOWJ6eEJ4QQ?oc=5",
+   "outlet": "GameDev.net",
+   "via": "Google News",
+   "published": "2026-12-15T15:30:06+00:00",
+   "seen": "2026-12-16T02:12:49+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -3676,6 +3688,18 @@
    "via": "Google News",
    "published": "2026-12-15T02:49:40+00:00",
    "seen": "2026-12-15T02:50:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the ban on the video game gta 6 in iraq has angered gamers",
+   "title": "The ban on the video game GTA 6 in Iraq has angered gamers.",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGJJanZ6aHl4UGZiWk5sOVFfM0F6T05UNjZFZERtb3NXZ1U0TDByWEYxQ1VTbURGZTEtMHR6LWVyVlM5RWpVYjRmSjQ1MV9RU3pPV01MUmNHdEl4WDgyTUQ0Z2lPRmF0QXZuWmhMc0ZWd3JuZ080Y3FfUW9NZklTbmZJeFdidjEzbG1SaF96cFdDa0txczVZaFVqWmwzZDNRV2RBejI2a0MwcFU?oc=5",
+   "outlet": "open.kg",
+   "via": "Google News",
+   "published": "2026-12-15T02:38:12+00:00",
+   "seen": "2026-12-16T02:12:49+00:00",
    "summary": "",
    "topic": "News",
    "record": false
