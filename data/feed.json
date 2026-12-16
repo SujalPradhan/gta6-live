@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-16T16:28:18+00:00",
- "started": "2026-12-16T16:27:51+00:00",
+ "updated": "2026-12-16T16:32:51+00:00",
+ "started": "2026-12-16T16:32:46+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-16T16:27:58+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-16T16:32:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-16T16:28:05+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 30,
+   "checked": "2026-12-16T16:32:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-16T16:28:15+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 46,
+   "checked": "2026-12-16T16:32:48+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T16:28:15+00:00"
+   "checked": "2026-12-16T16:32:48+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T16:28:15+00:00"
+   "checked": "2026-12-16T16:32:48+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-16T16:28:15+00:00"
+   "checked": "2026-12-16T16:32:49+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-16T16:28:16+00:00"
+   "checked": "2026-12-16T16:32:49+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-16T16:28:16+00:00"
+   "checked": "2026-12-16T16:32:49+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-16T16:28:17+00:00"
+   "checked": "2026-12-16T16:32:49+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T16:28:17+00:00"
+   "checked": "2026-12-16T16:32:50+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T16:28:18+00:00"
+   "checked": "2026-12-16T16:32:50+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T16:28:18+00:00"
+   "checked": "2026-12-16T16:32:50+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-16T16:28:18+00:00"
+   "checked": "2026-12-16T16:32:51+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T16:28:18+00:00"
+   "checked": "2026-12-16T16:32:51+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 rockstar releases real dimez s explicit song makes one version official canon",
+   "title": "GTA 6: Rockstar Releases Real Dimez's Explicit Song, Makes One Version Official Canon",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGZNTk82VjZBX0FLOHJFOXhRdUYzQjgzRkMtQldQZm54SUVPWC1UY0F4aXpYS01FRFowNmQ3WjU5dmpHM0ZHRkJvS3hscDJmZXV1LUpUaTZmYm1fSEMyVFRTMnZ5bGJYTGRMYnMzSkhjYmhtWnJSZHItQUpLQ3pMZlVZc05WMGRQcGxRSm56SlItSEpsNUR4Vk9sd0ZtNW9ETnVlaVpTTENUX19CLXRmZw?oc=5",
+   "outlet": "International Business Times, Singapore Edition",
+   "via": "Google News",
+   "published": "2026-12-16T16:31:01+00:00",
+   "seen": "2026-12-16T16:32:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "arthur morgan has been modded into gta 6 complete with his rdr2 interactions",
    "title": "Arthur Morgan has been modded into GTA 6 complete with his RDR2 interactions",
@@ -124,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-16T16:18:24+00:00",
    "seen": "2026-12-16T16:22:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar paid avenged sevenfold to be in gta vi but where are they",
+   "title": "Rockstar Paid Avenged Sevenfold To Be In GTA VI, But Where Are They?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNHVpVDlxWV9oUEd0ZzVRTXdCd29fWWtTdTdXaXR2a3lsQTdDYmVjazVRYXZRUWw3YUFvSlN0V0V3dzR3dU1SU1BITm1reGV3d2RZcXpDbHFuNjY2cjFxVHl5MWJyVVRydWVObGg5eE1LdWozdUtSdUJ5VFlKamFjSlExWGJvdXVsQzJvV20zc1laeWZSZmplVw?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-16T16:17:35+00:00",
+   "seen": "2026-12-16T16:32:47+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -160,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-16T16:09:10+00:00",
    "seen": "2026-12-16T16:17:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi brings back vice city s legendary cuban hermes",
+   "title": "GTA VI Brings Back Vice City’s Legendary Cuban Hermes",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkxSNzU5RGNJYVJ0NWgwZUdMLW1oOW9zcEp1eFpSX3ByNENBXzNmYXBoN1pnaVVONDRJZWVkRGRnWEVNMHVrNElKUm5ld3BIUHFTcE1qLVBfdmF5NElNY0FSYlJueVlwSk44Rm5LQTZyZ0hydFFRdzdRUWdzc1NFOXZoZW9Sdw?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-16T16:08:25+00:00",
+   "seen": "2026-12-16T16:32:47+00:00",
    "summary": "",
    "topic": "News",
    "record": false
