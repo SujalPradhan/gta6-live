@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-16T01:08:10+00:00",
- "started": "2026-12-16T01:07:41+00:00",
+ "updated": "2026-12-16T01:12:35+00:00",
+ "started": "2026-12-16T01:12:32+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-16T01:07:50+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-16T01:12:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-16T01:07:58+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 35,
+   "checked": "2026-12-16T01:12:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-16T01:08:08+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-16T01:12:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T01:08:08+00:00"
+   "checked": "2026-12-16T01:12:34+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-16T01:08:08+00:00"
+   "checked": "2026-12-16T01:12:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-16T01:08:08+00:00"
+   "checked": "2026-12-16T01:12:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T01:08:08+00:00"
+   "checked": "2026-12-16T01:12:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-16T01:08:09+00:00"
+   "checked": "2026-12-16T01:12:34+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T01:08:09+00:00"
+   "checked": "2026-12-16T01:12:34+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T01:08:09+00:00"
+   "checked": "2026-12-16T01:12:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T01:08:10+00:00"
+   "checked": "2026-12-16T01:12:35+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T01:08:10+00:00"
+   "checked": "2026-12-16T01:12:35+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-16T01:08:10+00:00"
+   "checked": "2026-12-16T01:12:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T01:08:10+00:00"
+   "checked": "2026-12-16T01:12:35+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 dlc 5 reasons why rockstar needs a story expansion",
+   "title": "GTA 6 DLC: 5 Reasons Why Rockstar Needs A Story Expansion",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aTWwyMlhYS0EwMnYzQS1ibUVTWUFvdFdPUG5JcDN0TGJHUDFuN01UeDFlOTVnUnV1R0dleEVMX2pXQjlpSmpjM0pWX2Y4dzV0QWY3anBKUWVtVktUSlpjWHlsenBVWGZOOTlsY3BlVXpTTzdxQTI2TEFlRQ?oc=5",
+   "outlet": "SVG",
+   "via": "Google News",
+   "published": "2026-12-16T01:00:00+00:00",
+   "seen": "2026-12-16T01:12:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "epic games ai gta 6 coo s 1 prediction no demo",
    "title": "Epic Games AI GTA 6: COO's 1 Prediction, No Demo",
@@ -115,6 +127,42 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "gta 6 trunk storage glitch gives any car 10 slots",
+   "title": "GTA 6 Trunk Storage Glitch Gives Any Car 10 Slots",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQzF3d0JDX28yTUdjVl9pcEVMVVpkaGF2TmxGT0oyYWI5TTJQb0x4SGtqWjNuOHVNbXFyOGlXeEFxMVBpN2xxUVlZMmJnSDhuTXFPVktxcWc0YWNhNVNUYVhwLVBUWC1ZY1k0OWFnVVE1NXpleTd0MVpMY2tqejV3c0EwQ09EWHkxNEhFaXlhbXE?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-16T00:45:08+00:00",
+   "seen": "2026-12-16T01:12:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "unbanned gta 6 players on xbox locked out again despite microsoft working on the problem how to prevent a ban",
+   "title": "Unbanned GTA 6 Players on Xbox Locked Out Again Despite Microsoft Working on the Problem - How to Prevent a Ban",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVlo2RzUxX0NDUmhMVm9tWC0zWUs1aFpPN0VsN25hMUctVDQxRWdBZWFxUXZxaFhmVlJjLWhyYkpjejQ0T2pSTWN4UXB2Q3pNbW9MenJQeUt4bUVBNDZ1eWxfcUhYcVJoTnE3aHVjZUJyYWR2ZXRkTlU0LTliMTJqYXFSQ2dvYjBDLXVmR3BLWDVhcTJ2dF9oMGczSG5yVTkwTy1zQndHNEJRcUhFcXhKTjdBa3FDMWs5OEllR1NZWVNTSWxjeGU5dlV4Ym90RHFOU25kcVo5NkdHN3Ff?oc=5",
+   "outlet": "ComicBook.com",
+   "via": "Google News",
+   "published": "2026-12-15T23:57:13+00:00",
+   "seen": "2026-12-16T01:12:32+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 all los santos panic collectible cards locations",
+   "title": "GTA 6 - All Los Santos Panic Collectible Cards Locations",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUnZERmdlZkQ5X015WDJhbGN0cng2N01aLTZnTE9DSTdrakRtN3BDUDhCOWxRVTAxMGgwSnJ4bmVzVEx6UkRvbUZLcWJSZ0RReGRSWnFZYnFTb25HUGpJZW51dklMTmVrSmlQUHQ1S3c4M1FUVDVDaWx6SUZ2S3JqNEpOOVYwaXk3UTFRV2ozUURqRDk2emloSlktTlZBOGtRWWNqZlkzZlRpNGYtSnlmZG5DUVVKLXNa?oc=5",
+   "outlet": "Xbox Achievements",
+   "via": "Google News",
+   "published": "2026-12-15T23:50:44+00:00",
+   "seen": "2026-12-16T01:12:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 20 year old arrested after copying video game crimes",
@@ -138,6 +186,18 @@
    "seen": "2026-12-15T23:52:12+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 player discovers ridiculous way to escape a five star wanted level watch video",
+   "title": "GTA 6 Player Discovers Ridiculous Way to Escape a Five-Star Wanted Level, Watch Video",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYkMybmE1c1VFWHpJZXAxR0dBdndTU3JiV1JidV9KR2hYS1R6YW5mWVM0bVNfdE9hdHV1a3FkZHZmaEJWYUV2aDZkS1VKemVnUkJ0WEtRTUx3VDNwMEx0YWpzWjlDSnBHdzJLYjVpdFc0Mzc0dFJkOVUyeFdubElYMERxekpUVXZCNnVwazVRS2FFSUlMYzRqbEZzWVRYU3R1R1lUcDVDZk5jc3dC0gGyAUFVX3lxTE9xUHpqblNxWlZqd0luN0psNEhvVEZpRTJLdmJkVVhGY0l0eGVYSTBwRjVIN09iRWRqVmVZMlRmVU9KTExRckFMQzd2Wnp1V0tSNGFFNktYUEk0S2NqNU9hcENjMG5BMWIyeV9fa05ycEx5ZkRjOHByeXJWMmtzY0ZTRW1RVjZMZmRreE9CSWNnaFRHazFuZ3luM3p6Z0NkZDFnNnNwZXBvaC1td000bjA2N3c?oc=5",
+   "outlet": "PlayStation LifeStyle",
+   "via": "Google News",
+   "published": "2026-12-15T23:24:59+00:00",
+   "seen": "2026-12-16T01:12:32+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
