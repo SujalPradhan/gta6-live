@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-16T23:20:06+00:00",
- "started": "2026-12-16T23:20:02+00:00",
+ "updated": "2026-12-16T23:25:13+00:00",
+ "started": "2026-12-16T23:25:10+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-16T23:20:03+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-16T23:25:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 26,
-   "checked": "2026-12-16T23:20:03+00:00"
+   "checked": "2026-12-16T23:25:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-16T23:20:03+00:00"
+   "checked": "2026-12-16T23:25:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T23:20:04+00:00"
+   "checked": "2026-12-16T23:25:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T23:20:04+00:00"
+   "checked": "2026-12-16T23:25:12+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-16T23:20:04+00:00"
+   "checked": "2026-12-16T23:25:12+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-16T23:20:04+00:00"
+   "checked": "2026-12-16T23:25:12+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-16T23:20:04+00:00"
+   "checked": "2026-12-16T23:25:12+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T23:20:05+00:00"
+   "checked": "2026-12-16T23:25:12+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T23:20:05+00:00"
+   "checked": "2026-12-16T23:25:13+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T23:20:06+00:00"
+   "checked": "2026-12-16T23:25:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T23:20:06+00:00"
+   "checked": "2026-12-16T23:25:13+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-16T23:20:06+00:00"
+   "checked": "2026-12-16T23:25:13+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T23:20:06+00:00"
+   "checked": "2026-12-16T23:25:13+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s waink app is now a real life car scanning game",
+   "title": "GTA 6’s WAiNK App is Now a Real-Life Car-Scanning Game",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qcS1aWGVuVTlLOFNZbWJHM1FuRHEwMU1FMUNaZmdqYUs2c1ZSVFZVWTZhMDZCOEZ6UVNCak9zZi1tRlFoNVNEYmxQUlRDVmg5dFJ3S2VoY3JFaHQ0bWRNeWhzTzlvMFkwSE5Fb0RhRGlnVGZBOGUw?oc=5",
+   "outlet": "Man of Many",
+   "via": "Google News",
+   "published": "2026-12-16T23:20:29+00:00",
+   "seen": "2026-12-16T23:25:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how to find the cuban hermes from vice city in gta 6",
    "title": "How to Find the Cuban Hermes from Vice City in GTA 6",
@@ -177,6 +189,18 @@
    "record": false
   },
   {
+   "id": "gta 6 makers subpoena x google in hunt for cyberleek",
+   "title": "GTA 6 makers subpoena X, Google in hunt for Cyberleek",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSnk2TDdpRWdoUUpZRTZwLTRyZnN4SVB5Sk9NQmpCdFJ5cUM1NmJoUTM4R0MwVDh3WkZ6emNLazU2S1htR0FZak82UU1sN3c3cmRXWGJ2NWZoLXJtM180RHBzSFRhLWJOVDZ4TjVLRzNQNzBKVEJfU3FSV1ZueHpORFpkclY2aEdrTHRv?oc=5",
+   "outlet": "Mashable",
+   "via": "Google News",
+   "published": "2026-12-16T22:15:06+00:00",
+   "seen": "2026-12-16T23:25:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "grand theft auto 6 how to get your car out of impound",
    "title": "Grand Theft Auto 6: How To Get Your Car Out Of Impound",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CcWdnelBiRHhDNFJWNUZ5RVZDQXJQdFJuS25zZWpQZXJ1cnZoUUNDV0NqbXdXLVFiMGxGeHlOQkVOaHY2eGxCZnNFYTNHSF9YZUxxT2taY2h6Szh0d2hIYmlhN1FDTER0SkY4ZzJZcGJWZUN5?oc=5",
@@ -186,6 +210,18 @@
    "seen": "2026-12-16T22:29:45+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "walmart s gta 6 preorder bonus leaked how to score the free surprise and delight bag",
+   "title": "Walmart’s ‘GTA 6’ preorder bonus leaked: How to score the free \"surprise and delight bag\"",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tVGFRbmpGem0yNVZ0bkswY0pCREVubG4xUDVyOEg2MHl1TGlBQnFvdEoxSl8zQ2xac2lIWUxLX0tHVzJXRFNVTXRaNUhfcEw1Rlg2MVNRUTFBdlUzYmhjN3NQaHhmVy1wM0dhcm9mc1l3QQ?oc=5",
+   "outlet": "Mashable",
+   "via": "Google News",
+   "published": "2026-12-16T22:05:48+00:00",
+   "seen": "2026-12-16T23:25:11+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
