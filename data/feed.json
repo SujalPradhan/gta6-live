@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T20:24:09+00:00",
- "started": "2026-12-16T20:24:05+00:00",
+ "updated": "2026-12-16T20:29:04+00:00",
+ "started": "2026-12-16T20:29:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-16T20:24:05+00:00"
+   "checked": "2026-12-16T20:29:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 29,
-   "checked": "2026-12-16T20:24:05+00:00"
+   "checked": "2026-12-16T20:29:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-16T20:24:06+00:00"
+   "checked": "2026-12-16T20:29:02+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-16T20:24:06+00:00"
+   "checked": "2026-12-16T20:29:02+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T20:24:06+00:00"
+   "checked": "2026-12-16T20:29:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-16T20:24:07+00:00"
+   "checked": "2026-12-16T20:29:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-16T20:24:07+00:00"
+   "checked": "2026-12-16T20:29:03+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-16T20:24:07+00:00"
+   "checked": "2026-12-16T20:29:03+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-16T20:24:07+00:00"
+   "checked": "2026-12-16T20:29:03+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T20:24:08+00:00"
+   "checked": "2026-12-16T20:29:03+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T20:24:08+00:00"
+   "checked": "2026-12-16T20:29:04+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T20:24:09+00:00"
+   "checked": "2026-12-16T20:29:04+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-16T20:24:09+00:00"
+   "checked": "2026-12-16T20:29:04+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T20:24:09+00:00"
+   "checked": "2026-12-16T20:29:04+00:00"
   }
  },
  "items": [
@@ -138,6 +138,18 @@
    "seen": "2026-12-16T20:08:57+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi original score by justice released on digital cd and vinyl",
+   "title": "‘Grand Theft Auto VI’ Original Score by Justice Released on Digital, CD and Vinyl",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOTlHNUZpRlRmdXg3aFJpWDFnekdPd0RtdV83bUx4MzhLSkFfb0hlQkV4UDZRMDFjLVp3bkg3TGZxbnA2YWFULTM5NnM3dzJiSld3MU9XWmhMMUlRRUVValJjd3VYdXY4UTE1dHZ0cmJxYTNhWnlQWWdSSHVKd2xiN1dhTXBMQQ?oc=5",
+   "outlet": "The Arts Shelf",
+   "via": "Google News",
+   "published": "2026-12-16T20:04:41+00:00",
+   "seen": "2026-12-16T20:29:02+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
@@ -186,6 +198,18 @@
    "seen": "2026-12-16T19:03:40+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 the 6 best muscle cars ranked by speed and acceleration",
+   "title": "GTA 6: The 6 Best Muscle Cars Ranked By Speed And Acceleration",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rMzR4dDgtazBjMkZLRll6VmRPY3cycEJXRE1DckVCWHVVZGJlcU40Tmh2c3NGZWc5MmViS1M5cWhuelNBSExobGh0NWg0eW4wQkJoMXAzYXJKRmh6S2V1Q0hR?oc=5",
+   "outlet": "HotCars",
+   "via": "Google News",
+   "published": "2026-12-16T19:00:15+00:00",
+   "seen": "2026-12-16T20:29:02+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -798,6 +822,18 @@
    "seen": "2026-12-16T17:23:02+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "justice creates score for crimes in gta vi los angeles times newspaper",
+   "title": "Justice creates score for crimes in ‘GTA VI’ | Los Angeles Times - newspaper",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjgtbFZnTGhEODVPUVlJOUJkMHgxS0hjWGlXcXJ4aVl2RHNMOEdqWExkMmZHUjRzVURLeG54MlBjbXFiN3p4VUF6eEVNQWFXdk4zdGFzVmNKR0pXOVVxUWFWVmdDSTJDemZZSGJmbHkyNFJuNTZzMm9tQkprUUpOY0pOaWRfZXZvWXBrNm9DNTFlMFY3SGV4NHJzNktLVUFKQmJtcg?oc=5",
+   "outlet": "Magzter",
+   "via": "Google News",
+   "published": "2026-12-16T16:12:41+00:00",
+   "seen": "2026-12-16T20:29:02+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
