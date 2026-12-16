@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T10:35:34+00:00",
- "started": "2026-12-16T10:35:30+00:00",
+ "updated": "2026-12-16T10:40:35+00:00",
+ "started": "2026-12-16T10:40:31+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-16T10:35:31+00:00"
+   "hits": 100,
+   "checked": "2026-12-16T10:40:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 28,
-   "checked": "2026-12-16T10:35:31+00:00"
+   "checked": "2026-12-16T10:40:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-16T10:35:31+00:00"
+   "hits": 42,
+   "checked": "2026-12-16T10:40:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T10:35:32+00:00"
+   "checked": "2026-12-16T10:40:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-16T10:35:32+00:00"
+   "checked": "2026-12-16T10:40:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-16T10:35:32+00:00"
+   "checked": "2026-12-16T10:40:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-16T10:35:33+00:00"
+   "checked": "2026-12-16T10:40:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-16T10:35:33+00:00"
+   "checked": "2026-12-16T10:40:34+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T10:35:33+00:00"
+   "checked": "2026-12-16T10:40:34+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T10:35:33+00:00"
+   "checked": "2026-12-16T10:40:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T10:35:34+00:00"
+   "checked": "2026-12-16T10:40:35+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T10:35:34+00:00"
+   "checked": "2026-12-16T10:40:35+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-16T10:35:34+00:00"
+   "checked": "2026-12-16T10:40:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T10:35:34+00:00"
+   "checked": "2026-12-16T10:40:35+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 just got its first official price cut",
+   "title": "GTA 6 Just Got Its First Official Price Cut",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HMDR1Ti1wQjFBeExGN2RSclI5OExTZkg0ODB5SUVuZ3NwOVJpd1NJZnhxTnAtX2d4R2tVd3RkR3RpYWZSRG1WVmxXMnQzTmFYZ3lGd0hiVC1tbW1CSzhZZjZjMzVwN3V2LWN1cG53?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-16T10:32:35+00:00",
+   "seen": "2026-12-16T10:40:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "data digest gta vi vs mobile november s top games vita mahjong tops ad charts t rkiye funding stats more",
    "title": "Data digest: GTA VI vs mobile, November’s top games, Vita Mahjong tops ad charts, Türkiye funding stats, more",
@@ -115,6 +127,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "is gta 6 really getting more chapters everything rockstar has confirmed",
+   "title": "Is GTA 6 really getting more chapters? Everything Rockstar has confirmed",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0dFTmdqaGVpRWkyTjJCQmw0dnRCQ2plek1HNVhhY0N2eFd4anJPR0FycWVYVmY4SGtNeE13dk5wV0VGWmdfMGw3a1h3aGY2SEgtQ0NsQ0JiRGIyelJDNm9TUThwWEg2UnlzN1BKSUxNREd4OHpOWEMtdi1teENFbWVzcmhTY0FyTW9wZGZjQU5hN05EcGV3Z1VZTVhiR3VaYWtz?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-16T10:21:24+00:00",
+   "seen": "2026-12-16T10:40:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "missing chapter 1 s carefree vibe in gta 6 that s the point",
@@ -328,6 +352,18 @@
    "via": "Google News",
    "published": "2026-12-16T07:16:53+00:00",
    "seen": "2026-12-16T09:45:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "epic games daniel vogel says a game like gta 6 could be built with ai in a few months",
+   "title": "Epic Games, Daniel Vogel says a game like GTA 6 could be built with AI in a few months",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01QnFPVFkyeGJEVk9XZzY0M2tTeFNMREoxek44aW5zMThmV3liUlhZbjNkUHVGVHFadThMWXN0akNjWnh4OUdDLTdJQVY1TDB6ZGk3TkJxNTlGb01WdDdJWnJwcTVQRzdkZm9VVWhaQnlvX1lvNXRxeFhJeGNzOHM?oc=5",
+   "outlet": "Meteora Web",
+   "via": "Google News",
+   "published": "2026-12-16T07:04:25+00:00",
+   "seen": "2026-12-16T10:40:32+00:00",
    "summary": "",
    "topic": "News",
    "record": false
