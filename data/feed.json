@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T15:42:22+00:00",
- "started": "2026-12-16T15:42:18+00:00",
+ "updated": "2026-12-16T15:47:25+00:00",
+ "started": "2026-12-16T15:47:22+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-12-16T15:42:19+00:00"
+   "hits": 99,
+   "checked": "2026-12-16T15:47:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 30,
-   "checked": "2026-12-16T15:42:19+00:00"
+   "checked": "2026-12-16T15:47:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-12-16T15:42:19+00:00"
+   "checked": "2026-12-16T15:47:23+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-16T15:42:20+00:00"
+   "checked": "2026-12-16T15:47:23+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-16T15:42:20+00:00"
+   "checked": "2026-12-16T15:47:24+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2026-12-16T15:42:20+00:00"
+   "checked": "2026-12-16T15:47:24+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-16T15:42:21+00:00"
+   "checked": "2026-12-16T15:47:24+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-12-16T15:42:21+00:00"
+   "hits": 7,
+   "checked": "2026-12-16T15:47:24+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-16T15:42:21+00:00"
+   "checked": "2026-12-16T15:47:24+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T15:42:21+00:00"
+   "checked": "2026-12-16T15:47:25+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-16T15:42:21+00:00"
+   "checked": "2026-12-16T15:47:25+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-16T15:42:22+00:00"
+   "checked": "2026-12-16T15:47:25+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-16T15:42:22+00:00"
+   "checked": "2026-12-16T15:47:25+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-16T15:42:22+00:00"
+   "checked": "2026-12-16T15:47:25+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 glitch lets players register a tank and they can even customize it",
+   "title": "GTA 6 glitch lets players register a tank and they can even customize it",
+   "link": "https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-16T15:32:40+00:00",
+   "seen": "2026-12-16T15:47:24+00:00",
+   "summary": "A viral GTA 6 clip shows a player registering a WW2-era armored car, despite the game blocking military vehicles.",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 pc release could happen in march 2027 to help take two meet 8 billion bookings target",
    "title": "GTA 6 PC Release Could Happen in March 2027 to Help Take-Two Meet $8 Billion Bookings Target",
@@ -333,6 +345,18 @@
    "record": false
   },
   {
+   "id": "gamer racks up 5 6 million views after playing gta vi on his cow",
+   "title": "Gamer racks up 5.6 million views after playing GTA VI on his cow",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTG5VM2oyOWlsVkxNck5UaWZwdGpEYkpwZW4yVEFRVWl1Z2l6Zmw0ejlLTHZfR2ZpTE9DWDlvNE96NFc0U2YwUGh0Rm5KMDU1Y00yTllyQktvVEpHc1dBT3dHM0xYZGh4ZlNqcV9uYlEzaWRXbndabkMyVjFXNnVNbTVObzBlZ2p5T3hGSmx2NHBJSDNOa2pRTWdTNTlpaHpt?oc=5",
+   "outlet": "Discover SWNS",
+   "via": "Google News",
+   "published": "2026-12-16T14:42:14+00:00",
+   "seen": "2026-12-16T15:47:22+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
    "id": "the 11 most interesting and random gta 6 side quests satan aliens dog island and more",
    "title": "The 11 most interesting (and random) GTA 6 side-quests: Satan, aliens, dog island, and more",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWYxRzFqVWJTcXlnTDYxTEZyQjFGbld6c3RnSE41bkd3UjVONDVQLUxFTko0eElwT0tmaDJiY281V2lSbUtOek9SNFdFbGpSRW9VaGZ4aXd0Ti13R3RValZZeWJwcmxMV3FkSjJoSXhNN0JHVl9JYW1CckhFbThOTHU1UElkTFduMlF0ZFczby04VWhueG5RZ1lSMUF0NWJTMExidVlrS2ZuWVZlS3hHMWtFUWlQM1ZjeDRlRGxESQ?oc=5",
@@ -520,6 +544,18 @@
    "via": "Google News",
    "published": "2026-12-16T13:46:09+00:00",
    "seen": "2026-12-16T14:11:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 achievement ban is back on xbox a day after microsoft said it fixed it",
+   "title": "GTA 6 Achievement Ban Is Back on Xbox, a Day After Microsoft Said It Fixed It",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHh3NGRuMU4xYUozT1loUjhzamZ1UzF3YWZGamdRcjBremRKSWJFNkh4TVBCakttZkc3d2tmLWNVMk1mc0tmLVZ3d0lUWnNTYW8xRG9tTTJDVHV3dmsyY1RsSGV6bU42R3M0N09LRlFqYjdGTDJxak51WHBQcFZLN0h1S1RvMWVwU1B2b2dLVEF3Zi1UTFo4?oc=5",
+   "outlet": "Martin Cid Magazine",
+   "via": "Google News",
+   "published": "2026-12-16T13:41:27+00:00",
+   "seen": "2026-12-16T15:47:23+00:00",
    "summary": "",
    "topic": "News",
    "record": false
