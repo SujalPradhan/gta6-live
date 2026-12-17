@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-17T18:16:18+00:00",
- "started": "2026-12-17T18:16:14+00:00",
+ "updated": "2026-12-17T18:21:16+00:00",
+ "started": "2026-12-17T18:21:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-17T18:16:14+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 97,
+   "checked": "2026-12-17T18:21:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 44,
-   "checked": "2026-12-17T18:16:15+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-17T18:21:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-17T18:16:15+00:00"
+   "hits": 46,
+   "checked": "2026-12-17T18:21:13+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-17T18:16:16+00:00"
+   "checked": "2026-12-17T18:21:13+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-17T18:16:16+00:00"
+   "checked": "2026-12-17T18:21:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-17T18:16:16+00:00"
+   "checked": "2026-12-17T18:21:14+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-17T18:16:16+00:00"
+   "checked": "2026-12-17T18:21:14+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-17T18:16:16+00:00"
+   "checked": "2026-12-17T18:21:14+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T18:16:16+00:00"
+   "checked": "2026-12-17T18:21:15+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-17T18:16:17+00:00"
+   "checked": "2026-12-17T18:21:15+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-17T18:16:17+00:00"
+   "checked": "2026-12-17T18:21:15+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-17T18:16:17+00:00"
+   "checked": "2026-12-17T18:21:16+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-17T18:16:17+00:00"
+   "checked": "2026-12-17T18:21:16+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-17T18:16:18+00:00"
+   "checked": "2026-12-17T18:21:16+00:00"
   }
  },
  "items": [
+  {
+   "id": "100 hours later gta 6 is objectively one of the best video games of all time",
+   "title": "100 Hours Later, GTA 6 Is Objectively One of the Best Video Games of All Time",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pcnJodVotVlJMczFVand2VlEta05uMUpGeG03VThWdmxzTFJkMjBoSGdQT2JkLVg3amN3cEhjTWJzdnBQLVBJdThRdVpzeWpTV0wzUW9nYUVlUWc?oc=5",
+   "outlet": "Comic Book Resources",
+   "via": "Google News",
+   "published": "2026-12-17T18:18:21+00:00",
+   "seen": "2026-12-17T18:21:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "judging the fictional books of grand theft auto vi by their covers",
+   "title": "Judging the Fictional Books of Grand Theft Auto VI By Their Covers",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMm9xX3BNQnlfTklrQ0FHclNlMlE2TG16aUhzV0JiVW54ZXdBb1FEdEpvRnBMQk5EOWQ0SGJNM1lUaXBSZE1tWmN0eWNnNXN5d2lBQWk4Ml8xNi1jZWF3LVkxM1BsN0swVV9rZjMwcmZuR25jbGh1aFVUWjFUNWZYRTlmQXlvOGQxcVRkU1ZSSUR2dFJJ?oc=5",
+   "outlet": "reactormag.com",
+   "via": "Google News",
+   "published": "2026-12-17T18:15:49+00:00",
+   "seen": "2026-12-17T18:21:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 helps drive record 7 1 billion spend in us market",
    "title": "GTA 6 helps drive record $7.1 billion spend in US market",
@@ -115,6 +139,30 @@
    "summary": "",
    "topic": "Sales",
    "record": true
+  },
+  {
+   "id": "grand theft auto vi soundtrack becomes first video game album to debut at no 1 on billboard 200",
+   "title": "'Grand Theft Auto VI' Soundtrack Becomes First Video Game Album to Debut at No. 1 on Billboard 200",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZzJabWZDUENWekc4UUZxZEJfZGg0c2FXbF9QbTBQWUt6T1RoTmRWRWV6dWZPQ2pNYW82TTZJT08xeF9fWTd4S2t0eGJQeXZ6ZDJjSWpCNnp5M092VGljYVU4M3BuTWdzdFVTSUgxYUowZHdSeG1MUWFnZ1ZxMmhxSEpSdUQxYkduMnJKZjhXYnkwMU1kQjA3cHdPTzVzdFZNVmtkaDZqdkVwWWRBZjhhSkl3TmgzSVRhNHAwX1lXMUhLREpx?oc=5",
+   "outlet": "foxy99.com",
+   "via": "Google News",
+   "published": "2026-12-17T18:10:57+00:00",
+   "seen": "2026-12-17T18:21:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to get all 6 demolition derby standout vehicles in gta 6",
+   "title": "How to get all 6 Demolition Derby Standout Vehicles in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLamRWd2VFWklFVmVmVTJGUEpGNU1Cck5GWHRZbDFxWWZIcTBrZl9BZklwWlNOc1lrTTY3bTA1eGFuWFN5TXFiSFZmQXFOYjMySHRPN1M3RUlNOFpidWQ0cDFFbm1VbF9aX2V0OHV6UWtnSzFqQU9MMm83SU1QZw?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-17T18:08:00+00:00",
+   "seen": "2026-12-17T18:21:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta vi delivers the biggest video game launch in us history says circana",
