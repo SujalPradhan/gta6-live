@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T17:00:59+00:00",
- "started": "2026-12-17T17:00:55+00:00",
+ "updated": "2026-12-17T17:05:54+00:00",
+ "started": "2026-12-17T17:05:50+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-17T17:00:56+00:00"
+   "checked": "2026-12-17T17:05:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-17T17:00:56+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 41,
+   "checked": "2026-12-17T17:05:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-17T17:00:56+00:00"
+   "hits": 46,
+   "checked": "2026-12-17T17:05:51+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-17T17:00:57+00:00"
+   "checked": "2026-12-17T17:05:52+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-17T17:00:57+00:00"
+   "checked": "2026-12-17T17:05:52+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-17T17:00:57+00:00"
+   "checked": "2026-12-17T17:05:52+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-17T17:00:57+00:00"
+   "checked": "2026-12-17T17:05:52+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-17T17:00:58+00:00"
+   "checked": "2026-12-17T17:05:52+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T17:00:58+00:00"
+   "checked": "2026-12-17T17:05:53+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-17T17:00:58+00:00"
+   "checked": "2026-12-17T17:05:53+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T17:00:59+00:00"
+   "checked": "2026-12-17T17:05:53+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-17T17:00:59+00:00"
+   "checked": "2026-12-17T17:05:54+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-17T17:00:59+00:00"
+   "checked": "2026-12-17T17:05:54+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-17T17:00:59+00:00"
+   "checked": "2026-12-17T17:05:54+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi drives record november game spending as take two ttwo shares lag",
+   "title": "GTA VI Drives Record November Game Spending as Take-Two (TTWO) Shares Lag",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnBkLVZlcTNpRElRUm5zNjFHMHNfcDI3RXZJX1FxZmFFU3NwV2RXZkUzdnlVek9XU0xxYnJkU1pkYll4Sm5YdmhxVHRZb0NSQzRRTG1SN0Njd3Z1SzB3c082LXZCRllYM3puaHBwRXlUanBrMmlpYU1sN0VGaC04TGJzSHgzb0dyVXlhRnhlcmNGbDBfLXZDekl6T2ZCY2tQRmNkOFJnby1jbzV5M2c?oc=5",
+   "outlet": "GuruFocus",
+   "via": "Google News",
+   "published": "2026-12-17T17:02:26+00:00",
+   "seen": "2026-12-17T17:05:51+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
+  },
+  {
+   "id": "gta 6 hidden garage could bag you over 51 000 without firing a single shot",
+   "title": "GTA 6 hidden garage could bag you over $51,000 without firing a single shot",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTM4SkRqTUpHRWlzLWJ0OHB5SFh0cTljOGVuQnMzdkc5aGtPZEpSWDF6c1NpVVJrNFlfUXUtYm80UHZ4Y0lZd00xcmFXcE9TWl9GdU5oZ1V2Vm1OTU1UT1hRc0dDOE9tSUFaNGk3emlMeENmUjFDYnB2cVdjN3JaVV9vdEZUbExDWFU3eExVYWNzMndQdU9LS3VIN3I2bjA?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-17T17:00:00+00:00",
+   "seen": "2026-12-17T17:05:51+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "limited stock available rockstar and panini s official gta 6 sports trading cards preorders will start soon here s how to beat the scalpers",
+   "title": "\"Limited Stock Available\" Rockstar and Panini’s Official GTA 6 Sports Trading Cards Preorders Will Start Soon — Here's How to Beat the Scalpers",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ1ZFcmxyVS1ZbGstLVpXZElZMExtUzZFRkF3UFdDTGZ2el80RlJkdGd1UFFJdWdONko3WTBCVFdzTFFDT0xKVm1CMnc0ZEtjOUpxbmhrZEFUX2QwaWx6SGJfU0pua0tUbWZCbUE0VkIwbzdVUEl3TXA2M1VER3M4TVBoODNyMnVK?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-17T17:00:00+00:00",
+   "seen": "2026-12-17T17:05:51+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
+  },
   {
    "id": "let s find the legendary tallaloko knife in gta 6",
    "title": "Let's Find The Legendary Tallaloko Knife In GTA 6",
@@ -172,6 +208,18 @@
    "via": "Google News",
    "published": "2026-12-17T16:36:28+00:00",
    "seen": "2026-12-17T16:45:42+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
+  },
+  {
+   "id": "gta vi leads record month for u s video game spending circana reports",
+   "title": "GTA VI leads record month for U.S. video game spending, Circana reports",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYlY1V1BwNmhuNm03bGp4dHdyR2s5NXZDbGZtUmhsNXFtU2tXLXE0SHZfcTF3YW1HSkdWYU1SbUxHa1FYMXVvWF9RVnVMRGlaaW96Q25aVmk1VlBDQXU3c2pMR0tIanpyTHN5blZiTVVXODRwTlVBZl9sQ3E0clQ2UENENTl0YVc5Yk95WjB0OGloTmdpUVVDZ0tJZHE2TXE2T2hwU3MxUXNkVGdnV3Z3d3ZXc2x2eEp0eUgxSU5zclFuRTNDc2pfUTJ5NVQ?oc=5",
+   "outlet": "TradingView",
+   "via": "Google News",
+   "published": "2026-12-17T16:36:28+00:00",
+   "seen": "2026-12-17T17:05:51+00:00",
    "summary": "",
    "topic": "Sales",
    "record": true
