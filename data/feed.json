@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T17:31:02+00:00",
- "started": "2026-12-17T17:30:58+00:00",
+ "updated": "2026-12-17T17:36:02+00:00",
+ "started": "2026-12-17T17:35:58+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-17T17:30:59+00:00"
+   "hits": 97,
+   "checked": "2026-12-17T17:35:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-17T17:30:59+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 38,
+   "checked": "2026-12-17T17:35:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-17T17:31:00+00:00"
+   "checked": "2026-12-17T17:35:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-17T17:31:00+00:00"
+   "checked": "2026-12-17T17:35:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-17T17:31:00+00:00"
+   "checked": "2026-12-17T17:36:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-17T17:31:01+00:00"
+   "checked": "2026-12-17T17:36:00+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 11,
-   "checked": "2026-12-17T17:31:01+00:00"
+   "checked": "2026-12-17T17:36:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-17T17:31:01+00:00"
+   "checked": "2026-12-17T17:36:01+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T17:31:01+00:00"
+   "checked": "2026-12-17T17:36:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-17T17:31:02+00:00"
+   "checked": "2026-12-17T17:36:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
-   "hits": 1,
-   "checked": "2026-12-17T17:31:02+00:00"
+   "hits": 2,
+   "checked": "2026-12-17T17:36:02+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-17T17:31:02+00:00"
+   "checked": "2026-12-17T17:36:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-17T17:31:02+00:00"
+   "checked": "2026-12-17T17:36:02+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-17T17:31:02+00:00"
+   "checked": "2026-12-17T17:36:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "unsurprisingly gta 6 is xbox s best selling game in the usa",
+   "title": "Unsurprisingly, GTA 6 Is Xbox's Best-Selling Game In The USA",
+   "link": "https://www.purexbox.com/news/2026/12/unsurprisingly-gta-6-is-xboxs-best-selling-game-in-the-usa",
+   "outlet": "Pure Xbox",
+   "via": "Pure Xbox",
+   "published": "2026-12-17T17:30:00+00:00",
+   "seen": "2026-12-17T17:36:02+00:00",
+   "summary": "\"The biggest video game launch in US history\". In just a couple of weeks, Grand Theft Auto VI has become the best-selling Xbox game in the US. According to Circana data-dude Mat Piscatella , as of November 28, GTA 6 has sold more than every other Xbox release by dollar sales. Read the full article on purexbox.com",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta vi is for the girls why feminist gamers are celebrating the 2026 game of the year",
+   "title": "GTA VI is for the girls: Why feminist gamers are celebrating the 2026 game of the year",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTG9FMTcyUWI1YjFTOHpPcVowV3kxeWZqZ2xMenFYSzVpTFNGUXdkZ18weFkwcW1hLW5YWFRtdlVaVFVQOUlTdGxQNEZBNm9GYWlGeGl0WS1nZHZBdXRvRFdyeFlGMm5JTUp6Q3Mxa1QzQWdQdkdwSk51N2RQTGRSRmNyeHh3dktFcmh4SWU3OTdRUDRKb041Z3ZFM3pMTDZCakRmWVdfZ3J4R2ZHZWFXU1FjV29JbllkajFkUw?oc=5",
+   "outlet": "The Conversation",
+   "via": "Google News",
+   "published": "2026-12-17T17:29:41+00:00",
+   "seen": "2026-12-17T17:35:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "us gamers spent a record 7 1b in november as gta vi hit shelves",
    "title": "US gamers spent a record $7.1B in November as GTA VI hit shelves",
@@ -127,6 +151,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "us gaming spending hits all time high driven by gta 6 and zelda launches",
+   "title": "US gaming spending hits all-time high driven by GTA 6 and Zelda launches",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OR1B5eEV4VGpicmZWVjQ2Um9iTVlrUjluajBNNEtTbnZVTm03Vm9Rb0ppS09kZVV3RUVQcF9aM0hRenR4MzVEVGpsWXNmSm9KbXBxR2RydlBQNHEt?oc=5",
+   "outlet": "게임메카",
+   "via": "Google News",
+   "published": "2026-12-17T17:14:18+00:00",
+   "seen": "2026-12-17T17:35:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "gta 6 trading card preorders open december 18 with limited stock coming to ign store",
@@ -258,6 +294,18 @@
    "seen": "2026-12-17T17:00:56+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 statistics 2026 player count sales revenue data",
+   "title": "GTA 6 Statistics 2026 (Player Count, Sales & Revenue Data)",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UaFM0ejhMcnpvb1Q5STVicEVvNmJISWJtTURRSW1NTnZwdm10U3pQaEdWQ2daVzFleTkxTEdWSHI0OUY5RkRXRlBoMlBfVm80YzZVcHM1OGo?oc=5",
+   "outlet": "DemandSage",
+   "via": "Google News",
+   "published": "2026-12-17T16:50:34+00:00",
+   "seen": "2026-12-17T17:35:59+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
