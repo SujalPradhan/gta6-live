@@ -1,109 +1,193 @@
 {
- "updated": "2026-12-17T03:01:12+00:00",
- "started": "2026-12-17T03:01:10+00:00",
+ "updated": "2026-12-17T03:06:26+00:00",
+ "started": "2026-12-17T03:06:23+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-17T03:01:10+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-17T03:06:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 34,
-   "checked": "2026-12-17T03:01:10+00:00"
+   "hits": 33,
+   "checked": "2026-12-17T03:06:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-17T03:01:11+00:00"
+   "hits": 43,
+   "checked": "2026-12-17T03:06:25+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-17T03:01:11+00:00"
+   "checked": "2026-12-17T03:06:25+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-17T03:01:11+00:00"
+   "checked": "2026-12-17T03:06:25+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-17T03:01:11+00:00"
+   "checked": "2026-12-17T03:06:25+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-17T03:01:11+00:00"
+   "checked": "2026-12-17T03:06:25+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-17T03:01:11+00:00"
+   "checked": "2026-12-17T03:06:25+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T03:01:11+00:00"
+   "checked": "2026-12-17T03:06:25+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T03:01:11+00:00"
+   "checked": "2026-12-17T03:06:25+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T03:01:12+00:00"
+   "checked": "2026-12-17T03:06:26+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-17T03:01:12+00:00"
+   "checked": "2026-12-17T03:06:26+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-17T03:01:12+00:00"
+   "checked": "2026-12-17T03:06:26+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-17T03:01:12+00:00"
+   "checked": "2026-12-17T03:06:26+00:00"
   }
  },
  "items": [
+  {
+   "id": "where to find the benefactor dubsta for randy s wish list in gta 6",
+   "title": "Where to Find the Benefactor Dubsta for Randy’s Wish List in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xX2ZHX08zUnNmMUtva0diNFQ1M3IxdUNRSVF1azhVbkFUdW4tYy05TzlDNzVxSDRNVFFLUHozN0U4MDVwOXdfMVhCYmVYOVQ2STY4VVJXVjFBTzM4elpZeXBmOW5zSXJMd3NXY3hn?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-17T03:04:31+00:00",
+   "seen": "2026-12-17T03:06:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find the buckingham jubilee for randy s wish list in gta 6",
+   "title": "Where to Find the Buckingham Jubilee for Randy’s Wish List in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lX1piT3p2S3dyT0FUV0pfZzJOM3VNRUQtVW0wek9IZjAzcDJqYjYxdWdleHVNeXRSUDRaUkRUNWN2U1ZKcC1DNVlxYmhEV2RBdDczZnB5RkYyel9xczhBVEw4bHl3aHFTSFRmS09mWQ?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-17T03:04:28+00:00",
+   "seen": "2026-12-17T03:06:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "we found gta 6 s pfister growler on shore drive and sold it for 12 100",
+   "title": "We Found GTA 6’s Pfister Growler on Shore Drive and Sold It for $12,100",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Nc3hqYnB4azBpSzhoU1dBNWV1RGdTUE1mcjJqU20zUGt4YnBtMU1LdUQwTFItaUVnOUprSEtsVlh6OTlVQWV4OEk2cTU3ZFRlRlJNam02X2lrOXN1YmExTEtNTXEtNmdqd2M4?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-17T03:04:26+00:00",
+   "seen": "2026-12-17T03:06:24+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "where to find the pegassi toros for randy s wish list in gta 6",
+   "title": "Where to Find the Pegassi Toros for Randy’s Wish List in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92WWpqSDg0QzFuc2dJM3ZpY2dmZFJua2xKVHRHODFybHZjNnhUZG5TVlBYcXdfQVFaUDNPbmo1cHFGVmoyWmFfNENwaDJoeTMzNHV1bjBybjB5c3VDYm5ZaTM2SEl1ZjNC?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-17T03:04:26+00:00",
+   "seen": "2026-12-17T03:06:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find the ocelot jugular for randy s wish list in gta 6",
+   "title": "Where to Find the Ocelot Jugular for Randy’s Wish List in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTeXZzWUJTcFp0MHhCdmJLY2NCQkNtNFZWT0pVZ1dxVjZ5bFdhNnhfcW5CWDZLblliMThhTFlvSktoc19yd254QVZ3N3BfZXBUS2l4ZS1tck94T1BmbnAxb0owenpYUV8yRFE?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-17T03:04:25+00:00",
+   "seen": "2026-12-17T03:06:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 where to find the gallivanter baller st d for randy s wish list",
+   "title": "GTA 6 : Where to Find the Gallivanter Baller ST-D for Randy’s Wish List",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wVjNqcF9GVU1fUms2WE41YTNhTmV0WlcxVEFOb0d3VVZ5Zk9CeHQ2cWlfYUZtOUN0MWZhNFpMYWFyX3JiZmVzNzUwNDl0dkdnc1EyLWF6aE8zZzkyOUZ3c01pek5McklvbmJuWmhCd3djc2M5dlE?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-17T03:04:25+00:00",
+   "seen": "2026-12-17T03:06:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "find the gta 6 drug mule at the wreck northwest of mile zero air station",
+   "title": "Find the GTA 6 Drug Mule at the Wreck Northwest of Mile Zero Air Station",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13QVBmb2w0SEsxdXZhbUFNc01rcnhHRWRETDhTcWhiZDVCWk5Fd1VXSDhhN1RFQmU5em9IRWZ3MzNZZ1ZuVmN1UDdPTGVyLXZXZG5qR3l2R19VNFNXSVFtXzVUc0FQdVBHRjh3?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-17T03:04:25+00:00",
+   "seen": "2026-12-17T03:06:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "where to find the scarface car and hawaiian shirt in gta 6",
    "title": "Where to Find the Scarface Car and Hawaiian Shirt in GTA 6",
