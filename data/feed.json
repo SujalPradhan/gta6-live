@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T18:21:16+00:00",
- "started": "2026-12-17T18:21:12+00:00",
+ "updated": "2026-12-17T18:26:23+00:00",
+ "started": "2026-12-17T18:26:20+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-17T18:21:12+00:00"
+   "checked": "2026-12-17T18:26:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-17T18:21:13+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-17T18:26:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 46,
-   "checked": "2026-12-17T18:21:13+00:00"
+   "checked": "2026-12-17T18:26:22+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-17T18:21:13+00:00"
+   "checked": "2026-12-17T18:26:22+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-17T18:21:14+00:00"
+   "checked": "2026-12-17T18:26:22+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-17T18:21:14+00:00"
+   "checked": "2026-12-17T18:26:22+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-17T18:21:14+00:00"
+   "checked": "2026-12-17T18:26:22+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-17T18:21:14+00:00"
+   "checked": "2026-12-17T18:26:22+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T18:21:15+00:00"
+   "checked": "2026-12-17T18:26:22+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-17T18:21:15+00:00"
+   "checked": "2026-12-17T18:26:22+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-17T18:21:15+00:00"
+   "checked": "2026-12-17T18:26:23+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-17T18:21:16+00:00"
+   "checked": "2026-12-17T18:26:23+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-17T18:21:16+00:00"
+   "checked": "2026-12-17T18:26:23+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-17T18:21:16+00:00"
+   "checked": "2026-12-17T18:26:23+00:00"
   }
  },
  "items": [
@@ -115,6 +115,30 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "how to get all 5 law order standout vehicles in gta 6",
+   "title": "How to get all 5 Law & Order Standout Vehicles in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OZkdSQmtyTEFZc0RyOFhXTmhYX0NZUGJvVDFiYmpEbzJoZm9MV3pkS3hNUldGcmpmd3NfdlRmb05iTjVYaG5BRnVLeTg2cTl3MmFRTEpMcGpuNnZ1VTZtWlVTZW5OcUY3RkE4X1hpY1Bjdkc2LWFveHlR?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-17T18:16:00+00:00",
+   "seen": "2026-12-17T18:26:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 player shift fortnite and minecraft compared",
+   "title": "GTA 6 Player Shift: Fortnite and Minecraft Compared",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHNaTkh6M3ZXeDEzWl93ZU5vMGFyZUpaLWdlNVk0RWZTTHBLM2phT3dfQU9lajB6bG13VktyakJtQzdodV8zaG1iQW8waEg4bEdTc0FWN2tNTk8tLVRpbThCZUZTWDlVUG1WMzV3QzNBaGdGb0h6eDJOYjR5ZEZwV0x4Wm9qRWFFdDlkbW5yeEhYSXdfcXBfX1BxOGU1QXNiWXlURkFXb3pXY3dZem5ISUE1bjdmVlVlN05JZU93?oc=5",
+   "outlet": "KarloBag.eu",
+   "via": "Google News",
+   "published": "2026-12-17T18:15:53+00:00",
+   "seen": "2026-12-17T18:26:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "judging the fictional books of grand theft auto vi by their covers",
@@ -667,6 +691,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "witcher 4 won t compare itself to gta 6 yet cd projekt keeps making that case",
+   "title": "Witcher 4 Won't Compare Itself to GTA 6, Yet CD Projekt Keeps Making That Case",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOEN0QUVYVlgyYjdNWkhXQURfQ000YWRHUEFaZ2xOVnA1Y1E1UHVYUjZOTTF3eTRJWEx6V1RBVnc1TkprenRQZ1NFUzJMcl81Tk9jNC1yeXN1UFFZS2JkRnpsVTNlVENZNUQycWhlSWcwX1ZFMTNSSlk5NUNXRG1OempHOTNWNjFfSWpSTXBNRQ?oc=5",
+   "outlet": "GameRant",
+   "via": "Google News",
+   "published": "2026-12-17T16:11:14+00:00",
+   "seen": "2026-12-17T18:26:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "here s how to unlock gta 6 s bizarre final flush mission and get a permanent stamina boost",
