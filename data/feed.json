@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-17T17:56:08+00:00",
- "started": "2026-12-17T17:56:04+00:00",
+ "updated": "2026-12-17T18:01:13+00:00",
+ "started": "2026-12-17T18:01:09+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-17T17:56:04+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-17T18:01:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-17T17:56:05+00:00"
+   "hits": 42,
+   "checked": "2026-12-17T18:01:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-17T17:56:05+00:00"
+   "hits": 44,
+   "checked": "2026-12-17T18:01:11+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-17T17:56:05+00:00"
+   "checked": "2026-12-17T18:01:11+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-17T17:56:06+00:00"
+   "checked": "2026-12-17T18:01:11+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-17T17:56:06+00:00"
+   "checked": "2026-12-17T18:01:12+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-17T17:56:06+00:00"
+   "checked": "2026-12-17T18:01:12+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-17T17:56:06+00:00"
+   "checked": "2026-12-17T18:01:12+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T17:56:06+00:00"
+   "checked": "2026-12-17T18:01:12+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-17T17:56:07+00:00"
+   "checked": "2026-12-17T18:01:13+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-17T17:56:07+00:00"
+   "checked": "2026-12-17T18:01:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-17T17:56:07+00:00"
+   "checked": "2026-12-17T18:01:13+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-17T17:56:08+00:00"
+   "checked": "2026-12-17T18:01:13+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-17T17:56:08+00:00"
+   "checked": "2026-12-17T18:01:13+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 stole the most players from minecraft",
+   "title": "GTA 6 stole the most players from Minecraft",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zVXpLM0tob3lKTnFJcGVaSGNxR2RKdnZ0OTBXZmUtZXA1MEdrMGJBRFlONFRwTTJ1NEhXbEM0SXJ1RGZ6Tk1MQzRVU2FYbG5ON1Y2Yk1ocDFxZjhQNE1BRHR5dkpFUjRwZFZia1E5MDdKazhPODl0dGgzZGNJQQ?oc=5",
+   "outlet": "GamesIndustry.biz",
+   "via": "Google News",
+   "published": "2026-12-17T17:51:10+00:00",
+   "seen": "2026-12-17T18:01:10+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "grand theft auto 6 how to rob bank vaults",
+   "title": "Grand Theft Auto 6: How To Rob Bank Vaults",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12QnppQXNhN2NXTzZmTTNQSnNHVEQzLVl2UElYX2tqaHNyZ0tEdjhSSGZlSUlSekx6QlM2ZS1TNC1VdVA1TVNNaC03Rm9UaHNVRUZwbjFfQUNqUEpHYmszMnNqNmg3d0NnZGVMTW1jUGFjSEUz?oc=5",
+   "outlet": "TheGamer",
+   "via": "Google News",
+   "published": "2026-12-17T17:48:42+00:00",
+   "seen": "2026-12-17T18:01:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "these gta 6 fans swear the game abuses lucia more than jason",
    "title": "These GTA 6 Fans Swear The Game Abuses Lucia More Than Jason",
@@ -712,6 +736,18 @@
    "via": "Google News",
    "published": "2026-12-17T15:32:10+00:00",
    "seen": "2026-12-17T15:40:43+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the game of a generation grand theft auto vi s dystopic paradise",
+   "title": "The Game of a Generation: Grand Theft Auto VI’s Dystopic Paradise",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GanJfZ1hiZ2NBbGJkYjlEVElDU01TUVhTRHQyWkJJSzQxa2xiN3lJQjNZbmZ6Vm1YNWVrU0NUdGZ5QzRxQTFHU0dZcDNESzJNcHNqa0RoQVQ5OHJTREdaYWNtY1VUZjFCckdkX2RPTXhHQjVC0gF8QVVfeXFMTThrUGRJcVRhQXhMMnRic2wxa0VrOTU2czVtNTQtZHg1T2pSLTE0NjZkZDlQT0NKQW83UVd1NzFYVzUzVGJNdWF1WDJSYkRTTXl4VkhLdnlfLW5EME9OeGlLb1ktaThTNUtwZU1lRk0tdTVGWDdfdXpDcWN4cw?oc=5",
+   "outlet": "The Punished Backlog",
+   "via": "Google News",
+   "published": "2026-12-17T15:30:00+00:00",
+   "seen": "2026-12-17T18:01:10+00:00",
    "summary": "",
    "topic": "News",
    "record": false
