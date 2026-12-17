@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T05:32:14+00:00",
- "started": "2026-12-17T05:32:10+00:00",
+ "updated": "2026-12-17T05:37:05+00:00",
+ "started": "2026-12-17T05:37:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-17T05:32:11+00:00"
+   "checked": "2026-12-17T05:37:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2026-12-17T05:32:11+00:00"
+   "hits": 38,
+   "checked": "2026-12-17T05:37:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-17T05:32:11+00:00"
+   "hits": 44,
+   "checked": "2026-12-17T05:37:02+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-17T05:32:12+00:00"
+   "checked": "2026-12-17T05:37:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-17T05:32:12+00:00"
+   "checked": "2026-12-17T05:37:03+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-17T05:32:12+00:00"
+   "checked": "2026-12-17T05:37:03+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-17T05:32:12+00:00"
+   "checked": "2026-12-17T05:37:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-17T05:32:13+00:00"
+   "checked": "2026-12-17T05:37:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T05:32:13+00:00"
+   "checked": "2026-12-17T05:37:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T05:32:13+00:00"
+   "checked": "2026-12-17T05:37:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-17T05:32:13+00:00"
+   "checked": "2026-12-17T05:37:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-17T05:32:13+00:00"
+   "checked": "2026-12-17T05:37:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-17T05:32:13+00:00"
+   "checked": "2026-12-17T05:37:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-17T05:32:14+00:00"
+   "checked": "2026-12-17T05:37:05+00:00"
   }
  },
  "items": [
+  {
+   "id": "drunk florida man tries to steal truck tells police he thought he was playing gta 6 hindustan times",
+   "title": "Drunk Florida man tries to steal truck, tells police he thought he was playing GTA 6 | Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeG1waXZzYVVRbkNKRnNxckxkX2thLXV4dzllTmVQdGVWTEhSWGZSTHNuSWJhTjVsTWdPTnVYU256SEhBQVBvcGtHcnA0emIySkI0aU5JZlc4ZW9GN3JRdlN3dmNSc294aUxMeXU4TjhNV2VneW0tUVI1a2ZIN19fQk9vTkEzbm1vX1lMQ3M1NFR0MHVidDZIM0taV2xxRGhDLXNJdmlEQTVFUmF6NjdaZG4xZU1CaEVBdW9uYVVRTFFmYy13dU1xdWMyTzhDS1ZJenRiVFVONnRSVFd00gHiAUFVX3lxTE5BUTNGejlnaHR0eGJabGx2ZEJucDR5OWpJZE9oc2wwckphY0dXanR5X0UxM2NDdWVvZktNLUZoZHVyU0ZZUGx5bVIxOEwtcHpmeXdoZ3QybHFOUlpydWx0NXdpVzdFSXZhMkZ3X2FGbFdQQ2NROFRhSkQzT0k1MlNiTW5DQUVXZ2Fhd01kc2Jfb2UtT2FvODhLSTZpTlEybE1kbUpfVC1KeFZfMFJkNjQ0NG94VHVKS0t0d0R6MlJOaE5qV1EzME5qTDFNWmJjdGdSV2NoaS16MHZ2dWwzMzJCVEE?oc=5",
+   "outlet": "Hindustan Times",
+   "via": "Google News",
+   "published": "2026-12-17T04:40:16+00:00",
+   "seen": "2026-12-17T05:37:02+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 s fastest standard car a bugatti divo lookalike is rotting in a junkyard",
    "title": "GTA 6’s Fastest Standard Car, a Bugatti Divo Lookalike, Is Rotting in a Junkyard",
@@ -414,6 +426,18 @@
    "seen": "2026-12-17T05:06:50+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "is gta psychosis real what game transfer phenomena is and why grand theft auto vi players report it",
+   "title": "Is 'GTA psychosis' real? What Game Transfer Phenomena is, and why Grand Theft Auto VI players report it",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGVOMElxTHFzeXUxVWlDV1RqWDRncll2UDkzYjJPQ0N5Y3gtdmlaUXYyXzg5Z2xoT29neTl2OFI4WlF2Z3FxZ1drZkNnMUlhbnByZ0ViQUhMY05yR29xUGFXWHVXeTZkdFVqUmFORVF1SFptdEZfN0c1QldvMkM1RjJwWElaR29PUWlGWkE0SWRPMGJDT241a3V4YV9zWTBTUnBTejBB?oc=5",
+   "outlet": "Nacionale",
+   "via": "Google News",
+   "published": "2026-12-16T23:26:52+00:00",
+   "seen": "2026-12-17T05:37:02+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
