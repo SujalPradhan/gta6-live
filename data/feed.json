@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T06:40:33+00:00",
- "started": "2026-12-18T06:40:30+00:00",
+ "updated": "2026-12-18T06:45:34+00:00",
+ "started": "2026-12-18T06:45:30+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-18T06:40:30+00:00"
+   "checked": "2026-12-18T06:45:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-18T06:40:31+00:00"
+   "hits": 45,
+   "checked": "2026-12-18T06:45:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-18T06:40:31+00:00"
+   "checked": "2026-12-18T06:45:32+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T06:40:31+00:00"
+   "checked": "2026-12-18T06:45:32+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-18T06:40:31+00:00"
+   "checked": "2026-12-18T06:45:32+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-18T06:40:32+00:00"
+   "checked": "2026-12-18T06:45:32+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-18T06:40:32+00:00"
+   "checked": "2026-12-18T06:45:33+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-18T06:40:32+00:00"
+   "checked": "2026-12-18T06:45:33+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-18T06:40:32+00:00"
+   "checked": "2026-12-18T06:45:33+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T06:40:33+00:00"
+   "checked": "2026-12-18T06:45:34+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T06:40:33+00:00"
+   "checked": "2026-12-18T06:45:34+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-18T06:40:33+00:00"
+   "checked": "2026-12-18T06:45:34+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T06:40:33+00:00"
+   "checked": "2026-12-18T06:45:34+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-18T06:40:33+00:00"
+   "checked": "2026-12-18T06:45:34+00:00"
   }
  },
  "items": [
+  {
+   "id": "the witcher 4 devs are in awe of gta 6 but admit they can t match everything",
+   "title": "The Witcher 4 Devs Are “In Awe” of GTA 6 but Admit They Can’t Match Everything",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oMVFEQnI5TUlYUkNQdDl4ZUVoWXRfWnVUckJGcXZhdkNTMzJ3Y19GbEJrNllxZ3U0UE1aTUo4Z1BWQlQ0RTRqV3duQl9JdHZQVGxlMnFPUVJkOV9mdU1KZkVrMlRGMGs3SmfSAW9BVV95cUxORm5oSEZZTHdwaFNrTlNLT29KYWNTLWtNNWQ1emZlVWxzS0MwLXFreGxYU1NXR2FXNDBTbVZfekdKYWxDQnM0eE9HS3ZBd3dqd18wdlVXR0dZYkJBLWdMTFhFbk9EU0NrN0pGeVl4eUU?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-12-18T06:15:41+00:00",
+   "seen": "2026-12-18T06:45:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 endings guide every jason and lucia outcome",
    "title": "GTA 6 Endings Guide: Every Jason and Lucia Outcome",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-18T05:37:32+00:00",
    "seen": "2026-12-18T05:45:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 npcs picked the wrong biker to throw stuff at they were laughing on the bridge he parked the bike and started climbing the bridge got ",
+   "title": "😂 GTA 6 NPCs picked the wrong biker to throw stuff at. They were laughing on the bridge. He parked the bike and started climbing. The bridge got a lot quieter after that. Writer: Naz",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wbVE2NnFNOFZaVzZnSFM1RjQtVnJpbzZid1Jra1F2TW0ydzMzXzZfa2ZPaEpwb1ROUlZxbTVKaDFSUndocmRoTDdiV083dFZOcXpFbUFRZEJ5WEk3ZUg3WXpB?oc=5",
+   "outlet": "X",
+   "via": "Google News",
+   "published": "2026-12-18T05:15:00+00:00",
+   "seen": "2026-12-18T06:45:31+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -172,6 +196,18 @@
    "via": "Google News",
    "published": "2026-12-18T04:15:00+00:00",
    "seen": "2026-12-18T04:19:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 psa do not grind money for the best ending before reading this",
+   "title": "GTA 6 PSA: Do NOT Grind Money for the Best Ending Before Reading This",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qeElJR0lwd2JmeVh6X05OZVlkeXFORFk2V1Zud1cwTFgxTkZNTVJ5X3NSM2tOcmpwQUVrblo0Q1ZrN2hoU2FtMFdjMzIxdzVGVFFxSTNQZmhxRkt2SG9oVlpZdjg1aGV3bkE?oc=5",
+   "outlet": "GameRant",
+   "via": "Google News",
+   "published": "2026-12-18T04:12:00+00:00",
+   "seen": "2026-12-18T06:45:31+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -292,6 +328,18 @@
    "via": "Google News",
    "published": "2026-12-18T00:59:00+00:00",
    "seen": "2026-12-18T02:18:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 how to unlock a private jet",
+   "title": "GTA 6: How to Unlock a Private Jet",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5V3JOdWhndG0yNko3ZkZvbjFqTXdjWTRSQkxvbnFlVkoyOVdJOWhWQjRoUXgyNnZEOEo4VTFlTTRaZDhqdTRkal9iMnJuZS1aR3VLNkZTMkhSVWg2eDZINXhXV2hSQQ?oc=5",
+   "outlet": "GameRant",
+   "via": "Google News",
+   "published": "2026-12-18T00:50:00+00:00",
+   "seen": "2026-12-18T06:45:31+00:00",
    "summary": "",
    "topic": "News",
    "record": false
