@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T00:18:40+00:00",
- "started": "2026-12-18T00:18:38+00:00",
+ "updated": "2026-12-18T00:23:21+00:00",
+ "started": "2026-12-18T00:23:17+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-18T00:18:38+00:00"
+   "checked": "2026-12-18T00:23:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 46,
-   "checked": "2026-12-18T00:18:39+00:00"
+   "checked": "2026-12-18T00:23:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-18T00:18:39+00:00"
+   "checked": "2026-12-18T00:23:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T00:18:39+00:00"
+   "checked": "2026-12-18T00:23:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-18T00:18:39+00:00"
+   "checked": "2026-12-18T00:23:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-18T00:18:39+00:00"
+   "checked": "2026-12-18T00:23:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-18T00:18:39+00:00"
+   "checked": "2026-12-18T00:23:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-18T00:18:39+00:00"
+   "checked": "2026-12-18T00:23:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-18T00:18:39+00:00"
+   "checked": "2026-12-18T00:23:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T00:18:40+00:00"
+   "checked": "2026-12-18T00:23:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T00:18:40+00:00"
+   "checked": "2026-12-18T00:23:20+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-18T00:18:40+00:00"
+   "checked": "2026-12-18T00:23:21+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T00:18:40+00:00"
+   "checked": "2026-12-18T00:23:21+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-18T00:18:40+00:00"
+   "checked": "2026-12-18T00:23:21+00:00"
   }
  },
  "items": [
+  {
+   "id": "we are not comparing ourselves to gta 6 the witcher 4 leads say they re in awe of rockstar s opus but it s about picking our battles",
+   "title": "\"We are not comparing ourselves to GTA 6\": The Witcher 4 leads say they're \"in awe\" of Rockstar's opus, but \"it's about picking our battles\"",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRFBCSGVEVUluOThUdC0tZUxFNVNhbll0MVN6RUtQZXNzYml0NVI5N2RuODBwb2FmTlNZVXgtS2VMOGZpZ1dwUkw5dnQzVkhhSklwNnI3ZXZ1TDBsMmV6Y1l1Y1ZsbktZWWFEU0dXTzRqSm96LXNYZXp5NUVIcGw1UEZZMEpwbmpoeWZ0M05SUnJfU19velBVdDNPQWJzZ2h3bllvci13ZEdZTFY4X3R3VFktY0ZHOEhsT1VTYzZQUDhGUWYtX3luejF5eXRtMWUyR2F6d2FKR3cxOTlkUHExdVE5RzVUWGZzWGp6M0k0OVQ1eEhabFNySkE1UWNweDhENGY5MWVB?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-18T00:21:39+00:00",
+   "seen": "2026-12-18T00:23:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "nike says gta vi cactus jack collab sold nearly 100 000 air force 1s in a week",
+   "title": "Nike says GTA VI Cactus Jack collab sold nearly 100,000 Air Force 1s in a week",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTktBWXRKdE9KbW9wcmZDSXQtQ0x0dE9EOEpvdmVsUW0xbThlYkc5THJGUGZNOFlJUnNJX3Q5UjlIc0s3MkRXd2Jfb1BPQ0tQVDBLb3ctRjAzXzAxeGF1SGlfdkhpek9oM1hxdGFoOF9LMmFDLTZzVWxQeEFiTEw3TW4xUnl3T19aUXhQZzRlb25yMEd3dm10MmwxMFpEZ2V5YTg4enJxVVNLLXFmUkZvOEc3TExsRzFyS0dlUw?oc=5",
+   "outlet": "Inven Global",
+   "via": "Google News",
+   "published": "2026-12-18T00:20:15+00:00",
+   "seen": "2026-12-18T00:23:17+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "report says gta 6 is holding up mobland filming because tom hardy can t stop playing",
+   "title": "Report Says GTA 6 Is Holding Up Mobland Filming Because Tom Hardy Can't Stop Playing",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRGUweTdCZ0RKMTE1Z21KZDZTU244NWRBM1g2eDBqalM5clNJTFYxcmFKYl9yblJpU0FFbnlnRUc1MmdJek5BakRpdndwa3NPZTVmQUgySWRXTjhoUF92d29vbnhJUTc4alVQYTBmZnVGNWZhQ1VLSkZhNE16V2E3cQ?oc=5",
+   "outlet": "GameRant",
+   "via": "Google News",
+   "published": "2026-12-18T00:15:00+00:00",
+   "seen": "2026-12-18T00:23:18+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "how to unlock the secret dslr camera in gta 6",
    "title": "How To Unlock The Secret DSLR Camera In GTA 6",
