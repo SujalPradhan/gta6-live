@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-18T12:02:17+00:00",
- "started": "2026-12-18T12:02:13+00:00",
+ "updated": "2026-12-18T12:07:15+00:00",
+ "started": "2026-12-18T12:07:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-18T12:02:13+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-18T12:07:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-18T12:02:14+00:00"
+   "hits": 47,
+   "checked": "2026-12-18T12:07:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 49,
-   "checked": "2026-12-18T12:02:14+00:00"
+   "hits": 48,
+   "checked": "2026-12-18T12:07:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-18T12:02:15+00:00"
+   "checked": "2026-12-18T12:07:13+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T12:02:15+00:00"
+   "checked": "2026-12-18T12:07:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-18T12:02:15+00:00"
+   "checked": "2026-12-18T12:07:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-18T12:02:16+00:00"
+   "checked": "2026-12-18T12:07:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-18T12:02:16+00:00"
+   "checked": "2026-12-18T12:07:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T12:02:16+00:00"
+   "checked": "2026-12-18T12:07:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T12:02:16+00:00"
+   "checked": "2026-12-18T12:07:14+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T12:02:17+00:00"
+   "checked": "2026-12-18T12:07:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-18T12:02:17+00:00"
+   "checked": "2026-12-18T12:07:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T12:02:17+00:00"
+   "checked": "2026-12-18T12:07:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-18T12:02:17+00:00"
+   "checked": "2026-12-18T12:07:15+00:00"
   }
  },
  "items": [
+  {
+   "id": "best mobile games like gta 6 open world mobile games explained",
+   "title": "Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQzlNYnF1QXg4ZGl5dHJ4UTQwQl9XME9FZWxiQmJUN2NRMlRrX1hDZDB6N28wdnlNVk4zbDNxQVBKaUZHSDhLTTRqeW5EZFVKdHFnU3htME9JZXd2RThLRDFPUmZUMVpRLWRMcVpnb0thcXZt?oc=5",
+   "outlet": "Insider Gaming",
+   "via": "Google News",
+   "published": "2026-12-18T12:04:56+00:00",
+   "seen": "2026-12-18T12:07:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where can the tech behind gta vi take pro sports",
+   "title": "Where Can the Tech Behind ‘GTA VI’ Take Pro Sports?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYlM3NW1KVVotSGRiQk5CVldSbktvbno1cTFzaGZpT0NKUE0yVXItbC1LaHNFUFpEWkdVT0Q2ZFdYbmR0THdwOGFsVlY4NWVxS204c21xSmNadklIN3V1UWtUZHdzREVvcVo2ZjgtYVl0bGVfSGtod2Z5VFRFNU5SRnRCX0o5ckpPLUFPa0VEMmdNWkt2NG9UNg?oc=5",
+   "outlet": "Sportico.com",
+   "via": "Google News",
+   "published": "2026-12-18T12:04:33+00:00",
+   "seen": "2026-12-18T12:07:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players may have found evidence of a map expansion",
+   "title": "GTA 6 Players May Have Found Evidence Of A Map Expansion",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tUlBteGNHaUhJcVZSSGs5VmZDRDB2WWpLZ202dG5Ock1GaC0xazgwZTFFaEFOVllaQ3JLRUc0MHA0Y2hhRkI4UzE3NUhIYU5CcUhkRFpEZVhOTDM2bVdoNm5oaGVGTHpKdWN0dXdrNDJDb2wz?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-18T12:01:58+00:00",
+   "seen": "2026-12-18T12:07:12+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 sales 7 14b us record units unconfirmed",
    "title": "GTA 6 Sales: $7.14B US Record, Units Unconfirmed",
@@ -115,6 +151,30 @@
    "summary": "",
    "topic": "Sales",
    "record": true
+  },
+  {
+   "id": "an adorable list of 11 rare and unique pets you can meet in gta 6",
+   "title": "An adorable list of 11 rare and unique pets you can meet in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSVhsdFVWSnRWSDQ2cW56LVNnNXM0LWFZbWpmZVpOZFhkeHVuS1JMZFhWS1VGRmlYcXcxUlZtTXdMNGR1ZkR2UzJxODdLNEY0QzdwVm5icm5wUXN6ZWdmSnphcm04WnhVcGwwT2dTdnFUOWxwVzI4MS1MVGJOV29aNEtnek4temNvYl9MVUFPWTNyYUh0czRfVFpnaw?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-18T11:51:46+00:00",
+   "seen": "2026-12-18T12:07:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "tom hardy s gta 6 obsession is causing problems on mobland set",
+   "title": "Tom Hardy’s GTA 6 Obsession Is Causing Problems on MobLand Set",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVjVWZXc0N0doYmJmdTNvRVF4bnJILXBVZGtCbGtxZGdFSWw3andfNWowTTB4SzR2RVFILWhzTW1sOGNlejNfUFZqY05VTk4ySlpUSzJrbXRJa1g2SWs4QXpWVXFqQ2U1MDNKcjVnandpM2VMMnFKbXpnNVgyZXZDZ3F2cmdJWm85?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-12-18T11:51:26+00:00",
+   "seen": "2026-12-18T12:07:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 5 michael actor says gta 6 s story is much better than his game",
@@ -163,6 +223,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "uk retail sales how gta vi and black friday drove a surprise 0 3 rise in november",
+   "title": "UK retail sales: how GTA VI and Black Friday drove a surprise 0.3% rise in November",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXRHNEVPNHp3RXZ6RmNSNG5rbk9rS2VXZzlsbHdGVU4yM2hHNy1sM2lKUE9YNVUtR3lWaUJaZ25ienJNcjE3MmdWSDNUaDFweUlZQWlvRTVmaUFpdXBTcERnb3lQZG1zYjVqeUlQWlpNb1pHdHp3UVNzYkxoa3pvcHFvTjA3aEpJWjFCd3ZhOFJBWDVsdWJUcUthS2J4T0lRQms1dWJzVmxVRlE?oc=5",
+   "outlet": "Around Prague",
+   "via": "Google News",
+   "published": "2026-12-18T11:33:09+00:00",
+   "seen": "2026-12-18T12:07:12+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
   },
   {
    "id": "witcher 4 devs say red dead redemption 2 is their big inspiration not gta 6",
@@ -246,6 +318,18 @@
    "seen": "2026-12-18T11:06:58+00:00",
    "summary": "",
    "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta vi breaks all time sales records and surges console sales",
+   "title": "GTA VI Breaks All-Time Sales Records and Surges Console Sales",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZXFpZjdfTEpiaDROc2doRVpPcE1WbElBVFVoc0VyVFRUajRsa1dLYkZRNk1hTXA2b2ZKaFdRSkJrZ3ZhODVEaEUtMVNuX3lKRDI5Y2VES2Z3YndhdlFvUnowODdLNGl4YndldFppNHFYc0tVMDZvbzd2NzByQTNOTm1HUWVSVjJ3OURsemlicTQ2UQ?oc=5",
+   "outlet": "RockstarINTEL",
+   "via": "Google News",
+   "published": "2026-12-18T10:43:44+00:00",
+   "seen": "2026-12-18T12:07:12+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": true
   },
   {
