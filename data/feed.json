@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T19:25:06+00:00",
- "started": "2026-12-18T19:25:04+00:00",
+ "updated": "2026-12-18T19:29:54+00:00",
+ "started": "2026-12-18T19:29:51+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-12-18T19:25:04+00:00"
+   "hits": 96,
+   "checked": "2026-12-18T19:29:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-18T19:25:05+00:00"
+   "checked": "2026-12-18T19:29:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-18T19:25:05+00:00"
+   "hits": 47,
+   "checked": "2026-12-18T19:29:52+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-18T19:25:05+00:00"
+   "checked": "2026-12-18T19:29:53+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T19:25:05+00:00"
+   "checked": "2026-12-18T19:29:53+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-18T19:25:05+00:00"
+   "checked": "2026-12-18T19:29:53+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T19:25:05+00:00"
+   "checked": "2026-12-18T19:29:53+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T19:25:05+00:00"
+   "checked": "2026-12-18T19:29:53+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-18T19:25:06+00:00"
+   "checked": "2026-12-18T19:29:54+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T19:25:06+00:00"
+   "checked": "2026-12-18T19:29:54+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T19:25:06+00:00"
+   "checked": "2026-12-18T19:29:54+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-18T19:25:06+00:00"
+   "checked": "2026-12-18T19:29:54+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-18T19:25:06+00:00"
+   "checked": "2026-12-18T19:29:54+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-18T19:25:06+00:00"
+   "checked": "2026-12-18T19:29:54+00:00"
   }
  },
  "items": [
@@ -955,6 +955,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta 6 reportedly tops 750 million in pre order revenue",
+   "title": "GTA 6 reportedly tops $750 million in pre-order revenue",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BYUptMTRSQXNpcWRVN0RwZS1PTm51eEo4c1MtdE1xWnJ0VThlSmU3QnVWX3ZxMlVLRjNtQ1NIbHE1SFlKX2d0QmN3ZVZOd0po?oc=5",
+   "outlet": "Digg",
+   "via": "Google News",
+   "published": "2026-12-18T14:02:30+00:00",
+   "seen": "2026-12-18T19:29:52+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
   },
   {
    "id": "china s sudden gta 6 ban on livestreaming platforms linked to in game taiwanese flag",
@@ -2361,6 +2373,18 @@
    "record": false
   },
   {
+   "id": "can t take gta 6 fomo anymore save 50 on an xbox series x console bundle at best buy",
+   "title": "Can't take 'GTA 6' FOMO anymore? Save $50 on an Xbox Series X console bundle at Best Buy.",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lOGdWSmZiaTNHUFpWbHZlaVdHcllZTmd0T3h0YVhHcFhBellFaUtuZ3JKN3V3ZVdraUZocWFmWDV4b0ZFckctN05zc2FZVTEyUTJtQnA1SDZBZnU3VUk3cHIyQVJYZkZ5?oc=5",
+   "outlet": "Mashable",
+   "via": "Google News",
+   "published": "2026-12-18T03:36:46+00:00",
+   "seen": "2026-12-18T19:29:52+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
    "id": "tom hardy reportedly delaying mobland season 3 filming to play gta 6",
    "title": "Tom Hardy Reportedly Delaying 'Mobland' Season 3 Filming to Play 'GTA 6'",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTDZTWU9IV1ozWnJvYzJDMWFVd0M1NUJFYkx5aFBnd2dZODhFcjFRZklhR1plRDczZzE1ME1oSFNPV1hzWHRRRHJwcV9xWjUwVmN2RGh6OS0wTUxheXFmcVhkaG5kNTlOb0ItRTVrNTRyYkRINEFySnNieHY5UkktUkNDX1dGbHJYVzJPQlJ5VQ?oc=5",
@@ -2464,6 +2488,18 @@
    "via": "Google News",
    "published": "2026-12-18T01:45:41+00:00",
    "seen": "2026-12-18T02:03:43+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "take two shares fall 6 22 as gta 6 leaks surface before launch",
+   "title": "Take-Two shares fall 6.22% as GTA 6 leaks surface before launch",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPekR0emx2cHJTTVQ3ZnMxTTJBYzFEXzdodjYtbThuWk5BS0hta09VczBXZ3dLY3ZGNmFrSV9jT0NmY3l6Vi1GMEIweHBpLUtoRm5VdjNEQW8wSWRuM0I1U3BXc25yYU9MNDJ6ZGZIU1F3dU15YlhOcmdpNktmQi0tYm1odGlaSkdhc2o2ZzVsQ20yc2cxa05SVEZ0aDFQclBIUk1mSG5rTFNxLVZ6OUxfNnJGZlRMZjQ?oc=5",
+   "outlet": "scanx.trade",
+   "via": "Google News",
+   "published": "2026-12-18T01:21:44+00:00",
+   "seen": "2026-12-18T19:29:52+00:00",
    "summary": "",
    "topic": "Sales",
    "record": false
