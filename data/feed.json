@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-18T01:49:20+00:00",
- "started": "2026-12-18T01:48:58+00:00",
+ "updated": "2026-12-18T01:53:50+00:00",
+ "started": "2026-12-18T01:53:46+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-18T01:49:04+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-18T01:53:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-18T01:49:11+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-18T01:53:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-18T01:49:18+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-18T01:53:47+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T01:49:19+00:00"
+   "checked": "2026-12-18T01:53:48+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-18T01:49:19+00:00"
+   "checked": "2026-12-18T01:53:48+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-18T01:49:19+00:00"
+   "checked": "2026-12-18T01:53:48+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-18T01:49:19+00:00"
+   "checked": "2026-12-18T01:53:49+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-18T01:49:19+00:00"
+   "checked": "2026-12-18T01:53:49+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-18T01:49:19+00:00"
+   "checked": "2026-12-18T01:53:49+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T01:49:20+00:00"
+   "checked": "2026-12-18T01:53:49+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T01:49:20+00:00"
+   "checked": "2026-12-18T01:53:50+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-18T01:49:20+00:00"
+   "checked": "2026-12-18T01:53:50+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T01:49:20+00:00"
+   "checked": "2026-12-18T01:53:50+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-18T01:49:20+00:00"
+   "checked": "2026-12-18T01:53:50+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 and zelda top the november u s sales chart",
+   "title": "GTA 6 and Zelda top the November U.S. sales chart",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaktaSUNySExRdVdsV2hCQzhiM0t4ejFaSFRoT0tOdU9WYXR1MU5IMW55c09aXy1WNHFnTlU1aGE3SGthTkdUeFk0dlRVcFRwWVBNdGZ5endwNG9qd0JXdC1YVkYwUS1kWlJPVnVzb2JUMmtvdm12c3pEeWtyd1Q0el9zV2F0UQ?oc=5",
+   "outlet": "NeoTeo",
+   "via": "Google News",
+   "published": "2026-12-18T01:45:41+00:00",
+   "seen": "2026-12-18T01:53:47+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
+  },
   {
    "id": "taryn manning plays vicki in gta 6 cast and role",
    "title": "Taryn Manning Plays Vicki in GTA 6: Cast and Role",
