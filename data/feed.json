@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T09:51:39+00:00",
- "started": "2026-12-18T09:51:36+00:00",
+ "updated": "2026-12-18T09:56:39+00:00",
+ "started": "2026-12-18T09:56:36+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-18T09:51:36+00:00"
+   "checked": "2026-12-18T09:56:36+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-18T09:51:37+00:00"
+   "checked": "2026-12-18T09:56:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 50,
-   "checked": "2026-12-18T09:51:37+00:00"
+   "hits": 51,
+   "checked": "2026-12-18T09:56:37+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T09:51:37+00:00"
+   "checked": "2026-12-18T09:56:37+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
-   "hits": 4,
-   "checked": "2026-12-18T09:51:37+00:00"
+   "hits": 3,
+   "checked": "2026-12-18T09:56:37+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-18T09:51:37+00:00"
+   "checked": "2026-12-18T09:56:38+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-18T09:51:38+00:00"
+   "checked": "2026-12-18T09:56:38+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-18T09:51:38+00:00"
+   "checked": "2026-12-18T09:56:38+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-18T09:51:38+00:00"
+   "checked": "2026-12-18T09:56:38+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T09:51:38+00:00"
+   "checked": "2026-12-18T09:56:38+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T09:51:38+00:00"
+   "checked": "2026-12-18T09:56:39+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-18T09:51:38+00:00"
+   "checked": "2026-12-18T09:56:39+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T09:51:39+00:00"
+   "checked": "2026-12-18T09:56:39+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-18T09:51:39+00:00"
+   "checked": "2026-12-18T09:56:39+00:00"
   }
  },
  "items": [
@@ -150,6 +150,18 @@
    "seen": "2026-12-18T09:26:28+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "florida man told police he was so drunk he thought he was still playing gta 6",
+   "title": "Florida Man Told Police He Was So Drunk He Thought He Was Still Playing GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMWN6c2lmOTJ6MWZjRWlvU0xhWVlzQm9JZWlkbTlEc0w2OFpUb2dPMWh1X2taZFFCM2hIMjhiSVFjOTJCYVpySVZDN2E0RGV1V1NnOExHNXF1ZGRnRzRLcnRNOFl0US1LVGM5dFJueW5jVEdELTBGcHZvczhmZmMyTlV3ZHpId1huMXNVckJCd0o0Q2NxUTk3ei1MVW5ITkQ1cVBRektGckN3UQ?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-18T09:10:17+00:00",
+   "seen": "2026-12-18T09:56:36+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
