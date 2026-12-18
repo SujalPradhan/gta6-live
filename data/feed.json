@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-18T19:10:31+00:00",
- "started": "2026-12-18T19:10:05+00:00",
+ "updated": "2026-12-18T19:14:51+00:00",
+ "started": "2026-12-18T19:14:49+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-18T19:10:13+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 97,
+   "checked": "2026-12-18T19:14:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-18T19:10:20+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 36,
+   "checked": "2026-12-18T19:14:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-18T19:10:29+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 46,
+   "checked": "2026-12-18T19:14:50+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-18T19:10:29+00:00"
+   "checked": "2026-12-18T19:14:50+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T19:10:29+00:00"
+   "checked": "2026-12-18T19:14:50+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-18T19:10:29+00:00"
+   "checked": "2026-12-18T19:14:50+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T19:10:30+00:00"
+   "checked": "2026-12-18T19:14:51+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-18T19:10:30+00:00"
+   "checked": "2026-12-18T19:14:51+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-12-18T19:10:30+00:00"
+   "hits": 1,
+   "checked": "2026-12-18T19:14:51+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T19:10:30+00:00"
+   "checked": "2026-12-18T19:14:51+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-18T19:10:31+00:00"
+   "checked": "2026-12-18T19:14:51+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-18T19:10:31+00:00"
+   "checked": "2026-12-18T19:14:51+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-18T19:10:31+00:00"
+   "checked": "2026-12-18T19:14:51+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-18T19:10:31+00:00"
+   "checked": "2026-12-18T19:14:51+00:00"
   }
  },
  "items": [
+  {
+   "id": "all lombank ocean beach safe codes and locations in gta 6",
+   "title": "All Lombank Ocean Beach Safe Codes and Locations in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wcjNxT3ozaVBNMml2a2xva0VrLUNxV0hNTG93OGZHY3UxdWJfQUEwLWZPN1k1M1Q3QzVya2JOdVZON1RaNjVOTDU1bVN3N3BVODBKNUJVcE9qM21Wa3E5UHdQYTB5MHB4aklaVHl0NUVXSmFqcU1B?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-18T19:11:27+00:00",
+   "seen": "2026-12-18T19:14:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "hit and run baseball in gta vi",
+   "title": "Hit and run: Baseball in ‘GTA VI’",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXNuNHFRYjJZQnAxTUVoNFJKNzkyeVlsWWlaSk9DZFRSMV9yWnlwMF9oVS1ZYmdzT2d6a042SXphMy1MUkh5dElYYzY2SUlWdXo4NmhKT0ZOWDk0bE9LNnRfaG9OT1ZTRFBuVkhZQWpkc0ZkNExnNHVyblllcmh5R3k1M1pxZHpiT0p2SmF0UHU2NDVXakN2enBR?oc=5",
+   "outlet": "Lookout Landing",
+   "via": "Google News",
+   "published": "2026-12-18T19:05:13+00:00",
+   "seen": "2026-12-18T19:14:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "lucasfilm should steal the gta vi playbook for future open world star wars games",
    "title": "Lucasfilm Should Steal the ‘GTA VI’ Playbook for Future Open-World ‘Star Wars’ Games",
@@ -115,6 +139,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "grand theft auto vi made video game history now the french national library will preserve its development materials like a writer s drafts",
+   "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOSkV1a1kyNzFTTzZKdEhKbWdCbERrMnd1WlRrVGtBR0NjdXI0RGtKWFVlYWFsZTdyQW1FbzBkMDJhVnRjWUVUQUpNYl9BLU9SUXlmMUVXOHpZUXBmZEUtakJUdENZajdmUXVUb29PcW1USVE5MTZvbjh3ZmJGdkVqVElpRUFLVkVYeU9WYThObDY5VldqbXRNcV9nVHgyeDViNUQ5bVZBcHdKX2VDQWZiUEVSOVRfZnUxQmE2TzhyOW15SUo2LURpcndqSENRdWx1NFhkNERNTm5JQ0VGVHlRZEpVN2xMd1ZSZ2tWVXFyeDdNQndHN2xiSEc3Y3RMbk5nYmhMUVJNWnF0WUl6RXlvSEVpbUNnZ0JQcElIS1haRQ?oc=5",
+   "outlet": "Smithsonian Magazine",
+   "via": "Google News",
+   "published": "2026-12-18T18:52:32+00:00",
+   "seen": "2026-12-18T19:14:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "the weeknd and justice release my only vice from grand theft auto vi score 101 5 cil fm",
