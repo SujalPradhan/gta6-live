@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T12:35:27+00:00",
- "started": "2026-12-19T12:35:23+00:00",
+ "updated": "2026-12-19T12:40:42+00:00",
+ "started": "2026-12-19T12:40:37+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-19T12:35:24+00:00"
+   "checked": "2026-12-19T12:40:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-19T12:35:24+00:00"
+   "checked": "2026-12-19T12:40:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-19T12:35:24+00:00"
+   "hits": 49,
+   "checked": "2026-12-19T12:40:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T12:35:25+00:00"
+   "checked": "2026-12-19T12:40:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T12:35:25+00:00"
+   "checked": "2026-12-19T12:40:39+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-19T12:35:25+00:00"
+   "checked": "2026-12-19T12:40:39+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-19T12:35:26+00:00"
+   "checked": "2026-12-19T12:40:40+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T12:35:26+00:00"
+   "checked": "2026-12-19T12:40:40+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T12:35:26+00:00"
+   "checked": "2026-12-19T12:40:40+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T12:35:26+00:00"
+   "checked": "2026-12-19T12:40:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T12:35:27+00:00"
+   "checked": "2026-12-19T12:40:41+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-19T12:35:27+00:00"
+   "checked": "2026-12-19T12:40:41+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-19T12:35:27+00:00"
+   "checked": "2026-12-19T12:40:41+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-19T12:35:27+00:00"
+   "checked": "2026-12-19T12:40:42+00:00"
   }
  },
  "items": [
@@ -208,6 +208,18 @@
    "via": "Google News",
    "published": "2026-12-19T09:31:18+00:00",
    "seen": "2026-12-19T09:34:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "indie hit meccha chameleon was the second best selling title of 2026 only trailing gta 6",
+   "title": "Indie Hit Meccha Chameleon Was The Second-Best-Selling Title Of 2026 Only Trailing GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xcXEydHF5dVVFaTVYVVJBSW1rWjlyYVV1T2phTjJuanFQcHR2M1VMYkVBcVZ2T1p0bm5MQ0VCQk5aN1RUOFY2Z3pZZEV4MGd4TnVLSGswWkpIRjlwbWRIMUFIODh6a0Y5T2dMcjhyRVpkYzcyOEQ2ckJsNWg?oc=5",
+   "outlet": "Tech4Gamers",
+   "via": "Google News",
+   "published": "2026-12-19T09:25:56+00:00",
+   "seen": "2026-12-19T12:40:39+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -856,6 +868,18 @@
    "via": "Google News",
    "published": "2026-12-18T23:04:11+00:00",
    "seen": "2026-12-18T23:36:19+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "panini s gta 6 trading cards sell out in under 30 minutes",
+   "title": "Panini's GTA 6 Trading Cards Sell Out in Under 30 Minutes",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdVhCU3BkYjdxUTdtQ3NoUTVaQzJINWdQUDlvYmxlc0hvWGpvQzdvdDdHVmMyc2hLM2V1MjB4S0dWdHJFYWZiXzdBc0h1RUlNTkU3NFRVbTNmLW5ZRTBGQXh1eFEtMUdyX1dRTmFUMGdzTHFsX3FtWHY0WVIzM1owVTdiQlVKdW41Rnc?oc=5",
+   "outlet": "Resell Calendar",
+   "via": "Google News",
+   "published": "2026-12-18T23:00:57+00:00",
+   "seen": "2026-12-19T12:40:39+00:00",
    "summary": "",
    "topic": "News",
    "record": false
