@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T19:58:05+00:00",
- "started": "2026-12-19T19:58:02+00:00",
+ "updated": "2026-12-19T20:03:11+00:00",
+ "started": "2026-12-19T20:03:06+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-19T19:58:02+00:00"
+   "checked": "2026-12-19T20:03:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 25,
-   "checked": "2026-12-19T19:58:03+00:00"
+   "checked": "2026-12-19T20:03:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2026-12-19T19:58:03+00:00"
+   "hits": 38,
+   "checked": "2026-12-19T20:03:08+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T19:58:03+00:00"
+   "checked": "2026-12-19T20:03:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T19:58:03+00:00"
+   "checked": "2026-12-19T20:03:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-19T19:58:04+00:00"
+   "checked": "2026-12-19T20:03:09+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T19:58:04+00:00"
+   "checked": "2026-12-19T20:03:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T19:58:04+00:00"
+   "checked": "2026-12-19T20:03:10+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T19:58:04+00:00"
+   "checked": "2026-12-19T20:03:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T19:58:04+00:00"
+   "checked": "2026-12-19T20:03:10+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T19:58:05+00:00"
+   "checked": "2026-12-19T20:03:11+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-19T19:58:05+00:00"
+   "checked": "2026-12-19T20:03:11+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-19T19:58:05+00:00"
+   "checked": "2026-12-19T20:03:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-19T19:58:05+00:00"
+   "checked": "2026-12-19T20:03:11+00:00"
   }
  },
  "items": [
@@ -1651,6 +1651,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "cd projekt red is excited for rockstar games gta vi but won t try to match it with the witcher 4",
+   "title": "CD Projekt Red Is Excited for Rockstar Games’ GTA VI but Won’t Try to Match It With The Witcher 4",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGIzZFFYb3dibnBlenc2Y2hNWU9peVo0MzV0NzRsd0RhV3BCWVhnaTRXem5vTWdyV2JCQi1RMUVUXzJnWERNUm1WS2t0X0N0R1RQZGI4WjkyV2xFanF4QmRCOEVOSkxnM0l0T2hDZ3ZlSzN0eHJfVWhxbU9wcmNiN0RNclV4NXRZS0dONTA2WEZTbTFUZE12eS1kNEF1WVBOa3VCZk1GWXNjWXJKTXFySDdUdFpmU1hKeE1iVFRn?oc=5",
+   "outlet": "se7en.ws",
+   "via": "Google News",
+   "published": "2026-12-18T23:52:20+00:00",
+   "seen": "2026-12-19T20:03:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "fan made game brings gta 6 s car scanning app to real streets without rockstar",
