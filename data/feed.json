@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T17:22:14+00:00",
- "started": "2026-12-19T17:22:12+00:00",
+ "updated": "2026-12-19T17:27:02+00:00",
+ "started": "2026-12-19T17:26:59+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-19T17:22:12+00:00"
+   "checked": "2026-12-19T17:26:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-19T17:22:13+00:00"
+   "hits": 26,
+   "checked": "2026-12-19T17:26:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-12-19T17:22:13+00:00"
+   "checked": "2026-12-19T17:27:00+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T17:22:13+00:00"
+   "checked": "2026-12-19T17:27:00+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "hits": 0,
-   "checked": "2026-12-19T17:22:13+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 5,
+   "checked": "2026-12-19T17:27:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-19T17:22:13+00:00"
+   "checked": "2026-12-19T17:27:00+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T17:22:13+00:00"
+   "checked": "2026-12-19T17:27:01+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T17:22:13+00:00"
+   "checked": "2026-12-19T17:27:01+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T17:22:14+00:00"
+   "checked": "2026-12-19T17:27:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "hits": 0,
-   "checked": "2026-12-19T17:22:14+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 1,
+   "checked": "2026-12-19T17:27:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "hits": 0,
-   "checked": "2026-12-19T17:22:14+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 1,
+   "checked": "2026-12-19T17:27:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-19T17:22:14+00:00"
+   "checked": "2026-12-19T17:27:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-19T17:22:14+00:00"
+   "checked": "2026-12-19T17:27:02+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-19T17:22:14+00:00"
+   "checked": "2026-12-19T17:27:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "the ps5 slim maintained a cpu temperature of 76 c in gta vi after replacing the thermal interface",
+   "title": "The PS5 Slim maintained a CPU temperature of 76 °C in GTA VI after replacing the thermal interface",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTZWUjdYdHQtNGg4Nmx0ako1TUdRQ0RIMFJkdkVQRVBBRWJNYTdneU9hQko4ZnBEV05PU3AwWkpzSFF6VUZ6YVpxTkw5Qkt2c3Y0VXN6MkpWRG1IcllXOUNkWWtRQk1UaTNlUmRvREFZOS1Kbi1pY3J3dkh1N1l6MTJvWnpQNVpOUWk5MDZIWmtRUDZsS1RCM0FxQVBYLTZUb2hpcE03T3hEN1lGRnhtVjZjOVIzMjhDMmV5cVZPSQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-19T17:23:39+00:00",
+   "seen": "2026-12-19T17:26:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "vcrr v0 4 0 update boosts gta vi frame rates on rtx 4060 laptop by 12",
    "title": "VCRR v0.4.0 update boosts GTA VI frame rates on RTX 4060 Laptop by 12%",
