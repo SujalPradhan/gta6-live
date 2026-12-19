@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T22:18:38+00:00",
- "started": "2026-12-19T22:18:33+00:00",
+ "updated": "2026-12-19T22:23:42+00:00",
+ "started": "2026-12-19T22:23:38+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-19T22:18:34+00:00"
+   "checked": "2026-12-19T22:23:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-19T22:18:35+00:00"
+   "hits": 24,
+   "checked": "2026-12-19T22:23:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 34,
-   "checked": "2026-12-19T22:18:35+00:00"
+   "checked": "2026-12-19T22:23:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T22:18:35+00:00"
+   "checked": "2026-12-19T22:23:40+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T22:18:36+00:00"
+   "checked": "2026-12-19T22:23:40+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-19T22:18:36+00:00"
+   "checked": "2026-12-19T22:23:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T22:18:36+00:00"
+   "checked": "2026-12-19T22:23:40+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-19T22:18:36+00:00"
+   "checked": "2026-12-19T22:23:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T22:18:37+00:00"
+   "checked": "2026-12-19T22:23:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T22:18:37+00:00"
+   "checked": "2026-12-19T22:23:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T22:18:37+00:00"
+   "checked": "2026-12-19T22:23:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-19T22:18:37+00:00"
+   "checked": "2026-12-19T22:23:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-19T22:18:38+00:00"
+   "checked": "2026-12-19T22:23:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-19T22:18:38+00:00"
+   "checked": "2026-12-19T22:23:42+00:00"
   }
  },
  "items": [
@@ -366,6 +366,18 @@
    "seen": "2026-12-19T19:08:07+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi lifted uk retail sales supermarkets gave it all back",
+   "title": "GTA VI Lifted UK Retail Sales. Supermarkets Gave It All Back",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTElaNGZrcXhVMWZXUzBIRWg5MFUwZnIwOUM0YXZkdFM1dmgxZ2FGMXZHWms0aXpGRHRRLVVBcVRyQ1pHSklBem1KYlB3QndGQ29hdUotRm1nc1pGNDVlaXUteU9haGNpRFpvUHRlUkc4QzREM1FVNzNNcVExS2FZN2pHTjliZw?oc=5",
+   "outlet": "Business Model Analyst",
+   "via": "Google News",
+   "published": "2026-12-19T19:00:00+00:00",
+   "seen": "2026-12-19T22:23:39+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
@@ -1497,6 +1509,18 @@
    "record": false
   },
   {
+   "id": "june warehouse walkthrough gta 6 guide",
+   "title": "June Warehouse Walkthrough - GTA 6 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xNmdBT0g4WEMyVnFPRy1xSllFYWlyaXBpUk1ySTV6TktsZEphaXBHVW5scmRSYkdRMkxtcHVFUEZmNEFBT2VmQ29JVmNMQkprNU1TdFB0TW1iQQ?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-19T05:38:00+00:00",
+   "seen": "2026-12-19T22:23:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "sunrise rv park walkthrough gta 6 guide",
    "title": "Sunrise RV Park Walkthrough - GTA 6 Guide",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mUUlESnpGWXJsNmRfYUctektHcVFkU2V2WTVteTJGemdLaklFSXN3bVZpTkFPejAxb3ktM3FpalJZblJaVXgwSVRINXZtdktoR3lfYUVuOU02ckE?oc=5",
@@ -1504,6 +1528,18 @@
    "via": "Google News",
    "published": "2026-12-19T05:35:00+00:00",
    "seen": "2026-12-19T22:18:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "fishing shacks walkthrough gta 6 guide",
+   "title": "Fishing Shacks Walkthrough - GTA 6 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3LUUtYUItN0tETUs4ZlNGZk5oMmRVSTE2MUpha3lPaUkyZ3dTbUhpWXUtUERyQ1hEOTFRdTJTc1c5QzZ3MHhhNnZEM2tYSVBmdV9URmZOTE1HQQ?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-19T05:34:00+00:00",
+   "seen": "2026-12-19T22:23:39+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1578,6 +1614,18 @@
    "seen": "2026-12-19T05:23:07+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "stash house walkthrough gta 6 guide",
+   "title": "Stash House Walkthrough - GTA 6 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3MXV3V2YwUzNYM0pqeVIwS09DRFpUY3AtZVBEN2xsVHNFWjJaMVBBSElXb1R2U3EyRDI1VElic0JYZ3pLUTVHWXNUYlVpVk9oMjFZQWtR?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-19T03:54:00+00:00",
+   "seen": "2026-12-19T22:23:39+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
