@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T09:34:34+00:00",
- "started": "2026-12-19T09:34:30+00:00",
+ "updated": "2026-12-19T09:39:34+00:00",
+ "started": "2026-12-19T09:39:30+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-19T09:34:30+00:00"
+   "checked": "2026-12-19T09:39:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 33,
-   "checked": "2026-12-19T09:34:31+00:00"
+   "hits": 32,
+   "checked": "2026-12-19T09:39:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-19T09:34:31+00:00"
+   "checked": "2026-12-19T09:39:31+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T09:34:31+00:00"
+   "checked": "2026-12-19T09:39:31+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T09:34:31+00:00"
+   "checked": "2026-12-19T09:39:32+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2026-12-19T09:34:32+00:00"
+   "checked": "2026-12-19T09:39:32+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-19T09:34:32+00:00"
+   "checked": "2026-12-19T09:39:32+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T09:34:32+00:00"
+   "checked": "2026-12-19T09:39:33+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T09:34:32+00:00"
+   "checked": "2026-12-19T09:39:33+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T09:34:33+00:00"
+   "checked": "2026-12-19T09:39:33+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T09:34:33+00:00"
+   "checked": "2026-12-19T09:39:34+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-19T09:34:33+00:00"
+   "checked": "2026-12-19T09:39:34+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-19T09:34:34+00:00"
+   "checked": "2026-12-19T09:39:34+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-19T09:34:34+00:00"
+   "checked": "2026-12-19T09:39:34+00:00"
   }
  },
  "items": [
@@ -136,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-19T09:00:00+00:00",
    "seen": "2026-12-19T09:09:23+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 new unlimited money glitch lets you make millions using a ladder",
+   "title": "GTA 6: New Unlimited Money Glitch Lets You Make Millions Using a Ladder",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xcWh6ZTlSbUVGU3E3Q2Frdk01enZqdkFBZlF6cmcyekFWUnVLNV9mNTJ0NWhwdTNQS2NXcWhDcEZvZDRJN0Z1Y0FaaFVvSzJFOTA4MnFmUS0zOUxNZWJBTUVwMkFVQmlWRlZXcDlBT1RaOXg1VW8xYjE4QQ?oc=5",
+   "outlet": "PlayDayOne",
+   "via": "Google News",
+   "published": "2026-12-19T08:57:36+00:00",
+   "seen": "2026-12-19T09:39:30+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1180,6 +1192,18 @@
    "via": "Google News",
    "published": "2026-12-18T19:37:41+00:00",
    "seen": "2026-12-18T19:45:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "all gta 6 weapons gta 6 guide",
+   "title": "All GTA 6 Weapons - GTA 6 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aZUFpNmtHTzNLbTFmQXFJYVhVTHFFMTN2a29JMTctR2xuLUtoS1IyWEFNUFVOQ1pOaDBsUEF3OE1aOXpZLVpOTXpoRW5iNFhh?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-18T19:20:28+00:00",
+   "seen": "2026-12-19T09:39:30+00:00",
    "summary": "",
    "topic": "News",
    "record": false
