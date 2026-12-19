@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T18:07:17+00:00",
- "started": "2026-12-19T18:07:13+00:00",
+ "updated": "2026-12-19T18:12:16+00:00",
+ "started": "2026-12-19T18:12:13+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-19T18:07:14+00:00"
+   "checked": "2026-12-19T18:12:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 26,
-   "checked": "2026-12-19T18:07:14+00:00"
+   "hits": 25,
+   "checked": "2026-12-19T18:12:14+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-19T18:07:14+00:00"
+   "checked": "2026-12-19T18:12:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T18:07:15+00:00"
+   "checked": "2026-12-19T18:12:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T18:07:15+00:00"
+   "checked": "2026-12-19T18:12:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-19T18:07:15+00:00"
+   "checked": "2026-12-19T18:12:14+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T18:07:16+00:00"
+   "checked": "2026-12-19T18:12:15+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T18:07:16+00:00"
+   "checked": "2026-12-19T18:12:15+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T18:07:16+00:00"
+   "checked": "2026-12-19T18:12:15+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T18:07:16+00:00"
+   "checked": "2026-12-19T18:12:15+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T18:07:17+00:00"
+   "checked": "2026-12-19T18:12:16+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-19T18:07:17+00:00"
+   "checked": "2026-12-19T18:12:16+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-19T18:07:17+00:00"
+   "checked": "2026-12-19T18:12:16+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-19T18:07:17+00:00"
+   "checked": "2026-12-19T18:12:16+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar games designed the leonida map in gta 6 with future expansions in mind",
+   "title": "Rockstar Games designed the Leonida map in GTA 6 with future expansions in mind.",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWUF4V3hhamVkSV9TdTl3MXhnVVU4emM1a3lkcjhrQWlra01jMjVoTlRXNEp4cDM2ZXBpYjBWZ3ExOG1pakZ4RFN6ODJpTm9fTk15U0ZTREl6dkd6bG5aaGNQYmp0WWx0MVZ6WjQ3N0gtblhrOGZEeHk1NlI5ODJXMkVNNU5QeFY4UFFfd0o1UXJzd3VEQkZlMTBpVjVXQ1lSU050aTA0OWc3emE2OFBOVHczeDBvdzAtVnh5SUlTMXo?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-19T18:04:24+00:00",
+   "seen": "2026-12-19T18:12:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 gpu tier list ranks 70 graphics cards from nvidia amd and intel",
    "title": "GTA 6 GPU Tier List Ranks 70 Graphics Cards From NVIDIA, AMD, and Intel",
@@ -112,6 +124,30 @@
    "via": "Google News",
    "published": "2026-12-19T18:00:17+00:00",
    "seen": "2026-12-19T18:02:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 the grocery bag fail you won t believe",
+   "title": "GTA 6: The Grocery Bag Fail You Won't Believe!",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9za2lxaEtodFZVVmtsSWc0Z1pJTDUyakgzMTdHcFQ2WHFybUd2OU0tcXBRNmo3aTlUOWlaekpETmNCZ2MtamNYOU1ORWxJN0pSckxiak9OMERCemRod2NRLXVoV3ktUlBZX3pha0wwYUdtT1lSMFE?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-19T18:00:00+00:00",
+   "seen": "2026-12-19T18:12:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "dynamic traffic colours modding gta 5 into gta 6",
+   "title": "Dynamic Traffic Colours - Modding GTA 5 Into GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSGpnSUY4UVg3ZFg5YlIxZERSMHhzWnBRTXZRc2hPOVcxOW9oRFZoclp3TmxRTjkweDF5ZUUxQnhTcVVBYl9YZ2Y2MUJFU1hyQ0k2eEZLM1dmR2VUNElNeE9aTkZWOWFqSDdPakppNzFvRmMwbEZQOVYyMkVtejhfbk5jS1lpNDg?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-19T18:00:00+00:00",
+   "seen": "2026-12-19T18:12:13+00:00",
    "summary": "",
    "topic": "News",
    "record": false
