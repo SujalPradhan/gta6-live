@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T22:03:45+00:00",
- "started": "2026-12-19T22:03:41+00:00",
+ "updated": "2026-12-19T22:08:35+00:00",
+ "started": "2026-12-19T22:08:33+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-19T22:03:42+00:00"
+   "checked": "2026-12-19T22:08:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 22,
-   "checked": "2026-12-19T22:03:42+00:00"
+   "hits": 23,
+   "checked": "2026-12-19T22:08:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 33,
-   "checked": "2026-12-19T22:03:43+00:00"
+   "hits": 34,
+   "checked": "2026-12-19T22:08:34+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T22:03:43+00:00"
+   "checked": "2026-12-19T22:08:34+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T22:03:43+00:00"
+   "checked": "2026-12-19T22:08:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-19T22:03:43+00:00"
+   "checked": "2026-12-19T22:08:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-19T22:03:44+00:00"
+   "checked": "2026-12-19T22:08:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-19T22:03:44+00:00"
+   "checked": "2026-12-19T22:08:34+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-19T22:03:44+00:00"
+   "checked": "2026-12-19T22:08:34+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T22:03:44+00:00"
+   "checked": "2026-12-19T22:08:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-19T22:03:45+00:00"
+   "checked": "2026-12-19T22:08:35+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-19T22:03:45+00:00"
+   "checked": "2026-12-19T22:08:35+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-19T22:03:45+00:00"
+   "checked": "2026-12-19T22:08:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-19T22:03:45+00:00"
+   "checked": "2026-12-19T22:08:35+00:00"
   }
  },
  "items": [
+  {
+   "id": "i played the unofficial gta 6 port across multiple vram configurations here s what you need to run it",
+   "title": "I played the unofficial GTA 6 port across multiple VRAM configurations; here's what you need to run it",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0lmOFZSZHRVQWo1S1g5VHpraWlhbVdGWXNxM1FwRVo2NDllNnQwZGRDYzJ3UTRiOFBvUFBnMjVXSG52bEFGY1BHZTNBTHFEOHF4TlNRWERFTnByeENhWkhrUndkeS04aVhKSklLaXdWTE92bmtaZEs5LVk1bFhOQVZxbW9fVVZ1bHV2cUlacWhhbTlyLWZMb19kc3VFMnZWS2hIVU9ZQlV5SThZWE9HVVJFajk4UVc2MGlOQWNGaWhpQjJEQ2c?oc=5",
+   "outlet": "MakeUseOf",
+   "via": "Google News",
+   "published": "2026-12-19T22:05:15+00:00",
+   "seen": "2026-12-19T22:08:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 multiplayer could keep crews waiting until summer 2027 or later techradar reports",
    "title": "GTA 6 multiplayer could keep crews waiting until summer 2027 or later, TechRadar reports",
@@ -1480,6 +1492,18 @@
    "via": "Google News",
    "published": "2026-12-19T02:30:28+00:00",
    "seen": "2026-12-19T02:32:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "is fitgirl vodka safe gta 6 pc launcher and malware risks",
+   "title": "Is FitGirl Vodka Safe? GTA 6 PC Launcher and Malware Risks",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KM1A0eW9Hem8ybDlqY195S3FJZDJEcGNLRE5MZUpweWFERG13XzhqUWxfLUhzdXpMc0Rzc3FKdVZvTTdUbzRud2s0UkIyOXpaMTk3MnNiaXEzMTQ?oc=5",
+   "outlet": "Gridinsoft",
+   "via": "Google News",
+   "published": "2026-12-19T02:19:12+00:00",
+   "seen": "2026-12-19T22:08:33+00:00",
    "summary": "",
    "topic": "News",
    "record": false
