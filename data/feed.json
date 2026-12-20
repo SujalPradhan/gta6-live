@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T18:00:06+00:00",
- "started": "2026-12-20T18:00:02+00:00",
+ "updated": "2026-12-20T18:05:09+00:00",
+ "started": "2026-12-20T18:05:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2026-12-20T18:00:02+00:00"
+   "hits": 97,
+   "checked": "2026-12-20T18:05:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-20T18:00:03+00:00"
+   "checked": "2026-12-20T18:05:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-20T18:00:03+00:00"
+   "checked": "2026-12-20T18:05:06+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T18:00:03+00:00"
+   "checked": "2026-12-20T18:05:06+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T18:00:04+00:00"
+   "checked": "2026-12-20T18:05:06+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-20T18:00:04+00:00"
+   "checked": "2026-12-20T18:05:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T18:00:04+00:00"
+   "checked": "2026-12-20T18:05:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T18:00:04+00:00"
+   "checked": "2026-12-20T18:05:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T18:00:04+00:00"
+   "checked": "2026-12-20T18:05:08+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T18:00:05+00:00"
+   "checked": "2026-12-20T18:05:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T18:00:05+00:00"
+   "checked": "2026-12-20T18:05:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-20T18:00:05+00:00"
+   "checked": "2026-12-20T18:05:09+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-20T18:00:06+00:00"
+   "checked": "2026-12-20T18:05:09+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-20T18:00:06+00:00"
+   "checked": "2026-12-20T18:05:09+00:00"
   }
  },
  "items": [
@@ -148,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-20T17:20:04+00:00",
    "seen": "2026-12-20T17:24:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 hidden loot where to find donnie s revolver the key lento sniper and a collectible card",
+   "title": "GTA 6 Hidden Loot: Where to Find Donnie’s Revolver, the Key Lento Sniper and a Collectible Card",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWs0emtGVDJ2enRwSkk1el9FNWFKMEtYNUdEdV9WTGRtZFVjTy1tY2w2XzVEcFM3SmwwU3pQMFVOUUc4UmhyNlFOMUJlSDVpSlFSYjR1dzljS0ZudmpuWFhVUHphMUM0ODlMSnlwdFNWakdWRExYeWJMS293LVUwMXp3cEdNd1NUN0VZS0hrbnhZYUl1Mk9XV1IyQmtjZ012c0lXWGlqbTJOTzJTdnk2VGQyQUJ3cnhrNGNYSA?oc=5",
+   "outlet": "INFLUX Magazine",
+   "via": "Google News",
+   "published": "2026-12-20T17:18:24+00:00",
+   "seen": "2026-12-20T18:05:05+00:00",
    "summary": "",
    "topic": "News",
    "record": false
