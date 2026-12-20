@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T10:07:23+00:00",
- "started": "2026-12-20T10:07:20+00:00",
+ "updated": "2026-12-20T10:12:23+00:00",
+ "started": "2026-12-20T10:12:19+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-20T10:07:20+00:00"
+   "checked": "2026-12-20T10:12:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 31,
-   "checked": "2026-12-20T10:07:21+00:00"
+   "hits": 30,
+   "checked": "2026-12-20T10:12:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-20T10:07:21+00:00"
+   "hits": 41,
+   "checked": "2026-12-20T10:12:20+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T10:07:21+00:00"
+   "checked": "2026-12-20T10:12:21+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T10:07:22+00:00"
+   "checked": "2026-12-20T10:12:21+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-20T10:07:22+00:00"
+   "checked": "2026-12-20T10:12:21+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T10:07:22+00:00"
+   "checked": "2026-12-20T10:12:22+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-20T10:07:22+00:00"
+   "checked": "2026-12-20T10:12:22+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T10:07:22+00:00"
+   "checked": "2026-12-20T10:12:22+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T10:07:22+00:00"
+   "checked": "2026-12-20T10:12:23+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T10:07:22+00:00"
+   "checked": "2026-12-20T10:12:23+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-20T10:07:23+00:00"
+   "checked": "2026-12-20T10:12:23+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-20T10:07:23+00:00"
+   "checked": "2026-12-20T10:12:23+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-20T10:07:23+00:00"
+   "checked": "2026-12-20T10:12:23+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 playable on pcs but there s a catch",
+   "title": "GTA 6 playable on PCs but there's a catch",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU25scmFYNVhIc29yeEpFaEdvengtU3RSMXFSOUlpRkZwNEIwdGFOVVlocDY5ZWM0R0V2NFYyVFhHRVc2eFhlQXlUOHJrSjB2dy04ZG9hY09hZktOVGVvR0FmOXM3Q2c1MElOeHByYldjWmQxV0w3MTBhdEs0aGF4dmdIV1BMdnZ1OGVtMU9UVHFuUEpaS1RjUmQ3SExYUQ?oc=5",
+   "outlet": "NewsBytes",
+   "via": "Google News",
+   "published": "2026-12-20T10:05:48+00:00",
+   "seen": "2026-12-20T10:12:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 banned in iran what triggered action against rockstar s blockbuster game",
    "title": "GTA 6 banned in Iran: What triggered action against Rockstar's blockbuster game",
@@ -676,6 +688,18 @@
    "via": "Google News",
    "published": "2026-12-20T04:00:00+00:00",
    "seen": "2026-12-20T05:51:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "all unique revolver variants and locations gta 6 guide",
+   "title": "All Unique Revolver Variants and Locations - GTA 6 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rVUJmN19RaU4xb1ZSbkt3ckw3ekM1dDJDSk1iZGtpMkFNNkVCMGdzbU5YNlBuZkZVR2hjcHRTWE0wazZFSWpqSWUtQzBMYlZqTE5qTk1LR1BlbWFrQ2N4RTlJWnBsNm8?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-20T03:59:00+00:00",
+   "seen": "2026-12-20T10:12:19+00:00",
    "summary": "",
    "topic": "News",
    "record": false
