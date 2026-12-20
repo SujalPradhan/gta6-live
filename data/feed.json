@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-20T08:31:57+00:00",
- "started": "2026-12-20T08:31:54+00:00",
+ "updated": "2026-12-20T08:37:03+00:00",
+ "started": "2026-12-20T08:36:59+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-20T08:31:54+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-20T08:36:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-20T08:31:55+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 29,
+   "checked": "2026-12-20T08:37:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-20T08:31:55+00:00"
+   "checked": "2026-12-20T08:37:00+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T08:31:55+00:00"
+   "checked": "2026-12-20T08:37:00+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T08:31:56+00:00"
+   "checked": "2026-12-20T08:37:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-20T08:31:56+00:00"
+   "checked": "2026-12-20T08:37:01+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T08:31:56+00:00"
+   "checked": "2026-12-20T08:37:01+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-20T08:31:56+00:00"
+   "checked": "2026-12-20T08:37:01+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T08:31:56+00:00"
+   "checked": "2026-12-20T08:37:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T08:31:56+00:00"
+   "checked": "2026-12-20T08:37:02+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T08:31:57+00:00"
+   "checked": "2026-12-20T08:37:02+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-20T08:31:57+00:00"
+   "checked": "2026-12-20T08:37:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-20T08:31:57+00:00"
+   "checked": "2026-12-20T08:37:02+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-20T08:31:57+00:00"
+   "checked": "2026-12-20T08:37:03+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 complete car list all cars and standout variants",
+   "title": "GTA 6: Complete Car List – All Cars and Standout Variants",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOekJwOFFvdHB4bkhDM0tpdzBaZHdKei16RHZrSUptQlZiMENLclZ5U04ySWpjRlVteHRYcldmbFdyS3BzQTNyS3FVQ0xOT21MU2t4emFiMHkxM1VXWmpieE4zSXpDR0VrYXVtRXBhZklOMUl1eDM2eTIwZnFoVkRzblVWd2pSTkE2MmVUQ3Q5d1UxOXBVSzVvb1hmYTdodw?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-20T08:31:15+00:00",
+   "seen": "2026-12-20T08:36:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "rockstar games has delayed the launch of gta 6 multiplayer to summer 2027",
    "title": "Rockstar Games has delayed the launch of GTA 6 multiplayer to summer 2027.",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-20T08:23:33+00:00",
    "seen": "2026-12-20T08:26:52+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi iran bans video game over violence sexual content",
+   "title": "GTA VI: Iran bans video game over violence, sexual content",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa1JzbENpS29ERXpnWWhBRUJ1NmtWWDFyaWNqUXpqWVBYZHk0VjFIYm5jaFNIWUpnemN1bUE2YURaTlZaV0N1RXp2Vm1velNrcGNOZnVoRnB3cDdBNlpqcm1vVVVxV2Nwd3dLa0g1RmoybGljTDRpS2FaTVJfS0J4dQ?oc=5",
+   "outlet": "The Sun Nigeria",
+   "via": "Google News",
+   "published": "2026-12-20T08:21:22+00:00",
+   "seen": "2026-12-20T08:36:59+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -150,6 +174,18 @@
    "seen": "2026-12-20T08:26:52+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "iran bans sales of gta 6 over violence and nudity",
+   "title": "Iran bans sales of GTA 6 over violence and nudity",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObnJ5ODZ2NFltRm9sc2JvbDVndmVxWFNLSmpHT3ZKa2l2R2Y2OTBSMjRNYmhBS1RhOGtnR2FiMWx4cTFJRjg3Q1ZCSy16bm5USWNmSVlJNkZ5QVpkSDhuNGFpRkd6dENXcUVwQy00dGh4ZlQzaDZ1QzgxVlQwdW9rNHhfVlRJRGlpQVBndjljdw?oc=5",
+   "outlet": "联合早报",
+   "via": "Google News",
+   "published": "2026-12-20T08:14:45+00:00",
+   "seen": "2026-12-20T08:36:59+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
