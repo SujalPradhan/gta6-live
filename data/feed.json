@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T07:21:40+00:00",
- "started": "2026-12-20T07:21:37+00:00",
+ "updated": "2026-12-20T07:26:45+00:00",
+ "started": "2026-12-20T07:26:41+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 99,
-   "checked": "2026-12-20T07:21:38+00:00"
+   "hits": 98,
+   "checked": "2026-12-20T07:26:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 27,
-   "checked": "2026-12-20T07:21:38+00:00"
+   "hits": 28,
+   "checked": "2026-12-20T07:26:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-20T07:21:38+00:00"
+   "checked": "2026-12-20T07:26:42+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T07:21:39+00:00"
+   "checked": "2026-12-20T07:26:42+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "hits": 0,
-   "checked": "2026-12-20T07:21:39+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 5,
+   "checked": "2026-12-20T07:26:42+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-20T07:21:39+00:00"
+   "checked": "2026-12-20T07:26:43+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T07:21:39+00:00"
+   "checked": "2026-12-20T07:26:43+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-20T07:21:40+00:00"
+   "checked": "2026-12-20T07:26:43+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T07:21:40+00:00"
+   "checked": "2026-12-20T07:26:43+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "hits": 0,
-   "checked": "2026-12-20T07:21:40+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 1,
+   "checked": "2026-12-20T07:26:44+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "hits": 0,
-   "checked": "2026-12-20T07:21:40+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 1,
+   "checked": "2026-12-20T07:26:45+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-20T07:21:40+00:00"
+   "checked": "2026-12-20T07:26:45+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-20T07:21:40+00:00"
+   "checked": "2026-12-20T07:26:45+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-20T07:21:40+00:00"
+   "checked": "2026-12-20T07:26:45+00:00"
   }
  },
  "items": [
@@ -136,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-20T07:13:00+00:00",
    "seen": "2026-12-20T07:16:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "iran bans gta 6 video game for violence and nudity",
+   "title": "Iran bans GTA 6 video game for \"violence and nudity.\"",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPXy1hTlhfVVhycFdSQWp6d0d2Zk8wQ1l0Ti1jWHB1QldIS1ZDVTlHNm9zdkJLcWxaLXgtYmt6amRJYlZ2T2xYSXByblhmYlZoNGFOSlVMQVk2bV9sdWxrb1IwQ0tkU2p3ekxQX2tUY3E0ajhONU9zZ0FKZEVscERjU1FyU0paVjdJaXdINW8xVlE1d0xkYzRBemljZW5sZ09RVFQ3T2FhRdIBrwFBVV95cUxPQUVlSXJJRFRiS1N0TWZTaGdFX2ROUlNpWm9tM0ZwMGVwd3lEYzNmRXNmUUVZdkZZLXhjTTNjOWItWlVpTVY4S0I5QnYyS1ZOcGQyNE5naFNKTHhSbWhDS0hZY0k1bFo2dWc3dWxwNV9jbU9TYWFHYTNneXN3WXBaM1d4WnpTdE16S2ZQTFU0NGFuQmdDS2ZmUmtWZGY4S1dvOTJwV01CNDB5eERTYXF3?oc=5",
+   "outlet": "L'Unione Sarda",
+   "via": "Google News",
+   "published": "2026-12-20T06:47:37+00:00",
+   "seen": "2026-12-20T07:26:41+00:00",
    "summary": "",
    "topic": "News",
    "record": false
