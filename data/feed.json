@@ -1,106 +1,106 @@
 {
- "updated": "2026-12-20T22:16:23+00:00",
- "started": "2026-12-20T22:16:20+00:00",
+ "updated": "2026-12-20T22:21:12+00:00",
+ "started": "2026-12-20T22:21:09+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-20T22:16:21+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 97,
+   "checked": "2026-12-20T22:21:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 32,
-   "checked": "2026-12-20T22:16:21+00:00"
+   "hits": 33,
+   "checked": "2026-12-20T22:21:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 49,
-   "checked": "2026-12-20T22:16:22+00:00"
+   "checked": "2026-12-20T22:21:10+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T22:16:22+00:00"
+   "checked": "2026-12-20T22:21:10+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T22:16:22+00:00"
+   "checked": "2026-12-20T22:21:10+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-20T22:16:22+00:00"
+   "checked": "2026-12-20T22:21:11+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T22:16:22+00:00"
+   "checked": "2026-12-20T22:21:11+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T22:16:22+00:00"
+   "checked": "2026-12-20T22:21:11+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T22:16:22+00:00"
+   "checked": "2026-12-20T22:21:11+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T22:16:22+00:00"
+   "checked": "2026-12-20T22:21:11+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T22:16:23+00:00"
+   "checked": "2026-12-20T22:21:12+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-20T22:16:23+00:00"
+   "checked": "2026-12-20T22:21:12+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-20T22:16:23+00:00"
+   "checked": "2026-12-20T22:21:12+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-20T22:16:23+00:00"
+   "checked": "2026-12-20T22:21:12+00:00"
   }
  },
  "items": [
@@ -160,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-20T20:39:32+00:00",
    "seen": "2026-12-20T20:46:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "krissy celess rapper could finally say it on launch day gta vi arrived and miami found out she was roxy all along",
+   "title": "Krissy Celess Rapper Could Finally Say It on Launch Day — GTA VI Arrived and Miami Found Out She Was Roxy All Along",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VeXVBenFFcGkwczRTczR6Q0ZBMW11VS1sRzNtQ3owSVVCaXNhcWhibGVidDVVT0lsOWZjeFdsX21hWDUyRW5OOU50ZkZHS2VpbER6aVBjYWZqVWJXZGtqRW01YWVkTHlrR3c?oc=5",
+   "outlet": "www.mcgoo.com.au",
+   "via": "Google News",
+   "published": "2026-12-20T20:38:16+00:00",
+   "seen": "2026-12-20T22:21:09+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -750,6 +762,18 @@
    "seen": "2026-12-20T14:44:16+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 preorders near 15 million copies sales value hits nt 48 billion as take two stock rallies ahead of launch",
+   "title": "GTA 6 Preorders Near 15 Million Copies, Sales Value Hits NT$48 Billion as Take-Two Stock Rallies Ahead of Launch",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RSTJEdFV5MUZwdTJnMTdVcmFpNzVIZEpJSUxvbjF4YWlzUm84dDgzdWVETnFjNzZUa2hVelFyTzlwXzE2Ulc5bEM4RnlNSGk2cTlvcHREQ3ZBaVZNLWMwM3VmLVpqRDg2UFVQcDNZTnhfemp1T1E?oc=5",
+   "outlet": "BigGo Finance",
+   "via": "Google News",
+   "published": "2026-12-20T14:26:01+00:00",
+   "seen": "2026-12-20T22:21:10+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
