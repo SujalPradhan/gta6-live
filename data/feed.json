@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-20T06:11:22+00:00",
- "started": "2026-12-20T06:11:20+00:00",
+ "updated": "2026-12-20T06:16:25+00:00",
+ "started": "2026-12-20T06:16:21+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-20T06:11:20+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-20T06:16:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 26,
-   "checked": "2026-12-20T06:11:20+00:00"
+   "hits": 28,
+   "checked": "2026-12-20T06:16:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-20T06:11:21+00:00"
+   "checked": "2026-12-20T06:16:22+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T06:11:21+00:00"
+   "checked": "2026-12-20T06:16:23+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T06:11:21+00:00"
+   "checked": "2026-12-20T06:16:23+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-20T06:11:21+00:00"
+   "checked": "2026-12-20T06:16:23+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T06:11:21+00:00"
+   "checked": "2026-12-20T06:16:23+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-20T06:11:22+00:00"
+   "checked": "2026-12-20T06:16:24+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T06:11:22+00:00"
+   "checked": "2026-12-20T06:16:24+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T06:11:22+00:00"
+   "checked": "2026-12-20T06:16:25+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T06:11:22+00:00"
+   "checked": "2026-12-20T06:16:25+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-20T06:11:22+00:00"
+   "checked": "2026-12-20T06:16:25+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-20T06:11:22+00:00"
+   "checked": "2026-12-20T06:16:25+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-20T06:11:22+00:00"
+   "checked": "2026-12-20T06:16:25+00:00"
   }
  },
  "items": [
+  {
+   "id": "iran bans gta vi over violence nudity gaming regulator world news",
+   "title": "Iran bans GTA VI over violence, nudity: gaming regulator | World News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX1ZRYzRJZ0ZUUmlMa3U1RlJnak56M0g1b3k3N2hmUmFYZ25yYk9nZ2pWSUJVZFhDcVZlek1uUmkyTlgzb0N0RjNIMkZhYmx0WTdkRllsNkdXYlZCckJablc0YjBUbUZXNVZEVjlxbzJuV0FuOVR6OFA3RkFMODJ2UVg2V3hZV0FJd2dDT3h3aGRCWVdDa2NqRmo3dll0YlFPMThEY0w3R3phMVZBZXJlVzEzVVJyaGVL0gG-AUFVX3lxTE55ZjlLZmt1b2F0X2NpUEZhaWRseWZPcHlfRjYybWh6NWhhbmJqS012cFFpRE4yaVc5QzdBZWk5YWhTUVRiS1NWWExKTWNmS1FYS24wbkpidVdodkJQeWZYZ0tidjFYbTJOZWxVMTY4TzdFM2ZjdklscjA2d1o1VWxRcWI1bjNIRHJSb0Z4NEl0NG5oWUsyS29IajFIWWN6YVV1Q1QwVTNkWVhjcFh2WkVjUWlzUUR6VzRMZ1ljd3c?oc=5",
+   "outlet": "Hindustan Times",
+   "via": "Google News",
+   "published": "2026-12-20T06:10:14+00:00",
+   "seen": "2026-12-20T06:16:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "iran bans gta 6 over violence nudity content",
+   "title": "Iran Bans GTA 6 Over 'Violence, Nudity' Content",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYXlCSkRmekpoZVNTVGRQWjhjU0FtQ2NnU3o5WjdoR2dTSVVVdmNlSW9ZUU9wamRUTFZTb2pHdm93QlRZVDBSd2VaSnJPR1hrU2pSUkNtQXFWdHZGUTNsQVBWdjc2WFpoWi1tVWc2a1BrcndDaUoxOW11YjFENU9JLXp3NC14dV9neWJ3QzNR0gGWAUFVX3lxTFBxTzJIQlRtMVRST3BBTm55RUVoNTFxcWMtMzJMUUplQ3V6NkwxbVpsNHFWMjVlWWF4RTVaLW5hZFJlRVc2N0RtNnNSY3NjTWtvNWFLV2dGQ3RPQ2d4M01Uc1Jya1VfT1JRdU5paHdtTWJwME9yLWJGVFpfQ0h3QlN3LUJnYWloRzNlSkNjcFFwYXNpUkhCUQ?oc=5",
+   "outlet": "NDTV",
+   "via": "Google News",
+   "published": "2026-12-20T06:08:40+00:00",
+   "seen": "2026-12-20T06:16:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "iran bans gta vi over violence nudity gaming regulator",
    "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
