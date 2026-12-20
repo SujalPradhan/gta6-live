@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-20T04:56:16+00:00",
- "started": "2026-12-20T04:55:59+00:00",
+ "updated": "2026-12-20T05:00:50+00:00",
+ "started": "2026-12-20T05:00:47+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-20T04:56:05+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-20T05:00:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-20T04:56:06+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 25,
+   "checked": "2026-12-20T05:00:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-20T04:56:13+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 37,
+   "checked": "2026-12-20T05:00:48+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T04:56:14+00:00"
+   "checked": "2026-12-20T05:00:48+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T04:56:14+00:00"
+   "checked": "2026-12-20T05:00:48+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-20T04:56:14+00:00"
+   "checked": "2026-12-20T05:00:49+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T04:56:14+00:00"
+   "checked": "2026-12-20T05:00:49+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-20T04:56:15+00:00"
+   "checked": "2026-12-20T05:00:49+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T04:56:15+00:00"
+   "checked": "2026-12-20T05:00:49+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T04:56:15+00:00"
+   "checked": "2026-12-20T05:00:49+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T04:56:16+00:00"
+   "checked": "2026-12-20T05:00:50+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-20T04:56:16+00:00"
+   "checked": "2026-12-20T05:00:50+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-20T04:56:16+00:00"
+   "checked": "2026-12-20T05:00:50+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-20T04:56:16+00:00"
+   "checked": "2026-12-20T05:00:50+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 online release date summer 2027 or later",
+   "title": "GTA 6 Online release date: summer 2027 or later?",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40S3Y0NzFtMTY5TDVXSHBEcWxUaTllVGJhcWNKZUhxcm5HcGJqU09XWFBxOFBQTTVwUm0tV0hGQjIwRkV1MEpDVWlmX3dWQXVsVkRiUmFiY1lMVXVDZkl4cU9UWXIzVlJRTjRVaWd3WTVoRjZfc2hr?oc=5",
+   "outlet": "Xboxygen",
+   "via": "Google News",
+   "published": "2026-12-20T04:58:15+00:00",
+   "seen": "2026-12-20T05:00:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 becomes best selling game ever on ps5 and xbox series in us as circana confirms record breaking launch",
+   "title": "GTA 6 Becomes Best-Selling Game Ever On PS5 And Xbox Series In US As Circana Confirms Record-Breaking Launch",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBka1RJSnBEYTdWdkdlWmdROFFYN2hoeGdvZkw1T1poTEdObU1oUlhZTURsbUlkTmdUYWpRZ2FtN19VeVdDSjk0ZDhmYldyckN6c1k5NXFHMkt1MGYyUklMOTM4YklNOGE0OFVTenBVS2paWDJhTEhxN1hwcjc?oc=5",
+   "outlet": "International Business Times Australia",
+   "via": "Google News",
+   "published": "2026-12-20T04:50:07+00:00",
+   "seen": "2026-12-20T05:00:47+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
+  },
+  {
+   "id": "gta 6 pc port crackdown escalates as take two sends cease and desist letters and experts warn of malware",
+   "title": "GTA 6 PC Port Crackdown Escalates As Take-Two Sends Cease-And-Desist Letters And Experts Warn Of Malware",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RbW9WRjdqVU1LNHNBQS1NRU14eHQ3ODlGb1ljLTl4X2MzcTZLZktTTmg2YVZyOU5lRE1yanY2aGliYWRNLWJXOWl4emtOLVI1QVNMYzYyNHA4U0cxVXVJc0VkSjlYUXlWYXp0NU9xR2VXUnp5OXJMaGR4SDVMOVU?oc=5",
+   "outlet": "International Business Times Australia",
+   "via": "Google News",
+   "published": "2026-12-20T04:49:19+00:00",
+   "seen": "2026-12-20T05:00:47+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 online reportedly won t arrive until summer 2027 or later leaving millions of players waiting",
+   "title": "GTA 6 Online Reportedly Won't Arrive Until Summer 2027 Or Later, Leaving Millions Of Players Waiting",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODI1c0owOVBaQ0U5alZRcC1lQlJna1dFYU0xSy1Tc2pMM2JkRmlUOVU1TUdiamNHRmFmZ3IwZmVXMXhJejA1SDJCTmRHU1E3Vk84UUlmaUJsemd4bHlMMDJnVy1jOTF2OVIxdDlaaDc3Sjk5SThnOW1CRlFPYlJVMUJVMEMwY3VqakpWX0RB?oc=5",
+   "outlet": "International Business Times Australia",
+   "via": "Google News",
+   "published": "2026-12-20T04:45:40+00:00",
+   "seen": "2026-12-20T05:00:47+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 all basketball hoops locations",
    "title": "GTA 6 - All Basketball Hoops Locations",
