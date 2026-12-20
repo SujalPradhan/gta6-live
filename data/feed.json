@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T08:21:59+00:00",
- "started": "2026-12-20T08:21:56+00:00",
+ "updated": "2026-12-20T08:26:54+00:00",
+ "started": "2026-12-20T08:26:51+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-20T08:21:56+00:00"
+   "checked": "2026-12-20T08:26:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 28,
-   "checked": "2026-12-20T08:21:57+00:00"
+   "hits": 29,
+   "checked": "2026-12-20T08:26:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-20T08:21:57+00:00"
+   "hits": 39,
+   "checked": "2026-12-20T08:26:52+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T08:21:57+00:00"
+   "checked": "2026-12-20T08:26:53+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T08:21:58+00:00"
+   "checked": "2026-12-20T08:26:53+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-20T08:21:58+00:00"
+   "checked": "2026-12-20T08:26:53+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-20T08:21:58+00:00"
+   "checked": "2026-12-20T08:26:53+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-20T08:21:58+00:00"
+   "checked": "2026-12-20T08:26:53+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-20T08:21:58+00:00"
+   "checked": "2026-12-20T08:26:53+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T08:21:58+00:00"
+   "checked": "2026-12-20T08:26:53+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-20T08:21:59+00:00"
+   "checked": "2026-12-20T08:26:54+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-20T08:21:59+00:00"
+   "checked": "2026-12-20T08:26:54+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-20T08:21:59+00:00"
+   "checked": "2026-12-20T08:26:54+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-20T08:21:59+00:00"
+   "checked": "2026-12-20T08:26:54+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar games has delayed the launch of gta 6 multiplayer to summer 2027",
+   "title": "Rockstar Games has delayed the launch of GTA 6 multiplayer to summer 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnpzVE1JdjdoeGt1SWQzYUZ5NjVCZkw4dFFQaW1pSE9OTHR6UnVZOFN2cjVTMnR6UkVXbmw0aS1FbHRRUDRPSmp2c05vbEFkSk5xbGN0M0t0RW54a1F3SFVoc0tHTHNDY3JpTGdZQWpCM2tKWUFQUkpvWnpkQU5yRkplelktSTJjOUJvc3Vjb2hYV0RWODQ2clhROGZma3c2cUE?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-20T08:23:33+00:00",
+   "seen": "2026-12-20T08:26:52+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "shafaq news iran bans gta vi sales over adult content",
+   "title": "Shafaq News..Iran bans GTA VI sales over adult content",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNelJ4RDJXczVpdmdOaGdnTGRWUkVlaF9kUWlpREVKMThHb2RZcEZ3dXczdVlCc20ya3Noam41RTMwbXJzY2swSkNrQkU3Z09CRXZZQmFuYUZCWE05WU9wMWFkR1liaG5qTEJLUWNScUQzTldtYmhqV3VyNE00OTVZeA?oc=5",
+   "outlet": "شفق نيوز",
+   "via": "Google News",
+   "published": "2026-12-20T08:19:04+00:00",
+   "seen": "2026-12-20T08:26:52+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "iran bans gta vi over violence sexual content",
    "title": "Iran bans GTA VI over violence, sexual content",
@@ -112,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-20T08:16:00+00:00",
    "seen": "2026-12-20T08:21:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "iran bans gta vi as regulator cites criminal content",
+   "title": "Iran bans GTA VI as regulator cites criminal content",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmtTYjZkMGpTSEVpWWs3V251NzlCMkVuQ1ZaSFR3SHQwWmxtSjB1dC0tM00ya3VkeGlmMS1CY1BDQ1l5YkxfLTllX3BsVnR3RVVZbExBckgyZmFVUEhBdHppVENVR0w4ZXVWZFdxZTNCWnk5VjZjX0Z6Mm44VWxYZ2hQS3A2Uk90X2ZudjUtSUM5b0NaUmYzRHcxQ3c?oc=5",
+   "outlet": "Türkiye Today",
+   "via": "Google News",
+   "published": "2026-12-20T08:15:35+00:00",
+   "seen": "2026-12-20T08:26:52+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -222,6 +258,18 @@
    "seen": "2026-12-20T07:21:38+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi review more than a decade in the making",
+   "title": "Grand Theft Auto VI Review – More Than a Decade in the Making",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5T1lBUHJ3NGZfN2U4VXZ0YzlQMWktR3M5R21HSXE5QXIxeDE5S0hCNmh0by1teDVaU21vU01BMy1HSDJnYWVRLWN0ZDEwdzZEaFdORE5hTmh2UWhSMzNvc1pvQQ?oc=5",
+   "outlet": "Marooners' Rock",
+   "via": "Google News",
+   "published": "2026-12-20T07:13:33+00:00",
+   "seen": "2026-12-20T08:26:52+00:00",
+   "summary": "",
+   "topic": "Reviews",
    "record": false
   },
   {
