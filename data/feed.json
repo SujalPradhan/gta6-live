@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T10:09:47+00:00",
- "started": "2026-12-21T10:09:44+00:00",
+ "updated": "2026-12-21T10:15:02+00:00",
+ "started": "2026-12-21T10:14:59+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 96,
-   "checked": "2026-12-21T10:09:44+00:00"
+   "hits": 97,
+   "checked": "2026-12-21T10:14:59+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-21T10:09:45+00:00"
+   "checked": "2026-12-21T10:15:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-21T10:09:45+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-21T10:15:00+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T10:09:45+00:00"
+   "checked": "2026-12-21T10:15:00+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T10:09:45+00:00"
+   "checked": "2026-12-21T10:15:00+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-21T10:09:46+00:00"
+   "checked": "2026-12-21T10:15:01+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T10:09:46+00:00"
+   "checked": "2026-12-21T10:15:01+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-21T10:09:46+00:00"
+   "checked": "2026-12-21T10:15:01+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T10:09:46+00:00"
+   "checked": "2026-12-21T10:15:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T10:09:47+00:00"
+   "checked": "2026-12-21T10:15:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T10:09:47+00:00"
+   "checked": "2026-12-21T10:15:02+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T10:09:47+00:00"
+   "checked": "2026-12-21T10:15:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T10:09:47+00:00"
+   "checked": "2026-12-21T10:15:02+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T10:09:47+00:00"
+   "checked": "2026-12-21T10:15:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "iran joins iraq and others in banning gta 6 over violence and adult content everything to know",
+   "title": "Iran Joins Iraq And Others In Banning GTA 6 Over Violence And Adult Content: Everything To Know",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLTNEdV9Dcnh1SlNwUFZGQkdOczZHa2F1dGpsN0dHWkNlNGU4UFRTVnJ2MkQ0M1VzZ040aXRpdFVROUNhMVhlSzdCNkNfeTNPV3RGLWwtYmU0cnhBUGlSbmhIdk9pcmZpaGhMTGoxLXBnNXV2VUVEbVcyZHdWbmJVSFo1ZHlmbUpCR1BaRHpkWHo4eXFIYWJNMXc4VkxiY0I1R1UwT29SUmw3SWdBRldCTXJGSVFuY1BHTzFhY0M3LV9LcHZ6QWdEa1I4M0c5em8tV0otQkppWdIB3AFBVV95cUxPcnQ5MWpWNmxkX2VEeXQ4Ujh0emU1Unc2ckZ1RnpXS2M2Zjc5cGFuZHNHSFRvNlZWM0Z4bUNUTlp3Q0w4M096OTk1TTktUDZXblBTZDZndmNNakZQQWJSVll6RV9zT3E0d3VVQXRGanNUNGh3Z3NMYkZ0akRONWZjMzZLQkNacmtVNC12em50VC14UEZzN19FRVdYWFU5VkJUb0tqWVVIdEQtSld2SHdLYlU3ZUtreTFwQnFneDRNSURSdFgyUVlGSk04TmtDTXJoZFBHTG9KUzlyVzJ3?oc=5",
+   "outlet": "ETV Bharat",
+   "via": "Google News",
+   "published": "2026-12-21T10:08:03+00:00",
+   "seen": "2026-12-21T10:14:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "el ni o storms gta 6 natural burial cemetery",
+   "title": "El Niño storms, GTA 6, natural burial cemetery",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVmdfcVk0QVFndWtJZjJ1QVgteERHSEpibFdzWE9ma1NnRFpyUnRCRVYyeWthVHIzNWZ6UDF3U2ZEUWNwNzR5TEZKMGszODlkVFd1d0dya0lrNkZqOFR1X3pZaW1KTUtFMHphZElSNm9fNHdlb0JvTnhXMkJVTVlTSVJ1Q2lIaFNxeFBJOWZxRm1mZXdfTmI1dXRDcjN0ZXV4aGtxSkxvWDI1R1JpQ19uQkpFLXZ6MVoweUVSQ2tzX0NBc2hiYlE?oc=5",
+   "outlet": "Florida Today",
+   "via": "Google News",
+   "published": "2026-12-21T10:07:00+00:00",
+   "seen": "2026-12-21T10:14:59+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 online leak suggests playstation and xbox players could finally play together",
    "title": "GTA 6 Online leak suggests PlayStation and Xbox players could finally play together",
@@ -208,6 +232,18 @@
    "via": "Google News",
    "published": "2026-12-21T09:32:30+00:00",
    "seen": "2026-12-21T09:34:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find gta 6 s christmas house and is there snow in gta 6",
+   "title": "Where to Find GTA 6's Christmas House and Is There Snow in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JVXZ0WVRGX3ZLUUZZaUZnZmtnRnFQN3ZiZFhEczBhT3d6VnVYUm80VUJJZS04UFdmUUJQSERaMWlCWi1vYlZjYW94SUZGTEVSWE1uSlRWSkVJdEJNOUs4UXZ6RG82Q1NiQjVIaQ?oc=5",
+   "outlet": "Techloy",
+   "via": "Google News",
+   "published": "2026-12-21T09:32:30+00:00",
+   "seen": "2026-12-21T10:14:59+00:00",
    "summary": "",
    "topic": "News",
    "record": false
