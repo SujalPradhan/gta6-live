@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T15:36:42+00:00",
- "started": "2026-12-21T15:36:38+00:00",
+ "updated": "2026-12-21T15:41:42+00:00",
+ "started": "2026-12-21T15:41:40+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-21T15:36:38+00:00"
+   "checked": "2026-12-21T15:41:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2026-12-21T15:36:38+00:00"
+   "hits": 36,
+   "checked": "2026-12-21T15:41:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-21T15:36:39+00:00"
+   "hits": 45,
+   "checked": "2026-12-21T15:41:41+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T15:36:39+00:00"
+   "checked": "2026-12-21T15:41:41+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T15:36:40+00:00"
+   "checked": "2026-12-21T15:41:41+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T15:36:40+00:00"
+   "checked": "2026-12-21T15:41:41+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T15:36:40+00:00"
+   "checked": "2026-12-21T15:41:41+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T15:36:40+00:00"
+   "checked": "2026-12-21T15:41:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T15:36:40+00:00"
+   "checked": "2026-12-21T15:41:42+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T15:36:41+00:00"
+   "checked": "2026-12-21T15:41:42+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T15:36:41+00:00"
+   "checked": "2026-12-21T15:41:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T15:36:42+00:00"
+   "checked": "2026-12-21T15:41:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T15:36:42+00:00"
+   "checked": "2026-12-21T15:41:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T15:36:42+00:00"
+   "checked": "2026-12-21T15:41:42+00:00"
   }
  },
  "items": [
+  {
+   "id": "an enthusiast has launched an unofficial version of grand theft auto vi on a video card with 2 gb of video memory",
+   "title": "An enthusiast has launched an unofficial version of Grand Theft Auto VI on a video card with 2 GB of video memory.",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUDUzZnRjSXhMVDB3NnJVWFZlbEN3aEpiRjIxNFJqWUZocEJyQlo1aE1fOVdPOS05S2tjMmUyQkVCeXlRVkVFUHM2U3RHYXZVTHdUaklFUlFLWHBZU1FKV1Zadi1VRURTTjg4SFhkUVNoNUI5YzFzTGVpY0t0Mkg3Q05VQVBGRHZxeVZxaXRqWVRERjRaWlkxRjNZcXk1clFEdGtwblZiMVB4cnotamJieGZ5Y1lmRGZPdF9WazB1RlZnTWV3N1FF?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-21T15:32:22+00:00",
+   "seen": "2026-12-21T15:41:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 headliners walkthrough best vip choices and k17 pistol",
    "title": "GTA 6: Headliners Walkthrough – Best VIP Choices and K17 Pistol",
@@ -712,6 +724,18 @@
    "via": "Google News",
    "published": "2026-12-21T12:05:00+00:00",
    "seen": "2026-12-21T12:10:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi proves a bit much for iran",
+   "title": "Grand Theft Auto VI Proves a Bit Much for Iran",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZS1VWlBuQ0lxakthUkdPV0hadFVnUmIwTmx3ZlJ1amp3NVdqem1SX2p3eVBYTC1Wb1ZXM1RldWotaW0zR2REeFBVaklRVmVrUEI3Mk5yX2p4RTYtamZNTUZvTVUxMFBVM0dEZmtvRnd0MndsRUltUWR1NGt1UVZ6d0VpU2ZlWE52eWtCRDkzNWZRSHNUUmh3bHFB?oc=5",
+   "outlet": "Newser",
+   "via": "Google News",
+   "published": "2026-12-21T12:05:00+00:00",
+   "seen": "2026-12-21T15:41:40+00:00",
    "summary": "",
    "topic": "News",
    "record": false
