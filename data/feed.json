@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T16:37:15+00:00",
- "started": "2026-12-21T16:37:10+00:00",
+ "updated": "2026-12-21T16:42:16+00:00",
+ "started": "2026-12-21T16:42:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-21T16:37:11+00:00"
+   "checked": "2026-12-21T16:42:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-21T16:37:11+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 35,
+   "checked": "2026-12-21T16:42:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-21T16:37:12+00:00"
+   "hits": 47,
+   "checked": "2026-12-21T16:42:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T16:37:12+00:00"
+   "checked": "2026-12-21T16:42:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T16:37:12+00:00"
+   "checked": "2026-12-21T16:42:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T16:37:12+00:00"
+   "checked": "2026-12-21T16:42:14+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-21T16:37:13+00:00"
+   "hits": 4,
+   "checked": "2026-12-21T16:42:14+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T16:37:13+00:00"
+   "checked": "2026-12-21T16:42:15+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T16:37:13+00:00"
+   "checked": "2026-12-21T16:42:15+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T16:37:14+00:00"
+   "checked": "2026-12-21T16:42:15+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T16:37:14+00:00"
+   "checked": "2026-12-21T16:42:16+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T16:37:14+00:00"
+   "checked": "2026-12-21T16:42:16+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T16:37:15+00:00"
+   "checked": "2026-12-21T16:42:16+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T16:37:15+00:00"
+   "checked": "2026-12-21T16:42:16+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 players plead with rockstar please make the cops do their job",
+   "title": "GTA 6 players plead with Rockstar: please make the cops do their job",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-plead-with-rockstar-please-make-the-cops-do-their-job/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-21T16:40:34+00:00",
+   "seen": "2026-12-21T16:42:14+00:00",
+   "summary": "Vice City's finest are clearly more concerned with Jason and Lucia",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 s overlooked feature is essential for hunting",
+   "title": "GTA 6's Overlooked Feature Is Essential for Hunting",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFJSYU9uTmZPbFR3RThVbUpyWXk2akpQZmtOeS0weHNmZDdjaUlxVHJERWhBampTWk1zdVhBWG0wZUFuNC1BY3piOGxHdkNZd0Nhdms4MlpHRkUzb09RZVEyT0k2el9pVk5FSmFGV0JUNFdIMFViZDM3Tkk2RHk4aHZCbGV4ekUxbmdXMQ?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-21T16:39:24+00:00",
+   "seen": "2026-12-21T16:42:13+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 trophy data shows almost 90 of players still haven t beaten the story",
+   "title": "GTA 6 Trophy Data Shows Almost 90% of Players Still Haven’t Beaten the Story",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hcXV2bWZLTWtOWFJEMUN3Njg4bkxGNWczZ1VTYXdES3kydW1ZeW9iM3c4TExoZnhjLW9scjhhQUdlaWVaSDc0LXd1V3pReThMT3E0bkR0b2NpandscW9JRUJXalJuMEctRFA1dTZDd3JDdjBJV3fSAXtBVV95cUxOdHZFanRvQkR4ZExZWmFvdlE0Ym5Kejd2OGRQdWY1Qkdsc3YtbThMOXI0ZU9rX3NWNlpSZm1OTFdxVWRlLVF6TTZVaWh1RzhKUVlWcHVqa25GSk5wQ3I2cnhhQS1iMWxic3F5bk82WGNUb0tUUmZoTlpvUlE?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-12-21T16:27:12+00:00",
+   "seen": "2026-12-21T16:42:13+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "the fgng 1 0 mod boosts gta 6 to 120 fps on playstation 5 pro",
    "title": "The FGNG 1.0 mod boosts GTA 6 to 120 FPS on PlayStation 5 Pro.",
