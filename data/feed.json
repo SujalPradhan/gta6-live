@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T13:31:02+00:00",
- "started": "2026-12-21T13:30:59+00:00",
+ "updated": "2026-12-21T13:36:02+00:00",
+ "started": "2026-12-21T13:35:59+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 95,
-   "checked": "2026-12-21T13:30:59+00:00"
+   "hits": 94,
+   "checked": "2026-12-21T13:36:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-21T13:30:59+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 32,
+   "checked": "2026-12-21T13:36:00+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-21T13:31:00+00:00"
+   "hits": 47,
+   "checked": "2026-12-21T13:36:00+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T13:31:00+00:00"
+   "checked": "2026-12-21T13:36:00+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T13:31:00+00:00"
+   "checked": "2026-12-21T13:36:01+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T13:31:00+00:00"
+   "checked": "2026-12-21T13:36:01+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T13:31:00+00:00"
+   "checked": "2026-12-21T13:36:01+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-21T13:31:01+00:00"
+   "checked": "2026-12-21T13:36:01+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T13:31:01+00:00"
+   "checked": "2026-12-21T13:36:01+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T13:31:01+00:00"
+   "checked": "2026-12-21T13:36:02+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T13:31:02+00:00"
+   "checked": "2026-12-21T13:36:02+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T13:31:02+00:00"
+   "checked": "2026-12-21T13:36:02+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T13:31:02+00:00"
+   "checked": "2026-12-21T13:36:02+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T13:31:02+00:00"
+   "checked": "2026-12-21T13:36:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 5 actor thinks gta 6 s story is much better",
+   "title": "GTA 5 Actor Thinks GTA 6’s Story Is ‘Much Better’",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbnB3MUlsYVVYWldNVjZhN09YV05RSV9ISnhyb2xPanNMVUdod3NBbU5nUms1ZjE2RVlQdGRNcGREQXB6UVpaVFdSSjB1R0N2dmdGZERjWG9Jb2ZOR0J3eXpVYlg0dl8tOEc1NDdOdG05U2NwRms3d2JZUkU1VkdZaDlIYzYyYlI3OXRtaVlqeDRRNjVFX3fSAZsBQVVfeXFMT1BwdkVQSkxKZEFmSi1xNi1HeEhZYjNVeXd2TWJlTkl0U3JVTm1EcTBHb3dZeHZXZFRfZFJsOFV5ano2N0R6OFQ4X2hRb29zdVZRRUp6dUR4WnVfeWp6VGlqaHFJM2pZQmg3U1dDM3Z5RXA1cWpFUkZadUxlNmhFR3pOcGpDZ05odzlfZnBWLXpLNVFqYlJtQktuMmc?oc=5",
+   "outlet": "PlayStation LifeStyle",
+   "via": "Google News",
+   "published": "2026-12-21T13:30:00+00:00",
+   "seen": "2026-12-21T13:36:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "cellerica jet gta 6 location how to unlock a free private jet",
    "title": "Cellerica Jet GTA 6 Location – How to Unlock a Free Private Jet",
