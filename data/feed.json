@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T15:01:30+00:00",
- "started": "2026-12-21T15:01:26+00:00",
+ "updated": "2026-12-21T15:06:29+00:00",
+ "started": "2026-12-21T15:06:25+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,150 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 94,
-   "checked": "2026-12-21T15:01:27+00:00"
+   "hits": 95,
+   "checked": "2026-12-21T15:06:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 34,
-   "checked": "2026-12-21T15:01:27+00:00"
+   "hits": 33,
+   "checked": "2026-12-21T15:06:26+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-21T15:01:28+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-21T15:06:27+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T15:01:28+00:00"
+   "checked": "2026-12-21T15:06:27+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T15:01:28+00:00"
+   "checked": "2026-12-21T15:06:27+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T15:01:28+00:00"
+   "checked": "2026-12-21T15:06:27+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-21T15:01:28+00:00"
+   "checked": "2026-12-21T15:06:28+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T15:01:28+00:00"
+   "checked": "2026-12-21T15:06:28+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T15:01:29+00:00"
+   "checked": "2026-12-21T15:06:28+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T15:01:29+00:00"
+   "checked": "2026-12-21T15:06:28+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T15:01:29+00:00"
+   "checked": "2026-12-21T15:06:28+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T15:01:29+00:00"
+   "checked": "2026-12-21T15:06:28+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T15:01:30+00:00"
+   "checked": "2026-12-21T15:06:29+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T15:01:30+00:00"
+   "checked": "2026-12-21T15:06:29+00:00"
   }
  },
  "items": [
+  {
+   "id": "i have placed an unreasonable burden on leonida s medical system and the health insurance of its residents",
+   "title": "I Have Placed An Unreasonable Burden On Leonida's Medical System, And The Health Insurance Of Its Residents",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tSGVNbnRrVVdVdHhUSEowbXRlbkVZczE5V0JBbjJHczQ5U2R4dlVJTkVOcDFZeTdxRWZ0S3lIT1NZYThiV2x1T21NQmpXNjFYMkVnRXlHcW91NFk?oc=5",
+   "outlet": "Aftermath",
+   "via": "Google News",
+   "published": "2026-12-21T15:02:58+00:00",
+   "seen": "2026-12-21T15:06:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto 6 hit with new ban over sex drugs and crime",
+   "title": "'Grand Theft Auto 6' hit with new ban over sex, drugs and crime",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUs1RFVjYmN1a2JITFhRMUo4OTF5eTdWWDRza3pKZ2R2Qm5FcTN4cXJSR2lIZ0ZkRWRWV0RjdS1Ndzg1N3pXZUlnYVlkVTZuT1FjM0ticGk3TlVKVko3SVVubktoaVVCSEVnR19YSlppUDB0QkRPcTR1S3RZNXRCMmNMRTUxMC0xMFZfSFBNYXBxanNuNF9VLWVuMkNBdw?oc=5",
+   "outlet": "Lehighvalleylive.com",
+   "via": "Google News",
+   "published": "2026-12-21T15:00:00+00:00",
+   "seen": "2026-12-21T15:06:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "forget multiplayer single player open worlds like gta 6 and elden ring are my forever games",
+   "title": "Forget Multiplayer – Single-Player Open Worlds Like GTA 6 and Elden Ring Are My ‘Forever’ Games",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmhUR1doRllrSDV4RE9lUXhDeVUwSkY3TDREaGFXTjg5U0pwaGtZbEo5T3F5Qko0c1JjZmlUVXFXNTFOQllXUmlmNEYyOE9lbjVPUlZ4SXZwRUxWOTZ2eXNWN0dIV0ZQRW4yaHA0d2hPb3REYlNBdURJaTBDMDdTN2ctN3pVbkVEQ1pKSlhJREFXa25NQjZoc0ZpNmljaXRPUmhz?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-21T15:00:00+00:00",
+   "seen": "2026-12-21T15:06:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "car expert reacts to gta 6 s insanely detailed cars",
+   "title": "Car Expert Reacts to GTA 6's Insanely Detailed Cars",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdmtwS0h5XzNyUkJ6aS1nREZNWW9HVkxENXUtZi02RTZoYloyR0RnWG9xNzBfYmlJcVotYldtWTh0Rlp3M1dUUUs4OU50Q2xYRk91bmQxWk9jYXVZcEhLQ21QdzY0VVFQajc5clZyRmtEbUgxRkllVmM4aFV3TjJUYmNsTQ?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-21T15:00:00+00:00",
+   "seen": "2026-12-21T15:06:26+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "solana memecoins in gta vi before rockstar even announces a pc version",
    "title": "Solana memecoins in GTA VI before Rockstar even announces a PC version?",
@@ -172,6 +220,18 @@
    "via": "Google News",
    "published": "2026-12-21T14:45:38+00:00",
    "seen": "2026-12-21T14:51:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "7 best gta 6 missions",
+   "title": "7 Best GTA 6 Missions",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tVnY5d1phMGp1YWRmY2RETlVLdGtzaUUxS2dlOUZpYVpBYVFkdGRzeDBNZVpFVkI4Z0NlUlJSYTY1d0oyaXB3S3k2UEo3Y2dS0gFWQVVfeXFMTUZJYlRsTDZHX0pNRjI0SDNxUlRaT1FCX3Q2cW51WDVtTF9yRlNvV1NJaVJKZUlIRmpFQkh2MVJ3d0ZGRnMxeTRINW9ESmMzYm1oOXpRWFE?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-12-21T14:43:59+00:00",
+   "seen": "2026-12-21T15:06:26+00:00",
    "summary": "",
    "topic": "News",
    "record": false
