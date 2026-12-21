@@ -1,109 +1,169 @@
 {
- "updated": "2026-12-21T11:56:10+00:00",
- "started": "2026-12-21T11:55:48+00:00",
+ "updated": "2026-12-21T12:00:33+00:00",
+ "started": "2026-12-21T12:00:30+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-21T11:55:53+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 96,
+   "checked": "2026-12-21T12:00:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-21T11:56:00+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 32,
+   "checked": "2026-12-21T12:00:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-21T11:56:09+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 44,
+   "checked": "2026-12-21T12:00:31+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T11:56:09+00:00"
+   "checked": "2026-12-21T12:00:32+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-21T11:56:09+00:00"
+   "checked": "2026-12-21T12:00:32+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-21T11:56:09+00:00"
+   "checked": "2026-12-21T12:00:32+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-21T11:56:09+00:00"
+   "checked": "2026-12-21T12:00:32+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-21T11:56:09+00:00"
+   "checked": "2026-12-21T12:00:32+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T11:56:09+00:00"
+   "checked": "2026-12-21T12:00:32+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T11:56:10+00:00"
+   "checked": "2026-12-21T12:00:33+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T11:56:10+00:00"
+   "checked": "2026-12-21T12:00:33+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T11:56:10+00:00"
+   "checked": "2026-12-21T12:00:33+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T11:56:10+00:00"
+   "checked": "2026-12-21T12:00:33+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T11:56:10+00:00"
+   "checked": "2026-12-21T12:00:33+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 snow weather is already being shown off in unofficial pc ports using datamined assets",
+   "title": "GTA 6 snow weather is already being shown off in unofficial PC ports using datamined assets",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM09zbmFGQUF2dDNqZm9wZ1pnNnpUeHUzWURJbG00RDY1ZC05bFVTYVoxR3JMaVBCSnZKTHFjVU53R1k4Nll2VURpSGxoNWlmdGxfdHMxMHFBMS1iVE9FWW5JbzZJaHhoRHRMWW43NS0yYTRpaFBKZHl6SW1hMjZLTFlfbkxrQ1o1dlpYRGhJUUlBX0Znb3g1NnllRWZCMU9UV1lSR0p4RTl4bUNZb3ZUTjktQ01GSlBFYl91YzRn?oc=5",
+   "outlet": "PC Guide",
+   "via": "Google News",
+   "published": "2026-12-21T11:57:37+00:00",
+   "seen": "2026-12-21T12:00:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how long is chapter 5 in gta 6 how many hours to beat it",
+   "title": "How Long Is Chapter 5 in GTA 6? How Many Hours to Beat It",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDSEVxcU55SlJrejFSWVl3SVQwa2ZjU2FUdGpqRXJYeWNEOXZxbUlNSmp4TFpDZl9CUzgxRlU2R2tZSGxCRDRFbDZPNWk4V2dOWlB2UmdvMUV0aUlaQ21veENNcFNLOTZiQVc5bA?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-21T11:54:03+00:00",
+   "seen": "2026-12-21T12:00:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta6 s soundtrack is one of the game s best features mixing dire straits carly rae jepsen and jeremy irons",
+   "title": "GTA6's soundtrack is one of the game's best features, mixing Dire Straits, Carly Rae Jepsen and Jeremy Irons",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZG1pUldXRm13R0Z1Q25KeXVFalVWTkNSYm5CaE1EN0s5WFNGR3lXNEpMRDNJLXhQSC1TQ0J0U1dVOGs2dkRKbGpTRE9oRFl5bGVmYVh5NTYxdjgxdHNZVjdOMDRHa3AwdmpVVkdnTEVod3l2cWVCWG9WR3B5MTUzWENka0hkbUpSa2xSRHZnOUtqSmxIdjlUazl5SS12Q3Npb2syREdleHM?oc=5",
+   "outlet": "Brunel University",
+   "via": "Google News",
+   "published": "2026-12-21T11:53:36+00:00",
+   "seen": "2026-12-21T12:00:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gaming media has increased its focus on the release of grand theft auto vi on pc",
+   "title": "Gaming media has increased its focus on the release of Grand Theft Auto VI on PC.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWhRYTBhRXR1RnJFU0tESC10YmRqdlhsR2tCQUMtLWk4dnJMNV91UjNMQ2F2UXhVOVhtQXZheEh6VzBNMDRxY3I1LXBwYm9IUVpIaHFHSjBCeUdyYkZ3UlJ6cjFvQll0LUJxLW9MeHE4dWtobDR6MWNuZjNrODVxbC11VDNnWHVBZU9rdEFCcmVYRVlZRTdua1JGTEhqUQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-21T11:53:11+00:00",
+   "seen": "2026-12-21T12:00:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 pc port vodka 0 9 0 improves frame pacing reduces stutters",
+   "title": "GTA 6 PC Port Vodka 0.9.0 Improves Frame Pacing & Reduces Stutters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObnhtX2J5Mmp3cVduaDA1SXItbXBsdXpKYWdzeFROOVRVVmV2aWZQUlNkTWFBdnVzSW9FcVktY3Flc2NmcmhqYUJIcnpKYVBnd1h4Y0VydEtHd0dhRFFBZ0ppOTRhTWU5U2RNYmQ4UFBadlljcWsxNXplYUN5ZW0wY0VEMm9DOWhsa251WGE3LU82b2ZFalZhTUxNcVdNWDNpME9XSTMxZkZpYWVpMUE?oc=5",
+   "outlet": "DSOGaming",
+   "via": "Google News",
+   "published": "2026-12-21T11:48:10+00:00",
+   "seen": "2026-12-21T12:00:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "nearly 90 of gta 6 players still haven t finished the story a month after launch",
    "title": "Nearly 90% of GTA 6 players still haven’t finished the story a month after launch",
@@ -475,6 +535,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "open world masterpieces cheaper than gta vi",
+   "title": "Open-World Masterpieces Cheaper Than GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rZHd4QTJkREFVcEctRUhmUFpPQWFHYUxrWU80V2pyZGRFZU95UjNWSkRuTHVqSUVUWVlqYWNiTkhiamV1di15N0lkWnNVQQ?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-21T08:07:51+00:00",
+   "seen": "2026-12-21T12:00:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "innocent neighbor or serial killer gta 6 fans uncover mandy s dark secret hi tech ua",
