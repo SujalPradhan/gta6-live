@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T14:36:44+00:00",
- "started": "2026-12-21T14:36:40+00:00",
+ "updated": "2026-12-21T14:41:27+00:00",
+ "started": "2026-12-21T14:41:23+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 94,
-   "checked": "2026-12-21T14:36:41+00:00"
+   "checked": "2026-12-21T14:41:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 33,
-   "checked": "2026-12-21T14:36:41+00:00"
+   "hits": 32,
+   "checked": "2026-12-21T14:41:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-21T14:36:41+00:00"
+   "hits": 45,
+   "checked": "2026-12-21T14:41:24+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T14:36:42+00:00"
+   "checked": "2026-12-21T14:41:24+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T14:36:42+00:00"
+   "checked": "2026-12-21T14:41:25+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T14:36:42+00:00"
+   "checked": "2026-12-21T14:41:25+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-21T14:36:42+00:00"
+   "checked": "2026-12-21T14:41:25+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-21T14:36:42+00:00"
+   "checked": "2026-12-21T14:41:25+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T14:36:43+00:00"
+   "checked": "2026-12-21T14:41:26+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T14:36:43+00:00"
+   "checked": "2026-12-21T14:41:26+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T14:36:44+00:00"
+   "checked": "2026-12-21T14:41:26+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T14:36:44+00:00"
+   "checked": "2026-12-21T14:41:27+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T14:36:44+00:00"
+   "checked": "2026-12-21T14:41:27+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T14:36:44+00:00"
+   "checked": "2026-12-21T14:41:27+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 runs at up to 120 fps on ps5 pro thanks to a new mod",
+   "title": "GTA 6 Runs at Up to 120 FPS on PS5 Pro Thanks to a New Mod",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPSlF3OXNnWGk3V0Q2WFp0bDdSZ0pJZV9lQzlMMERtX1NDNXh3c2I3LWloTU02YjJmM1M3Yi1SbjVGWnB0d0pScDZLNWp1OVVrME5NU1RfdElEbGNGdS1aVkc4akNaQWE1WUE?oc=5",
+   "outlet": "MP1st",
+   "via": "Google News",
+   "published": "2026-12-21T14:40:30+00:00",
+   "seen": "2026-12-21T14:41:23+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi just got banned in iran and more countries may follow",
    "title": "GTA VI Just Got BANNED in Iran—And More Countries May Follow",
