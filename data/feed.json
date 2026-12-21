@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T06:43:59+00:00",
- "started": "2026-12-21T06:43:56+00:00",
+ "updated": "2026-12-21T06:49:00+00:00",
+ "started": "2026-12-21T06:48:56+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 95,
-   "checked": "2026-12-21T06:43:56+00:00"
+   "hits": 96,
+   "checked": "2026-12-21T06:48:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 31,
-   "checked": "2026-12-21T06:43:57+00:00"
+   "checked": "2026-12-21T06:48:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-21T06:43:57+00:00"
+   "checked": "2026-12-21T06:48:57+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T06:43:57+00:00"
+   "checked": "2026-12-21T06:48:57+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T06:43:57+00:00"
+   "checked": "2026-12-21T06:48:58+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-21T06:43:58+00:00"
+   "checked": "2026-12-21T06:48:58+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T06:43:58+00:00"
+   "checked": "2026-12-21T06:48:58+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T06:43:58+00:00"
+   "checked": "2026-12-21T06:48:58+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T06:43:58+00:00"
+   "checked": "2026-12-21T06:48:59+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T06:43:58+00:00"
+   "checked": "2026-12-21T06:48:59+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T06:43:59+00:00"
+   "checked": "2026-12-21T06:48:59+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T06:43:59+00:00"
+   "checked": "2026-12-21T06:48:59+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T06:43:59+00:00"
+   "checked": "2026-12-21T06:49:00+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T06:43:59+00:00"
+   "checked": "2026-12-21T06:49:00+00:00"
   }
  },
  "items": [
@@ -184,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-21T05:30:37+00:00",
    "seen": "2026-12-21T05:38:28+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 gpu tier list compares 70 cards to ps5 not pc performance",
+   "title": "GTA 6 GPU Tier List Compares 70 Cards to PS5, Not PC Performance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRUx0TG1vQ3VHekxaLVNyWHd1ZmJBb3hLeDNtdWZjTmVybUdhZTVBX0lEOW9Nd0F3bjY2a2I1Skt1cUw1emhmU3VBTnpGYmE0d2dFYVJKLUI2QklpMzBVYWxoQ2N5cHR6ZjZfZDNsV1E3aFVQeHh2dXpZVUk0T09Pd0p6YWdOWHlsUllWTm0zbTlBMWZNU0xKcDZHRXJvQUlQZEVF?oc=5",
+   "outlet": "Windows Forum",
+   "via": "Google News",
+   "published": "2026-12-21T05:22:45+00:00",
+   "seen": "2026-12-21T06:48:56+00:00",
    "summary": "",
    "topic": "News",
    "record": false
