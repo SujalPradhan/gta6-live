@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T08:44:24+00:00",
- "started": "2026-12-21T08:44:20+00:00",
+ "updated": "2026-12-21T08:49:24+00:00",
+ "started": "2026-12-21T08:49:20+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 94,
-   "checked": "2026-12-21T08:44:21+00:00"
+   "checked": "2026-12-21T08:49:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 30,
-   "checked": "2026-12-21T08:44:21+00:00"
+   "hits": 31,
+   "checked": "2026-12-21T08:49:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 46,
-   "checked": "2026-12-21T08:44:21+00:00"
+   "checked": "2026-12-21T08:49:21+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T08:44:22+00:00"
+   "checked": "2026-12-21T08:49:21+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T08:44:22+00:00"
+   "checked": "2026-12-21T08:49:22+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-21T08:44:22+00:00"
+   "checked": "2026-12-21T08:49:22+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T08:44:22+00:00"
+   "checked": "2026-12-21T08:49:22+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T08:44:23+00:00"
+   "checked": "2026-12-21T08:49:22+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T08:44:23+00:00"
+   "checked": "2026-12-21T08:49:22+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T08:44:23+00:00"
+   "checked": "2026-12-21T08:49:23+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T08:44:24+00:00"
+   "checked": "2026-12-21T08:49:23+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T08:44:24+00:00"
+   "checked": "2026-12-21T08:49:24+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T08:44:24+00:00"
+   "checked": "2026-12-21T08:49:24+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T08:44:24+00:00"
+   "checked": "2026-12-21T08:49:24+00:00"
   }
  },
  "items": [
@@ -196,6 +196,18 @@
    "via": "Google News",
    "published": "2026-12-21T07:29:02+00:00",
    "seen": "2026-12-21T07:33:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why iran has banned release and distribution of gta 6 here s what authorities said about the game s content",
+   "title": "Why Iran has banned release and distribution of GTA 6? Here's what authorities said about the game's content",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTWQ2OUpaYUl2d0w5bVZsYkl0TkNSR19qRzUtd2RsU0VEU3pfZGJCaEpFVjRVLUEtNFZ5VmNIVEFQc05RRUhfamh5akhPR2czb1E0RWNFSzVwSUR2dmZxLUxTQjROUEZRZ1FTbURleG5XUy16N2x4M2tIcWI5QU9DZ291QzdZRXpyaE5HMHE4eVpYcjViOGZvdmF5d3MyOVV0SXE0bTZZOEpwQnRTR0pnS1lzZXBNZVFtT2pzZ1ZGUmpQU3A3aDZPbjFjTnZjNEJSaDBwZDZhSGtFX2E4c29TeVZfNTBxMk8yTkHSAe8BQVVfeXFMUE8wWFZhbVJJR0J0Q1Z3R1gzNmN6LW92Y09Hb0taam9CQmRYY0pMbWZ0eDRoa19xbmt2ZnNidTVBSlk1M1psR2pOVjd5aFB1a1BVYkU4S05fZk1QcHFzc2JBME5qV0NlNG1BWW15b2RlU0VnWDU0NUFBb1lScmpfdVpiS3dxX3kzaXZkOHdONkZxVTlmeGRuXzBCal92SndHVVBPM29nekNIX0VUdTZCOXk1UllQUTZCMzNwN2duZzBhRUdoMFZsandYanRQZDIwVlFKVUd3emJ4V1ZoLUdoZ2lqU1VtYVF0VlpIT2VTTUk?oc=5",
+   "outlet": "WION",
+   "via": "Google News",
+   "published": "2026-12-21T07:18:00+00:00",
+   "seen": "2026-12-21T08:49:20+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -568,6 +580,18 @@
    "via": "Google News",
    "published": "2026-12-21T02:45:35+00:00",
    "seen": "2026-12-21T02:47:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the real life peggy actress stole her own scooter in gta 6 and felt bad about it right away",
+   "title": "The Real-Life Peggy Actress Stole Her Own Scooter in GTA 6 and Felt Bad About It Right Away",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWnRFOVRRV3FGUUV1RHMzV21LSVpCcW9fZENuSVl2RlN1MHBfNUtUbGhULS1FS2pGZ3NETWlFZlhtaU9ob1FxdE9lSjVIbWN2MDctNHVMdVpGLUlMcVRxbjNnX2F5ZU9qX1hFdGM2QnZrSlV4S0dqTWdZQ3lzM1hoeExzcHpmNzNSRUVGN0o2Z2lIakZTdzRxTlBzc0VwOHdad2lZWVF1VFNNeURzREdJWmlMcXI3Sy01VTU0Ng?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-21T02:45:35+00:00",
+   "seen": "2026-12-21T08:49:20+00:00",
    "summary": "",
    "topic": "News",
    "record": false
