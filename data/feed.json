@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T21:28:44+00:00",
- "started": "2026-12-21T21:28:39+00:00",
+ "updated": "2026-12-21T21:33:43+00:00",
+ "started": "2026-12-21T21:33:39+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-21T21:28:40+00:00"
+   "checked": "2026-12-21T21:33:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-21T21:28:40+00:00"
+   "checked": "2026-12-21T21:33:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-21T21:28:41+00:00"
+   "hits": 46,
+   "checked": "2026-12-21T21:33:40+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T21:28:41+00:00"
+   "checked": "2026-12-21T21:33:41+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T21:28:41+00:00"
+   "checked": "2026-12-21T21:33:41+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T21:28:41+00:00"
+   "checked": "2026-12-21T21:33:41+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T21:28:42+00:00"
+   "checked": "2026-12-21T21:33:42+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T21:28:42+00:00"
+   "checked": "2026-12-21T21:33:42+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T21:28:42+00:00"
+   "checked": "2026-12-21T21:33:42+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T21:28:43+00:00"
+   "checked": "2026-12-21T21:33:42+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T21:28:43+00:00"
+   "checked": "2026-12-21T21:33:43+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T21:28:43+00:00"
+   "checked": "2026-12-21T21:33:43+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T21:28:44+00:00"
+   "checked": "2026-12-21T21:33:43+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T21:28:44+00:00"
+   "checked": "2026-12-21T21:33:43+00:00"
   }
  },
  "items": [
@@ -616,6 +616,18 @@
    "via": "Google News",
    "published": "2026-12-21T17:46:27+00:00",
    "seen": "2026-12-21T17:57:49+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "unreleased gta 6 just secured seven nominations for the game awards 2026",
+   "title": "Unreleased GTA 6 Just Secured Seven Nominations for The Game Awards 2026",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb1dJQ1FYT2JRbWZkTXRoWjA3MV94aXlkY0xpQlRJcXdheTF1a1dyMVpxVHNRdV96Y1ZkU3NrZXhYUkZUVHE5UXhBdDY5NmdyX25NYW8wWkRUYmRGYkVuRElHV2VzWXRibXZxQXoxQXE5cDBrR3d3ZjViNENkYmpsZ2xWMVRYaDRjcVV4c3BBMDBGN3I5dWRzM19rakE1OHM?oc=5",
+   "outlet": "TechJuice",
+   "via": "Google News",
+   "published": "2026-12-21T17:43:23+00:00",
+   "seen": "2026-12-21T21:33:40+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1749,6 +1761,18 @@
    "record": false
   },
   {
+   "id": "iran bans gta 6 halts its sale distribution and promotion",
+   "title": "Iran Bans GTA 6, Halts Its Sale, Distribution and Promotion",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lOVo3cEFRc212bXRYbU1MOXk2SEgyS3NuYWFxaVR0N3hBZ004YWtBeEF5c0VuNlE2Z0hLN3NFc0FpT1FRN2VIc3FUWGQyWFo0?oc=5",
+   "outlet": "Aik News",
+   "via": "Google News",
+   "published": "2026-12-21T12:01:51+00:00",
+   "seen": "2026-12-21T21:33:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta project eagle is perfect for those waiting for gta 6 s pc port it s free and twice the size",
    "title": "GTA Project Eagle is perfect for those waiting for GTA 6's PC port - it's free and twice the size",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVRmS3lGb0VORFJ2dENsQ2htb2ZNSXZDLTJUOHBmN2UyRjk1RkFRTWJMR3Eycld2SGZwWTF3VzE2M0lLSXRSTVh1alYzN3IwY25rb3NEZXdONnBOb2l4RzBtV0RTVkRlckppSlIwVUFWSU5MU04xclNHZHlURGlkQkhUU2c3UHVEbHluWi1rY0ROZ3ZuVWV1Z2prRDNLdUxT?oc=5",
@@ -2589,6 +2613,18 @@
    "record": false
   },
   {
+   "id": "iran bans sale of gta 6 over violence and nudity concerns",
+   "title": "Iran bans sale of GTA 6 over violence and nudity concerns",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWJMSkRPRFJzYzF1T2dscjhLZzRWUFB0ak1kdHZlREFkdHV3WElUeGVHSXk3a3Z2OWlLdnE2YmEwNEVuOVRFeURjWUZpUHJqV3ktQy04Ty1Sc2wtVjRnOUNZUmRqSnpmaDY5WEdNdm8wMWl1bUpVYzZrSDBBMFhnX3hFdEhvMHVmWDBHS2g3b1M5RUxtS25SRzZzWQ?oc=5",
+   "outlet": "India News Network",
+   "via": "Google News",
+   "published": "2026-12-21T06:01:48+00:00",
+   "seen": "2026-12-21T21:33:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "steam s smash hit demon waifu drinking game has torn me away from gta 6",
    "title": "Steam's smash-hit demon waifu drinking game has torn me away from GTA 6",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2xYT3YycS05UVdGbTlES1FvUnZtOGpUZnlFUlVxYjhLeXNfczQ4c1VReFR3NTdqY1F0ZWlrTWtfekFXOUR3clh0T1ZielEyOEFOS1VEblZKRzgyd3BOTjJiM090WExuU2ZFTk1jRFRPMy1oMmZMc0hmcVpndHV6UmQyNnNLeVZLZU43QUtKYlllN21BLVBVdE0yMzJpRVRtUDNJaw?oc=5",
@@ -2683,6 +2719,18 @@
    "summary": "",
    "topic": "Reviews",
    "record": true
+  },
+  {
+   "id": "gta 6 faces ban in iran over drug use nudity and unconventional relationships all you need to know",
+   "title": "GTA 6 faces ban in Iran over drug use, nudity and unconventional relationships: All you need to know",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd3VoWi1XeDBKb0NYTXNSSmlucEdUdkhUQWV6aUNMTG9IYV9YS0NGajcxX045MFlXOFRHeTNxSkRIZmZyQlJkRVc1b3ZQM0cwUXpEUGFad19wcnl1ZmU5c1AyeFh1d1N0NGF3OGt4YzNrcHlNLTJwREZ6aHFpOVVHSHh3Sm5PLVVIOEZkT1ZYcFJEamFXZVRiM2Z2TUx4eXAyVmd4azg5Wmg3bkZZOGt1VktjT3QtWUhWS3ZlODU3UUVXMXpwTWttN01rck14LW9wa0HSAdgBQVVfeXFMTlZmREFSSFRmWlg0MHNrZHdGWWtVa3YxX201aFN5b0FUZkpmd0RJeHN1S3Q1VXJfM216ZWZzTFpiX3BjV1BLZll4bUU2bmNoa1h2MlRweE1Rb3lua1NEN1VzU19EekZZLUQ1dm54eW1UWHZXbDNWeUhLc2EzWG54TzcwNVJ6YmRjelRoWVlBUmhFSV9jRHpKTmVhYnBiVGg0TWtlTVM2dDJSc2d4dWtzRGRZdFFsSFVEUVUyZFBJTU02ZktrR0xKWDNTQjI5MHdOeEVWbDE4TUtG?oc=5",
+   "outlet": "Digit",
+   "via": "Google News",
+   "published": "2026-12-21T04:51:00+00:00",
+   "seen": "2026-12-21T21:33:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "where to get grotti itali rsx in gta 6",
@@ -2985,6 +3033,18 @@
    "record": true
   },
   {
+   "id": "bans on gta 6 grow in middle east jordan considers ban following iran and iraq",
+   "title": "Bans on GTA 6 Grow in Middle East: Jordan Considers Ban Following Iran and Iraq",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85aVpsc1piYjJyNjc3RndBNVlDclNlT1A0SUFHc3lhUWdTSlAxMEk3alZpMGdxaHdhWVc0MVE4SDY0ZWhydzk4VzVOOExYa2k1dzNId3JYMFlZTFR1TjVtX0E3R1J2QjRPaUl2Nm5n?oc=5",
+   "outlet": "news.sbs.co.kr",
+   "via": "Google News",
+   "published": "2026-12-21T01:35:19+00:00",
+   "seen": "2026-12-21T21:33:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "modder turns gta vi s decorative console into a working ps2 on a jailbroken ps5 pro",
    "title": "Modder turns GTA VI's decorative console into a working PS2 on a jailbroken PS5 Pro",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0o0WjZRUTZsN3B3N2FFQmlBZDJNME9yRXJOVlhFbm9DY0EwT0lnaVF1Y0otOHF6eFl2Z0xiUDdZdVBsRkdXYURid001UmpvR3hEbjU1RXJCVlJ3TjE4ZTZRTG5BcERVcEwtTGQ4X0ZDMzRkcjl2YWQ3d0E5M1ozcTBkTkpCSk5JN0dNaEJsLTRNVmk5OG93RTRObTlqbG1TRUpaVXViV0lQTEJXUlRNaldHdWo4eVg3TklKRENSdTlDLS10akFZ?oc=5",
@@ -3102,6 +3162,18 @@
    "seen": "2026-12-20T23:11:33+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "iran bans the sale of grand theft auto vi",
+   "title": "Iran bans the sale of Grand Theft Auto VI",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBna2xuOUU2bnhfOTh5ekg0QnItM1NhRDMzSUpnLTZicHB2dDk1SEE2T1kteHlyek94UGJoRTZLd09WVzNkcGJaaEk3Ri1uUlEyU0J5dXNaMlo0YkxPNUFyU0R2WTBDeGFTaHdfOFVvYU5ROC1pbXU1RGtZQjJJZw?oc=5",
+   "outlet": "Pakistan Connect",
+   "via": "Google News",
+   "published": "2026-12-20T22:48:15+00:00",
+   "seen": "2026-12-21T21:33:40+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
