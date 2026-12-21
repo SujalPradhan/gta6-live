@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T17:28:04+00:00",
- "started": "2026-12-21T17:28:00+00:00",
+ "updated": "2026-12-21T17:32:30+00:00",
+ "started": "2026-12-21T17:32:27+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-21T17:28:00+00:00"
+   "checked": "2026-12-21T17:32:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 35,
-   "checked": "2026-12-21T17:28:01+00:00"
+   "checked": "2026-12-21T17:32:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-21T17:28:01+00:00"
+   "checked": "2026-12-21T17:32:28+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-21T17:28:01+00:00"
+   "checked": "2026-12-21T17:32:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T17:28:02+00:00"
+   "checked": "2026-12-21T17:32:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T17:28:02+00:00"
+   "checked": "2026-12-21T17:32:29+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-21T17:28:02+00:00"
+   "hits": 4,
+   "checked": "2026-12-21T17:32:29+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T17:28:02+00:00"
+   "checked": "2026-12-21T17:32:29+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T17:28:03+00:00"
+   "checked": "2026-12-21T17:32:29+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T17:28:03+00:00"
+   "checked": "2026-12-21T17:32:29+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T17:28:04+00:00"
+   "checked": "2026-12-21T17:32:30+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T17:28:04+00:00"
+   "checked": "2026-12-21T17:32:30+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T17:28:04+00:00"
+   "checked": "2026-12-21T17:32:30+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T17:28:04+00:00"
+   "checked": "2026-12-21T17:32:30+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 is the first truly next gen game for ps5 and xbox series x says bioshock creator",
+   "title": "GTA 6 is the first \"truly next-gen\" game for PS5 and Xbox Series X, says BioShock creator",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-the-first-truly-next-gen-game-says-bioshock-creator-as-ps5-and-xbox-series-x-struggled-to-find-that-feeling/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-21T17:28:08+00:00",
+   "seen": "2026-12-21T17:32:29+00:00",
+   "summary": "\"if you don't take risks, then the consumer doesn't care\"",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 online could add premium currency and cross platform play",
    "title": "GTA 6 Online could add premium currency and cross-platform play",
@@ -366,6 +378,18 @@
    "seen": "2026-12-21T15:56:58+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "spiegel goes on a gta vi rampage at bacon beer",
+   "title": "Spiegel Goes on a GTA VI Rampage at Bacon & Beer",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50d1J4Tl93dV9lZ0NZZTF6d1ZKcDJjUk91ZWg2RmtiRVpxWFV1YzVfTXk3ZWpLaklwZk9iMGxabVdoZGxLZXF5MXNpTEF4WWpIczVsYmVCa0RLNGc1OG5YUm51eTJqSXdyazV1dkt4ZVFJZ2pGOEZlSWFvYw?oc=5",
+   "outlet": "98 Rock Baltimore",
+   "via": "Google News",
+   "published": "2026-12-21T15:44:20+00:00",
+   "seen": "2026-12-21T17:32:28+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
