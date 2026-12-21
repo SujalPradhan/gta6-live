@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T13:51:13+00:00",
- "started": "2026-12-21T13:51:09+00:00",
+ "updated": "2026-12-21T13:56:09+00:00",
+ "started": "2026-12-21T13:56:06+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 94,
-   "checked": "2026-12-21T13:51:09+00:00"
+   "hits": 95,
+   "checked": "2026-12-21T13:56:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 31,
-   "checked": "2026-12-21T13:51:10+00:00"
+   "hits": 32,
+   "checked": "2026-12-21T13:56:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-21T13:51:10+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 46,
+   "checked": "2026-12-21T13:56:07+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T13:51:10+00:00"
+   "checked": "2026-12-21T13:56:07+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T13:51:11+00:00"
+   "checked": "2026-12-21T13:56:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T13:51:11+00:00"
+   "checked": "2026-12-21T13:56:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T13:51:11+00:00"
+   "checked": "2026-12-21T13:56:08+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-21T13:51:12+00:00"
+   "checked": "2026-12-21T13:56:08+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T13:51:12+00:00"
+   "checked": "2026-12-21T13:56:08+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T13:51:12+00:00"
+   "checked": "2026-12-21T13:56:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T13:51:13+00:00"
+   "checked": "2026-12-21T13:56:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T13:51:13+00:00"
+   "checked": "2026-12-21T13:56:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T13:51:13+00:00"
+   "checked": "2026-12-21T13:56:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T13:51:13+00:00"
+   "checked": "2026-12-21T13:56:09+00:00"
   }
  },
  "items": [
@@ -186,6 +186,18 @@
    "seen": "2026-12-21T13:25:58+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 gets 120 fps on playstation 5 pro thanks to an open source frame generation mod",
+   "title": "GTA 6 Gets 120 FPS on PlayStation 5 Pro Thanks to an Open-Source Frame Generation Mod",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdEFGNzd4X2ljNkNLRks1RVRxQ3ZwaTZ3MGd4WFM0a3VqVnlhaXhPN1pValQzRldlT2V1SkpPTFN0NURRQXFVNGM1UGdlV1lZeUNoQUVBSXNMYzFoRTlKMWRhRnAwM01nMWVlWndoVUUza1lfY29vM01KYjlUY2lKU3V30gGHAUFVX3lxTE1rUGxWN2FGb2NTRi03eTFTQXhHZ085RGtsODVyZ1J3eThuQ09ybjRhazBUeGNzME1PbzkxeXhNeXFBREIyOGpSODdMMk81ZWkyeHhxdFhRWVB3ZTdLalZqVTN0LWZ1bTk1OHZ3RGlycGVhSGcwWHVIaFh1YXNIU3RRTm1TYkZjQQ?oc=5",
+   "outlet": "Mezha",
+   "via": "Google News",
+   "published": "2026-12-21T13:19:00+00:00",
+   "seen": "2026-12-21T13:56:06+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -573,6 +585,18 @@
    "record": false
   },
   {
+   "id": "gta 6 romance and relationship status guide",
+   "title": "GTA 6 romance and relationship status guide",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzlEcXdnY1BCbmtua0NTSWpCUldJUDQxejRQamE1d09HQndKb0ZtZlljOTN4R05aR2F6YldCWFNRcWU1V2xHaUNRNGlNQlFLWGt3b214eW1sRjFScDNYY3hCT3dLTGFVQmxTWmFnY2JGY1c1dHBTUHlwRE5jd3Q4VkVibE5XakEtVk1yUQ?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-21T10:49:06+00:00",
+   "seen": "2026-12-21T13:56:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 the 80 best easter eggs and secrets found in leonida so far",
    "title": "GTA 6: The 80 best Easter eggs and secrets found in Leonida so far",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yZllzbC1DdGljRHR2aENlcDFybVNOTngzQ25sVHlZU1JBcFBHT1VvakxITjhIODRGQUhXc2NoeTY4OWJ3Rk9SdUJPNTBRNUZvb0NlbHdRaGNKQk1KdjhvOVBHWUZFN2l6TTVtdnRjUmo3LXBENHc?oc=5",
@@ -883,6 +907,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "iran and iraq ban gta 6 as jordan considers move",
+   "title": "Iran and Iraq ban GTA 6 as Jordan considers move",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SU0dQY0FwMUNubzNoUDJLRTlONkZ2c2J4OVdUb05nX0lYRWliYW1RMElvWFltM3Jmb2hUVDlQLWdiQ19LcXZlNWdqYm12bEtTRnVlTXhNd0hSU3o1RGs3Q29IbVBYQTlmUnh1YkNkRk9nYlc3Y0F3Mnln0gGOAUFVX3lxTE1ka21qYWlWb1hlZGY1WnBXT1FuNzZGbGlhTFVHdU14RFN3S2YyVy1sZE1SbUxrWGY4VWtyU0IxMTQ1b2Jya3FldTBGaTFLal9EeFQ2RzJxVk1pQkZHSUNFb0tRU0M1dUZUN3JmdnotUDIxdkpIWXFhV1BxQWh4UWRqb2tFXzBiMG8wV0hVcVE?oc=5",
+   "outlet": "Chosunbiz",
+   "via": "Google News",
+   "published": "2026-12-21T08:33:00+00:00",
+   "seen": "2026-12-21T13:56:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "open world masterpieces cheaper than gta vi",
