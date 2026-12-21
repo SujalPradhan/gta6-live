@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T16:07:06+00:00",
- "started": "2026-12-21T16:07:02+00:00",
+ "updated": "2026-12-21T16:12:06+00:00",
+ "started": "2026-12-21T16:12:01+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-21T16:07:03+00:00"
+   "checked": "2026-12-21T16:12:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-21T16:07:03+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 36,
+   "checked": "2026-12-21T16:12:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-21T16:07:03+00:00"
+   "hits": 44,
+   "checked": "2026-12-21T16:12:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T16:07:04+00:00"
+   "checked": "2026-12-21T16:12:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T16:07:04+00:00"
+   "checked": "2026-12-21T16:12:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T16:07:04+00:00"
+   "checked": "2026-12-21T16:12:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T16:07:04+00:00"
+   "checked": "2026-12-21T16:12:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T16:07:04+00:00"
+   "checked": "2026-12-21T16:12:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T16:07:04+00:00"
+   "checked": "2026-12-21T16:12:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T16:07:05+00:00"
+   "checked": "2026-12-21T16:12:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T16:07:05+00:00"
+   "checked": "2026-12-21T16:12:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T16:07:05+00:00"
+   "checked": "2026-12-21T16:12:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T16:07:05+00:00"
+   "checked": "2026-12-21T16:12:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T16:07:06+00:00"
+   "checked": "2026-12-21T16:12:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "almost 90 of players haven t completed gta 6 s story yet",
+   "title": "Almost 90% of Players Haven't Completed GTA 6's Story Yet",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0JNemRyVldFeVRfcWFRQ1Z1RW9Ud05ScWxjZm4wYWVqcXVCeWxSVWVPSTNFVjl2dl90SHNqenUwRnVsU0UzWlQ2RS1zTTBJY2FweWwtNVktU056QmFqMWtrV3JTTHNtVTk0UF9uUmJoUFBHSWlfaE5EWVZBVFlMd1NRcEROeWwzMTVFQi1HdzczZw?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-21T16:10:32+00:00",
+   "seen": "2026-12-21T16:12:02+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 actor addresses potential ernesto and raymond dlc",
+   "title": "GTA 6 Actor Addresses Potential ‘Ernesto and Raymond’ DLC",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUVktGSlgzdjYwM1FsQUFEcVo1WTcxLWJNNXBHVDdpYVVUenBpdWh1WG9sWnRZTmE5Sk1MU0RlT1pqTS1jSFNWY09rM2Y4YV9EUGdRbFRZc0c1cGR0MlpGTFlqVjByMnBBY1hDd3hDN010eWxTeUxsRg?oc=5",
+   "outlet": "Insider Gaming",
+   "via": "Google News",
+   "published": "2026-12-21T16:08:48+00:00",
+   "seen": "2026-12-21T16:12:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "a massive gta 6 online leak turned out to be false",
+   "title": "A massive GTA 6 Online leak turned out to be false.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUW95blo0Nk5xS1A4WERoUWtHZnZ4R2RHRlBOYjZvSEJVcUxnUHFTazRuUTlGWEp3UU10WkdiU0REYmQ0RXhONHF4UGVzWGlJVWFtVVFHOGlaTThkb0pFREFNVnR3eXVTOFBIQmRVSmdIanZ5a0pqNVdTNXpJMWVwYTMxZlFuMDRtamFwMGhWOXJJLTQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-21T16:07:00+00:00",
+   "seen": "2026-12-21T16:12:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "5 must get gta 6 cars with incredible stats",
    "title": "5 Must-Get GTA 6 Cars With Incredible Stats",
