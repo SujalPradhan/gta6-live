@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T15:51:47+00:00",
- "started": "2026-12-21T15:51:43+00:00",
+ "updated": "2026-12-21T15:57:00+00:00",
+ "started": "2026-12-21T15:56:56+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-21T15:51:44+00:00"
+   "checked": "2026-12-21T15:56:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 34,
-   "checked": "2026-12-21T15:51:44+00:00"
+   "checked": "2026-12-21T15:56:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 46,
-   "checked": "2026-12-21T15:51:44+00:00"
+   "checked": "2026-12-21T15:56:58+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T15:51:45+00:00"
+   "checked": "2026-12-21T15:56:58+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T15:51:45+00:00"
+   "checked": "2026-12-21T15:56:58+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T15:51:45+00:00"
+   "checked": "2026-12-21T15:56:58+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T15:51:45+00:00"
+   "checked": "2026-12-21T15:56:59+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T15:51:46+00:00"
+   "checked": "2026-12-21T15:56:59+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T15:51:46+00:00"
+   "checked": "2026-12-21T15:56:59+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T15:51:46+00:00"
+   "checked": "2026-12-21T15:56:59+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T15:51:47+00:00"
+   "checked": "2026-12-21T15:56:59+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T15:51:47+00:00"
+   "checked": "2026-12-21T15:56:59+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T15:51:47+00:00"
+   "checked": "2026-12-21T15:57:00+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T15:51:47+00:00"
+   "checked": "2026-12-21T15:57:00+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-21T15:44:44+00:00",
    "seen": "2026-12-21T15:46:41+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "take two sends cease and desist notices to gta 6 pc port developers",
+   "title": "Take-Two Sends Cease-and-Desist Notices to GTA 6 PC Port Developers",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDhudFZDS19SM29oUl85ZHlLLVBmWHRmU1U2dWJ0SXE4UjU1RWZrWTQ3eUlSNWN4NGFJUW9iY05OME01QlRwTS1qVWNvN3pGU0RwZEpiZWZnQmdXMldVNWk5djhTMV96SUd6SEE3SC1DUDhHa2dYWkkxTXc3VmtkaW4tRXF2TC1XMEpvYlFKTWc0QmpBM2xmZg?oc=5",
+   "outlet": "TechJuice",
+   "via": "Google News",
+   "published": "2026-12-21T15:44:44+00:00",
+   "seen": "2026-12-21T15:56:58+00:00",
    "summary": "",
    "topic": "Sales",
    "record": false
