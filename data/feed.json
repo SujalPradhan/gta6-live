@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T10:04:59+00:00",
- "started": "2026-12-21T10:04:56+00:00",
+ "updated": "2026-12-21T10:09:47+00:00",
+ "started": "2026-12-21T10:09:44+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2026-12-21T10:04:56+00:00"
+   "checked": "2026-12-21T10:09:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 31,
-   "checked": "2026-12-21T10:04:56+00:00"
+   "hits": 32,
+   "checked": "2026-12-21T10:09:45+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 48,
-   "checked": "2026-12-21T10:04:57+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-21T10:09:45+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T10:04:57+00:00"
+   "checked": "2026-12-21T10:09:45+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T10:04:58+00:00"
+   "checked": "2026-12-21T10:09:45+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-21T10:04:58+00:00"
+   "checked": "2026-12-21T10:09:46+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-21T10:04:58+00:00"
+   "checked": "2026-12-21T10:09:46+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-21T10:04:58+00:00"
+   "checked": "2026-12-21T10:09:46+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T10:04:58+00:00"
+   "checked": "2026-12-21T10:09:46+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T10:04:58+00:00"
+   "checked": "2026-12-21T10:09:47+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T10:04:59+00:00"
+   "checked": "2026-12-21T10:09:47+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T10:04:59+00:00"
+   "checked": "2026-12-21T10:09:47+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T10:04:59+00:00"
+   "checked": "2026-12-21T10:09:47+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T10:04:59+00:00"
+   "checked": "2026-12-21T10:09:47+00:00"
   }
  },
  "items": [
@@ -114,6 +114,18 @@
    "seen": "2026-12-21T10:04:56+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "who has the final cut timberlake ishowspeed gta vi afrobeats and the ai question that will define 2027",
+   "title": "Who Has the Final Cut? Timberlake, IShowSpeed, GTA VI, Afrobeats and the AI Question That Will Define 2027",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnJwZ0V2MFJ1R1ZVekVhWkFTS0pKZ3JTSkQ2ZWdrNTRDWFR1R0UzQ2VsbDVXRGJ3TURyN0M2cTJSZHkzM1p5d0ZrYU9UT0xja3o2bFltb05UOUdRaE5UQkgya3ROU1VpSzBMbzJHd1NmV1FyS1JXdlpxSkxLS1RJa1ZUb05jbE14eUV0S19fVHg4bDjSAZIBQVVfeXFMTjRUTUc4U01LU2dOX3RmMVlHLTBpcDdqNzQ1TW1JMGNIVzRKaVJTWTZBY2tjZFBjczBnaDVIU1lLNnRlVDdNRW5OUUxZR2NMQXlleVhINUFMamJmNVd3MEgzOC16MHk0SVdKOXdwQ3B6MWlTb1hLcUtyUy1Bak1kMmNteVR6TU9FdlhjUFE3X251WEE?oc=5",
+   "outlet": "Modern Ghana",
+   "via": "Google News",
+   "published": "2026-12-21T10:00:00+00:00",
+   "seen": "2026-12-21T10:09:44+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -136,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-21T09:58:22+00:00",
    "seen": "2026-12-21T10:04:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "bioshock creator believes gta 6 has exposed one big problem with modern aaa games",
+   "title": "BioShock Creator Believes GTA 6 Has Exposed One Big Problem with Modern AAA Games",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBveUx0bHNrZEZlem9fUVdkYlMxcFdDemVISDlWLVY4Sno3OEhBQldHSnJPb0xsUnRoNjhIcDFlOU4wOEpKTDZPTWs2WnVoWVpCelJNbE5Yc01NeFdoUzVVSm95MjA4VjNEdGI4Z2lrMNIBdEFVX3lxTE1jdVhLQ1dEdmtnNVdvR1J3X1hWb1JlS3hseFgxUWxWZFZHbjA3eENjVjdranVwODVuc1hYTDczdG5GdXhTTlAxQjB6MVR3SGVuUUpHQWJWSThmcFdzUzRvVEtQU3JHWjlPQXV2V2p4YWhaOUp2?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-12-21T09:56:12+00:00",
+   "seen": "2026-12-21T10:09:44+00:00",
    "summary": "",
    "topic": "News",
    "record": false
