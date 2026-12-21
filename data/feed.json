@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T13:46:07+00:00",
- "started": "2026-12-21T13:46:03+00:00",
+ "updated": "2026-12-21T13:51:13+00:00",
+ "started": "2026-12-21T13:51:09+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 94,
-   "checked": "2026-12-21T13:46:03+00:00"
+   "checked": "2026-12-21T13:51:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
+   "name": "Google News",
+   "ok": true,
+   "error": "",
+   "hits": 31,
+   "checked": "2026-12-21T13:51:10+00:00"
+  },
+  "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests",
    "hits": 0,
-   "checked": "2026-12-21T13:46:04+00:00"
-  },
-  "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
-   "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 47,
-   "checked": "2026-12-21T13:46:04+00:00"
+   "checked": "2026-12-21T13:51:10+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T13:46:04+00:00"
+   "checked": "2026-12-21T13:51:10+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T13:46:05+00:00"
+   "checked": "2026-12-21T13:51:11+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-21T13:46:05+00:00"
+   "checked": "2026-12-21T13:51:11+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T13:46:05+00:00"
+   "checked": "2026-12-21T13:51:11+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-21T13:46:06+00:00"
+   "checked": "2026-12-21T13:51:12+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-21T13:46:06+00:00"
+   "checked": "2026-12-21T13:51:12+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T13:46:06+00:00"
+   "checked": "2026-12-21T13:51:12+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-21T13:46:07+00:00"
+   "checked": "2026-12-21T13:51:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-21T13:46:07+00:00"
+   "checked": "2026-12-21T13:51:13+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-21T13:46:07+00:00"
+   "checked": "2026-12-21T13:51:13+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-21T13:46:07+00:00"
+   "checked": "2026-12-21T13:51:13+00:00"
   }
  },
  "items": [
+  {
+   "id": "upd a dataminer claims to have discovered several details about gta vi online",
+   "title": "(UPD) A dataminer claims to have discovered several details about GTA VI Online",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdnMwN05RRGc5TDdqWnNGSnZsZzh2LXF6SW5LNGVpdXNUWWpwWmd2Y1ZsV1ppcThLNVFrV21uSkxWX25BX0FCOXlPbE55OTBISzhMU1RGZ1ZVMzB1VVRiS196YVM1TnUtWjhXalNrZTQxZFJpSVg2Y09ELUo0NE9ZQ2RlQVIxWjk5RFNiVFNsNDhPeDgwR1NXRUNkd1dkbEFyWTJtX244dy1NZlNFWUZuS3RPT1NuSDZkQk1BTWVsb0N5QTVWUVE?oc=5",
+   "outlet": "Instant Gaming News",
+   "via": "Google News",
+   "published": "2026-12-21T13:49:31+00:00",
+   "seen": "2026-12-21T13:51:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 thrillbilly mud club missions walkthrough",
+   "title": "GTA 6: Thrillbilly Mud Club Missions Walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN2lMaHJ4bl9rNnZQWG9pSGxLTUtIbGkzRDg4Nk5tLWNTSnQyMmU4eEVENFdLT0pjZUx1d29GVV9tLTV3WThTalc5ME9wWmlubGhHbHN3R3UyOUdqZHp3NkdKZUZoRE1mWkJlT3JUaDc5UGpaSjkwbGFXTmJUTFNVeFNUWkFpMTR5aGNLOThSWEFvYi1u?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-21T13:42:56+00:00",
+   "seen": "2026-12-21T13:51:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 5 actor thinks gta 6 s story is much better",
    "title": "GTA 5 Actor Thinks GTA 6’s Story Is ‘Much Better’",
