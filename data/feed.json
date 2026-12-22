@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-22T13:49:10+00:00",
- "started": "2026-12-22T13:49:07+00:00",
+ "updated": "2026-12-22T13:54:12+00:00",
+ "started": "2026-12-22T13:54:09+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-22T13:49:08+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-22T13:54:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-22T13:49:08+00:00"
+   "hits": 43,
+   "checked": "2026-12-22T13:54:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 40,
-   "checked": "2026-12-22T13:49:09+00:00"
+   "checked": "2026-12-22T13:54:10+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T13:49:09+00:00"
+   "checked": "2026-12-22T13:54:10+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T13:49:09+00:00"
+   "checked": "2026-12-22T13:54:10+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T13:49:09+00:00"
+   "checked": "2026-12-22T13:54:11+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T13:49:09+00:00"
+   "checked": "2026-12-22T13:54:11+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-22T13:49:10+00:00"
+   "checked": "2026-12-22T13:54:11+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T13:49:10+00:00"
+   "checked": "2026-12-22T13:54:11+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T13:49:10+00:00"
+   "checked": "2026-12-22T13:54:12+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T13:49:10+00:00"
+   "checked": "2026-12-22T13:54:12+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T13:49:10+00:00"
+   "checked": "2026-12-22T13:54:12+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T13:49:10+00:00"
+   "checked": "2026-12-22T13:54:12+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T13:49:10+00:00"
+   "checked": "2026-12-22T13:54:12+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 finale offers swim for it or no surrender on the bridge",
+   "title": "GTA 6 finale offers Swim for It or No Surrender on the bridge",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNjBfQzVsZUppNHRWSG4wSEpVRkpvYVRxb1ZpN1NZaS1hOVNGNkVHalVnTFlNVFhsOVZHZDBaRERfanEzWGkxY0p3bGJ1c3FTazY0SS1zY2FJRjRDbjl4cy1DWFFDZjZxanQyLVRwNDRmMy1hVUhvaUhaWlE1NWZkQkJkeWhmNnlxRXNfUWI3dHZMZjVWeDhUN1ltTkRrMEs0Unc?oc=5",
+   "outlet": "Mix Vale",
+   "via": "Google News",
+   "published": "2026-12-22T13:48:50+00:00",
+   "seen": "2026-12-22T13:54:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 silent hill easter egg and marbelle hotel safe code",
+   "title": "GTA 6 Silent Hill easter egg and Marbelle Hotel safe code",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fYzN5cTBqdGM2el9ma0lJTDZjV19zWjUwbGNHQV9hVTBBMlhFdS1SU3BQLWM5UWN5U2tmZXVwNEJqN0c3c3hFWVJaMDlmbmE3V21qVzhhTkZQS2l4TVNGSzhzNFc?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-22T13:47:10+00:00",
+   "seen": "2026-12-22T13:54:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar explains why gta 6 doesn t have a post game mode after the story",
+   "title": "Rockstar Explains Why GTA 6 Doesn’t Have a Post-Game Mode After the Story",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ1YtTXo1bVRsZEpNMXI0N0RDcW0xLXJVUGY5cTV0NkZ5T2t2eDN3a181N2tmc0htcHVoNUFZU28wOE13bTc5dzhybFdCX0FzVDhON3BhcHNDMTJnUXJzRERmLTVjSGpWYnB2WmJ3bktFdjcycnNFM2Exd3FpemZXVGdnSFQ?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-22T13:44:58+00:00",
+   "seen": "2026-12-22T13:54:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 has the perfect day for snow and it s not christmas",
    "title": "GTA 6 Has the Perfect Day for Snow, and It's Not Christmas",
@@ -136,6 +172,18 @@
    "via": "Google News",
    "published": "2026-12-22T13:35:40+00:00",
    "seen": "2026-12-22T13:39:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 without a ps5 how the playstation portal could save gamers hundreds of dollars here is all gamers n",
+   "title": "GTA 6 without a PS5? How the PlayStation Portal could save gamers hundreds of dollars—here is all gamers n",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNd0oxcEowRzNBb1d2NFh5QjRXeUFlTW1XWFhOZWZZVjVQLW9WWmwtaUx3Z0ZkMWJOQnE4b1dsYkxIUW40T0JPckVDMHRPUnUtdnR5TFhSckotSm5RamkyUnM4OEg5T2pKMGlFcDdOR1lkemFXV3M5NVJ2QjNWX2Z0ZENyYTRXdnlRMm5Td1FqZDkySkZFNG1IVzlBNXZBWC13M3hpUjQ1UjNWc3lGR0lNWUdWNE5HY0xuX3c2MkV4Tl9lSFVBUnh4OTlMVzAzNk1XM1ZJdzVCc3VvWnJteGZLWmNYWG1qZk42QXRaVzRQaTcxSF9nVGN2Qm5JUGRlcG14ZzktY3hvaWxpMzRBa0pUN3pydGg2TGs0Nmk5TFgyZkdmZXdGV1hRVWZHeW15QnktaUHSAasCQVVfeXFMTUhBeVRZdVdvRDllQ2c0OFV0SFdaZ0FsVFlnUFdhNWpCTDlSR2JsbC15SWZqR0dGOUtUazkyQ1JBY1NSdXVjSHVPQkxtdUsxZ3FBaDJTR3pGZG42a2xVdE5GdXlud1FqNXY4UVBQT0hKdmttNkpJamx0bjViSko1c19uZk91OXBYd2lINFhLeTZtMDR4WVBTUU1JNndfTTFGZHNtbXB6WWtSMC1FVG9McWkwclNULVYxZXRWMUN0TWpqQldoVEVQLWpRakxpQ21RYnZfeEZJYzJ3UVVqOHVtNThWSTZiTy1FX3hTT0VWSWVQX2dudlpHLThZTlV5WEFNeWF3a2UxSnVKZHphU3JVeUQ1Uk5SVEZiYTFDNVVzOEVJZ3Etdl9VQmlDY2M?oc=5",
+   "outlet": "The Economic Times",
+   "via": "Google News",
+   "published": "2026-12-22T13:33:18+00:00",
+   "seen": "2026-12-22T13:54:09+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -786,6 +834,18 @@
    "seen": "2026-12-22T10:53:08+00:00",
    "summary": "",
    "topic": "Players",
+   "record": true
+  },
+  {
+   "id": "i test tvs for a living here are my top 3 picks for playing gta 6 from the lg c6 oled to a 399 hisense mini led roku tv",
+   "title": "I test TVs for a living — here are my top 3 picks for playing GTA 6, from the LG C6 OLED to a $399 Hisense Mini-LED Roku TV",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcFprWjh1UjA3cEp0UFJRdWYwS24ybTVNS1JhYXhXRmc4a3dJamFqWkN4RXdzRm83ZHBzRGl3bjhBNjZFcTNONFNQSTZYanRabzhsQnBRbGtoRmszdC1YWHN6blFxZm1QT19taUdkTjA3S25FOGVKTm94aTUtdGJUbEVsX0NnUHZVaTdVaWlqSTJ3dmtyVGdmQWNBNG9DUkV2X3RESlp6Mks1RzBDTU1fOHI1Z2RwVzFpRU5QZEZUenpWRXl6TU5Wem9B?oc=5",
+   "outlet": "Tom's Guide",
+   "via": "Google News",
+   "published": "2026-12-22T08:15:00+00:00",
+   "seen": "2026-12-22T13:54:09+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": true
   },
   {
