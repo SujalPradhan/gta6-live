@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T17:25:35+00:00",
- "started": "2026-12-22T17:25:31+00:00",
+ "updated": "2026-12-22T17:30:34+00:00",
+ "started": "2026-12-22T17:30:31+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,99 +8,99 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 96,
-   "checked": "2026-12-22T17:25:32+00:00"
+   "hits": 97,
+   "checked": "2026-12-22T17:30:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-22T17:25:32+00:00"
+   "hits": 43,
+   "checked": "2026-12-22T17:30:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-12-22T17:25:32+00:00"
+   "checked": "2026-12-22T17:30:32+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T17:25:33+00:00"
+   "checked": "2026-12-22T17:30:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T17:25:33+00:00"
+   "checked": "2026-12-22T17:30:33+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T17:25:33+00:00"
+   "checked": "2026-12-22T17:30:33+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T17:25:34+00:00"
+   "checked": "2026-12-22T17:30:33+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T17:25:34+00:00"
+   "checked": "2026-12-22T17:30:33+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T17:25:34+00:00"
+   "checked": "2026-12-22T17:30:34+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T17:25:34+00:00"
+   "checked": "2026-12-22T17:30:34+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T17:25:35+00:00"
+   "checked": "2026-12-22T17:30:34+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T17:25:35+00:00"
+   "checked": "2026-12-22T17:30:34+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T17:25:35+00:00"
+   "checked": "2026-12-22T17:30:34+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T17:25:35+00:00"
+   "checked": "2026-12-22T17:30:34+00:00"
   }
  },
  "items": [
@@ -340,6 +340,18 @@
    "via": "Google News",
    "published": "2026-12-22T15:58:43+00:00",
    "seen": "2026-12-22T16:05:05+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 players report boredom despite expansive leonida world",
+   "title": "GTA 6 Players Report Boredom Despite Expansive Leonida World",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Jd1ZhMjdxRzhTZnVMMHFSUXdwamQtd3NIbGY0dmJQVjl2SlVMbG5oS2ZCY3U1cl9jZXJvWjhUX2NEMGhGeml6bUViOElQM1dibWR4QnBabGR5RGhWeWFJOHZnbzZZQQ?oc=5",
+   "outlet": "Limapagi",
+   "via": "Google News",
+   "published": "2026-12-22T15:58:17+00:00",
+   "seen": "2026-12-22T17:30:32+00:00",
    "summary": "",
    "topic": "Players",
    "record": false
@@ -784,6 +796,18 @@
    "via": "Google News",
    "published": "2026-12-22T12:56:35+00:00",
    "seen": "2026-12-22T13:03:51+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "major xbox network outage sign in problems gta 6 launch failures and disruptions to cloud gaming services",
+   "title": "Major Xbox network outage: sign-in problems, GTA 6 launch failures and disruptions to cloud gaming services",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUHE4ZE13RGxtNmFYeUMwUzB4VDBReFBrYlltVXRPM1JwSnNseGJOTWtCSGk1QTRTU0QwQk1UbHhXanpHY2V5UGozLVc0d1UyWTFva1J0eUM3LWxYUmU3b3RaSldsb0JrQnJFd0xYU3lqekswQTQxV1Q2Y2JaVC1nTE1HTGNMNnl1OTlreHJhT0I4czd2OWFWRGxrZUszMFl3UzRNamc4M3I5MXU5dDFBY2FpX3BSalBoQjlFVHlR?oc=5",
+   "outlet": "KarloBag.eu",
+   "via": "Google News",
+   "published": "2026-12-22T12:54:38+00:00",
+   "seen": "2026-12-22T17:30:32+00:00",
    "summary": "",
    "topic": "Outage",
    "record": false
