@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T06:31:37+00:00",
- "started": "2026-12-22T06:31:34+00:00",
+ "updated": "2026-12-22T06:36:35+00:00",
+ "started": "2026-12-22T06:36:32+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-22T06:31:34+00:00"
+   "checked": "2026-12-22T06:36:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-22T06:31:35+00:00"
+   "checked": "2026-12-22T06:36:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-22T06:31:35+00:00"
+   "hits": 46,
+   "checked": "2026-12-22T06:36:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T06:31:35+00:00"
+   "checked": "2026-12-22T06:36:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T06:31:35+00:00"
+   "checked": "2026-12-22T06:36:34+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-22T06:31:35+00:00"
+   "checked": "2026-12-22T06:36:34+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T06:31:36+00:00"
+   "checked": "2026-12-22T06:36:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T06:31:36+00:00"
+   "checked": "2026-12-22T06:36:34+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T06:31:36+00:00"
+   "checked": "2026-12-22T06:36:34+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T06:31:36+00:00"
+   "checked": "2026-12-22T06:36:34+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T06:31:36+00:00"
+   "checked": "2026-12-22T06:36:35+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T06:31:37+00:00"
+   "checked": "2026-12-22T06:36:35+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T06:31:37+00:00"
+   "checked": "2026-12-22T06:36:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T06:31:37+00:00"
+   "checked": "2026-12-22T06:36:35+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 mission moses",
+   "title": "GTA 6 Mission: Moses",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zYlpZdjdFZ09XTVRsQnhaTjFQQUlYUTFNWmJmSVo0TGE4ZFNPU1BUMHo2U1ZkUmY2QWo5eGRNLVRldENjRGM4aXVsOXVKWlBodUJmekJGVG9RR0xkaUE?oc=5",
+   "outlet": "DualShockers",
+   "via": "Google News",
+   "published": "2026-12-22T06:32:05+00:00",
+   "seen": "2026-12-22T06:36:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 how to find the christmas house easter egg",
    "title": "GTA 6: How to Find the Christmas House Easter Egg",
@@ -2058,6 +2070,18 @@
    "seen": "2026-12-21T14:11:17+00:00",
    "summary": "The GTA 6 airport heist is far easier to get a perfect run on than the Cartel Heist",
    "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "gta 6 reportedly drives 350 000 ps4 to ps5 upgrade activations in two weeks",
+   "title": "GTA 6 Reportedly Drives 350,000 PS4 to PS5 Upgrade Activations in Two Weeks",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa09iRjVrbTNsWW9xenowYm1rX2JxeTJEWGlGNlVaMDJDVUtWRTdtYXhhSURsYUxOdm5CSTRSdE9UalRQd0tka3RRRVp5ZFh6TTJURGhmYWZzUTNxdURsMGJQbW8xQlQ0SkZMeXhfaUh5bU4zMUdSYmpxUzl5Y1luU0xmcFN4OXhhVXR5R3ZpYWFSYmdQTVpqUXNsbG1lWnhMUmxuM2Q0WG1YQVFjenM5d2djSDjSAboBQVVfeXFMTTNnbkQ3MUtNQkNVRlZqOC1SRWNLVGJpMllzQ3BHckRHcnY1U3RwaHhNWWZpQ2FvYW84TVFaMWhVS3pSMHR0dkxXX2s3cUVoUmt0bjlHYkNmNUZHSXItN25fMDFhOXdzTUUyNTZjczFhMkhtX2xpaE5VRjFXdG5GUFRMMV9wY1FJMWtSOVpkbno3c05OZmtuOVEtaWdMc3d1bEwzMzZBb2pWNTJTMkhNR01sSEhYYl9TLXZn?oc=5",
+   "outlet": "PCQuest",
+   "via": "Google News",
+   "published": "2026-12-21T14:04:12+00:00",
+   "seen": "2026-12-22T06:36:33+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
