@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-22T16:00:04+00:00",
- "started": "2026-12-22T16:00:00+00:00",
+ "updated": "2026-12-22T16:05:08+00:00",
+ "started": "2026-12-22T16:05:04+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-22T16:00:01+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 97,
+   "checked": "2026-12-22T16:05:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-12-22T16:00:01+00:00"
+   "checked": "2026-12-22T16:05:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-22T16:00:01+00:00"
+   "hits": 42,
+   "checked": "2026-12-22T16:05:05+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T16:00:02+00:00"
+   "checked": "2026-12-22T16:05:06+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T16:00:02+00:00"
+   "checked": "2026-12-22T16:05:06+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T16:00:02+00:00"
+   "checked": "2026-12-22T16:05:06+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T16:00:02+00:00"
+   "checked": "2026-12-22T16:05:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T16:00:03+00:00"
+   "checked": "2026-12-22T16:05:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T16:00:03+00:00"
+   "checked": "2026-12-22T16:05:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T16:00:03+00:00"
+   "checked": "2026-12-22T16:05:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T16:00:04+00:00"
+   "checked": "2026-12-22T16:05:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T16:00:04+00:00"
+   "checked": "2026-12-22T16:05:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T16:00:04+00:00"
+   "checked": "2026-12-22T16:05:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T16:00:04+00:00"
+   "checked": "2026-12-22T16:05:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 banned in iran over violence and nudity weeks after iraq blacklisted it",
+   "title": "GTA 6 Banned in Iran Over Violence and Nudity, Weeks After Iraq Blacklisted It",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV2xrc1J3Q3JMWnJrREE2aGNvNVBOZVVORnJiNTRUVFNqWHhHOVNnZkNhOHlHSWRXS2tFRmVVY092SnhXYVNsYjNHb1o2U0ZqOUQyMFpHNHF1X3Ryb3JGMHlrTDBVUTFnbUEta3B3dWNWTWxieUtfYWNRc3Uya1FKa2NkS18zV2lnZHQ1VEZ4SlZpMEhqNTVKVlh2VkdqQQ?oc=5",
+   "outlet": "eGamers.io",
+   "via": "Google News",
+   "published": "2026-12-22T16:02:25+00:00",
+   "seen": "2026-12-22T16:05:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to lose 5 stars in gta 6 and what changes at 6",
+   "title": "How to lose 5 stars in GTA 6 and what changes at 6",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzdfdEQ0cm1UN3dJeGN6R3VvMC1EMVBleHA2eXQyM1dhWXBGcnExZ1p5TDlkeTZEWjNPdzZFUGtfS2tLcGFENW9lXy1IN1FYNWtrdm12UzEyMEhQTDN0OVEtY29wb0hoS1dDQUhSYjNGak5oWHRaTzc1QmZIbWhPa20xamFwZk1zS3FOUUVoNA?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-22T16:00:00+00:00",
+   "seen": "2026-12-22T16:05:05+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "rockstar explains gta 6 pre finale post game design",
+   "title": "Rockstar Explains GTA 6 Pre-Finale Post-Game Design",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qY3V4cTZIcXJGWkx0X0d6QVdvU01HVXNvcnRnaHpEaXBnM3RVZU5kSTJaZkpTYnFNN3o3bWVkX212NExEbGhXTWx2UzY5RkpjdUpTWXNfQWsxbzRXcjJSTVhqWjVNN2s?oc=5",
+   "outlet": "Limapagi",
+   "via": "Google News",
+   "published": "2026-12-22T15:59:03+00:00",
+   "seen": "2026-12-22T16:05:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 players report boredom despite expansive open world",
+   "title": "GTA 6 Players Report Boredom Despite Expansive Open World",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wV2UyUnJ5SWdvTDRlbC04TEtYSXh0bWtqVVRZV3ByLVlRZmtvZmVrUG1DWTBGeWwwU0EzblhqTFpPYmJ2SnlRMkxkUjFwQ2V2d0NxYXhralQ4bDVKZHlqQ2hHaWcxVEVsbUxz?oc=5",
+   "outlet": "Demokratis.co.id",
+   "via": "Google News",
+   "published": "2026-12-22T15:58:43+00:00",
+   "seen": "2026-12-22T16:05:05+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 lucia actress manni perez shares heartfelt holiday message after breakout year",
    "title": "GTA 6 Lucia Actress Manni Perez Shares Heartfelt Holiday Message After Breakout Year",
@@ -189,6 +237,18 @@
    "record": false
   },
   {
+   "id": "xbox outage leaves players locked out of gta 6 other games",
+   "title": "Xbox outage leaves players locked out of GTA 6, other games",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa2dkX0FTeVBlMGE4Q0FZdjA2UkFzdkR0UFdPODRpTE5meEwyUC1JUE8tazA0VEdPbXFIMGNzM0RkY1VaNV9JNTRiTEQ1VjRXVGdPMUxhektTaUppSm0xbENVOFFrQWR5TEE0d2s3MDlLYmxCaVVlVVNMNjFHX3hQcC02MWdoRnFwRnkw0gGQAUFVX3lxTE5ZV0hJWG9LQkU4aVJxQWpsLXlJZG8tMjVrcmRLZkx6RmVKNlRsc3l1SHU0RHpmOTkya082UVdZOHdZLW5yb3RzTEk5dGtQT0RqQnRlZ1kyazBkWUI0QU1PV1h5ZkZrYkltY3pOVUZ1QWE3N0VZX1pTaEZHUnpSQUtJZEJjQ3I4OWl5YWszM0stUA?oc=5",
+   "outlet": "The Hill",
+   "via": "Google News",
+   "published": "2026-12-22T15:14:00+00:00",
+   "seen": "2026-12-22T16:05:05+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
    "id": "rockstar wanted gta 6 players to have everything except freedom",
    "title": "Rockstar Wanted GTA 6 Players to Have Everything Except Freedom",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONEZUdThJRHFwV0NSZHVINmJfV0xGWkRySFZkX3BEZ2VXWk9yTVhPZ3FxcWVJZjg3c2RaSGd1Y0RHTVg2MmEwZXhGNkdFVkZVSkdEUGF6WVJId3NtUUIzZmhQUGN3VHVfMm5HVFI5bWthMnE3YVl6dG1fVzZrQWVCM0ZmOENWelJpR3ZYUmY3Ui1CbmZGU3RZVGE3OVNpLXNjNjNQNTB4cw?oc=5",
@@ -234,6 +294,18 @@
    "seen": "2026-12-22T15:09:55+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "man accused of pointing gun robbery while playing grand theft auto vi",
+   "title": "Man accused of pointing gun, robbery while playing Grand Theft Auto VI",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRk94b0pUMzFlQmRtTklPMWNZNUYyRFRhcUJldk1DQ3BhYVVyYnpVRXUwNWF2bkhvNkZVaDAxeEtSeGtZWTZKd0N3dlJOUzFsNlFCTUg5clhHTWNCcjlGM1VjNG9HTHBTSjhuMG1XREhNeWtkd0J4TUxRbjhic3JWb040Q3VTWm8tZEZhQVBFbmVyOTVUUDM1c0xSODZBVG1Jb0RJaURuM3g3TUhvLVBUOWQtQdIBuAFBVV95cUxPUE5ObFN0emNvOGtacWJ0UkRoSllaNG9sTWpJUnNjTU5taXZYNi05MDZSUGlCTnpPMnhSXzkzTjhnUkVQNm9QNVdBanM3UTVTWmZmWDF4dk1ZSk05eElNbC0yMHlRdjdpNjZ5V1ItcGRoaFZiejlza2tkaUhaWU8xYW9qSWVKWGswcWlHMTJBTmlzRzU0bzdTcE5OTE1HdldEbERXZlFqektEZEFzNDFUX3FFMmhxWDN5?oc=5",
+   "outlet": "28/22 News",
+   "via": "Google News",
+   "published": "2026-12-22T15:06:39+00:00",
+   "seen": "2026-12-22T16:05:05+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -726,6 +798,18 @@
    "seen": "2026-12-22T11:28:21+00:00",
    "summary": "",
    "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "gta 6 mod puts players in control of toddler tomas",
+   "title": "GTA 6 Mod Puts Players in Control of Toddler Tomas",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5V0twMGlvVWVkUG5EUXRGV2FiTXNHZ2txb2ZmVm9tamxFNjJ1QW81ajZ5WGs4WlJjdkVmMWtPUGZzeVRwVWtwcWF1UmdpazQwTVNGZnJ5X1V1RnlqOUlBdkpkUjdmb2hnWlEtcW82bHJGQVpwZHhRZjdMMzR2TTA?oc=5",
+   "outlet": "destroy all fanboys!",
+   "via": "Google News",
+   "published": "2026-12-22T11:17:56+00:00",
+   "seen": "2026-12-22T16:05:05+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
