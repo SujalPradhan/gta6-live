@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-22T05:16:46+00:00",
- "started": "2026-12-22T05:16:25+00:00",
+ "updated": "2026-12-22T05:21:14+00:00",
+ "started": "2026-12-22T05:21:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-22T05:16:31+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-22T05:21:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-22T05:16:37+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 38,
+   "checked": "2026-12-22T05:21:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-22T05:16:43+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-22T05:21:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T05:16:44+00:00"
+   "checked": "2026-12-22T05:21:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T05:16:44+00:00"
+   "checked": "2026-12-22T05:21:12+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-22T05:16:44+00:00"
+   "checked": "2026-12-22T05:21:12+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T05:16:44+00:00"
+   "checked": "2026-12-22T05:21:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T05:16:44+00:00"
+   "checked": "2026-12-22T05:21:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T05:16:44+00:00"
+   "checked": "2026-12-22T05:21:13+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T05:16:45+00:00"
+   "checked": "2026-12-22T05:21:13+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T05:16:45+00:00"
+   "checked": "2026-12-22T05:21:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T05:16:45+00:00"
+   "checked": "2026-12-22T05:21:14+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T05:16:45+00:00"
+   "checked": "2026-12-22T05:21:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T05:16:46+00:00"
+   "checked": "2026-12-22T05:21:14+00:00"
   }
  },
  "items": [
+  {
+   "id": "day 0 update 609 epic couldn t make gta vi",
+   "title": "Day 0 Update #609 – Epic Couldn’t Make GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WeTJBZkxmRHFjT050Uk8zcFVIanF2bXdhc0pESUtEeXdLRENTNENuTVZYSHg1QXEtYlBYSl9ldE1DNTh2Mm5hSm1idEdJZi1nTXB4TFpjWlktNlZJcHdlWHl5VVYtVlRyV3JEZGw0ZXVZWExoWU5PeHE5SQ?oc=5",
+   "outlet": "SmashPad",
+   "via": "Google News",
+   "published": "2026-12-22T05:11:10+00:00",
+   "seen": "2026-12-22T05:21:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
   {
    "id": "where tyres fear to tread the best drive in gta 6 isn t a drive at all",
    "title": "Where tyres fear to tread: the best drive in GTA 6 isn’t a drive at all",
@@ -127,6 +139,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta vi is the biggest us launch ever says circana",
+   "title": "GTA VI Is the Biggest US Launch Ever, Says Circana",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0x4Y3Q5Zlp5Nk4xcWZES1pQRVM0aV9UNkF2Rk5aYUdXRWtvbGlqYmZraTB6SHByVWVjNXAtQ1V0TTk2bkRSQ0tzc3QxcGp5eTZQY0VkSFpSeDM2cTM4U0JwdmdkMXV5Y2V0OXdXRTdMTEtXbFFJcnlhMmtVQ1R4UXBMSFV0SmlabzNQQk5fdTM?oc=5",
+   "outlet": "GameTrader.SG",
+   "via": "Google News",
+   "published": "2026-12-22T04:11:44+00:00",
+   "seen": "2026-12-22T05:21:12+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
   },
   {
    "id": "gta 6 deputy fitzroy choice what happens if you save her in protective custody",
