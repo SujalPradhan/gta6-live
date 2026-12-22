@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-22T22:02:14+00:00",
- "started": "2026-12-22T22:02:10+00:00",
+ "updated": "2026-12-22T22:07:15+00:00",
+ "started": "2026-12-22T22:07:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-22T22:02:11+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-22T22:07:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-22T22:02:11+00:00"
+   "hits": 44,
+   "checked": "2026-12-22T22:07:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-22T22:02:12+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 49,
+   "checked": "2026-12-22T22:07:13+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
-   "hits": 2,
-   "checked": "2026-12-22T22:02:12+00:00"
+   "hits": 4,
+   "checked": "2026-12-22T22:07:13+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T22:02:12+00:00"
+   "checked": "2026-12-22T22:07:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T22:02:12+00:00"
+   "checked": "2026-12-22T22:07:14+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-22T22:02:12+00:00"
+   "checked": "2026-12-22T22:07:14+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T22:02:13+00:00"
+   "checked": "2026-12-22T22:07:14+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T22:02:13+00:00"
+   "checked": "2026-12-22T22:07:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T22:02:13+00:00"
+   "checked": "2026-12-22T22:07:15+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T22:02:14+00:00"
+   "checked": "2026-12-22T22:07:15+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T22:02:14+00:00"
+   "checked": "2026-12-22T22:07:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T22:02:14+00:00"
+   "checked": "2026-12-22T22:07:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T22:02:14+00:00"
+   "checked": "2026-12-22T22:07:15+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 bra fitter praises rockstar",
+   "title": "GTA 6 Bra Fitter Praises Rockstar",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlMkIzREFuTWJSbjktdS1pMnFCYXFnQXdkWUdUMExkRk1TbklOZ3ZHenczT1NEQ3owZW5OdllDSUVTZ3o1dFg4OXl0Z3JSLVpJU2g2MA?oc=5",
+   "outlet": "GameByte",
+   "via": "Google News",
+   "published": "2026-12-22T22:02:35+00:00",
+   "seen": "2026-12-22T22:07:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "nap in gta 6 skip the trip home",
+   "title": "Nap in GTA 6: Skip the Trip Home",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LeGJJUUxJcTN4X3ZoS1B4dUY0V19fdFhyTmVWQ2xRRVNPZXpuREc5NzRRTXA2emdTcHAxbUlrVDQyaDFXNHZ4eDZFaw?oc=5",
+   "outlet": "GameByte",
+   "via": "Google News",
+   "published": "2026-12-22T22:00:59+00:00",
+   "seen": "2026-12-22T22:07:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 has 12 permanent upgrades and most won t cost you a dollar",
+   "title": "GTA 6 has 12 permanent upgrades, and most won't cost you a dollar",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ0RlWWpWZkxCQWg3cGZhY3dQVUFXOFF4MWpGbTFvNkZlcXlHVXlQRFoxTGZjdTc3UDFCb2pDcklHNHRKbWpqT29FbmhEQk1QakpOYUNlNEtJeVVYUTJUdEVpUE5Iem1XYjBsZ0FvWTIzY0gydk1KMVdfRnczZmpvZkpEdXIxZjVkQ2JGRk5sVnBIZ0RWa21mQ1VZRG9zZDl5emlPay1mMGI?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-22T22:00:00+00:00",
+   "seen": "2026-12-22T22:07:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 revenue reportedly hits 5 4b",
+   "title": "GTA 6 Revenue Reportedly Hits $5.4B",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qZmdUOTNmdllPNEpaSEVxdVI2dVVSaGdlUU9uY3d4NHhmNER4cDJ4Xy1PbkNxS0FMSjNaSVB6R2JrZUZFTzhZT1oxc0tLR2dB?oc=5",
+   "outlet": "GameByte",
+   "via": "Google News",
+   "published": "2026-12-22T21:59:45+00:00",
+   "seen": "2026-12-22T22:07:12+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "meet lucia early in gta 6 jason says no",
    "title": "Meet Lucia Early in GTA 6? Jason Says No",
@@ -127,6 +175,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "gta vi the complex review 150 hours total playtime",
+   "title": "'GTA VI': The Complex Review—150 Hours Total Playtime",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEl5U3BsWXdGZW9Tei15MV8xdHdfSVNSWXJtYmE3WldQbUhBMjJCbUxFNlQ2ZWZta0Uyb0EzeUF6UXdUZDBoaW9JZlQ2c0txVVJNakFZa0RGNUk5V0ljOXIxblU0SjVpQTBPU3RlT2lCUnZmSUJORGVCMFc1a0xuYm02ZGV6RjhDNVJfMlc0dnUyVUlob1FNLTJBZw?oc=5",
+   "outlet": "Complex",
+   "via": "Google News",
+   "published": "2026-12-22T21:37:36+00:00",
+   "seen": "2026-12-22T22:07:12+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
   },
   {
    "id": "gta 6 bank heist takes a hilarious turn with an unexpected trick",
