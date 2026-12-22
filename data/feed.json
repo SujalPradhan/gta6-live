@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T16:30:12+00:00",
- "started": "2026-12-22T16:30:08+00:00",
+ "updated": "2026-12-22T16:35:20+00:00",
+ "started": "2026-12-22T16:35:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-22T16:30:09+00:00"
+   "checked": "2026-12-22T16:35:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 41,
-   "checked": "2026-12-22T16:30:09+00:00"
+   "checked": "2026-12-22T16:35:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 44,
-   "checked": "2026-12-22T16:30:10+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-22T16:35:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T16:30:10+00:00"
+   "checked": "2026-12-22T16:35:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T16:30:10+00:00"
+   "checked": "2026-12-22T16:35:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T16:30:10+00:00"
+   "checked": "2026-12-22T16:35:18+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T16:30:11+00:00"
+   "checked": "2026-12-22T16:35:18+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T16:30:11+00:00"
+   "checked": "2026-12-22T16:35:18+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T16:30:11+00:00"
+   "checked": "2026-12-22T16:35:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T16:30:11+00:00"
+   "checked": "2026-12-22T16:35:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T16:30:12+00:00"
+   "checked": "2026-12-22T16:35:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T16:30:12+00:00"
+   "checked": "2026-12-22T16:35:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T16:30:12+00:00"
+   "checked": "2026-12-22T16:35:20+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T16:30:12+00:00"
+   "checked": "2026-12-22T16:35:20+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 in real life two dudes parachuted indoors from the top floor of the atlanta marriott into the hotel lobby",
+   "title": "GTA 6 in Real Life – Two Dudes Parachuted Indoors from the Top Floor of The Atlanta Marriott Into the Hotel Lobby",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMWRCN2RfVnlMRUhXaDVoZloyOExqZG1KNE1GdkFxRDViV2lmWmNnZjdlWDl5Ul9BVTltdC05b3lVMU0wNWI5c3NhZjZRak84T01yRE41SU8zaU02bzlrNWwtX1RTR0Y0OFFXZEZyTG1RZG9qRHBCWTg4c2paeG10Y2lNNlpNTVpPb3NXQlRpQUxwaGdDUGI2T1h4QVRVM04zLWd2UzFyNTRWS0hTdzNuemI1R0c1T3ZWV2ZhQjNaVXN3NG5iX0xJOEFYNE51bmxIcGRpWFMydUFDV1pjaGdsRjlVbzZkWWVGVGVV?oc=5",
+   "outlet": "Barstool Sports",
+   "via": "Google News",
+   "published": "2026-12-22T16:31:43+00:00",
+   "seen": "2026-12-22T16:35:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 too much baggage walkthrough",
+   "title": "GTA 6 Too Much Baggage walkthrough",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Tc3ZNaERpdHd1aVhKVlBVU0x6Z2NyLXUycDEwOC14MHlSamZTbnh3dFRHdjVxMG1pdXk1a0VsbTMxQ0NnaVh0QjhSc3dBYW9rRFgtTUcteE1qOVhGUXljV1p0M0EzRzF1TWdYag?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-22T16:28:50+00:00",
+   "seen": "2026-12-22T16:35:13+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "unlock new tattoos in gta 6 by scanning this hidden collectible",
    "title": "Unlock New Tattoos In GTA 6 By Scanning This Hidden Collectible",
