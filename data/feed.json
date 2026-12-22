@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T16:25:09+00:00",
- "started": "2026-12-22T16:25:04+00:00",
+ "updated": "2026-12-22T16:30:12+00:00",
+ "started": "2026-12-22T16:30:08+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-22T16:25:05+00:00"
+   "checked": "2026-12-22T16:30:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-22T16:25:05+00:00"
+   "hits": 41,
+   "checked": "2026-12-22T16:30:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-22T16:25:06+00:00"
+   "hits": 44,
+   "checked": "2026-12-22T16:30:10+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T16:25:06+00:00"
+   "checked": "2026-12-22T16:30:10+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T16:25:06+00:00"
+   "checked": "2026-12-22T16:30:10+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T16:25:07+00:00"
+   "checked": "2026-12-22T16:30:10+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T16:25:07+00:00"
+   "checked": "2026-12-22T16:30:11+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T16:25:08+00:00"
+   "checked": "2026-12-22T16:30:11+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T16:25:08+00:00"
+   "checked": "2026-12-22T16:30:11+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T16:25:08+00:00"
+   "checked": "2026-12-22T16:30:11+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T16:25:09+00:00"
+   "checked": "2026-12-22T16:30:12+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T16:25:09+00:00"
+   "checked": "2026-12-22T16:30:12+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T16:25:09+00:00"
+   "checked": "2026-12-22T16:30:12+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T16:25:09+00:00"
+   "checked": "2026-12-22T16:30:12+00:00"
   }
  },
  "items": [
@@ -786,6 +786,18 @@
    "seen": "2026-12-22T12:03:32+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "more than a month after gta 6 hit shelves the vast majority of players have yet to reach the end of its sprawling story with achievement dat",
+   "title": "More than a month after GTA 6 hit shelves, the vast majority of players have yet to reach the end of its sprawling story, with achievement data showing just 11% have completed the final mission. Figures from PlayStation and Xbo...",
+   "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQckR6emFTOUVOdEtKenIxeFBVbDlPY2N5X3JkNTF4cEtDVlZERUVOMVJWM3B2SjFVeHBGUHRFbTZqcUJKaUU3M28za1lJTDM4Mk9tVW9IdDdIRlY2QWdHZnNmWXBoRVhLOVhCTm53NWoxUTFxU0VoRGtLRG5ieXhkOG5tN3hMNThPTnAzTHVudl9jeGp0UGVvd3F2Ml9wMnI5ekJ1VXl5eXFHRXBIeUVNR3lTRU9SQTcwNjNoc1ZkTm14RlpqMFlhLVNvd3FPYXlzNURVaGZVX25PeXRlMnFGZUhuUnM5MWVNTnJCbmdGUFFFVEdndkhBU3BMNUx1NXZxRDNoREt2VlVXdlVWLWZJTHNkZm9nWXkxQ1NZeEJYY0FUTHEzOFFlWHRadEtYV3ZwVkFtdjhjUmY3TXdWWk8xeFZjUVVxbXhHaEhSZVV6b2xMZkVrQ1RmZThWSUhlSmxFV2xXbHVQMF9jeUxjdXVGcUlyR0Y4ZW9wbnZWVzNWZnIweG5VemRuNUtlTldYRGhNSkU4?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2026-12-22T11:46:39+00:00",
+   "seen": "2026-12-22T16:30:09+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
