@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T18:30:51+00:00",
- "started": "2026-12-22T18:30:48+00:00",
+ "updated": "2026-12-22T18:35:54+00:00",
+ "started": "2026-12-22T18:35:50+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-22T18:30:48+00:00"
+   "checked": "2026-12-22T18:35:50+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-22T18:30:49+00:00"
+   "hits": 45,
+   "checked": "2026-12-22T18:35:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-22T18:30:49+00:00"
+   "hits": 45,
+   "checked": "2026-12-22T18:35:51+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T18:30:49+00:00"
+   "checked": "2026-12-22T18:35:52+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T18:30:50+00:00"
+   "checked": "2026-12-22T18:35:52+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T18:30:50+00:00"
+   "checked": "2026-12-22T18:35:52+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-22T18:30:50+00:00"
+   "checked": "2026-12-22T18:35:52+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T18:30:50+00:00"
+   "checked": "2026-12-22T18:35:53+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T18:30:50+00:00"
+   "checked": "2026-12-22T18:35:53+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T18:30:51+00:00"
+   "checked": "2026-12-22T18:35:53+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T18:30:51+00:00"
+   "checked": "2026-12-22T18:35:54+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T18:30:51+00:00"
+   "checked": "2026-12-22T18:35:54+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T18:30:51+00:00"
+   "checked": "2026-12-22T18:35:54+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T18:30:51+00:00"
+   "checked": "2026-12-22T18:35:54+00:00"
   }
  },
  "items": [
+  {
+   "id": "retro gamer plays gta 6 on snes while a switch 2 release remains unconfirmed",
+   "title": "Retro gamer plays GTA 6 on SNES while a Switch 2 release remains unconfirmed",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNmpLMl9vQThqaldFSy01TkdLMHEzUk9JTFJqNmVVQzM2MDVad2V6X2ZEMDRsdE0taHpUZklub3gweUdXUkJFdVloVkU4VEI2SXl5cW1telBQMjVGVzMzZDIyZVVwc3JPcldhVjNFVE5oNzlpdXN2aERDWG81WEpnUEQ2NFB6NWh0cmJaVHJKN2s2bTlXZnVVb2JoVVBmWHVtdldTRW1ST3JrbHpZM3lyX1hIVEMxSHJJZDlKWExR?oc=5",
+   "outlet": "Notebookcheck",
+   "via": "Google News",
+   "published": "2026-12-22T18:33:00+00:00",
+   "seen": "2026-12-22T18:35:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 all easter eggs secrets and locations",
+   "title": "GTA 6: All Easter Eggs, Secrets, and Locations",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMkVWYTR3U21zY3VoQ09wMEwzWl9WVmRmVzFvVXJVVzZLcVlsZzFqenZEX05VNXNWajZmX0dfSjBaTmdlTWcyTldhSzdtSFBiZUpveDNXMUstZlo3bEYwMTk3eVBSbVg1RW4wa1JQcWpBMGQ4Yy1FcnVBRy00b2ZFeXE5eENaRGM4RDE4a2NZRQ?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-22T18:29:57+00:00",
+   "seen": "2026-12-22T18:35:50+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "cincinnati native discusses voice acting role in gta vi",
    "title": "Cincinnati native discusses voice acting role in GTA VI",
@@ -160,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-22T17:57:28+00:00",
    "seen": "2026-12-22T18:00:39+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "from homework to hallways gta 6 impacts students",
+   "title": "From homework to hallways: GTA 6 impacts students",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWERweGtjUjVwejJaVEtwVmZyT19BbDhsVDVEamV1ZHN4b0NON0MxcG15U2pkV1NQU2hkeEdWMEpwdlhDWE0tRTM4akhIYmRpdUdTZDEzM0JXdXdkcF9NRGxENlpRcmVLUERyMVZ5akx1ZmllLVItSVlKczIzNFVhSHd2NC1ucVdBMVhVUWtKS1FZN1h1NmhTZVBnWXc5Z2RwSFloaUFGRDIzZ3VH?oc=5",
+   "outlet": "Inklings News",
+   "via": "Google News",
+   "published": "2026-12-22T17:55:49+00:00",
+   "seen": "2026-12-22T18:35:50+00:00",
    "summary": "",
    "topic": "News",
    "record": false
