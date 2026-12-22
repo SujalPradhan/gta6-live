@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T15:14:47+00:00",
- "started": "2026-12-22T15:14:44+00:00",
+ "updated": "2026-12-22T15:20:11+00:00",
+ "started": "2026-12-22T15:20:07+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-22T15:14:45+00:00"
+   "checked": "2026-12-22T15:20:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-22T15:14:45+00:00"
+   "hits": 43,
+   "checked": "2026-12-22T15:20:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-22T15:14:45+00:00"
+   "hits": 44,
+   "checked": "2026-12-22T15:20:09+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T15:14:46+00:00"
+   "checked": "2026-12-22T15:20:09+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T15:14:46+00:00"
+   "checked": "2026-12-22T15:20:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T15:14:46+00:00"
+   "checked": "2026-12-22T15:20:09+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T15:14:46+00:00"
+   "checked": "2026-12-22T15:20:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-22T15:14:46+00:00"
+   "checked": "2026-12-22T15:20:10+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T15:14:46+00:00"
+   "checked": "2026-12-22T15:20:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T15:14:47+00:00"
+   "checked": "2026-12-22T15:20:10+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T15:14:47+00:00"
+   "checked": "2026-12-22T15:20:11+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T15:14:47+00:00"
+   "checked": "2026-12-22T15:20:11+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T15:14:47+00:00"
+   "checked": "2026-12-22T15:20:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "hits": 0,
-   "checked": "2026-12-22T15:14:47+00:00"
+   "checked": "2026-12-22T15:20:11+00:00"
   }
  },
  "items": [
+  {
+   "id": "free gta 6 scams lead to offer walls and fake login pages",
+   "title": "Free GTA 6 Scams Lead to Offer Walls and Fake Login Pages",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMjFhOXhCdnZEUE5SSVRhRERaTTJPZ0YzcGNETmNoTnduQV9UMXpENktwemNGdkNxaTFwOHBtVHdxWFV3Y0ktR3BZZU51RVNxNENSeGZiY25zVlY0Sk9JMTZLRzA4RG5aT0w4T2p6MEhhdEVrVlo3MUV5b2t2Y2ZUWm5sWF81Mk1ERmdqdkZHT0NiaHpNeUZ4bnJPRUNFS1R4MlFFc1dlZWNpUmI3UDQ4?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-22T15:15:46+00:00",
+   "seen": "2026-12-22T15:20:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar wanted gta 6 players to have everything except freedom",
+   "title": "Rockstar Wanted GTA 6 Players to Have Everything Except Freedom",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONEZUdThJRHFwV0NSZHVINmJfV0xGWkRySFZkX3BEZ2VXWk9yTVhPZ3FxcWVJZjg3c2RaSGd1Y0RHTVg2MmEwZXhGNkdFVkZVSkdEUGF6WVJId3NtUUIzZmhQUGN3VHVfMm5HVFI5bWthMnE3YVl6dG1fVzZrQWVCM0ZmOENWelJpR3ZYUmY3Ui1CbmZGU3RZVGE3OVNpLXNjNjNQNTB4cw?oc=5",
+   "outlet": "KeenGamer",
+   "via": "Google News",
+   "published": "2026-12-22T15:11:57+00:00",
+   "seen": "2026-12-22T15:20:08+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta vi s rent free starter home has an 899 000 counterpart in florida",
    "title": "GTA VI’s rent-free starter home has an $899,000 counterpart in Florida",
@@ -222,6 +246,18 @@
    "seen": "2026-12-22T13:54:09+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "major xbox outage leaves users locked out of gta 6 online games for hours",
+   "title": "Major Xbox Outage Leaves Users Locked Out Of GTA 6, Online Games For Hours",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2Q3BTWTF3MHN1TlQxTWpjVklJTWVGY1hFNmtTOWtuTld1V3dCQ3BDZElhRkFOZ3F3NGYyRkJBdFhQZVRjMmt5Q3RhMWU0TlV6RFpGTktEMjhBcU40bzFDMFMtbTBSUzZYWHNfdG5sS0pXRHlpNDJj?oc=5",
+   "outlet": "Newsweek",
+   "via": "Google News",
+   "published": "2026-12-22T13:45:00+00:00",
+   "seen": "2026-12-22T15:20:08+00:00",
+   "summary": "",
+   "topic": "Outage",
    "record": false
   },
   {
@@ -942,6 +978,18 @@
    "seen": "2026-12-22T09:32:41+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "is gta 6 down here s why these popular games aren t working right now",
+   "title": "Is GTA 6 down? Here's why these popular games aren't working right now",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kdDZESUQ5b0hjUFM5bWpqZGJPbXR3WUZpT2JnbVlkTUlpa1ZMQXo0TVlZNEdPV2tKMTZ2S1BncHB4QTBoaUsyTkFvQndSb1dnSUxSeTRpZmZFQjhIM2x5QUtTZ2s2Ulc1c01Kc19WZ2JfZw?oc=5",
+   "outlet": "Mashable",
+   "via": "Google News",
+   "published": "2026-12-22T09:05:54+00:00",
+   "seen": "2026-12-22T15:20:08+00:00",
+   "summary": "",
+   "topic": "Outage",
    "record": false
   },
   {
