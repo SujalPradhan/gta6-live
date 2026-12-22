@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T01:14:56+00:00",
- "started": "2026-12-22T01:14:52+00:00",
+ "updated": "2026-12-22T01:20:10+00:00",
+ "started": "2026-12-22T01:20:06+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-22T01:14:52+00:00"
+   "checked": "2026-12-22T01:20:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 41,
-   "checked": "2026-12-22T01:14:53+00:00"
+   "hits": 42,
+   "checked": "2026-12-22T01:20:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-22T01:14:53+00:00"
+   "hits": 48,
+   "checked": "2026-12-22T01:20:07+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T01:14:53+00:00"
+   "checked": "2026-12-22T01:20:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T01:14:54+00:00"
+   "checked": "2026-12-22T01:20:08+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-22T01:14:54+00:00"
+   "checked": "2026-12-22T01:20:08+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T01:14:54+00:00"
+   "checked": "2026-12-22T01:20:08+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T01:14:54+00:00"
+   "checked": "2026-12-22T01:20:09+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T01:14:54+00:00"
+   "checked": "2026-12-22T01:20:09+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T01:14:55+00:00"
+   "checked": "2026-12-22T01:20:09+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T01:14:55+00:00"
+   "checked": "2026-12-22T01:20:10+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T01:14:56+00:00"
+   "checked": "2026-12-22T01:20:10+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T01:14:56+00:00"
+   "checked": "2026-12-22T01:20:10+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T01:14:56+00:00"
+   "checked": "2026-12-22T01:20:10+00:00"
   }
  },
  "items": [
+  {
+   "id": "unofficial port of gta 6 vodka v0 9 0 gives 42 fps on geforce rtx 3070 without frame generation",
+   "title": "Unofficial port of GTA 6 VODKA v0.9.0 gives 42 FPS on GeForce RTX 3070 without frame generation",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWF4ZWVNYkNzS1NfV19iLVhrWEtBZ2pwSEdsZHJKMDZ3cGl5UFRYVWwzZmNJY2dZejd0R3Y3cWp6RlFZQ0tiZF9Dcm04TEdKZDJFX0gyeHNzU1JyNVVLQU1oc2FZaEE3YkdqV1BFem1sS0ZKLUN6TFUyZmo2NzVqYWFhX2ZhT3lJejYxYmhEU0tKdWZGUVNpWlAtQldlWC1oZVdMTkhDTzNRclpYOFhYemJLSnZTeVFsR0lQQzdVd0Nfa3RPS0E?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-22T01:14:00+00:00",
+   "seen": "2026-12-22T01:20:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "where to find the deadringer 1922 and money bag 1922 in gta 6",
+   "title": "Where to Find the Deadringer 1922 and Money Bag 1922 in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVEtzQWc3NEJZUFFYSEZHTFNZSERuX1ZVOTFOQWNiMEs1bzBvaTJSX1RvcVhHbVlseEgweU1PMkpLNmdBT0NielpWWnhZc0lDMzRNSGlXOGZscGhYT2lJeDI0dlBRbjBkNXViUXNJVTZvTkJnVlRKOTlRRWRjX1FoWkU5Wmdvc1daLV9pYUVYQQ?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-22T01:13:53+00:00",
+   "seen": "2026-12-22T01:20:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "where to find the redneck w 22 small game rifle in gta 6",
    "title": "Where to Find the Redneck W-22 Small Game Rifle in GTA 6",
@@ -112,6 +136,30 @@
    "via": "Google News",
    "published": "2026-12-22T01:11:56+00:00",
    "seen": "2026-12-22T01:14:52+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 la cascara motel safe code and loot guide",
+   "title": "GTA 6 La Cascara Motel Safe Code and Loot Guide",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrbEdlNThELTR5Nmp2STdJWnAxTVBBS1pnVFJvVkIwUTd3aWZIZWp2WFk3SUdFWEJwUDRUNnRiT2V3dXBDWkl5Q3BhVkZyS3Ryc1RkVGd5Sjh4all0YmZUcWhaZlIwdm1qVnZzZnJaTzhWN0RTNW9UTGpIeWUwYXM?oc=5",
+   "outlet": "destroy all fanboys!",
+   "via": "Google News",
+   "published": "2026-12-22T01:11:54+00:00",
+   "seen": "2026-12-22T01:20:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 mod brings 120 fps to ps5 pro using frame generation",
+   "title": "GTA 6 Mod Brings 120 FPS to PS5 Pro Using Frame Generation",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1NqWU1YSGQ2TlZrOWZFYzNGcmF1MGVVd1pxYkdTaEdvTFQxWTEzQm53UklyamxPal8yQXRQMWh1cXQxY3NUZ0trT1llRHZHMldkT3BrLWtxM1RxOFFVa3ZlZnFveTg1aWRUd2M0ZWN0bzRaWEFFOWJxbWIxZU5JRU9FWERiWUNqd0RXYzZPU1hqRlgyNURhNNIBngFBVV95cUxQdzZ2S2xWdGNTYTk4ZmJuZHFUbTNZLWRaSkNWSENSWktycDB1SUFna1NZUDlTYmF3TzNaM1JlVjNBYk5sQUVZWEMySmthY3k1MXZ1aHRoNk5DMGpsV0s2OHZmMW0wYTJDckstRjJvdkNEUENtMFpmU0o3bkpzN3NKR2ozTmRDSlNRclowbFFzRkxEN2s0eVIxNkN1ekZxdw?oc=5",
+   "outlet": "TechPowerUp",
+   "via": "Google News",
+   "published": "2026-12-22T01:10:59+00:00",
+   "seen": "2026-12-22T01:20:07+00:00",
    "summary": "",
    "topic": "News",
    "record": false
