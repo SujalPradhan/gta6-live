@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T13:54:12+00:00",
- "started": "2026-12-22T13:54:09+00:00",
+ "updated": "2026-12-22T13:59:10+00:00",
+ "started": "2026-12-22T13:59:07+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-22T13:54:09+00:00"
+   "checked": "2026-12-22T13:59:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-22T13:54:10+00:00"
+   "hits": 42,
+   "checked": "2026-12-22T13:59:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-22T13:54:10+00:00"
+   "hits": 47,
+   "checked": "2026-12-22T13:59:09+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T13:54:10+00:00"
+   "checked": "2026-12-22T13:59:09+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T13:54:10+00:00"
+   "checked": "2026-12-22T13:59:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T13:54:11+00:00"
+   "checked": "2026-12-22T13:59:09+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T13:54:11+00:00"
+   "checked": "2026-12-22T13:59:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-22T13:54:11+00:00"
+   "checked": "2026-12-22T13:59:09+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T13:54:11+00:00"
+   "checked": "2026-12-22T13:59:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T13:54:12+00:00"
+   "checked": "2026-12-22T13:59:10+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T13:54:12+00:00"
+   "checked": "2026-12-22T13:59:10+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T13:54:12+00:00"
+   "checked": "2026-12-22T13:59:10+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T13:54:12+00:00"
+   "checked": "2026-12-22T13:59:10+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T13:54:12+00:00"
+   "checked": "2026-12-22T13:59:10+00:00"
   }
  },
  "items": [
@@ -210,6 +210,18 @@
    "seen": "2026-12-22T13:23:56+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 hit by xbox live outage ahead of christmas microsoft investigates sign in issues hindustan times",
+   "title": "GTA 6 hit by Xbox Live outage ahead of Christmas: Microsoft investigates sign-in issues | Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZkRtbTd5WWFVaF94UkZYeE93bGlGd3hDaTJ6Vm1ScWtCU1MtWnZFeVNTbTQzMWtPd2RfOXFVcjhrNkw3NUh1dzJRc2FmbTZWVkxITTZrM1dicVRFdUV1WWdTOGhNRmx3VGpTT3dxRGhFTVRtaWVVcDFIa0daRlNuVm5YQnM4SXY3RGhYWnUxbkJYemE2SXZPWl9naEhENUw2YXJCV0hUSWYwX2RyT0Z3dkxfNUtTRzFEZUUyWDlWdUtONm5Uam56Y0k2N1FGdkU4ZFhuam9FSWRuOUF6VExYcEstSXdrallMbGotS25B0gHzAUFVX3lxTFBmYjZETnJINmNCZ21vdWNfVEhXVEJYcjBqZTZwVlJid2pseEd5VEkwS0pPVW1pR2xCczlzRTZrcHNzZWJoVGVHNUpxVGZnU1lQa19DWVNqSllmckRqTGZBdDd5UFRVX1V2d01nanlwa3hsRDR0QXpOQXFQcGpqTmNWY2xHU3YtUTg5eWMzMVI0ZmgxMXdNSHBNQ0lMckpFc194eTNqVS1jRG5vS1ZTcFA3QXpTQ0dkOU1FREhYcjM1b3pHekx1cDNPUzFaSGowbE5sNXdRRVlyMkRwWF9ITjhYdnZpa3poX1N5YW01MGpKVkNXZw?oc=5",
+   "outlet": "Hindustan Times",
+   "via": "Google News",
+   "published": "2026-12-22T13:15:37+00:00",
+   "seen": "2026-12-22T13:59:08+00:00",
+   "summary": "",
+   "topic": "Outage",
    "record": false
   },
   {
