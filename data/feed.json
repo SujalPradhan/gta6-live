@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T03:30:44+00:00",
- "started": "2026-12-22T03:30:41+00:00",
+ "updated": "2026-12-22T03:35:47+00:00",
+ "started": "2026-12-22T03:35:43+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-22T03:30:41+00:00"
+   "checked": "2026-12-22T03:35:43+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-22T03:30:41+00:00"
+   "checked": "2026-12-22T03:35:43+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 45,
-   "checked": "2026-12-22T03:30:42+00:00"
+   "checked": "2026-12-22T03:35:44+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T03:30:42+00:00"
+   "checked": "2026-12-22T03:35:44+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T03:30:42+00:00"
+   "checked": "2026-12-22T03:35:44+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-22T03:30:42+00:00"
+   "checked": "2026-12-22T03:35:45+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T03:30:43+00:00"
+   "checked": "2026-12-22T03:35:45+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T03:30:43+00:00"
+   "checked": "2026-12-22T03:35:45+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T03:30:43+00:00"
+   "checked": "2026-12-22T03:35:45+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T03:30:43+00:00"
+   "checked": "2026-12-22T03:35:46+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T03:30:43+00:00"
+   "checked": "2026-12-22T03:35:46+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T03:30:43+00:00"
+   "checked": "2026-12-22T03:35:47+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T03:30:43+00:00"
+   "checked": "2026-12-22T03:35:47+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T03:30:44+00:00"
+   "checked": "2026-12-22T03:35:47+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar s grand theft auto vi is officially expanding with an unexpected new release",
+   "title": "Rockstar’s ‘Grand Theft Auto VI’ Is Officially Expanding With an Unexpected New Release",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnBmdkhRSlFFcGk2SFBhaTJxeGo5X0tpbG94M0pjM2JIWm55V2w1SDRtaG9pWjIzd1RBX29GVERlMmNzNERtRnd6ajNDRFdWelRYTnlBRkVvdlZvb291QzFmTkk1WUlSVkVxTkFkLXlBWTBaV29BUnBaRG9jaFBuX3ZEWFphQQ?oc=5",
+   "outlet": "Collider",
+   "via": "Google News",
+   "published": "2026-12-22T03:30:00+00:00",
+   "seen": "2026-12-22T03:35:43+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "lombank ocean beach safe codes and locations in gta 6",
    "title": "Lombank Ocean Beach Safe Codes and Locations in GTA 6",
@@ -160,6 +172,18 @@
    "via": "Google News",
    "published": "2026-12-22T01:50:06+00:00",
    "seen": "2026-12-22T01:55:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "should you stay or leave club in gta 6 headliners",
+   "title": "Should You Stay or Leave Club in GTA 6 (Headliners)?",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52eWlnb19QUi1NZ0d1NlcxV2xBREVZWU0xX3dtbTV6bmU2SjhUSjMxZ1A0QmZFSFdQcm1Xa3dwVkZJNjdaZE02SDlDWUd2Z1VVa2VodW92enB3ZjNXLWhOUA?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-22T01:49:17+00:00",
+   "seen": "2026-12-22T03:35:43+00:00",
    "summary": "",
    "topic": "News",
    "record": false
