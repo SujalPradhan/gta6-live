@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-22T08:37:54+00:00",
- "started": "2026-12-22T08:37:27+00:00",
+ "updated": "2026-12-22T08:42:14+00:00",
+ "started": "2026-12-22T08:42:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-22T08:37:36+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-22T08:42:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-22T08:37:46+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 41,
+   "checked": "2026-12-22T08:42:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-22T08:37:53+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-22T08:42:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T08:37:53+00:00"
+   "checked": "2026-12-22T08:42:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T08:37:53+00:00"
+   "checked": "2026-12-22T08:42:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-22T08:37:53+00:00"
+   "checked": "2026-12-22T08:42:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T08:37:54+00:00"
+   "checked": "2026-12-22T08:42:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T08:37:54+00:00"
+   "checked": "2026-12-22T08:42:13+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T08:37:54+00:00"
+   "checked": "2026-12-22T08:42:13+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T08:37:54+00:00"
+   "checked": "2026-12-22T08:42:13+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T08:37:54+00:00"
+   "checked": "2026-12-22T08:42:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T08:37:54+00:00"
+   "checked": "2026-12-22T08:42:14+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T08:37:54+00:00"
+   "checked": "2026-12-22T08:42:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T08:37:54+00:00"
+   "checked": "2026-12-22T08:42:14+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi lifts a 2015 carly rae jepsen song 1 438 in a week luminate finds",
+   "title": "GTA VI lifts a 2015 Carly Rae Jepsen song 1,438% in a week, Luminate finds",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOGY4bm5vY3pnYThod2oxN0NCa0ZJRk84eWN3RlZ5My1iQkZvLTRaeEk0NDV0WldHai0yOHJGZlhXT0w2cjFYRUNSOU5LVHBjZlJlZU1EczhpdkNVZm9Kd3lQbjIwZUtPVXB6YmsycDg3UEVDYzg4dTBzT0Zoa29HaE9uU2RvVE84N0ozZUlwck1KcGZp?oc=5",
+   "outlet": "PPC Land",
+   "via": "Google News",
+   "published": "2026-12-22T08:31:25+00:00",
+   "seen": "2026-12-22T08:42:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 snow is it real and where is the christmas house",
    "title": "GTA 6 Snow: Is It Real, and Where Is the Christmas House?",
@@ -114,6 +126,18 @@
    "seen": "2026-12-22T08:32:11+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 a month in chapter 3 is still where players get stuck",
+   "title": "GTA 6 a month in: Chapter 3 is still where players get stuck",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BNWk3NmxUN2VSMGdGV2RtbjNhcFh0S2ZjUEphc2RYc0tTcDRpRHBocHN3eFdYTV8xYW1UMVFQVTRYQ01sTEcwSjZET3hEWXJYcUcyR1FvYUFSRnpkSDFRaDJ1eHlDYld5UjFKaW9VM2tJa2tFWE5ONHM5OA?oc=5",
+   "outlet": "GGRecon",
+   "via": "Google News",
+   "published": "2026-12-22T08:12:32+00:00",
+   "seen": "2026-12-22T08:42:11+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -355,6 +379,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "reddit leak says gta 6 online has ps5 and xbox crossplay casino gambling and a paid tier but a dataminer disputes it",
+   "title": "Reddit leak says GTA 6 Online has PS5 and Xbox crossplay, casino gambling and a paid tier, but a dataminer disputes it",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTTNhTy0yU3Z3eXcwbzF6alY1anY1UnZLTDdDVVl6Ti1vbkxCZWJYQmZvZUhONER6cDRhUEZZbDY2QzNKU1c2bnZ5R3hWaDFNb21OaUtwb2MteHJaUmpTX09URXRObVRBSkdsN3RNLXRiQThKc0NWQmRJRGRWQ1E0TEV1VnpSby1ramlYaWgycUZ4QUpMUzFEM19maXpxRVZVYlZRZ1h4bmM5TXF6NlFMaFRqVFJHdnM1S0d5djF5WVVMQ2VENkpHZTBzclJKMktyMnc?oc=5",
+   "outlet": "eGamers.io",
+   "via": "Google News",
+   "published": "2026-12-22T05:02:24+00:00",
+   "seen": "2026-12-22T08:42:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "where tyres fear to tread the best drive in gta 6 isn t a drive at all",
