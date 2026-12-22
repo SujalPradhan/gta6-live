@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-22T15:49:58+00:00",
- "started": "2026-12-22T15:49:54+00:00",
+ "updated": "2026-12-22T16:00:04+00:00",
+ "started": "2026-12-22T16:00:00+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 98,
-   "checked": "2026-12-22T15:49:55+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-22T16:00:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-22T15:49:55+00:00"
+   "hits": 43,
+   "checked": "2026-12-22T16:00:01+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-22T15:49:56+00:00"
+   "hits": 43,
+   "checked": "2026-12-22T16:00:01+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T15:49:56+00:00"
+   "checked": "2026-12-22T16:00:02+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T15:49:56+00:00"
+   "checked": "2026-12-22T16:00:02+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T15:49:56+00:00"
+   "checked": "2026-12-22T16:00:02+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T15:49:57+00:00"
+   "checked": "2026-12-22T16:00:02+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-22T15:49:57+00:00"
+   "checked": "2026-12-22T16:00:03+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T15:49:57+00:00"
+   "checked": "2026-12-22T16:00:03+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T15:49:58+00:00"
+   "checked": "2026-12-22T16:00:03+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T15:49:58+00:00"
+   "checked": "2026-12-22T16:00:04+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T15:49:58+00:00"
+   "checked": "2026-12-22T16:00:04+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T15:49:58+00:00"
+   "checked": "2026-12-22T16:00:04+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T15:49:58+00:00"
+   "checked": "2026-12-22T16:00:04+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 lucia actress manni perez shares heartfelt holiday message after breakout year",
+   "title": "GTA 6 Lucia Actress Manni Perez Shares Heartfelt Holiday Message After Breakout Year",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHBkZ2RvYzRDWC1TZFE1VU1XdF9jSFQwSEtqMVpScm4xVGVFcllSN3IycFN2S1pXRnUyZmNsWG1LY1lYVm1BM3ZmMURqOXdJdnpselBha2cyUDd5eENwM2Y2RFVaMGMzRDV5Y2RCdExDMHU2UDl1UEw2TlcySnFvMGFtbkVkdm9UZER3X0pWR1hoWjlKNzdINURndDMtMXBWY2U3cmVvTlVtUEtkNmRYaQ?oc=5",
+   "outlet": "www.hypefresh.com",
+   "via": "Google News",
+   "published": "2026-12-22T15:52:12+00:00",
+   "seen": "2026-12-22T16:00:01+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta vi is a top trending game in google s 2026 year in search",
+   "title": "GTA VI Is a Top Trending Game in Google’s 2026 Year in Search",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80WVFzR045eGl4UzVjYzE5S0RDc0lEX3lfQjJGY3ZqcHNpX3ZUb3hUY3VEa1BxemdhY0d4UWRlSGFyOFpEeFUtWWpxeFhiMkpFRkVvYjdBVjF2RUxVenJ0Sm1rdm93VUdmM1VQbk9NbnVlQQ?oc=5",
+   "outlet": "Happy Gamer",
+   "via": "Google News",
+   "published": "2026-12-22T15:48:59+00:00",
+   "seen": "2026-12-22T16:00:01+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 breaks us launch record as november game spending hits 7 14 billion but xbox outage locks out players",
+   "title": "GTA 6 Breaks US Launch Record as November Game Spending Hits $7.14 Billion, but Xbox Outage Locks Out Players",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yOGRWdUhBOG5MNE8zU1FQUk1Lc0UwbFN3OEJRdkRzNUtiQXUyMkVUNV94UXc5SVJsT2U1YXlGbXQ5S3VvbVhHY0ExQVNSX180UGt5V2lEcHA0N1JjalM5bm1VczNfdWt4aXF6WTFqTVpUVXJNdGN4Mw?oc=5",
+   "outlet": "International Business Times Australia",
+   "via": "Google News",
+   "published": "2026-12-22T15:45:12+00:00",
+   "seen": "2026-12-22T16:00:01+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
+  },
   {
    "id": "the gta 6 communication tower triggers a hidden quest involving tracking characters",
    "title": "The GTA 6 communication tower triggers a hidden quest involving tracking characters.",
