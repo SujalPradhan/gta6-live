@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T15:20:11+00:00",
- "started": "2026-12-22T15:20:07+00:00",
+ "updated": "2026-12-22T15:24:52+00:00",
+ "started": "2026-12-22T15:24:49+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-22T15:20:08+00:00"
+   "checked": "2026-12-22T15:24:49+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 43,
-   "checked": "2026-12-22T15:20:08+00:00"
+   "checked": "2026-12-22T15:24:50+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-22T15:20:09+00:00"
+   "hits": 43,
+   "checked": "2026-12-22T15:24:50+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T15:20:09+00:00"
+   "checked": "2026-12-22T15:24:50+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T15:20:09+00:00"
+   "checked": "2026-12-22T15:24:51+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T15:20:09+00:00"
+   "checked": "2026-12-22T15:24:51+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T15:20:09+00:00"
+   "checked": "2026-12-22T15:24:51+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-22T15:20:10+00:00"
+   "checked": "2026-12-22T15:24:51+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T15:20:10+00:00"
+   "checked": "2026-12-22T15:24:51+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T15:20:10+00:00"
+   "checked": "2026-12-22T15:24:52+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T15:20:11+00:00"
+   "checked": "2026-12-22T15:24:52+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T15:20:11+00:00"
+   "checked": "2026-12-22T15:24:52+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T15:20:11+00:00"
+   "checked": "2026-12-22T15:24:52+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T15:20:11+00:00"
+   "checked": "2026-12-22T15:24:52+00:00"
   }
  },
  "items": [
@@ -184,6 +184,18 @@
    "via": "Google News",
    "published": "2026-12-22T14:55:08+00:00",
    "seen": "2026-12-22T15:04:41+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "ultra rare range rover sport sv edition one miami looks like it belongs in gta vi s vice city",
+   "title": "Ultra-Rare Range Rover Sport SV Edition One Miami Looks Like It Belongs in GTA VI's Vice City",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaU11NmgxRXRCOERtMHM1eWNiR3BmSXdYelN3SWJoLUZaeHRlVjZoa0d4V2xSUlRySmpiaTV6MVhhZG1YbkVuNHV2czFKanl3bTdDTDVvU0Q1OEh5TEdDOVY1SllUZk1XYnZKZVM0eTgwUEFCT2xyNlFEQTAtZUxtT3BCQUN0YXRheTdTaEVxZ0Nsb3NHck1ZVHNucXBiM0FCc3BLT0J2VjRmNjFMWmZNSzZtanJGT2ZGRkRhSDNnUncyU0tMckVaeUJCZUljbUZ5Zk1uekoxMA?oc=5",
+   "outlet": "autoevolution",
+   "via": "Google News",
+   "published": "2026-12-22T14:47:20+00:00",
+   "seen": "2026-12-22T15:24:49+00:00",
    "summary": "",
    "topic": "News",
    "record": false
