@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-22T21:02:28+00:00",
- "started": "2026-12-22T21:02:07+00:00",
+ "updated": "2026-12-22T21:07:04+00:00",
+ "started": "2026-12-22T21:06:57+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-22T21:02:13+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-22T21:06:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-22T21:02:20+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 43,
+   "checked": "2026-12-22T21:06:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-22T21:02:25+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-22T21:06:58+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T21:02:26+00:00"
+   "checked": "2026-12-22T21:06:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T21:02:26+00:00"
+   "checked": "2026-12-22T21:06:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T21:02:26+00:00"
+   "checked": "2026-12-22T21:07:01+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-22T21:02:26+00:00"
+   "checked": "2026-12-22T21:07:02+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T21:02:27+00:00"
+   "checked": "2026-12-22T21:07:02+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T21:02:27+00:00"
+   "checked": "2026-12-22T21:07:03+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T21:02:27+00:00"
+   "checked": "2026-12-22T21:07:03+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T21:02:28+00:00"
+   "checked": "2026-12-22T21:07:03+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T21:02:28+00:00"
+   "checked": "2026-12-22T21:07:04+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T21:02:28+00:00"
+   "checked": "2026-12-22T21:07:04+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T21:02:28+00:00"
+   "checked": "2026-12-22T21:07:04+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar reveals it tried to have gta 6 s endgame extend past the final mission but it wasn t working",
+   "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, But It Wasn't Working",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkJIbG5OSURYbHVvVVNPNWlpX25QOWpSMUhFWDdlRmcyZ1V5RG81OVQxTjF6QUNSaDY4WjIzNEZaSF9sQS1YMVM1SmJGQUpnT3lpY2J5ODV0UHA0N3hQY09fMWxUMkpyYjFOcm1jcDc5c3JXbE9rUTB4eWMzazI3U1Y2TXRwUGM2MFRfcDNGWjhlTm1UMU5ZQzFQWXkyUE42YXk0WHRPMTlaMjd2TXVDR1dEdVo5dndKREdBQ0gyTXBWMEpPMUpR?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-22T21:01:24+00:00",
+   "seen": "2026-12-22T21:06:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "that s what took 13 years gta 6 actor has an unexpected explanation for the long wait",
+   "title": "‘That’s What Took 13 Years’: GTA 6 Actor Has an Unexpected Explanation for the Long Wait",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2hPUjhqQTNQTFJtN3c5VGNnWFRsc0JEU2NPOFVuekhpY1lVQURDU3RFeHRMUEcyX0xXX29WcVdtYVVJbU9KNTZSRmhsWHQ1N0hUZjRqbzYzY0gyaHR0b3ZxSHdmcjd3V3V1cGNsendyVTFzSGtOQU91QS04NThYSVhkc3dtZU5pTHVYc09DWdIBlAFBVV95cUxOcFRvdm52TnVUd3I3U0gtMjZEVTQ5ZUJRWWdJZXhZNXB0VzZXTzYyRkdjcWM0UlNEY1hHRi1jQXdrUzVkY1k5RUdaQVM2c0dfWHdCNXF5eWx1MVVNem4wV0pzWC1yLVRILUtaME9TN09lcXJ1cU13SmJobjVKNW9YWmlSZjhsZjdRNF8tSTFKaWZpVkFh?oc=5",
+   "outlet": "PlayStation LifeStyle",
+   "via": "Google News",
+   "published": "2026-12-22T20:55:22+00:00",
+   "seen": "2026-12-22T21:06:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "a modder added jason and lucia s son to gta 6 as a third character",
    "title": "A modder added Jason and Lucia's son to GTA 6 as a third character.",
