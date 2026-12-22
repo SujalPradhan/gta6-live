@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T13:39:06+00:00",
- "started": "2026-12-22T13:39:01+00:00",
+ "updated": "2026-12-22T13:44:20+00:00",
+ "started": "2026-12-22T13:44:17+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-22T13:39:02+00:00"
+   "checked": "2026-12-22T13:44:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-22T13:39:02+00:00"
+   "checked": "2026-12-22T13:44:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-22T13:39:03+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 40,
+   "checked": "2026-12-22T13:44:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T13:39:03+00:00"
+   "checked": "2026-12-22T13:44:19+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-22T13:39:03+00:00"
+   "checked": "2026-12-22T13:44:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T13:39:03+00:00"
+   "checked": "2026-12-22T13:44:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T13:39:04+00:00"
+   "checked": "2026-12-22T13:44:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-22T13:39:04+00:00"
+   "checked": "2026-12-22T13:44:20+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T13:39:04+00:00"
+   "checked": "2026-12-22T13:44:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T13:39:05+00:00"
+   "checked": "2026-12-22T13:44:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T13:39:05+00:00"
+   "checked": "2026-12-22T13:44:20+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T13:39:05+00:00"
+   "checked": "2026-12-22T13:44:20+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T13:39:05+00:00"
+   "checked": "2026-12-22T13:44:20+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T13:39:06+00:00"
+   "checked": "2026-12-22T13:44:20+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 has the perfect day for snow and it s not christmas",
+   "title": "GTA 6 Has the Perfect Day for Snow, and It's Not Christmas",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZkpIMmE2Nkp0MHU3YTlPSk9vSzNRTUdjbHZlMXo0cnNhUmh3ajZQXzZkYmNGeW5BejRaMHFMNEE0TkFKb09RV241UjNVVWp2YUxfbGhRZkhrZm8xMUpSOWxHUzJZNjFIWUJmVTRHY2NGU2ZtelJ3SUEyeFpWQVo1c0IwQ1hpWndhN2FyUHhGbEVRbFQ0?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-22T13:39:24+00:00",
+   "seen": "2026-12-22T13:44:18+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "an old geforce rtx 2060 6gb can handle grand theft auto vi at 1080p with ray tracing",
+   "title": "An old GeForce RTX 2060 6GB can handle Grand Theft Auto VI at 1080p with ray tracing.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMzRyTFl2X2JRclRGM1BKZWZFbFI4WGQ0Z094cnhMekd4eXBVOWE5bVBGZTFmMktHNWk1Mk16eWNQXzlsMklOeHBNN09adVh5cjNmQjdfVWU3NFo3T252N3dXdWVlenlsTEpYUjNKUFFEQlFoT1RhY0JTazFrekF5RTF4UEFSaWROdFVWSjlKMVF4LUc2SjdRbkh0RmlyZTJ0MnJDUnpfVG0wSnNLdnZOa3dFLW40bm5NamR4MGln?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-22T13:39:00+00:00",
+   "seen": "2026-12-22T13:44:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta vi draws millions from fortnite minecraft and battlefield 6 as player habits shift",
    "title": "GTA VI draws millions from Fortnite, Minecraft and Battlefield 6 as player habits shift",
@@ -162,6 +186,18 @@
    "seen": "2026-12-22T13:03:51+00:00",
    "summary": "",
    "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "alinea analytics gta 6 sold 1 5m copies last week more than marathon and gears of war e day since launch",
+   "title": "Alinea Analytics: GTA 6 Sold 1.5M Copies Last Week, More Than Marathon and Gears of War: E-Day Since Launch",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUFydjF6UmI1Yk5DUTJkUHluSGRZZW1LTVN5dGRsd3RfSnR5eXByVV96VTM1RHpyOVZudUNlVWY4Z0lUazNCbVBPMVRGQ0hyS3VUem1tMU1qXzh6bFNOSjBzVlhDaU54cURRczJqWjU4TmNsZzU0OWV1QlgzM3hac1EwVlg0ZmE3b3lYN3Byb19JRWRqSWowM2pIcw?oc=5",
+   "outlet": "EGW.News",
+   "via": "Google News",
+   "published": "2026-12-22T12:54:21+00:00",
+   "seen": "2026-12-22T13:44:18+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
