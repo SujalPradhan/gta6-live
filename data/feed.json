@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T19:16:10+00:00",
- "started": "2026-12-22T19:16:06+00:00",
+ "updated": "2026-12-22T19:21:06+00:00",
+ "started": "2026-12-22T19:21:03+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-22T19:16:07+00:00"
+   "checked": "2026-12-22T19:21:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 43,
-   "checked": "2026-12-22T19:16:07+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-22T19:21:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 47,
-   "checked": "2026-12-22T19:16:08+00:00"
+   "hits": 48,
+   "checked": "2026-12-22T19:21:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T19:16:08+00:00"
+   "checked": "2026-12-22T19:21:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-22T19:16:08+00:00"
+   "checked": "2026-12-22T19:21:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-22T19:16:08+00:00"
+   "checked": "2026-12-22T19:21:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-22T19:16:09+00:00"
+   "checked": "2026-12-22T19:21:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-22T19:16:09+00:00"
+   "checked": "2026-12-22T19:21:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T19:16:09+00:00"
+   "checked": "2026-12-22T19:21:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T19:16:09+00:00"
+   "checked": "2026-12-22T19:21:06+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-22T19:16:10+00:00"
+   "checked": "2026-12-22T19:21:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-22T19:16:10+00:00"
+   "checked": "2026-12-22T19:21:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-22T19:16:10+00:00"
+   "checked": "2026-12-22T19:21:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-22T19:16:10+00:00"
+   "checked": "2026-12-22T19:21:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 expansion rumors heat up as rockstar reveals plans for its massive map",
+   "title": "‘GTA 6’ Expansion Rumors Heat Up as Rockstar Reveals Plans for Its Massive Map",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYndHcUNuM0hQeTZOdXhpalZIdU1KTGVQT0p3bnJaUzB2eWdpMm9UZng1TFVId2N5bmpEVDVlZ2dZODhxZzR1LTRJcHkyQXNnYkN6amNZeEVRTTM0SWE0YzV3WkdoZkRTMFIxT3doUWFWamcyRk84QW1QQ0l0MG12Y3Q3RTlTZjUtU2ZscnRDckI?oc=5",
+   "outlet": "Complex",
+   "via": "Google News",
+   "published": "2026-12-22T19:10:00+00:00",
+   "seen": "2026-12-22T19:21:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 vc baby walkthrough and mattia choices",
    "title": "GTA 6: VC Baby Walkthrough and Mattia Choices",
@@ -148,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-22T18:50:11+00:00",
    "seen": "2026-12-22T19:11:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "follow a ghost cat in gta 6 to uncover this twisted pet cemetery easter egg",
+   "title": "Follow A Ghost Cat In GTA 6 To Uncover This Twisted Pet Cemetery Easter Egg",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0dHcFcybl9ZNW5RV041MVFFTEpnMllzbzdxNXdSSTRVSm85dnBZQVZaQWUyNjlFMGVfZ0J4LWlTNUFpRjNlUDVXUkZBZXFvRHQtVnVreWhxajFfZEwzTzhUdndDOU5UbVVKM1BNQkhDdkVoSDJaVElPTUZvTUtYWTJpN29xNEk2Yl9GeXpFcFE5elFvX25YanpTVGs?oc=5",
+   "outlet": "TheGamer",
+   "via": "Google News",
+   "published": "2026-12-22T18:49:24+00:00",
+   "seen": "2026-12-22T19:21:03+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -270,6 +294,18 @@
    "seen": "2026-12-22T18:15:47+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 post game mode returns players ahead of final mission",
+   "title": "GTA 6 post-game mode returns players ahead of final mission",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2xRY0N1cC1lb3VIT0VDNnRNMjFFYVVQaWZaeXlFcWFYSlE2R1QtZU9yRE54YmVhNXFYTUVfcGllMDN3bGtYWHhsdFFmX2UtQ21OZkxyZjlKLTN5emRSWUdpQzJPYmNjSFRGRlQ5V1c1R0ZZWXhMMll4bzJMcXBQcHF0a0FITms2dDU5TXlrUFlaTGMxT2lYbDJJQklFM0lXNUQ40gGfAUFVX3lxTE9KcGR1aGNWS0dsQVBIXy1WdlFtM0kzdFlsZXIxQWFONDl4VkdmSXl0SVFNT3FiQjJiOG03eWJJaW16aXNHdTNBbUVmaVMweFdFVUsyMTg0WUg0N285XzBLMlhERmNQbXBHRVdoRWxVUUtvSWpuaGIyNUVodkREZ0VHR3ZKWXhUbmtlR1dKMmZmT3FqUjZmX3hIX0JPdVdHRQ?oc=5",
+   "outlet": "The News International",
+   "via": "Google News",
+   "published": "2026-12-22T18:00:00+00:00",
+   "seen": "2026-12-22T19:21:03+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
