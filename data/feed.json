@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-23T10:21:21+00:00",
- "started": "2026-12-23T10:20:59+00:00",
+ "updated": "2026-12-23T10:26:07+00:00",
+ "started": "2026-12-23T10:26:04+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-23T10:21:05+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 96,
+   "checked": "2026-12-23T10:26:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-23T10:21:12+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 42,
+   "checked": "2026-12-23T10:26:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-23T10:21:19+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 45,
+   "checked": "2026-12-23T10:26:05+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T10:21:19+00:00"
+   "checked": "2026-12-23T10:26:05+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T10:21:19+00:00"
+   "checked": "2026-12-23T10:26:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-23T10:21:19+00:00"
+   "checked": "2026-12-23T10:26:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-23T10:21:20+00:00"
+   "checked": "2026-12-23T10:26:06+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-23T10:21:20+00:00"
+   "checked": "2026-12-23T10:26:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T10:21:20+00:00"
+   "checked": "2026-12-23T10:26:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T10:21:20+00:00"
+   "checked": "2026-12-23T10:26:06+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T10:21:20+00:00"
+   "checked": "2026-12-23T10:26:07+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T10:21:21+00:00"
+   "checked": "2026-12-23T10:26:07+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T10:21:21+00:00"
+   "checked": "2026-12-23T10:26:07+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-23T10:21:21+00:00"
+   "checked": "2026-12-23T10:26:07+00:00"
   }
  },
  "items": [
+  {
+   "id": "unofficial gta 6 pc port vodka returns with version 0 9 1 after take two s dmca takedown on github",
+   "title": "Unofficial GTA 6 PC port VODKA returns with version 0.9.1 after Take-Two's DMCA takedown on GitHub",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNd3A1ZHhyNnczazgwWVdRYTJneXBpRnVlM052NW9La1M4eG5xWGQtbXhqRWx4YXdQbl9iMWlUbEo3X2ptSURFZFRaYkQ5QWVOOVEwQl9PZnQ3N1BCdE5DSVROUkw0U2VONHVyU1ZjZDlGbmtLcTFEYUFJd0U3NGthQVlSRVJGMWhKZll2UGtMNG9BRzBuSHpjekl6eUxkSFZoSU80U1pfbTB0MkFoR2U0bkE4ekdrOFNKWEp1dGtmUThZVGQycF9pNXVoQy1VamRtdk5vZTFKank3QWRDcDVYckFpMWFTMHFWY2pSWDVsTmhzV1FVWVM2RzNUaE1MY0g4VTFCUjJqbndRUdIBjwJBVV95cUxNd3lvSjlhXzlVQW9hMXBvaHAyRFl5V3lMNkc0dWNzcXBfb2YtRzNxTGJPVEJYVzdXenBUOWlSUnQ5VU9oRjdobDZBcE1iN2tUMHVtd2NVNFhjdWJNRUVjZG1vSzJnSjRVMlZDSTgwOWd2SDlyQjFiZXpEb1B0eVdSYUJ2V0d1dlNfU1NGU1RTWER1eTN4b0Rod2lZRHlzQm1kVmJUWmxKa3QxS1BOUUxRbUZOOGFuS2p3a1cwcXRyaGlIcS1LN0hFSXFtTjF3dmF5aUNuNDF6NktjbndyanpoMG1tUEVHcTdWWi1ZdDRCMTZuWWg2eGVldVp1NHY3VUtPTnpMQUFHQmktelMtbU1J?oc=5",
+   "outlet": "The Times of India",
+   "via": "Google News",
+   "published": "2026-12-23T10:10:00+00:00",
+   "seen": "2026-12-23T10:26:04+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "gta 6 s boobie ike actor says fans threatened him over lucia",
    "title": "GTA 6's Boobie Ike Actor Says Fans Threatened Him Over Lucia",
@@ -2272,6 +2284,18 @@
    "via": "Google News",
    "published": "2026-12-22T13:47:10+00:00",
    "seen": "2026-12-22T13:54:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to get the senator mask in gta 6 rococo rich robbery event in ocean beach",
+   "title": "How to get the Senator Mask in GTA 6: Rococo Rich robbery event in Ocean Beach",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb1gxN0pucmZQYXV3VkttV29YX3lyZHJpVi1uYm9NS2J0OU1uM0J0X3dYNzF2LWtKNnVCVkV3U0tIdENjMWJGay1GeHZ4VW1FWGlURHVsN2VBMFAyUzY3X0FVbFJ3Q0hkc1BYaWl3a19sbWlBNHU3OXpXWVlKcG13S2VRd1Z4cDlQTHpEZnRmREc0X3A0WUt3VTh4bTVQX0NQeGp6S1VXUUdoeUc2cldZb2VNaXMtd0d5dDl6SkZrYm1KbWtrNmNncmlmcDZ0RjNZQjBuamgxa2NBZVHSAeABQVVfeXFMTzYtTU1fb01VdzdzM0V2UUpYdDVSZHprZXFWdzUtWXRVUDZCVGhrZ1d6Qmp0dmRGTUdUZUJXbHRDSFVQU24xUTdIZC00ME9PUjdHdjhrMzZITW1oNm4wdHRTWUYwOTJwbG9sZW1Oa1QxRHlZU05XV0MzMndpalBnNmJSeHdMNHJNbWROS1Q2U0RJZzh6ZGFRNncwenhDeGswWXB1YWZYWmFCeWRsRGh2UGR4THh0bzE1eXZtOTh6dXFlVW9MWG1CeHplcWdkRTR3ZERhUlowSGZjNGxFemVGdkg?oc=5",
+   "outlet": "Indiatimes",
+   "via": "Google News",
+   "published": "2026-12-22T13:47:10+00:00",
+   "seen": "2026-12-23T10:26:05+00:00",
    "summary": "",
    "topic": "News",
    "record": false
