@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-23T15:03:14+00:00",
- "started": "2026-12-23T15:02:46+00:00",
+ "updated": "2026-12-23T15:07:40+00:00",
+ "started": "2026-12-23T15:07:36+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-23T15:02:56+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 96,
+   "checked": "2026-12-23T15:07:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-23T15:03:04+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 38,
+   "checked": "2026-12-23T15:07:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-23T15:03:12+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 46,
+   "checked": "2026-12-23T15:07:38+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T15:03:13+00:00"
+   "checked": "2026-12-23T15:07:38+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T15:03:13+00:00"
+   "checked": "2026-12-23T15:07:38+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-23T15:03:13+00:00"
+   "checked": "2026-12-23T15:07:38+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-23T15:03:13+00:00"
+   "checked": "2026-12-23T15:07:39+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-23T15:03:13+00:00"
+   "checked": "2026-12-23T15:07:39+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T15:03:13+00:00"
+   "checked": "2026-12-23T15:07:39+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T15:03:14+00:00"
+   "checked": "2026-12-23T15:07:40+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T15:03:14+00:00"
+   "checked": "2026-12-23T15:07:40+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T15:03:14+00:00"
+   "checked": "2026-12-23T15:07:40+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T15:03:14+00:00"
+   "checked": "2026-12-23T15:07:40+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-23T15:03:14+00:00"
+   "checked": "2026-12-23T15:07:40+00:00"
   }
  },
  "items": [
+  {
+   "id": "can you drive the tesla in gta 6 what happens when you steal a coil raiden",
+   "title": "Can You Drive the Tesla in GTA 6 ? What Happens When You Steal a Coil Raiden",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ2wtbVhXU09LUVNoWHZWa3B0VGF6TldjbFlaWk81V19rb3Q3YnBFZm9hX0JZWi1leEw4Y19Bb1pWajZRZ29zblNodjRKTmRyMFVpRnB6NDBkUDYtUGc0STVURWU1bWNCUEkybHFsS1RyWWdSMHgxcE5yY203SkdzZjhLTXhMcmFzV1A4QUJaRWc2UTFFUk1GSmFaTXFKSnVXNjFjM1Zn?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-23T15:03:54+00:00",
+   "seen": "2026-12-23T15:07:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar games explains controversial grand theft auto vi endgame",
+   "title": "Rockstar Games explains controversial Grand Theft Auto VI endgame",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYTJ1azlObURSenpwVVRvbzJzcGgxQUhTSEJoMDFQSm9ITkdiRlNfN19JZUZUaHRXZ0MwUURLUTFXdzF3M25MdFNMQWdNRHoxWXFVZDBWTnBrX3JvMUtvSFNwQV9ZOTJBU1RQMVdrQTZpb2xQMUZGN21WNnJ4c21YQ2pUMkxadWVyX1oxdmpiT0hmOUJSRmdheEEyZmNMZG91MlhGemlIVllydFRqbnRwQw?oc=5",
+   "outlet": "Female First",
+   "via": "Google News",
+   "published": "2026-12-23T15:02:34+00:00",
+   "seen": "2026-12-23T15:07:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 strangers and freaks trophy guide all questlines and how to start them",
+   "title": "GTA 6: Strangers and Freaks Trophy Guide – All Questlines and How to Start Them",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVEY0SndSbTgwT1c4OGZ1Sk1UMFJJdnlfQ2poVGphZzhxbTZsd2tvcmZ5V1JKR3l3UGNEMFdSX3dmQjF6cjRnMkd3RF93bS1XT24wRDdhd01mRVFhZUVUaVJFbHV6MHVUa056eUJZX0ttT2s2dUJsN08zMW5KdE55bzNSZ0Vjb3c1ZTNubXJqOFB4dU5TWDhvSTY2ZVFpX01uamVEX2RB?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-23T15:00:00+00:00",
+   "seen": "2026-12-23T15:07:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 actor says they ve been sent death threats over their character",
    "title": "GTA 6 Actor Says They've Been Sent Death Threats Over Their Character",
@@ -451,6 +487,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "travis scott s gta 6 video teaser tops 1 5 million likes as fans call it real life gta",
+   "title": "Travis Scott's GTA 6 video teaser tops 1.5 million likes as fans call it 'real life' GTA",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQzNadnU2cWFEbEowNWRndGRiY2ZYMXFkSHJwR3ZYQUZZZ3NXSHBjdlNzZVBaa2Y1WTlZU1hTaDZRUXRRVm1OZEx5RHpFYU1mc2dZR0xqVDRHeGxwdUVKS20yT2xKVE9qQTdpalc5RmxuUDJoOTZRVm9PemtlTU81UmQ1RjlXYzVyQTRpYTkzdGVtNGVxZzBncFBSWU9ZbzFwN21MWFlRMnpqNGNCUURaSXN6R2pFd3FkTGxpOWJkcGctN3ZGVXU4Z0tCemJUUHJaQk5SaFpDdG1yenh0RVBPRzZB?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2026-12-23T11:39:00+00:00",
+   "seen": "2026-12-23T15:07:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
   },
   {
    "id": "fortnite player trends xbox dip around gta vi s launch and december rebound",
