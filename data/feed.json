@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T23:15:30+00:00",
- "started": "2026-12-23T23:15:26+00:00",
+ "updated": "2026-12-23T23:20:40+00:00",
+ "started": "2026-12-23T23:20:38+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-23T23:15:27+00:00"
+   "checked": "2026-12-23T23:20:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-12-23T23:15:27+00:00"
+   "checked": "2026-12-23T23:20:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-12-23T23:15:28+00:00"
+   "hits": 38,
+   "checked": "2026-12-23T23:20:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T23:15:28+00:00"
+   "checked": "2026-12-23T23:20:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
-   "ok": true,
-   "error": "",
-   "hits": 2,
-   "checked": "2026-12-23T23:15:28+00:00"
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
+   "hits": 0,
+   "checked": "2026-12-23T23:20:39+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-23T23:15:28+00:00"
+   "checked": "2026-12-23T23:20:39+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-23T23:15:29+00:00"
+   "checked": "2026-12-23T23:20:40+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-23T23:15:29+00:00"
+   "checked": "2026-12-23T23:20:40+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T23:15:29+00:00"
+   "checked": "2026-12-23T23:20:40+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T23:15:30+00:00"
+   "checked": "2026-12-23T23:20:40+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T23:15:30+00:00"
+   "checked": "2026-12-23T23:20:40+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T23:15:30+00:00"
+   "checked": "2026-12-23T23:20:40+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T23:15:30+00:00"
+   "checked": "2026-12-23T23:20:40+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-23T23:15:30+00:00"
+   "checked": "2026-12-23T23:20:40+00:00"
   }
  },
  "items": [
+  {
+   "id": "sixm gta 6 multiplayer mod to release before gta online with fivem like role playing",
+   "title": "SixM GTA 6 multiplayer mod to release before GTA Online, with FiveM-like role-playing",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWS1CMEFqZl9XUGtCaGwyYU9QMUpuQnBkeVJTNW84U1VBSWFLejVLdUNXUTBpZkNWMTF4S09lTktSTGZfcnZOLXNJLWhaeE5yeGRCUVB6Ql9YMUtzRFcwYlFydXFadXZPSHE0NmZEc1FRT0RrcjIzQ1VDVFI5SDZlZzRUSlZSdWtKNmsxb2lFVWJFVVBtSVJKaThrbmtnT0dDUVZYRWcwdzFYRWhkbjQ5MWtBekhpajBnZkp1Y3FrTktERFJUaFhPVQ?oc=5",
+   "outlet": "Notebookcheck",
+   "via": "Google News",
+   "published": "2026-12-23T23:17:00+00:00",
+   "seen": "2026-12-23T23:20:38+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "about 90 of gta 6 ps5 players tracked by psnprofiles haven t earned the final story trophy",
+   "title": "About 90% of GTA 6 PS5 players tracked by PSNProfiles haven't earned the final story trophy",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOHozbm0xc0k3TnBSdU5MWmVyRVprc2FHYmhVd050RnhqdHBkNG44YWNpeUtsNzhFa3JjSGo1NUZvTWgwRGtGaHFJOVNDZVpZckxFMkxVRTIzUmNfUWg1dkY2NWZDeXdZQ3ZnSjl6eWpHUnZHMm9ZN1d5YWhXcHlKdms5QzBVMnBEQ00xNjdaV3F5bl80Q3J0MUUzd0p2N2hDWXQtdlNlRXdvaFNNVm9uZWZOT2otOXNzckZqRVlZXzRPOFNDUUN5OVdLVk5JNlN0U1JCY1JOUk5tVHJ4WVFR?oc=5",
+   "outlet": "TweakTown",
+   "via": "Google News",
+   "published": "2026-12-23T23:15:08+00:00",
+   "seen": "2026-12-23T23:20:38+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
   {
    "id": "gta 6 all knife flight locations tips plane spawns",
    "title": "GTA 6 - All Knife Flight Locations, Tips & Plane Spawns",
