@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T12:01:34+00:00",
- "started": "2026-12-23T12:01:30+00:00",
+ "updated": "2026-12-23T12:06:35+00:00",
+ "started": "2026-12-23T12:06:31+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 96,
-   "checked": "2026-12-23T12:01:31+00:00"
+   "hits": 97,
+   "checked": "2026-12-23T12:06:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-23T12:01:31+00:00"
+   "hits": 40,
+   "checked": "2026-12-23T12:06:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-23T12:01:32+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-23T12:06:33+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T12:01:32+00:00"
+   "checked": "2026-12-23T12:06:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T12:01:32+00:00"
+   "checked": "2026-12-23T12:06:33+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-23T12:01:32+00:00"
+   "checked": "2026-12-23T12:06:33+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 8,
-   "checked": "2026-12-23T12:01:33+00:00"
+   "hits": 7,
+   "checked": "2026-12-23T12:06:34+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-23T12:01:33+00:00"
+   "checked": "2026-12-23T12:06:34+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T12:01:33+00:00"
+   "checked": "2026-12-23T12:06:34+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T12:01:33+00:00"
+   "checked": "2026-12-23T12:06:35+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T12:01:34+00:00"
+   "checked": "2026-12-23T12:06:35+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T12:01:34+00:00"
+   "checked": "2026-12-23T12:06:35+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T12:01:34+00:00"
+   "checked": "2026-12-23T12:06:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-23T12:01:34+00:00"
+   "checked": "2026-12-23T12:06:35+00:00"
   }
  },
  "items": [
+  {
+   "id": "ex rockstar dev says ai makes grand theft auto vi the last 90 human engineered game as a gta lite nears in 18 months",
+   "title": "Ex-Rockstar Dev Says AI Makes Grand Theft Auto VI the Last “90% Human-Engineered” Game, as a “GTA-Lite” Nears in 18 Months",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOak9LaFNhZ1o4VUtXYW1fRHlIUzdmbl9yU09RR2tEZGxJcUxiUlY4SjdqTVpKQ1JuMnpZNGVjU09BNTNuNndXZVpIUVE1OTNwNUhaSnBZLWFDMWs4RVVLY1l2WmR0bXFRSnY0Mm1TRzRqWjFGdmgwd0xNNTlpNkVuckhDSHp5R2xWb1R4Z3ZNVnTSAZYBQVVfeXFMUFdicWd1OW5KSHNBdHMtb2VVMWlnMGFldDZqV2ZTNjhQUGI5LVRpYWdJdF81bnQzTEFnSWVIY01HZmRBSnlxTTA5cEVyNHhYanFEVm5GMUlTZ1pKVDk1X0xiVE9VVHdMN1QwOGlVWnFIWXlDeDRWZl9nRVl6TFNJNDhGY2ZGajVYaG5ST1Ziang5MFZydHJn?oc=5",
+   "outlet": "Wccftech",
+   "via": "Google News",
+   "published": "2026-12-23T11:48:34+00:00",
+   "seen": "2026-12-23T12:06:32+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 travis scott poses as jason in music video gets mocked by fans",
    "title": "GTA 6: Travis Scott poses as Jason in music video, gets mocked by fans",
@@ -112,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-23T11:43:00+00:00",
    "seen": "2026-12-23T11:51:27+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "fortnite player trends xbox dip around gta vi s launch and december rebound",
+   "title": "Fortnite Player Trends: Xbox Dip Around GTA VI’s Launch and December Rebound",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkloTVFOQUpQMDhGX3ZCdU5INmUxdmdHR3RfWWlkU0I3VDdKQk9Wb3ZCeTNfT0ZWWExPTzQwN3VleDNnMEhqaEdVMWppQ2t6cWJtcUFXSlN0elZRZnhtVDdTUndOWWZTYWcxVlhBY1hBcHNWQ0FuSFEwQ2dwUjNmei13Z0VwU0pLb1ZLdmZZVDFXeE9kWVhLdWZ6X3R2TGRZc29pa0c0aFFTeHZZYmlxSjFn?oc=5",
+   "outlet": "Windows Forum",
+   "via": "Google News",
+   "published": "2026-12-23T11:37:54+00:00",
+   "seen": "2026-12-23T12:06:32+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -148,6 +172,18 @@
    "via": "Google News",
    "published": "2026-12-23T11:30:48+00:00",
    "seen": "2026-12-23T11:36:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar is already working on red dead redemption 3 says ex studio developer",
+   "title": "Rockstar Is Already Working on Red Dead Redemption 3, Says Ex-Studio Developer",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHBMdTlNc29qbVJwNTNZLUwzdmlYVDRkYnE5VDRwTk9DX0hrUkwtVTg2cU40cVRVdjZUZWpISTl4ZERSZUdQMFhSYnYwOWZ6NkRCM3BFenpqSFRNbkpWbmhXS0oxWWdVR0JXc3ZoYWlGQ2VPWVRteWxUbVhYQmxZOGYxR0p1ekhibGdvX05nbW9ZbEtkRTVhbU9ISQ?oc=5",
+   "outlet": "EGW.News",
+   "via": "Google News",
+   "published": "2026-12-23T11:24:34+00:00",
+   "seen": "2026-12-23T12:06:33+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -357,6 +393,18 @@
    "record": false
   },
   {
+   "id": "gta 6 all 16 randy s wish list cars locations quick delivery method no police",
+   "title": "GTA 6: ALL 16 RANDY'S WISH LIST CARS – Locations & Quick Delivery Method (NO POLICE)",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9QRGJQVlhoUUpwTkRoRVpNckd2WEtMUFQ3NzJ3RG9DVklhTzlKVEJVaDVheDZwQ2dhWXpnSHRKS2hqdw?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-12-23T09:00:39+00:00",
+   "seen": "2026-12-23T12:06:32+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
+  {
    "id": "gta vi pc vodka port shut down a new version launched hours later",
    "title": "GTA VI PC Vodka Port Shut Down – A New Version Launched Hours Later",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0dSUlZqdFFxdmZpWDc2NjhGOVQ5dk9PZzlYbjFYTDVUcHN2d2tsNUFLa2xBQ3FiTW9aNG94a29iNVpULU5xVjU2Skg0UHFDZnVUVTZkRFBZcVpZS1RZZEVfcmNBaGV6c2Q0V085ZXhwY2VGVldsTWRQMnhZaVB1bmtWMU1LeTVkSnVSM2VQT0hoamFf?oc=5",
@@ -462,6 +510,18 @@
    "seen": "2026-12-23T06:49:48+00:00",
    "summary": "",
    "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "gta 6 wins digital foundry s 2026 graphics award despite 30 fps trade off",
+   "title": "GTA 6 Wins Digital Foundry’s 2026 Graphics Award Despite 30 FPS Trade-Off",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGpGeUwwYzFMcHNfSThCWldLWmJVQmtacWpwcEZPYndZbmptQ3Z5VktDY3hheHlhdy1BWGtaMEh5MUVFeGxIb2RQeGQ4SEZUQ1p0Z0tSTzhZNDFVcmdXRVJEci1pZ1pGaGpZd1hnblZaVXo1TmtpaWE5dm1OdEY5SUtTdUp2Xzc4VkJoRnZ4aF9PS2J0SVVHNjdmOVVXQVduQm9WYVZrTmcxUU1jVmkw?oc=5",
+   "outlet": "Windows Forum",
+   "via": "Google News",
+   "published": "2026-12-23T06:38:00+00:00",
+   "seen": "2026-12-23T12:06:32+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
