@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-23T14:02:23+00:00",
- "started": "2026-12-23T14:02:19+00:00",
+ "updated": "2026-12-23T14:07:25+00:00",
+ "started": "2026-12-23T14:07:20+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-23T14:02:19+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-23T14:07:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2026-12-23T14:02:20+00:00"
+   "checked": "2026-12-23T14:07:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 44,
-   "checked": "2026-12-23T14:02:20+00:00"
+   "hits": 46,
+   "checked": "2026-12-23T14:07:22+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T14:02:21+00:00"
+   "checked": "2026-12-23T14:07:22+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T14:02:21+00:00"
+   "checked": "2026-12-23T14:07:22+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-23T14:02:21+00:00"
+   "checked": "2026-12-23T14:07:23+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-23T14:02:21+00:00"
+   "checked": "2026-12-23T14:07:23+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-23T14:02:22+00:00"
+   "checked": "2026-12-23T14:07:23+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T14:02:22+00:00"
+   "checked": "2026-12-23T14:07:23+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T14:02:22+00:00"
+   "checked": "2026-12-23T14:07:24+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T14:02:23+00:00"
+   "checked": "2026-12-23T14:07:25+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T14:02:23+00:00"
+   "checked": "2026-12-23T14:07:25+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T14:02:23+00:00"
+   "checked": "2026-12-23T14:07:25+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-23T14:02:23+00:00"
+   "checked": "2026-12-23T14:07:25+00:00"
   }
  },
  "items": [
+  {
+   "id": "cara delevingne says she packs her ps5 for work trips to keep playing gta 6",
+   "title": "Cara Delevingne Says She Packs Her PS5 for Work Trips to Keep Playing GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLW44OHN2aHBlam5teU9pdlZDbUw1RklSX1RDRlJyLXRsclBGSWZUUzYwMTV3WkZZN1pseTN6RTRMRWs0NHJMMEpqYjl4MWJrcWNFWEhZT21EUHJSel81bWJzaWpmYy1tMm5OVUJWaVR6cjdqSTRNQWVGRHAxc2V2YUJ1cHBHZjRLeXkxQldsX19tclB0?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-23T14:02:26+00:00",
+   "seen": "2026-12-23T14:07:21+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gamers send actor death threats over gta vi role",
+   "title": "Gamers Send Actor Death Threats Over GTA VI Role",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZk9DNnQ3alIzajN3UDRMLVhieGFUbmNqSzNSazA0aldjek0yWjd1T2U5alBGeUN3TmhUam0ybklEd1hJcC12QU54TkZmdmc4M0ZsNWd5bGhJVzZFenJ3RDlzUEkta2RNajFHRnRBQkZmTThyNmVjeWZZanlldGc5R3VJdw?oc=5",
+   "outlet": "psxextreme.com",
+   "via": "Google News",
+   "published": "2026-12-23T14:00:00+00:00",
+   "seen": "2026-12-23T14:07:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 player finds items many don t know they can get",
+   "title": "GTA 6 Player Finds Items Many Don't Know They Can Get",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMFMtNkQ1c2o4VTlLSEdTdV8xNGlUREVEVGhnb2ljMlZUOS12RVFLTktDc1BmMWN0SzA3Rk5OcGxaR2p5SmFoOTcwQnhZUEg0ZHlxZlpiMUJzR2FUaFdjR1NzZDBRdENTSnlqUGo3WmlEWXc5ZUlkTWdQZTMtZTdXZUNwUWxtbENzRkx2eml1TQ?oc=5",
+   "outlet": "OpenCritic",
+   "via": "Google News",
+   "published": "2026-12-23T13:59:34+00:00",
+   "seen": "2026-12-23T14:07:21+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
   {
    "id": "gta 6 online datamine 4 claims 0 rockstar quotes",
    "title": "GTA 6 Online Datamine: 4 Claims, 0 Rockstar Quotes",
@@ -115,6 +151,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "quick review gta vi was everything we hoped it would be",
+   "title": "Quick review: GTA VI was everything we hoped it would be",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIWmxoUXZsRWVGdFNFVzZQUl9FQzJqaXdxN205TjlPYV9fc2swamtZXzBzX0pISDRKT0ZNcUpESVV1MXFQcGlmWmN0aTZYMzZoMEt2dERHSGp2dw?oc=5",
+   "outlet": "MakeUseOf",
+   "via": "Google News",
+   "published": "2026-12-23T13:57:11+00:00",
+   "seen": "2026-12-23T14:07:21+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
   },
   {
    "id": "how many endings does gta 6 have",
