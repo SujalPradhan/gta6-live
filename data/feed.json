@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T17:03:15+00:00",
- "started": "2026-12-23T17:03:12+00:00",
+ "updated": "2026-12-23T17:08:21+00:00",
+ "started": "2026-12-23T17:08:17+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,138 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 96,
-   "checked": "2026-12-23T17:03:13+00:00"
+   "hits": 97,
+   "checked": "2026-12-23T17:08:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-23T17:03:13+00:00"
+   "hits": 37,
+   "checked": "2026-12-23T17:08:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-23T17:03:14+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 39,
+   "checked": "2026-12-23T17:08:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T17:03:14+00:00"
+   "checked": "2026-12-23T17:08:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T17:03:14+00:00"
+   "checked": "2026-12-23T17:08:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-23T17:03:14+00:00"
+   "checked": "2026-12-23T17:08:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 5,
-   "checked": "2026-12-23T17:03:14+00:00"
+   "hits": 6,
+   "checked": "2026-12-23T17:08:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-23T17:03:14+00:00"
+   "checked": "2026-12-23T17:08:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T17:03:14+00:00"
+   "checked": "2026-12-23T17:08:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T17:03:14+00:00"
+   "checked": "2026-12-23T17:08:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T17:03:15+00:00"
+   "checked": "2026-12-23T17:08:21+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T17:03:15+00:00"
+   "checked": "2026-12-23T17:08:21+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T17:03:15+00:00"
+   "checked": "2026-12-23T17:08:21+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-23T17:03:15+00:00"
+   "checked": "2026-12-23T17:08:21+00:00"
   }
  },
  "items": [
+  {
+   "id": "the most impressive part of gta 6 according to other game developers this will probably be the last game of its kind",
+   "title": "The most impressive part of GTA 6, according to other game developers: \"This will probably be the last game of its kind\"",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdmJzSlphZG5DenRUSkNlX1o2QU9KWWxGVlcyX0s4ZTIza2M1MWZyRk9RX3pkSGVMMXZaaHdSR20xZUJBVjhnOVNOYXlqM3phSTliMVdjcGFzTEsyZFlMa0dYOEFQYVVnemRtcm4zd3l3MWd1aTBSdDMtbmhMZW1ManpfRVdKQ0FNc1lKX1lVSmk4d081MHdHUnBiVEFud2hQeFRKZkxHYUg3Nzl1Y3QwR3pibTA1SFlkLTdpeElmVUVzc3ZqbmNoOVNreVN1akNDYWVGS1lEV0JqX2NYemdaTnNrYXliT1RwRU5DenV2NXZPbURCYUR0eVdGaw?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-23T17:00:00+00:00",
+   "seen": "2026-12-23T17:08:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the most impressive part of gta 6 according to other game developers",
+   "title": "The most impressive part of GTA 6, according to other game developers",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/the-most-impressive-part-of-gta-6-according-to-other-game-developers-this-will-probably-be-the-last-game-of-its-kind/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-23T17:00:00+00:00",
+   "seen": "2026-12-23T17:08:19+00:00",
+   "summary": "What game devs think of Grand Theft Auto 6",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 ride or die gameplay walkthrough 4k",
+   "title": "GTA 6: Ride Or Die | Gameplay Walkthrough (4K)",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS0NxNGtQa0JWb2VlblZOQ0dwVER4YWc3S29abU93THFtb1F1cFJhSjNQczBYQlJFaXFDUlFDUVAwWWdTYWZxdnJRTndEVElGemRqUk1HalpUdXBhQ1JTc0lGQ05oY2JaQVlTeUhyQVE2R0ZtVnd6cGhIU1o3QXR5dFBvM0JMbktEZ2ExeW5aRlQ?oc=5",
+   "outlet": "IGN India",
+   "via": "Google News",
+   "published": "2026-12-23T16:49:27+00:00",
+   "seen": "2026-12-23T17:08:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 security expert gameplay walkthrough 4k",
    "title": "GTA 6: Security Expert Gameplay Walkthrough (4K)",
@@ -124,6 +160,18 @@
    "via": "Google News",
    "published": "2026-12-23T16:47:31+00:00",
    "seen": "2026-12-23T16:58:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 credit check gameplay walkthrough 4k",
+   "title": "GTA 6: Credit Check | Gameplay Walkthrough (4K)",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGU3RmJzY1lWNlAyQ0N3cmJybGJpckEwMHo4UWlOMHJnN0lMV2tCQUJPckN5TGFfMzFaN2VvTW1ZNlM5ejlERVZndXhoQV9udndYNkVBWlV6Z1BGV0Z1blVmLU1BaGw2Umo4cVFrenhpU25GMEVMWnBUc051ampibWpfS0RRM1BNMDlOdGhVbHlGdw?oc=5",
+   "outlet": "IGN India",
+   "via": "Google News",
+   "published": "2026-12-23T16:46:34+00:00",
+   "seen": "2026-12-23T17:08:17+00:00",
    "summary": "",
    "topic": "News",
    "record": false
