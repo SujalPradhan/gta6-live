@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-23T00:33:18+00:00",
- "started": "2026-12-23T00:33:15+00:00",
+ "updated": "2026-12-23T00:38:08+00:00",
+ "started": "2026-12-23T00:38:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-23T00:33:15+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-23T00:38:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-23T00:33:16+00:00"
+   "checked": "2026-12-23T00:38:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-23T00:33:16+00:00"
+   "checked": "2026-12-23T00:38:06+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-23T00:33:16+00:00"
+   "checked": "2026-12-23T00:38:07+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T00:33:17+00:00"
+   "checked": "2026-12-23T00:38:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-23T00:33:17+00:00"
+   "checked": "2026-12-23T00:38:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-23T00:33:17+00:00"
+   "checked": "2026-12-23T00:38:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-23T00:33:17+00:00"
+   "checked": "2026-12-23T00:38:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T00:33:17+00:00"
+   "checked": "2026-12-23T00:38:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T00:33:18+00:00"
+   "checked": "2026-12-23T00:38:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T00:33:18+00:00"
+   "checked": "2026-12-23T00:38:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T00:33:18+00:00"
+   "checked": "2026-12-23T00:38:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T00:33:18+00:00"
+   "checked": "2026-12-23T00:38:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-23T00:33:18+00:00"
+   "checked": "2026-12-23T00:38:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "an insider has revealed rockstar games new plans for gta vi support and the release of a pc version in 2027",
+   "title": "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjN3MlZ1Mkx6R3VoRWlCb0Zma2c1N2RHYnRiTkFVc3l1eHFMN0JhUUpDQWh2WkFobkVfUlVMY2c4OW15NHVNQUpJd3RvQUNOREt4bUNTd3VhOGlaelpQMVRMV2paZ3U5QUZrZHBBUWRpWld2UlIwWU1MT3ljcEF1TEQ4NWZkZk83ejh3bS1tdkN2c0NwYXpvQl9hWngwMlE0MkN5ZW1KWWFIX2owUkhnWUJvREZhcy15U3FuZERtbGs0eGJLYzVJemlwZ25kb0U?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-23T00:34:52+00:00",
+   "seen": "2026-12-23T00:38:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi actor massi pregoni talks playing mattia",
+   "title": "‘GTA VI’ actor Massi Pregoni talks playing Mattia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQakhwa1VGM3BuT1ZlVWJ5bGQ2TnZIeUlCWDBlZldJWVBoS09sdXVHaVBOeHAzcjMyVnpEd1I0NmdXZlZMU2Q4Z0pXbXhUWVBXVG9IQXVTTDhHd2M4REREX1BnX1ViV2FjWFEyM2o2WVVZdnVIbzVBR0kzYmhabDhzcVk1elprempYcTU0ZmZfOWdqdENjNFFtUzJOclQzdS1QR2xCeU9wS28?oc=5",
+   "outlet": "AP News",
+   "via": "Google News",
+   "published": "2026-12-23T00:28:00+00:00",
+   "seen": "2026-12-23T00:38:06+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "the 6 things we want most from gta 6 online",
    "title": "The 6 things we want most from GTA 6 Online",
@@ -2613,6 +2637,18 @@
    "record": false
   },
   {
+   "id": "how to install homestead mod in gta 6 pc and buy a house and property",
+   "title": "How to Install Homestead MOD in GTA 6 PC and Buy a House and Property",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53ZTloNUJFWk92TzQ1cjluY29DLTVBNzNNZjFPZTdDcERIRnFkUzJwSTVWY1RobHVDNGVRSDY0cEJrem9zT1RzVS1BWGtvcVNxb0JXVmxfVUdjQUJpbGc2R2g0elE4SHJhdzlkVlhwYkFvaEU?oc=5",
+   "outlet": "GETDroidTips",
+   "via": "Google News",
+   "published": "2026-12-22T07:47:34+00:00",
+   "seen": "2026-12-23T00:38:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
    "id": "gta 6 exploit lets players max out jason and lucia s relationship in minutes here s how",
    "title": "'GTA 6' Exploit Lets Players Max Out Jason and Lucia's Relationship in Minutes—Here's How",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWFNejhTRFRwQWZtQVhqT3pqWThiSG43d0xjQUlUWmJ2VU9kSXdCcDNEWXY4NHEzTDI5V0dJUzZKQ2pvZ1RoUmtydW9PazlqN1dSZGYtTktmb2d1aDBNMFQxQzF4bDNwZngzRjFLdEN0c0VLWE9FY1h6aFZzMmpuTGVRMUpoVExtZ0tNQ0lNeWJ3eDVfaWc4X01iUGp2QUlXUDBxTHF1NDZTMWlx?oc=5",
@@ -2728,6 +2764,18 @@
    "via": "Google News",
    "published": "2026-12-22T06:32:05+00:00",
    "seen": "2026-12-22T06:36:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "iran bans gta6",
+   "title": "Iran bans GTA6",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FUUNkN2x0c201bVZsbGdOa0hsV2dNanhBTTAxdW5QTDgxYzNGUUxBbk5vOXg2Wm52UVoycmlIenJmdHpPYkVIbEhVcWxVanFHNkFIV0Fn?oc=5",
+   "outlet": "Electronics Weekly",
+   "via": "Google News",
+   "published": "2026-12-22T06:27:22+00:00",
+   "seen": "2026-12-23T00:38:06+00:00",
    "summary": "",
    "topic": "News",
    "record": false
