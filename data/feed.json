@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T19:34:13+00:00",
- "started": "2026-12-23T19:34:09+00:00",
+ "updated": "2026-12-23T19:39:15+00:00",
+ "started": "2026-12-23T19:39:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2026-12-23T19:34:10+00:00"
+   "checked": "2026-12-23T19:39:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-12-23T19:34:10+00:00"
+   "hits": 35,
+   "checked": "2026-12-23T19:39:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-23T19:34:11+00:00"
+   "hits": 36,
+   "checked": "2026-12-23T19:39:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T19:34:11+00:00"
+   "checked": "2026-12-23T19:39:12+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T19:34:11+00:00"
+   "checked": "2026-12-23T19:39:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-23T19:34:11+00:00"
+   "checked": "2026-12-23T19:39:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-23T19:34:12+00:00"
+   "checked": "2026-12-23T19:39:13+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-23T19:34:12+00:00"
+   "checked": "2026-12-23T19:39:14+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T19:34:12+00:00"
+   "checked": "2026-12-23T19:39:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T19:34:13+00:00"
+   "checked": "2026-12-23T19:39:14+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T19:34:13+00:00"
+   "checked": "2026-12-23T19:39:15+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T19:34:13+00:00"
+   "checked": "2026-12-23T19:39:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T19:34:13+00:00"
+   "checked": "2026-12-23T19:39:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-23T19:34:13+00:00"
+   "checked": "2026-12-23T19:39:15+00:00"
   }
  },
  "items": [
+  {
+   "id": "a gamer showed grand theft auto vi with dlss 5 neural rendering and vfg frame generation on pc",
+   "title": "A gamer showed Grand Theft Auto VI with DLSS 5 neural rendering and VFG frame generation on PC.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2I3bi1rQzdEaC1fdnVCSVhmLTg3T1lPSnRmekp3d0tOV3BjVzZTWW1YLW1nUjd0c0l4TTJRckdpdmtkZkM5VjFHVmxrdHlIREI3WnBsOHVtY3NwRV9uRUxsZWNKb1B6RU0wYzhHbEJnZzFVa0FFYjh1TlFURkwtb2dKWWl5NW1DdXNCcll2c29VNll1emcxMUlQbTJVeHFwWjlCVEpfZnpBTm11ck5LQ1Zmd2xlR3hfajRWNzh5UzVManJCdHo0Sg?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-23T19:33:38+00:00",
+   "seen": "2026-12-23T19:39:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 s manni perez stars in travis scott s grand theft auto inspired music video from the game",
    "title": "GTA 6's Manni Perez Stars in Travis Scott's Grand Theft Auto-Inspired Music Video From the Game",
@@ -640,6 +652,18 @@
    "via": "Google News",
    "published": "2026-12-23T16:36:11+00:00",
    "seen": "2026-12-23T16:43:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to get bulletproof cars in gta 6 and stay protected from gunfire",
+   "title": "How to get bulletproof cars in GTA 6 and stay protected from gunfire",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHdzVOckF4d1NKUEQ0eVdoSXk2NXZLWl9RVTJDMGN0Q3QzQUdxa3oyZUZraVpBRkxycVVEa1R6a1NZZEYtSk4tWlNHMzZjeUJEWDluNXdQOFY0aklXRXdsNGhNbS1yOFJKRTF3TXQxakJnR3h0Vm1LQWxZbmdvQQ?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-23T16:24:07+00:00",
+   "seen": "2026-12-23T19:39:11+00:00",
    "summary": "",
    "topic": "News",
    "record": false
