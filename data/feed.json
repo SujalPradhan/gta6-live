@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T16:23:02+00:00",
- "started": "2026-12-23T16:22:59+00:00",
+ "updated": "2026-12-23T16:28:08+00:00",
+ "started": "2026-12-23T16:28:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2026-12-23T16:23:00+00:00"
+   "checked": "2026-12-23T16:28:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 35,
-   "checked": "2026-12-23T16:23:00+00:00"
+   "hits": 36,
+   "checked": "2026-12-23T16:28:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-23T16:23:00+00:00"
+   "checked": "2026-12-23T16:28:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T16:23:00+00:00"
+   "checked": "2026-12-23T16:28:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T16:23:01+00:00"
+   "checked": "2026-12-23T16:28:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-23T16:23:01+00:00"
+   "checked": "2026-12-23T16:28:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-23T16:23:01+00:00"
+   "checked": "2026-12-23T16:28:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 3,
-   "checked": "2026-12-23T16:23:01+00:00"
+   "hits": 4,
+   "checked": "2026-12-23T16:28:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T16:23:01+00:00"
+   "checked": "2026-12-23T16:28:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T16:23:01+00:00"
+   "checked": "2026-12-23T16:28:07+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T16:23:02+00:00"
+   "checked": "2026-12-23T16:28:07+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T16:23:02+00:00"
+   "checked": "2026-12-23T16:28:07+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T16:23:02+00:00"
+   "checked": "2026-12-23T16:28:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-23T16:23:02+00:00"
+   "checked": "2026-12-23T16:28:08+00:00"
   }
  },
  "items": [
@@ -112,6 +112,18 @@
    "via": "Google News",
    "published": "2026-12-23T16:20:43+00:00",
    "seen": "2026-12-23T16:23:00+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 20 rare cars you can steal including a hidden supercar with a fully upgraded engine",
+   "title": "GTA 6: 20 rare cars you can steal, including a hidden supercar with a fully upgraded engine",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzNNVVRwTl94cHlrdmFPbkNHRmpXcTk0YnZSWktLb3pjMUpkVkhvOW40UW9DTnM4WHlBS3IyQVBXWFF3MEs4SDVhTlgwSXNRdFFYbmVBTTNzenA4c05sdGR0VXJwaEdGLUNBVVdqeEY3bEVuWXRwazJPcEl3RmpxNTNMQlJTbWFpeTBGN3RDZW53VDhjLXc?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-23T16:20:19+00:00",
+   "seen": "2026-12-23T16:28:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -174,6 +186,18 @@
    "seen": "2026-12-23T16:07:54+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gun wielding gamer arrested for stealing man s xbox and air jordans while playing gta 6",
+   "title": "Gun-wielding gamer arrested for stealing man’s Xbox and Air Jordans while playing GTA 6",
+   "link": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-23T15:53:58+00:00",
+   "seen": "2026-12-23T16:28:06+00:00",
+   "summary": "A Pennsylvania gamer has been arrested for allegedly pulling a gun on the man he was playing GTA 6 with and making off with his Xbox.",
+   "topic": "Players",
    "record": false
   },
   {
