@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T10:00:55+00:00",
- "started": "2026-12-23T10:00:51+00:00",
+ "updated": "2026-12-23T10:06:00+00:00",
+ "started": "2026-12-23T10:05:56+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2026-12-23T10:00:52+00:00"
+   "checked": "2026-12-23T10:05:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 43,
-   "checked": "2026-12-23T10:00:52+00:00"
+   "hits": 42,
+   "checked": "2026-12-23T10:05:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 46,
-   "checked": "2026-12-23T10:00:53+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-23T10:05:57+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T10:00:53+00:00"
+   "checked": "2026-12-23T10:05:57+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-23T10:00:53+00:00"
+   "checked": "2026-12-23T10:05:58+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-23T10:00:54+00:00"
+   "checked": "2026-12-23T10:05:58+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-23T10:00:54+00:00"
+   "checked": "2026-12-23T10:05:58+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-23T10:00:54+00:00"
+   "checked": "2026-12-23T10:05:58+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T10:00:54+00:00"
+   "checked": "2026-12-23T10:05:58+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T10:00:54+00:00"
+   "checked": "2026-12-23T10:05:59+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-23T10:00:55+00:00"
+   "checked": "2026-12-23T10:05:59+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-23T10:00:55+00:00"
+   "checked": "2026-12-23T10:06:00+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-23T10:00:55+00:00"
+   "checked": "2026-12-23T10:06:00+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-23T10:00:55+00:00"
+   "checked": "2026-12-23T10:06:00+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 s boobie ike actor says fans threatened him over lucia",
+   "title": "GTA 6's Boobie Ike Actor Says Fans Threatened Him Over Lucia",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OZTRkMTZURXJoMEp3b1dVdThOaUVkNENYNnBPR21MekN0NngtMzhTQU0zcFpkdy1hTXBaMjdLMFZRWFVnSWlCWWIxN0JvVVNveGc0eVFoZUo5clowM2VOblY3MExhc3MtY3ViOExSZUFEQXJpUUF3?oc=5",
+   "outlet": "MP1st",
+   "via": "Google News",
+   "published": "2026-12-23T10:01:47+00:00",
+   "seen": "2026-12-23T10:05:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "players have discovered a conspiracy theorist s house in grand theft auto vi complete with a conspiracy board",
+   "title": "Players have discovered a conspiracy theorist's house in Grand Theft Auto VI, complete with a conspiracy board.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWo4c2o3LUpaUXRXR0FiY2pTdHFPYmhFVDdxSFZ0RmVVZE1mZEU5Qy1vbXhQX1ljUVZEX3FCVHJVRTJCMXpFLUdFQ28ySERFR0FVUDY5ZDRmNXBiT3dMS0hTUDdCdUNRZ3lDYUw5TFo0YUpEUnAxMjNFNzF0TWZ0eVlGQndqMUR3VUw5ZC1ycGN4MUJCX0lVUFFpeEJpSFF0ZzNaQlVhWQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-23T10:00:21+00:00",
+   "seen": "2026-12-23T10:05:57+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 gravestone reportedly honors the walking dead s lee everett",
    "title": "GTA 6 Gravestone Reportedly Honors The Walking Dead’s Lee Everett",
