@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T19:02:16+00:00",
- "started": "2026-12-24T19:02:11+00:00",
+ "updated": "2026-12-24T19:07:13+00:00",
+ "started": "2026-12-24T19:07:10+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-24T19:02:11+00:00"
+   "checked": "2026-12-24T19:07:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 32,
-   "checked": "2026-12-24T19:02:12+00:00"
+   "hits": 27,
+   "checked": "2026-12-24T19:07:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 32,
-   "checked": "2026-12-24T19:02:12+00:00"
+   "hits": 31,
+   "checked": "2026-12-24T19:07:11+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T19:02:13+00:00"
+   "checked": "2026-12-24T19:07:11+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T19:02:13+00:00"
+   "checked": "2026-12-24T19:07:12+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-24T19:02:13+00:00"
+   "checked": "2026-12-24T19:07:12+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-24T19:02:13+00:00"
+   "checked": "2026-12-24T19:07:12+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-24T19:02:13+00:00"
+   "checked": "2026-12-24T19:07:12+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T19:02:14+00:00"
+   "checked": "2026-12-24T19:07:12+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T19:02:14+00:00"
+   "checked": "2026-12-24T19:07:12+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T19:02:14+00:00"
+   "checked": "2026-12-24T19:07:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-24T19:02:14+00:00"
+   "checked": "2026-12-24T19:07:13+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T19:02:16+00:00"
+   "checked": "2026-12-24T19:07:13+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-24T19:02:16+00:00"
+   "checked": "2026-12-24T19:07:13+00:00"
   }
  },
  "items": [
@@ -126,6 +126,30 @@
    "seen": "2026-12-24T19:02:13+00:00",
    "summary": "\"You can do this thing with dog s***\"",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "despite all of gta 6 s details throwing dog poop at npcs is one rockstar boss rob nelson s favorites",
+   "title": "Despite all of GTA 6's details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTE4yaHJtX2E2bklQcGRqUUpUa3A0V2Rra0NDNUhWRmVaWUx0THdqc05sTWVoM3VxeXAyNm51eDJoZHkwN2I4SVNzaHVNemZBbnRiREN0emo2YlFnRnl1NGZYNm9veU1mR3NrWEVvNWZXZEdYNlhvQW43VlRUYnFKMHEwRXEzVUtKUlgtb2E0eFRNb3dqNDVQZDFJYS03a2IxbFQ5X3kzeVVBODNiaExlVERuWDRfMmZ4eDROcEdTWnJVcG5tbTRvcXhFNF9lcVl1YVkzTVA4Zm41Y2c3alU0WUJiTQ?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-24T19:00:00+00:00",
+   "seen": "2026-12-24T19:07:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gamer streams live gta 6 gameplay onto a modified clearblue pregnancy test techeblog",
+   "title": "Gamer Streams Live GTA 6 Gameplay onto a Modified Clearblue Pregnancy Test - TechEBlog -",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPa19iMHdkeXpPUWhydUg3LWVIYS1wNlVmcWRydnlGXzBvMnBqTDJRcEJPREM1SGtTcnV4dVlkVGxqS0dNZUxVX3dUSmdheFVXLUVyV2EyZnJUY0JBbnhqWVZPU2Zvbjc5S2hhN1d3Ti13ZWpFVU4w?oc=5",
+   "outlet": "TechEBlog -",
+   "via": "Google News",
+   "published": "2026-12-24T18:59:16+00:00",
+   "seen": "2026-12-24T19:07:10+00:00",
+   "summary": "",
+   "topic": "Streaming",
    "record": false
   },
   {
@@ -208,6 +232,18 @@
    "via": "Google News",
    "published": "2026-12-24T18:00:00+00:00",
    "seen": "2026-12-24T18:42:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "from gta 6 to miu miu fashion is suddenly on miami time",
+   "title": "From GTA 6 to Miu Miu, Fashion Is Suddenly on Miami Time",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmJKZ05meGRVYV85RWQ4Q3FWbUtaQktSZEpCczFMV2NlRUs0amdhT0R1ZkM2Y25weFRlZnc1OU5CT2FWRHBkUGx0MVZSTS1fUVNLOTYxdWdmYUdybGRhSDlrT0ZqTXM2c2FDejZPLXdqTnJSUTNHRUFha19VRlpxZGd2aUZXa3lydTRoaF8xb2JEa19Sb2JxcXZwd0ZKVUdV?oc=5",
+   "outlet": "Yahoo",
+   "via": "Google News",
+   "published": "2026-12-24T18:00:00+00:00",
+   "seen": "2026-12-24T19:07:10+00:00",
    "summary": "",
    "topic": "News",
    "record": false
