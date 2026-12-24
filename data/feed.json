@@ -1,106 +1,106 @@
 {
- "updated": "2026-12-24T00:06:10+00:00",
- "started": "2026-12-24T00:05:43+00:00",
+ "updated": "2026-12-24T00:10:48+00:00",
+ "started": "2026-12-24T00:10:44+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-24T00:05:51+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 97,
+   "checked": "2026-12-24T00:10:45+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-24T00:05:59+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 38,
+   "checked": "2026-12-24T00:10:45+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-24T00:06:08+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 37,
+   "checked": "2026-12-24T00:10:46+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T00:06:08+00:00"
+   "checked": "2026-12-24T00:10:46+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T00:06:08+00:00"
+   "checked": "2026-12-24T00:10:46+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-24T00:06:08+00:00"
+   "checked": "2026-12-24T00:10:46+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-24T00:06:09+00:00"
+   "checked": "2026-12-24T00:10:47+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-24T00:06:09+00:00"
+   "checked": "2026-12-24T00:10:47+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T00:06:09+00:00"
+   "checked": "2026-12-24T00:10:47+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T00:06:09+00:00"
+   "checked": "2026-12-24T00:10:47+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T00:06:10+00:00"
+   "checked": "2026-12-24T00:10:48+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-24T00:06:10+00:00"
+   "checked": "2026-12-24T00:10:48+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T00:06:10+00:00"
+   "checked": "2026-12-24T00:10:48+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-24T00:06:10+00:00"
+   "checked": "2026-12-24T00:10:48+00:00"
   }
  },
  "items": [
@@ -114,6 +114,30 @@
    "seen": "2026-12-23T23:55:44+00:00",
    "summary": "Burn this shhh down. It was pretty much expected after photos of Manni L. Perez on set with Travis Scott leaked earlier in the year, but here’s the Lucia actress starring alongside the American rapper in his new music video for ‘ Burn This Shit Down ’: The video features numerous references to GTA 6 , as Scott refers to Perez as ‘Lu’ throughout, and a lot of the scenery resembles Leonida. The actr",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "gta 6 s lucia actress manni l perez stars in travis scott s burn this sh t down video",
+   "title": "GTA 6’s Lucia Actress Manni L. Perez Stars in Travis Scott’s ‘Burn This Sh*t Down’ Video",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjFNeWhoa2dIM2ozVlpxQlZJYzhKVmpqWXhoSXhwSUxkQzVnOTZ1TEdtMXBKUDk1eVY1OXhSeHBKYmt0eFEyeFViUG1LT2ZkN0tyMWlMZmYwLWZrR0hvX0hqd01xNXl3d0oySzRGZ1UzNV9mWjhKRkJ0OGJwclpmN3Z4ZnJzNEs3ZU5WTzRvbEppTGUwOVQzMFJmRW9ISVFObjRTMlc3Z0JZU0xSMkZWb0JxNHBxbG5YTmc?oc=5",
+   "outlet": "Shane the Gamer",
+   "via": "Google News",
+   "published": "2026-12-24T00:06:49+00:00",
+   "seen": "2026-12-24T00:10:46+00:00",
+   "summary": "",
+   "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "a prominent voice actor from gta 6 is receiving death threats over how his character treats lucia in game",
+   "title": "A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdk5RVHdNQTBDSjVRblRnYWlTa0d5Z0xNZENpc05yM1FZMWNoU1M0UHVVT29VZHlqdkN2N1Uyb092VUZFaC1mNDdpOVJEZ0lJTXF0dEF0cmEwU01IaEU1cWZ6ajZLX2RZc0Vxc2RIb0hWeTM0V1NOOUJnZEtvMmFCTm1UQWlvTjdfRWpGb0dIMHZaU2ZtWDgxYTVpaTdQbXVvbXJJbDRqREhiSmZvN2tOTVFRZm0yc1A5YTgyVDEzRVQ1dGNSVHpGdWc3bmhJb24yd3BZTnVVZm1lM05xZTl3ZHRDMzY0NDd2blE?oc=5",
+   "outlet": "TweakTown",
+   "via": "Google News",
+   "published": "2026-12-24T00:00:06+00:00",
+   "seen": "2026-12-24T00:10:45+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -232,6 +256,18 @@
    "via": "Google News",
    "published": "2026-12-23T22:32:19+00:00",
    "seen": "2026-12-23T22:35:14+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "all gta 6 pistols gta 6 guide",
+   "title": "All GTA 6 Pistols - GTA 6 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10bkhyUmRrRjk3Yi1jbm9LbUZqRGZmZ0ZUSS16UkxIa2d6LUVUZWJtZW9FTHNiNDZBY0VZb0xZRTNwQ0JodnBCOUJVZS1VTUx6?oc=5",
+   "outlet": "IGN",
+   "via": "Google News",
+   "published": "2026-12-23T22:27:51+00:00",
+   "seen": "2026-12-24T00:10:45+00:00",
    "summary": "",
    "topic": "News",
    "record": false
