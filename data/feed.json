@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T10:19:32+00:00",
- "started": "2026-12-24T10:19:28+00:00",
+ "updated": "2026-12-24T10:24:22+00:00",
+ "started": "2026-12-24T10:24:19+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-24T10:19:29+00:00"
+   "checked": "2026-12-24T10:24:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 39,
-   "checked": "2026-12-24T10:19:29+00:00"
+   "checked": "2026-12-24T10:24:20+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-24T10:19:29+00:00"
+   "checked": "2026-12-24T10:24:20+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T10:19:30+00:00"
+   "checked": "2026-12-24T10:24:20+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T10:19:30+00:00"
+   "checked": "2026-12-24T10:24:20+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-24T10:19:30+00:00"
+   "checked": "2026-12-24T10:24:21+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-24T10:19:30+00:00"
+   "checked": "2026-12-24T10:24:21+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 4,
-   "checked": "2026-12-24T10:19:30+00:00"
+   "hits": 5,
+   "checked": "2026-12-24T10:24:21+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T10:19:31+00:00"
+   "checked": "2026-12-24T10:24:21+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T10:19:31+00:00"
+   "checked": "2026-12-24T10:24:21+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T10:19:32+00:00"
+   "checked": "2026-12-24T10:24:22+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-24T10:19:32+00:00"
+   "checked": "2026-12-24T10:24:22+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T10:19:32+00:00"
+   "checked": "2026-12-24T10:24:22+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-24T10:19:32+00:00"
+   "checked": "2026-12-24T10:24:22+00:00"
   }
  },
  "items": [
+  {
+   "id": "youtuber scott the woz says gta 6 would still be incredible with a much smaller budger",
+   "title": "YouTuber Scott The Woz says GTA 6 would still be “incredible” with a much smaller budger",
+   "link": "https://www.dexerto.com/gta/youtuber-scott-the-woz-says-gta-6-would-still-be-incredible-with-a-much-smaller-budger-3439155/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-24T10:20:34+00:00",
+   "seen": "2026-12-24T10:24:21+00:00",
+   "summary": "YouTube star Scott the Woz believes Grand Theft Auto 6 could have been made with a smaller budget, saying that game development costs have gotten a bit out of hand.",
+   "topic": "Streaming",
+   "record": false
+  },
   {
    "id": "scan all peewees billboard for some exclusive merch in gta 6",
    "title": "Scan All Peewees Billboard For Some Exclusive Merch In GTA 6",
@@ -127,6 +139,18 @@
    "summary": "",
    "topic": "Sales",
    "record": true
+  },
+  {
+   "id": "what is sixm unofficial gta 6 multiplayer mod promises fivem style 512 player roleplay before gta online",
+   "title": "What is SixM? Unofficial GTA 6 multiplayer mod promises FiveM-style 512-player roleplay before GTA Online",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdjBoRXZ0YndheW1EaGtITjlHYWdneXh5OEN0eHZOb1N1b0R4LWQya1RkUnJjblE3VmtBQUZkUWgwOHd2VkVLdFlUTVJwbjNEQVB5UmtWU1dVdG5MQlAwRXZQaWN0RmgwWUZ2UnRGMmlOMlpvblJjX2pIZEVyYXJKdDBWZzdxekIzMGFpZm8xSXUzZ2hnbkZOckhfeUNHN3RVWU9RUlJJdFFsaFB6VmpjMDBOSHpSZHhILTgwOXlUTEJKdEVLQjRsdGtRVlVhSGZ3elZxNDBkQ3hhalJCRnlpVDV1M0pSc3Y4OVpsczJ1N1ZZQU1PdVVyQWpyS0VBQjhrc1Z5bDM1RDNJOElCQi1XSmxaRdIBmAJBVV95cUxOMHItSnBkZjJEVGhtbmV5YUd4Nk9USGpPRHlhaUdtUnZObmx5S3o3eUt0UXVHcnROTVNUS3hmaU9OY0dQalZHU2doa1hHaUM0VmdmUDdmZk4yM3pKUHpudWFiVTVpdHZwaUIxUURiOEQxVmkwWWYtbGcwQ3h3QXVUemM1dHVObTYwcWZSZHp6ZlV1R2l0eE8xOVJEVjlPS2dYRzRiNWVZQkRUWFpMOWtZbHVaWko5dGhEQWxJa1lQU3lSSkFZb01IaE9vcU8yMWJ5bkpKZ0JDVFZvTHpiQThlSEJHenJLcTFreFJuVG4xTk1fYTdydE43N2ZwQV9ma1RhZEYtbVJ5cmJLVVVUYWtWWVRRdEhGNW9x?oc=5",
+   "outlet": "The Times of India",
+   "via": "Google News",
+   "published": "2026-12-24T09:11:00+00:00",
+   "seen": "2026-12-24T10:24:20+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "gta 6 map size how big leonida is and how long to cross",
