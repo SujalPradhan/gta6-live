@@ -1,109 +1,169 @@
 {
- "updated": "2026-12-24T18:07:38+00:00",
- "started": "2026-12-24T18:07:09+00:00",
+ "updated": "2026-12-24T18:12:00+00:00",
+ "started": "2026-12-24T18:11:57+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-24T18:07:19+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-24T18:11:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-24T18:07:27+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 28,
+   "checked": "2026-12-24T18:11:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-24T18:07:36+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 33,
+   "checked": "2026-12-24T18:11:58+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T18:07:37+00:00"
+   "checked": "2026-12-24T18:11:58+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T18:07:37+00:00"
+   "checked": "2026-12-24T18:11:58+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-24T18:07:37+00:00"
+   "checked": "2026-12-24T18:11:58+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-24T18:07:37+00:00"
+   "checked": "2026-12-24T18:11:59+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-24T18:07:37+00:00"
+   "checked": "2026-12-24T18:11:59+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T18:07:37+00:00"
+   "checked": "2026-12-24T18:11:59+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T18:07:37+00:00"
+   "checked": "2026-12-24T18:11:59+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T18:07:38+00:00"
+   "checked": "2026-12-24T18:11:59+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-24T18:07:38+00:00"
+   "checked": "2026-12-24T18:11:59+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T18:07:38+00:00"
+   "checked": "2026-12-24T18:11:59+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-24T18:07:38+00:00"
+   "checked": "2026-12-24T18:12:00+00:00"
   }
  },
  "items": [
+  {
+   "id": "27 metal songs may have been cut from gta 6 after slayer s kerry king admitted to vetoing bands he didn t like",
+   "title": "27 Metal Songs May Have Been Cut From ‘GTA 6’ After Slayer’s Kerry King Admitted to Vetoing Bands He Didn’t Like",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdDZucWFRTURDRDZIZ2hDMFRvN0ZUaXFzUm1DR1V4c3p4cFRwc0ZmaXlkejFiSVQ2Vklmd1l3Q1VvLUpKZGlCeklRZ0dsdWdHSWFJN2Q2M0pnY3A5STZHdTFiLUhwUDVqZTVsVXYtTExLdE5NSE9lRXRydDRKVm5XdU5lRWJ6T0JuSHB4WHBjYTBsc0pMYjNTVTlDeUM5RkRCSnBlcmprLTU5cFhsVHhBS3YwZC03Wmw3bEE2R0M2MjNlR1pKZmtfclBWb092bjhobUhYbzFrcHc?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-24T18:08:29+00:00",
+   "seen": "2026-12-24T18:11:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "from gta vi to the world cup report reveals how antisemitism crept into everyday culture in 2026",
+   "title": "From GTA VI to the World Cup: Report reveals how antisemitism crept into everyday culture in 2026",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOXAwVU9xRkFibkhtM2ZyVlh6bEpldW16c2ZjbXA5QnZoeHFyR0xmSWt4YWh2eUw3X1pSYXkzRFFOU0tzdWZNUzB0Z3duSllhTjRGeWVwOHVMWXZpN0lPTHBJNnVna0k2MF9BVU0tMTlNTlBKaUFiOXdQOHJTVUYtSnFzQ3NBc0ppRHdKdTMwT1NsSmpCYWFlNWlYMzFpQ0FTdG9jdNIBqgFBVV95cUxOX1dSUTlROTR2TEN0eTlyTHlTa0RsRWxVM041dlZZWGpiaGR5TjR4OUtCT1lxRnZzb0MyVU5xa29ySnBWRGt3c3RCRE4wSWF1VFFsWktWSUczSlRDX0ZuS3pDWkpfbkhkZFk3U19iR3lJdDhHdHZlZ25LdDVfQklUVXRCSS04NExxd2Q3djNYdVZmVUFhSUhzN1ZnWkNmOVVkUkxCMFlfeGt1Zw?oc=5",
+   "outlet": "Fox News",
+   "via": "Google News",
+   "published": "2026-12-24T18:00:28+00:00",
+   "seen": "2026-12-24T18:11:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 fans might want to mark january 19 in their calendars",
+   "title": "GTA 6 Fans Might Want To Mark January 19 In Their Calendars",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHY19xWnFiWWxyQmZpZVpyczAxVlVpQUhrUl9XMGVYcV9ic2pyUXRyZ1ZiZlBLYWRoRWFsWGlyOUpwVThHTjh6eFVpanFwUVRhOFZvMHZudjhMZGNHN1VsT2M0dGw4Zw?oc=5",
+   "outlet": "ScreenRant",
+   "via": "Google News",
+   "published": "2026-12-24T18:00:19+00:00",
+   "seen": "2026-12-24T18:11:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "tornadoes modding gta 5 into gta 6",
+   "title": "Tornadoes - Modding GTA 5 Into GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LVWctYXdOemxUbVF4OGZXNWxKZjZIbWtrMlBNYjFIMExLTy12Tmp2MW8wZWNWTGIxNGtUQUhIYzV5dnZxdVhkRnItTEJxZ012SmxSdGl2QUpsdnliblBNWUFJVUY5VGtvZDV2MjNiTHB3ZFE2blRyQlVRT0U?oc=5",
+   "outlet": "Yahoo Tech",
+   "via": "Google News",
+   "published": "2026-12-24T18:00:00+00:00",
+   "seen": "2026-12-24T18:11:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "vodka has run dry gta vi publisher shuts down one of the top pc ports but an alternative is already available",
+   "title": "Vodka has run dry: GTA VI publisher shuts down one of the top PC ports, but an alternative is already available",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOd0JKZFNLSlBYR3hyU25lQU52SGpkamEtRmd0UG9yUnh1bENkT25oeHhkYkRvX2YwVS1zNTdNeEtkUEdpSkNuRlZYcnk2NVFpQm5HUVRpTS1FU3gzMGpJc1RGVFpZUVJDQnMwRXRCOTh0ckZIcE5JaF8tODNITDIwLVBIWG9jdk0zYjZFTG5VbU1nUFlEbGdCenlKV2VLdFNvOGdMNDc3YkNuSk1rM0V1cDFSMzdQVlh3aXY1NklIU054VEo2VUgtRXNpZEtURHVVRmtoakxadlR2TDI0cHJZdF9LQkx1cHfSAewBQVVfeXFMTVpQTFBTX2FsbWNMOEt3b2pnQU5ZaElUMGhRT0hFMUgySlFCZFgtOS1aVGU2YThZdGFfNEU1aWFzTTNyaExKSC1sZWJjV1I2aWllOHZDaTFSbDJiUHVfMTFxQWtsdXd3VXFvWEt1RUFfaFZ0MXE5eUJfTDU0MVZhUTRXTEhfY0R3S3dWY19jZElDWEtHdlZYRmg1YnN5UEd0emI1NkRkVlo0bkxXOW5VaVhqdHJOaW1ZT2Jhb2lzb0s5NW9Kam54TXRReTRvYldsRmVacHYtSk14WDc0MlBGdkp6alpUZUVxaGxRREs?oc=5",
+   "outlet": "iXBT.games",
+   "via": "Google News",
+   "published": "2026-12-24T17:44:00+00:00",
+   "seen": "2026-12-24T18:11:57+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": true
+  },
   {
    "id": "gta 6 christmas house location and everything to do there",
    "title": "GTA 6 Christmas House Location and Everything to Do There",
