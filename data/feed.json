@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T21:32:56+00:00",
- "started": "2026-12-24T21:32:52+00:00",
+ "updated": "2026-12-24T21:37:57+00:00",
+ "started": "2026-12-24T21:37:53+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-24T21:32:52+00:00"
+   "checked": "2026-12-24T21:37:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-24T21:32:53+00:00"
+   "checked": "2026-12-24T21:37:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 31,
-   "checked": "2026-12-24T21:32:53+00:00"
+   "hits": 30,
+   "checked": "2026-12-24T21:37:54+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T21:32:54+00:00"
+   "checked": "2026-12-24T21:37:55+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T21:32:54+00:00"
+   "checked": "2026-12-24T21:37:55+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-24T21:32:54+00:00"
+   "checked": "2026-12-24T21:37:55+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-24T21:32:55+00:00"
+   "checked": "2026-12-24T21:37:56+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-24T21:32:55+00:00"
+   "checked": "2026-12-24T21:37:56+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T21:32:55+00:00"
+   "checked": "2026-12-24T21:37:56+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T21:32:55+00:00"
+   "checked": "2026-12-24T21:37:57+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T21:32:56+00:00"
+   "checked": "2026-12-24T21:37:57+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-24T21:32:56+00:00"
+   "checked": "2026-12-24T21:37:57+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T21:32:56+00:00"
+   "checked": "2026-12-24T21:37:57+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-24T21:32:56+00:00"
+   "checked": "2026-12-24T21:37:57+00:00"
   }
  },
  "items": [
+  {
+   "id": "fidelity hustler s build for grand theft auto vi outperforms vodka s version by 30 in frame rate",
+   "title": "Fidelity-Hustler's build for Grand Theft Auto VI outperforms VODKA's version by 30% in frame rate.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVGM1N0JSZjlhNVluWXM4QTNhdDRJYmF4TmFxaUhtY2p2cVI0VXkwUG5aSE5CMldLWXE0NGJZaG9OdV8xRFRSX0prZVJwdDMzQ3ZVUzNXZWdWSFBtMW0yS2MtSlo2b3BVaUxEME5mQTNPdkRRUVpEMDg3TGxxZHVUdVVOM2RiMHpXT3FTbUlSRVVybHNCbEFlcjJYNmJVT1pBQ1U1WkRiQWNJSzk5aG5kNE5vYWU4dVJKaG8yd0FQZVoyQUx1dDZlWg?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-24T21:31:43+00:00",
+   "seen": "2026-12-24T21:37:54+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "just starting gta 6 here are our beginner tips and tricks",
+   "title": "Just Starting GTA 6? Here Are Our Beginner Tips And Tricks",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2bml1dTlCOGhRTklQTmphTjFlZzY3YnplTDJ2WFFGNHI2cW82aVI2TEFkZXV6UkhEYUdsUndyM2FYYnh4dU1PcjNITnd5cnhDVVZDRlRWdzZ5MFZzZHhUSHkwdHItNW9IS3hLSzEtZHR1ZGpXNk5wb19jdw?oc=5",
+   "outlet": "TheGamer",
+   "via": "Google News",
+   "published": "2026-12-24T21:30:18+00:00",
+   "seen": "2026-12-24T21:37:54+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "a quiet meditation in gta 6 takes jason back to an urgent army order",
    "title": "A Quiet Meditation in GTA 6 Takes Jason Back to an Urgent Army Order",
