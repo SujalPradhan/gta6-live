@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T04:17:09+00:00",
- "started": "2026-12-24T04:17:05+00:00",
+ "updated": "2026-12-24T04:22:13+00:00",
+ "started": "2026-12-24T04:22:09+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,126 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 97,
-   "checked": "2026-12-24T04:17:06+00:00"
+   "hits": 98,
+   "checked": "2026-12-24T04:22:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2026-12-24T04:17:06+00:00"
+   "hits": 38,
+   "checked": "2026-12-24T04:22:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 42,
-   "checked": "2026-12-24T04:17:07+00:00"
+   "hits": 43,
+   "checked": "2026-12-24T04:22:11+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T04:17:07+00:00"
+   "checked": "2026-12-24T04:22:11+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T04:17:07+00:00"
+   "checked": "2026-12-24T04:22:11+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-24T04:17:07+00:00"
+   "checked": "2026-12-24T04:22:11+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-24T04:17:08+00:00"
+   "checked": "2026-12-24T04:22:12+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-24T04:17:08+00:00"
+   "checked": "2026-12-24T04:22:12+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T04:17:08+00:00"
+   "checked": "2026-12-24T04:22:12+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T04:17:08+00:00"
+   "checked": "2026-12-24T04:22:12+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T04:17:09+00:00"
+   "checked": "2026-12-24T04:22:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-24T04:17:09+00:00"
+   "checked": "2026-12-24T04:22:13+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T04:17:09+00:00"
+   "checked": "2026-12-24T04:22:13+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-24T04:17:09+00:00"
+   "checked": "2026-12-24T04:22:13+00:00"
   }
  },
  "items": [
+  {
+   "id": "er doctors raise concerns about hospital violence in gta 6",
+   "title": "ER doctors raise concerns about hospital violence in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1MmtBdmlJLWxJbmN5cjdad0sxcHc4RUpIOS14UlpXYTJSRFRlWUpIbS1RWE5EWWFzM3k4QUR2cVVMakxZZnpjYmJiX0ZsMS1qU29fN1lWaFB5MkFqcGxhZDJB0gFnQVVfeXFMTXhxbzRHNlluLWdWOXZlSExfbl9wV05NYXJZSW9NdXZiQy1tZU9tRFRtQ1hjMmsyX3BxSmtKRlBCMDRvNVZ5TnRsT0RMQy1nRm15NVBkRW1TemlYS2Zka0s1VlM3QXl5aw?oc=5",
+   "outlet": "FOX 13 Tampa Bay",
+   "via": "Google News",
+   "published": "2026-12-24T04:09:07+00:00",
+   "seen": "2026-12-24T04:22:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "emergency room doctors contend gta 6 puts hospital workers patients at risk",
+   "title": "Emergency room doctors contend GTA 6 puts hospital workers, patients at risk",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaGMyOEdmNkdvLWFWQmRuQ2JITi16dktIc1hwYXMyVHl1cGxPcUJBUWpEZ3Fmb2VMczRTNW9URHFKNkZSV0NnSlRRMUhpVkpiNWNJRjJncHNaUUNXTGZMeVhyd0JQeU9VUU1lT2N4OHM1TTZqSEFibWNsQmw3cXlNRjRDaUpwQy15UDNKLUM0VUN1bDlNTS1mNDJiM2xXNzdvSWFacmxEdHVTSXFCRFJ6SE9JUDdWZ9IBuwFBVV95cUxNVkozdXo2aVlGbTV3MlAxYmFIdlo0QW1TdUp1UWNHUXlaVVloZWdPQ2J4V1pXU05KeGtsY3BZOTk5cjBUM1l6OG5BazdGS21SN0Q5Q0I0Mmc2QXZGTW11dEN5ejNpazFmaWhoaWZQZ0J2VkpfUjc5aDkwQVhtZzQ3QmNYNWg2MkRaVFdpTDdzNTBGRGNHN3Vpc3hxeHU5bnFUNG5mQkpqc2ZTeVNaQjFZSkpNZWRDcEF0Rk9F?oc=5",
+   "outlet": "ABC27",
+   "via": "Google News",
+   "published": "2026-12-24T04:06:43+00:00",
+   "seen": "2026-12-24T04:22:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi emergency physicians urge rockstar games to ban hospital violence",
    "title": "Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence",
@@ -1048,6 +1072,18 @@
    "via": "Google News",
    "published": "2026-12-23T17:59:53+00:00",
    "seen": "2026-12-23T18:08:33+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to get the perfect cartel heist in gta 6",
+   "title": "How to get the perfect Cartel Heist in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NSVhpU1cyT3E3di1PVks5SnRrSXA5VGFjdnZ5T1VwZmZPYnZQandjMFd4YjQwOUFaTVlyTEtJclZCWm5mdXp5dnpKU2VHVWNadjBZRVFsTGFfSnpyRmxjd2FSeWl3T2ZOOXNaakxlb1hadzhlY04tWU40bw?oc=5",
+   "outlet": "Rock Paper Shotgun",
+   "via": "Google News",
+   "published": "2026-12-23T17:55:30+00:00",
+   "seen": "2026-12-24T04:22:10+00:00",
    "summary": "",
    "topic": "News",
    "record": false
