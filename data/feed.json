@@ -1,106 +1,106 @@
 {
- "updated": "2026-12-24T22:13:07+00:00",
- "started": "2026-12-24T22:13:03+00:00",
+ "updated": "2026-12-24T22:18:05+00:00",
+ "started": "2026-12-24T22:18:02+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-24T22:13:04+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-24T22:18:02+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-24T22:13:04+00:00"
+   "checked": "2026-12-24T22:18:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 29,
-   "checked": "2026-12-24T22:13:05+00:00"
+   "checked": "2026-12-24T22:18:03+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T22:13:05+00:00"
+   "checked": "2026-12-24T22:18:03+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T22:13:05+00:00"
+   "checked": "2026-12-24T22:18:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-24T22:13:05+00:00"
+   "checked": "2026-12-24T22:18:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-24T22:13:06+00:00"
+   "checked": "2026-12-24T22:18:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-24T22:13:06+00:00"
+   "checked": "2026-12-24T22:18:04+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T22:13:06+00:00"
+   "checked": "2026-12-24T22:18:04+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T22:13:06+00:00"
+   "checked": "2026-12-24T22:18:04+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T22:13:07+00:00"
+   "checked": "2026-12-24T22:18:05+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-24T22:13:07+00:00"
+   "checked": "2026-12-24T22:18:05+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T22:13:07+00:00"
+   "checked": "2026-12-24T22:18:05+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-24T22:13:07+00:00"
+   "checked": "2026-12-24T22:18:05+00:00"
   }
  },
  "items": [
@@ -115,6 +115,30 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "travis scott just brought gta 6 s lucia into his music video",
+   "title": "Travis Scott just brought GTA 6’s Lucia into his music video",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZi1UcW5SVUZPZVhmUDh1cEFVSExIYXBqLU9zTF9WQzlVUVZ2clpoZWhYQVB3Wl9QQjdjZkdkUXR5YzNlUm5rM1k2SnU4YUYxY0Z6V2poWVJHelBGRjBWeTdScjhnZGZIZ3NTbzhISXRHNkRXQ1ZnTHp0QXFUancwUg?oc=5",
+   "outlet": "lnt.ma",
+   "via": "Google News",
+   "published": "2026-12-24T22:09:19+00:00",
+   "seen": "2026-12-24T22:18:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "travis scott s gta 6 video puts lucia s day release gold dress on screen",
+   "title": "Travis Scott's GTA 6 Video Puts Lucia's Day Release Gold Dress on Screen",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc1pKVTR1S0k1NjZGNU1qNUowczdwSURLWGNjcVhZb3ZvekdGODZtTFBLbkxiczhJX3lCTGtnbnFQYUVEZ1k0Tzh1ZVJVSGFmeDBtb0tSRWFkd1FpOUVubmtJYW13YW0yd2RYcWpaNzJucXlEajYzampHVkk0RUl2RDVQMldHWnlFcGRGZmo2WjFybjdBNlpkQzAyb3pnSDFncjRhRFl1UUNJU25sMDRBYkt1ZDctS0hLNmc?oc=5",
+   "outlet": "GTA BOOM",
+   "via": "Google News",
+   "published": "2026-12-24T22:08:23+00:00",
+   "seen": "2026-12-24T22:18:02+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "how to get the cursed knife from the ghost ship easter egg in gta 6",
@@ -184,6 +208,18 @@
    "via": "Google News",
    "published": "2026-12-24T21:00:21+00:00",
    "seen": "2026-12-24T21:17:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "silvex gta vi mac launcher lacks apple notarization separate fake download steals data",
+   "title": "Silvex GTA VI Mac Launcher Lacks Apple Notarization; Separate Fake Download Steals Data",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMENYR1BnTVIwMU9YMU56dVVpNUlSYWVvaC1VeW4zU0J0anFwY0RPNlFpcDJTdkJEOWtoRzB1V0hBV1ZfRHY2VDB0WUdXWk91UlZKbEgwZWFiUC1GMnJFN25IVUp0Z3EySmY3R21tdFBpSHB5S3JYQmQ5MFlrbFYwdU92bkw0eTctcEpwVHZKaHdKTGVWUllFVzk2a19YbXYzbkxsa2N4eS0zVFBNQ3R2ZGkzNW9wYkhUQWpGLTdJbnY3QQ?oc=5",
+   "outlet": "Windows Forum",
+   "via": "Google News",
+   "published": "2026-12-24T20:38:19+00:00",
+   "seen": "2026-12-24T22:18:02+00:00",
    "summary": "",
    "topic": "News",
    "record": false
