@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-24T00:45:59+00:00",
- "started": "2026-12-24T00:45:56+00:00",
+ "updated": "2026-12-24T00:51:00+00:00",
+ "started": "2026-12-24T00:50:57+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-24T00:45:56+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 96,
+   "checked": "2026-12-24T00:50:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 36,
-   "checked": "2026-12-24T00:45:56+00:00"
+   "checked": "2026-12-24T00:50:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-24T00:45:57+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 37,
+   "checked": "2026-12-24T00:50:58+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T00:45:57+00:00"
+   "checked": "2026-12-24T00:50:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T00:45:57+00:00"
+   "checked": "2026-12-24T00:50:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-24T00:45:57+00:00"
+   "checked": "2026-12-24T00:50:59+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-24T00:45:58+00:00"
+   "checked": "2026-12-24T00:50:59+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-24T00:45:58+00:00"
+   "checked": "2026-12-24T00:50:59+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T00:45:58+00:00"
+   "checked": "2026-12-24T00:50:59+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T00:45:58+00:00"
+   "checked": "2026-12-24T00:51:00+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T00:45:59+00:00"
+   "checked": "2026-12-24T00:51:00+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-24T00:45:59+00:00"
+   "checked": "2026-12-24T00:51:00+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T00:45:59+00:00"
+   "checked": "2026-12-24T00:51:00+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-24T00:45:59+00:00"
+   "checked": "2026-12-24T00:51:00+00:00"
   }
  },
  "items": [
+  {
+   "id": "travis scott teams up with gta vi star manni l perez for burn this shit down video",
+   "title": "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2hiQTFJRGVMZUp3SFdrQXRCenBlTnpVOUtnRGlnRGpLWHhocUhCeWR1X25zb2xnam5TbjlxLWxONE82bGFWNk1OOGJzTDlIZnBCdHdDRjA3cnNNSkNyU1JxMW1pYXlWcDhPajhXWk9YeXZhQU44TzJBNHBaYzd1TDU5NENGSGZWS2ZKbW9Qbld3R1NNMDk4SGlHUHV5LTFZN1NtZWY3dmlKaGtPMDBEQTNSNGtEeWRI?oc=5",
+   "outlet": "Rolling Stone",
+   "via": "Google News",
+   "published": "2026-12-24T00:48:36+00:00",
+   "seen": "2026-12-24T00:50:58+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
   {
    "id": "gta 6 s lucia actress stars in new travis scott music video",
    "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
@@ -448,6 +460,18 @@
    "via": "Google News",
    "published": "2026-12-23T20:40:45+00:00",
    "seen": "2026-12-23T20:44:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "korn limp bizkit avenged sevenfold and more are rockstar sitting on a ton of metal tracks yet to be added to grand theft auto vi",
+   "title": "Korn, Limp Bizkit, Avenged Sevenfold and more - are Rockstar sitting on a ton of metal tracks yet to be added to Grand Theft Auto VI?",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU1RRX1YxN2xxdllVd1hVRXV3WUNQUWx0akktcmVqWGRXeXJZVDM4T2NBZS0xczlNQzZwSTVyaWstZlMwNkwzSVE5QVV5QTBVTDEzc0RvREZObjQ2X1Y3Q002bzVDdGp1MjVpQkZLSmNMR1lFVWFVZ2NoTzhQTWwtR3NrT1YtZml6akFabERvT0IxX2p1d1VDbHJkMmFOVVJHS0JSaGhDRzBQQzR1X0Zka3E2ZTBLQkJIazBtakpYR0VyQkhNWm01TFNfeDVaSW5Vd3FBQkxzVXlobTBWNy1PTXhhb2xlNW91Q1I3RFpIN3lvWVRXRHc0Nm9vZjN2MklD?oc=5",
+   "outlet": "Louder",
+   "via": "Google News",
+   "published": "2026-12-23T20:40:06+00:00",
+   "seen": "2026-12-24T00:50:58+00:00",
    "summary": "",
    "topic": "News",
    "record": false
