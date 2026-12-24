@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T12:50:17+00:00",
- "started": "2026-12-24T12:50:13+00:00",
+ "updated": "2026-12-24T12:55:32+00:00",
+ "started": "2026-12-24T12:55:29+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-24T12:50:14+00:00"
+   "checked": "2026-12-24T12:55:29+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 33,
-   "checked": "2026-12-24T12:50:14+00:00"
+   "hits": 38,
+   "checked": "2026-12-24T12:55:30+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 42,
-   "checked": "2026-12-24T12:50:14+00:00"
+   "checked": "2026-12-24T12:55:30+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T12:50:15+00:00"
+   "checked": "2026-12-24T12:55:30+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-24T12:50:15+00:00"
+   "checked": "2026-12-24T12:55:31+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-24T12:50:15+00:00"
+   "checked": "2026-12-24T12:55:31+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-24T12:50:15+00:00"
+   "checked": "2026-12-24T12:55:31+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-24T12:50:16+00:00"
+   "checked": "2026-12-24T12:55:31+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T12:50:16+00:00"
+   "checked": "2026-12-24T12:55:31+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T12:50:16+00:00"
+   "checked": "2026-12-24T12:55:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-24T12:50:17+00:00"
+   "checked": "2026-12-24T12:55:32+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-24T12:50:17+00:00"
+   "checked": "2026-12-24T12:55:32+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-24T12:50:17+00:00"
+   "checked": "2026-12-24T12:55:32+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-24T12:50:17+00:00"
+   "checked": "2026-12-24T12:55:32+00:00"
   }
  },
  "items": [
+  {
+   "id": "global games market value stands at 216 9b gta 6 is the biggest title of 2026 more",
+   "title": "Global Games Market Value Stands at $216.9B, GTA 6 Is the Biggest Title of 2026 & More",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzdGV1l1NGhuVFFianpaOVRpalZwZzU2ZFVIN0NISTg4Wjd5XzE0RDlUUUp2bmRqRjd3bngzRnBhS2xEa1JKMllGSmpwWHNGbXFiTjVsWWQxNGFSWGVKYnl5cjQ0WnNScjdxdV9nSjNZNG5xbWF6ZmNkd051V01KOU1wY3BzUGQ5YldESldjZl9ReDJtMkQ3WkxGQWhfa2xTM0N6OS1EU1pJQXVK?oc=5",
+   "outlet": "80 Level",
+   "via": "Google News",
+   "published": "2026-12-24T12:50:13+00:00",
+   "seen": "2026-12-24T12:55:30+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
+  },
   {
    "id": "casa guardia safe code in gta 6 and where to find it",
    "title": "Casa Guardia Safe Code in GTA 6 and Where to Find It",
@@ -292,6 +304,18 @@
    "via": "Google News",
    "published": "2026-12-24T10:48:22+00:00",
    "seen": "2026-12-24T11:04:44+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar could turn to ai for red dead redemption 3 after gta 6 ex developer says",
+   "title": "Rockstar Could Turn to AI for Red Dead Redemption 3 After GTA 6, Ex-Developer Says",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaEFlVVNSNER1SUJYTXFYdXlDemdMVE5OMXNhSjRxVWFfZlItUE9UMndiN0Y1eTBRdU5XRWN1dEZhTkVISFM3cDdGOXF5eDBzUEM4aklIWFNzd0w4Z1ZoZWtNZXZBd04zUXZnR3pvZm15NWI2bjFtWjk0c09PejFLbnBNcUwwSERFdXF4akZ3LWFHVHY2WW1xemZhNF9QSzZFeXNyNzFmSVpvXzBGX3YwM2Y5YWdwcHZsN1800gHIAUFVX3lxTE10aVZMZldwTUdHS1M4WXVUeGxMUlRkYTY3Rk55dHF2d2JsOC1vOVJpVnhtWWd3dEVSQlBBNE13UEN0dlp1bXNsRnlwbml5bnZnWGlfb2hVT0FYWXgwaWs1U0t3SXBMMmpwTThKLS1sWDduaGdQMjFLcHphUklwWklYcXozdFdPZ1g2WnRQSUFtOVVLOHJtcklTMlNWWTJKSVA5dkRKOVA3SXJ5TDYxc3ViTWlVVklVaG1zUE84c1RLZ0xLNXlDakZY?oc=5",
+   "outlet": "Analytics Insight",
+   "via": "Google News",
+   "published": "2026-12-24T10:45:00+00:00",
+   "seen": "2026-12-24T12:55:30+00:00",
    "summary": "",
    "topic": "News",
    "record": false
