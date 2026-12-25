@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T03:34:38+00:00",
- "started": "2026-12-25T03:34:35+00:00",
+ "updated": "2026-12-25T03:39:42+00:00",
+ "started": "2026-12-25T03:39:39+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-25T03:34:35+00:00"
+   "checked": "2026-12-25T03:39:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 19,
-   "checked": "2026-12-25T03:34:36+00:00"
+   "checked": "2026-12-25T03:39:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 27,
-   "checked": "2026-12-25T03:34:36+00:00"
+   "hits": 31,
+   "checked": "2026-12-25T03:39:41+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T03:34:36+00:00"
+   "checked": "2026-12-25T03:39:41+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T03:34:37+00:00"
+   "checked": "2026-12-25T03:39:41+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-25T03:34:37+00:00"
+   "checked": "2026-12-25T03:39:41+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-25T03:34:37+00:00"
+   "checked": "2026-12-25T03:39:41+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-25T03:34:37+00:00"
+   "checked": "2026-12-25T03:39:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-25T03:34:37+00:00"
+   "checked": "2026-12-25T03:39:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T03:34:37+00:00"
+   "checked": "2026-12-25T03:39:42+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-25T03:34:38+00:00"
+   "checked": "2026-12-25T03:39:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-25T03:34:38+00:00"
+   "checked": "2026-12-25T03:39:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T03:34:38+00:00"
+   "checked": "2026-12-25T03:39:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-25T03:34:38+00:00"
+   "checked": "2026-12-25T03:39:42+00:00"
   }
  },
  "items": [
@@ -148,6 +148,18 @@
    "via": "Google News",
    "published": "2026-12-25T02:29:00+00:00",
    "seen": "2026-12-25T03:09:30+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar head rob nelson explains why it avoided covid and 67 references for gta vi",
+   "title": "Rockstar Head Rob Nelson Explains Why It Avoided COVID and 67 References for GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEF4QnVnUnJVZFQ1aVBlbWRVUDhwdnhBSDIwYzkyOHdxUnFQcFdVVHo1eFVNREJfTmk4YmRCZTlJSUp1TV9IcmhmVmtlRmNlMldVVk55cUMydDg3TzhrUkhUWGdEQ0JSTjJ3M2JDc2tpTjM5VVZsSXVLWHRjN1pNai1FSE5Cc1JqYXlhNmxpdXI4ZDd6OUNhaEYyd1JFUlZIZE1wbEdDNEZ3RWF4SFhKZWZn?oc=5",
+   "outlet": "GamerBraves",
+   "via": "Google News",
+   "published": "2026-12-25T02:07:12+00:00",
+   "seen": "2026-12-25T03:39:40+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1305,6 +1317,18 @@
    "record": false
   },
   {
+   "id": "vodka developer announces shutdown of gta 6 pc port",
+   "title": "VODKA developer announces shutdown of GTA 6 PC port",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ld0VHNHBUY3E3eW1HNVJqbHY2TTFMSjZYREpaM2t3TjNTeHhXTDc5aDEwVFZLNy1XTTlSYWpFMTBOaTl3NTVSOUFRTloyNDhQeW9jM2NvQWRBRlNjR2c?oc=5",
+   "outlet": "mobidevices.com",
+   "via": "Google News",
+   "published": "2026-12-24T13:10:47+00:00",
+   "seen": "2026-12-25T03:39:41+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
    "id": "gta 6 cut mission feature restored by modder but fans aren t happy",
    "title": "GTA 6 Cut Mission Feature Restored by Modder, But Fans Aren't Happy",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVVhWTVNhUzRiX0J5Y3NIdHZ0YWpVQThhSUNYbGExaVVUMllnbHNHS3FYZHFmZFo1Rld3cWNzbmUyTHFjWU5EblVJZmh1cXdOQTRaUTVyYzc5bUdNcW5NRw?oc=5",
@@ -1842,6 +1866,18 @@
    "seen": "2026-12-24T11:54:44+00:00",
    "summary": "",
    "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "sixm gta 6 multiplayer mod starts beta ahead of official online launch",
+   "title": "SixM GTA 6 multiplayer mod starts beta ahead of official online launch",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZWhuVFJuNG90a2ZSenNzb3hVa1hVbE45dGdkMTVWWHNjWERJTVNhV1Mzc2NydnhJbXpqdU1HY0lTaTJ3ajFSZFVCaFB5Zm1WamlHOEgzYVZTUl9BWkVXTVh1VUVMT1VpSjJlcklVUVhBLXA0ZUVpWi1rV2hyZ0xPLU9xVUpYNGNuVFF2bGFMZHNhUHc?oc=5",
+   "outlet": "ARYnews.tv",
+   "via": "Google News",
+   "published": "2026-12-24T07:37:25+00:00",
+   "seen": "2026-12-25T03:39:41+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
