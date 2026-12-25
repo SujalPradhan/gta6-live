@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T12:17:33+00:00",
- "started": "2026-12-25T12:17:30+00:00",
+ "updated": "2026-12-25T12:22:33+00:00",
+ "started": "2026-12-25T12:22:30+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2026-12-25T12:17:30+00:00"
+   "checked": "2026-12-25T12:22:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 18,
-   "checked": "2026-12-25T12:17:31+00:00"
+   "hits": 19,
+   "checked": "2026-12-25T12:22:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 28,
-   "checked": "2026-12-25T12:17:31+00:00"
+   "hits": 30,
+   "checked": "2026-12-25T12:22:31+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T12:17:31+00:00"
+   "checked": "2026-12-25T12:22:32+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T12:17:31+00:00"
+   "checked": "2026-12-25T12:22:32+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-25T12:17:31+00:00"
+   "checked": "2026-12-25T12:22:32+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-25T12:17:32+00:00"
+   "checked": "2026-12-25T12:22:32+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-25T12:17:32+00:00"
+   "checked": "2026-12-25T12:22:32+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-25T12:17:32+00:00"
+   "checked": "2026-12-25T12:22:32+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T12:17:32+00:00"
+   "checked": "2026-12-25T12:22:32+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-25T12:17:32+00:00"
+   "checked": "2026-12-25T12:22:33+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-25T12:17:33+00:00"
+   "checked": "2026-12-25T12:22:33+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T12:17:33+00:00"
+   "checked": "2026-12-25T12:22:33+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-25T12:17:33+00:00"
+   "checked": "2026-12-25T12:22:33+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 downloads hit nearly 2 exabytes akamai says",
+   "title": "GTA 6 downloads hit nearly 2 exabytes, Akamai says",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VM2hGMFd4VXV4OFZ1a014VW9JMFR5QlpCRjBsZF92eW1WWXdkQzYycDBDeWtseTBlTjlodWp1VzVOM3FDaktzak9DcUJvOVVpc2NmdGVjNGFMSW9kbFJSazg1dEFpNzZJM1JERDItZXk5X2stVXc?oc=5",
+   "outlet": "GGRecon",
+   "via": "Google News",
+   "published": "2026-12-25T12:17:04+00:00",
+   "seen": "2026-12-25T12:22:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "a month later and less than 12 of you have finished gta 6",
    "title": "A Month Later And Less Than 12% Of You Have Finished GTA 6",
@@ -163,6 +175,18 @@
    "summary": "",
    "topic": "News",
    "record": true
+  },
+  {
+   "id": "gta 6 xbox performance series x near 30 fps series s drops into the 20s",
+   "title": "GTA 6 Xbox Performance: Series X Near 30 FPS, Series S Drops Into the 20s",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObng3dFVsZkxQRkx2WTliV2NXY3EwQWNheHlXdVFuQmxSZXlGUjczaEV1WDFBOWpwRGZqaXpaTG5mWk1fN1NKQXZqbHl6cks4T0FHT2pRczhYSDRNXzBNQ0pvTVdnR1RxT0kwOWMwUjNRMFdwS21maHhuVGYyTUVPYzl0VVIydVZwbTdXckJoNFdOYnFfSUF4cWQwLVItSS14YzBmWFZKcV9nSU1pUUE?oc=5",
+   "outlet": "Windows Forum",
+   "via": "Google News",
+   "published": "2026-12-25T11:37:03+00:00",
+   "seen": "2026-12-25T12:22:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "test grand theft auto vi on geforce rtx 3070 showed the difference in reflection quality between vodka 0 9 2 and lmb 0 8 1",
