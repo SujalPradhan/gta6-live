@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T01:44:13+00:00",
- "started": "2026-12-25T01:44:09+00:00",
+ "updated": "2026-12-25T01:49:09+00:00",
+ "started": "2026-12-25T01:49:06+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-25T01:44:10+00:00"
+   "checked": "2026-12-25T01:49:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 20,
-   "checked": "2026-12-25T01:44:10+00:00"
+   "checked": "2026-12-25T01:49:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 29,
-   "checked": "2026-12-25T01:44:11+00:00"
+   "hits": 28,
+   "checked": "2026-12-25T01:49:07+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T01:44:11+00:00"
+   "checked": "2026-12-25T01:49:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T01:44:11+00:00"
+   "checked": "2026-12-25T01:49:08+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-25T01:44:12+00:00"
+   "checked": "2026-12-25T01:49:08+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-25T01:44:12+00:00"
+   "checked": "2026-12-25T01:49:08+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-25T01:44:12+00:00"
+   "checked": "2026-12-25T01:49:08+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-25T01:44:12+00:00"
+   "checked": "2026-12-25T01:49:09+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T01:44:12+00:00"
+   "checked": "2026-12-25T01:49:09+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-25T01:44:13+00:00"
+   "checked": "2026-12-25T01:49:09+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-25T01:44:13+00:00"
+   "checked": "2026-12-25T01:49:09+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T01:44:13+00:00"
+   "checked": "2026-12-25T01:49:09+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-25T01:44:13+00:00"
+   "checked": "2026-12-25T01:49:09+00:00"
   }
  },
  "items": [
+  {
+   "id": "typical gta 6 clip drew nearly 5 times the views of other games clips in first 30 days report finds",
+   "title": "Typical GTA 6 clip drew nearly 5 times the views of other games’ clips in first 30 days, report finds",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTXBvY083c01zYlRLb092YUQ1cHJ5UUYyc0JXLXd0UnFRM0UtR055OThvN1ZaTVU1Q0ExMXNhZXMtTng0T0ZwckxKTXpwRzJQTkJzUjdJbTdTUHlKcWFNaUN2bFdPRVN0YWFTbGJyejBVbHNFMG15UnFXNEdDSDltc0hhYVo1LUZILVpkclRwdG5mMXVVZjM3OXBrQWNDZ0FRbDNfN3JLT2V5QlRQVTJwcmtROWFudmZ1T1lQX0dRQS1SS0pQbk9McS1XeEVOZkFrckJ6eDJFUnVQZw?oc=5",
+   "outlet": "Issuewire.com",
+   "via": "Google News",
+   "published": "2026-12-25T01:18:26+00:00",
+   "seen": "2026-12-25T01:49:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "travis scott burn this shit down video gta 6 lucia in miami",
    "title": "Travis Scott Burn This Shit Down Video: GTA 6 Lucia in Miami",
@@ -126,6 +138,18 @@
    "seen": "2026-12-24T23:53:37+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "can you sell eddie s nfts in gta 6 what players need to know",
+   "title": "Can You Sell Eddie's NFTs in GTA 6? What Players Need to Know",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXhJblh4ZlNwWlJIeEZVYk5DbDI1bVZKdHFTYnp5MHVHR2RwVnA0X3hfdWpxX05HMm9wcWZza3REdnFPTy1HNlg4Qk9zNkdWcUhfVWZ3WnRValJhcC1JUEZQRnJCbUx5ZFdQZVN0N0x4ZVNaNk9MMnVFX29kMG1mc1pBSUR0VTBtdGI4TERXdXMwYlhEbUxuLTFoTnhIT09yal9qR3h0MTlhNFIwOGRjdGtXTFU0YzFY?oc=5",
+   "outlet": "WEEX",
+   "via": "Google News",
+   "published": "2026-12-24T23:33:23+00:00",
+   "seen": "2026-12-25T01:49:07+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
