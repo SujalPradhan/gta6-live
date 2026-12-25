@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-25T10:01:50+00:00",
- "started": "2026-12-25T10:01:46+00:00",
+ "updated": "2026-12-25T10:06:50+00:00",
+ "started": "2026-12-25T10:06:46+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-25T10:01:46+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 96,
+   "checked": "2026-12-25T10:06:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 19,
-   "checked": "2026-12-25T10:01:47+00:00"
+   "checked": "2026-12-25T10:06:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 27,
-   "checked": "2026-12-25T10:01:47+00:00"
+   "hits": 29,
+   "checked": "2026-12-25T10:06:48+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T10:01:48+00:00"
+   "checked": "2026-12-25T10:06:48+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T10:01:48+00:00"
+   "checked": "2026-12-25T10:06:48+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-25T10:01:48+00:00"
+   "checked": "2026-12-25T10:06:48+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-25T10:01:48+00:00"
+   "checked": "2026-12-25T10:06:49+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-25T10:01:49+00:00"
+   "checked": "2026-12-25T10:06:49+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-25T10:01:49+00:00"
+   "checked": "2026-12-25T10:06:49+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T10:01:50+00:00"
+   "checked": "2026-12-25T10:06:49+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-25T10:01:50+00:00"
+   "checked": "2026-12-25T10:06:50+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-25T10:01:50+00:00"
+   "checked": "2026-12-25T10:06:50+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-25T10:01:50+00:00"
+   "checked": "2026-12-25T10:06:50+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-25T10:01:50+00:00"
+   "checked": "2026-12-25T10:06:50+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 runs on a fanless macbook air m5 at 40 fps andro news",
+   "title": "GTA 6 Runs on a Fanless MacBook Air M5 at 40 FPS - Andro-News",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMXVLWlJpZVUzYk1MZ3V0TmFUX2RROWJzaUl1WFhxMWpjQ28zUDJIelMyTUM1QzBZTk5RRVpydzJaSnhZNy1SUmtueTRLR210d3VITnByRWthZ09tOFE1ZWlBdkNET1AwOHlQd3JScWVlWHBOY25jYWVFU19ITE9Bbw?oc=5",
+   "outlet": "Andro-News",
+   "via": "Google News",
+   "published": "2026-12-25T10:03:34+00:00",
+   "seen": "2026-12-25T10:06:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the real estate divide that inspired gta vi from miami beach to florida s poorest towns",
+   "title": "The Real Estate Divide That Inspired GTA VI: From Miami Beach to Florida’s Poorest Towns",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0dVZm52VGMyalBSQXlJQ19vMkNHWFhaR1hYQkQxaHV5TXJmeDRKVndERGx3M3BhcHpMTEgyUFVzaTV1NDc5ZzZxYXl2aVJlNVFnbXQ1WTc2UGpYYVZBT2h0OVA0dF9fakRGMWFQcm5MWTNZbkhrYkNfMmhRWk95M1ZIWnJwOUo1Ny13?oc=5",
+   "outlet": "Realtor.com",
+   "via": "Google News",
+   "published": "2026-12-25T10:00:00+00:00",
+   "seen": "2026-12-25T10:06:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to get marc marquez s motogp bike in gta 6",
+   "title": "How to get Marc Marquez’s MotoGP bike in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZDJxSDE5U21mdDVYLVIzcDZ3OUg4c3FubTZRcmFBN2FrZWhWY1RFa01VNkQ1LXNzbVI0TE1CaFdibWJHRlkyZUFpZHJSY19ZN2gwLXpxSENXWFRFM0h6aUNXZnFTOGlhczI5SU9IZmFGVGpkSVZ6MzhEUkhObWdMc21WZHBRY3NSVmU4?oc=5",
+   "outlet": "Crash.net",
+   "via": "Google News",
+   "published": "2026-12-25T10:00:00+00:00",
+   "seen": "2026-12-25T10:06:47+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "gta 6 christmas house locations and collectibles",
+   "title": "GTA 6 Christmas House Locations and Collectibles",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tN0w1azBWeldrWjR4aTNCRWlSNHZ2N3JFdWdlUWNiRGVKdVdZTlhnLUdZa3hDcjM2cjVwVkttSXE0ZE5ENzFxOWpKcHpiN1hUWHZv0gFYQVVfeXFMTjU1TjNrYUlqV01uQl9IZXhvYy13TzdFWTlkMV9QVG9seXgxYlRZOG9pb0pKX3NyaG50VldBZV92ZnJ6QzFCbWpINEVWa0pOUzF1X1NNeHNYWQ?oc=5",
+   "outlet": "Beebom",
+   "via": "Google News",
+   "published": "2026-12-25T09:51:31+00:00",
+   "seen": "2026-12-25T10:06:47+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "grand theft auto vi a porno show for generation z",
    "title": "Grand Theft Auto VI: a porno show for Generation Z?",
