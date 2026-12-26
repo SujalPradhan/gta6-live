@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T10:09:12+00:00",
- "started": "2026-12-26T10:09:10+00:00",
+ "updated": "2026-12-26T10:14:02+00:00",
+ "started": "2026-12-26T10:13:58+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-26T10:09:10+00:00"
+   "checked": "2026-12-26T10:13:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 20,
-   "checked": "2026-12-26T10:09:11+00:00"
+   "checked": "2026-12-26T10:13:58+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 32,
-   "checked": "2026-12-26T10:09:11+00:00"
+   "hits": 33,
+   "checked": "2026-12-26T10:13:59+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T10:09:11+00:00"
+   "checked": "2026-12-26T10:13:59+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "hits": 0,
-   "checked": "2026-12-26T10:09:11+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 1,
+   "checked": "2026-12-26T10:13:59+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-26T10:09:12+00:00"
+   "checked": "2026-12-26T10:14:00+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-26T10:09:12+00:00"
+   "checked": "2026-12-26T10:14:00+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-26T10:09:12+00:00"
+   "checked": "2026-12-26T10:14:00+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-26T10:09:12+00:00"
+   "checked": "2026-12-26T10:14:00+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
-   "hits": 0,
-   "checked": "2026-12-26T10:09:12+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 1,
+   "checked": "2026-12-26T10:14:01+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden",
+   "ok": true,
+   "error": "",
    "hits": 0,
-   "checked": "2026-12-26T10:09:12+00:00"
+   "checked": "2026-12-26T10:14:01+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-26T10:09:12+00:00"
+   "checked": "2026-12-26T10:14:01+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T10:09:12+00:00"
+   "checked": "2026-12-26T10:14:01+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-26T10:09:12+00:00"
+   "checked": "2026-12-26T10:14:02+00:00"
   }
  },
  "items": [
+  {
+   "id": "a comparison of gta 6 2021 and 2026 reveals a major overhaul of lucia s lighting and appearance",
+   "title": "A comparison of GTA 6 2021 and 2026 reveals a major overhaul of Lucia's lighting and appearance.",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnJuOEI4UmMxb3hxM0F5cE16cWRCVkwyWjc5c0xHSVR4d2VkalpGYWlWUTlKRHpuelF4VE4yN05QVkZHUkF2Q2otOUVIT3ZEc09QOU83UmMwOVZ0d3dROGhpc0dpZE8zektTOWVqU2xTWmtqaTMwd3hzaEhtSWg2cUpUamhhNU5kbnhBVkd3aFFZZlpSc0FIMEM3TklpSWFJNjFGTDhhSTZCSjNndWNfVmdZZWFsYUtBUTVOeVBaRDF4Ukc3VUpSemYyT2lrMUE?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-26T10:04:50+00:00",
+   "seen": "2026-12-26T10:13:58+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "can lucia and jason cheat on each other in gta 6 romance system guide explained",
    "title": "Can Lucia and Jason cheat on each other in GTA 6? Romance system guide explained",
@@ -174,6 +186,18 @@
    "seen": "2026-12-26T08:48:26+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "sixm trademark filed by take two hinting at fivem style servers for gta 6",
+   "title": "SixM Trademark Filed by Take-Two, Hinting at FiveM-Style Servers for GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DOXNzRkcxeGd3NS1BWjU2Yy1MLWNzY2szMUZWVGpjcGpoaFRya2E5NUgxZE9rTkEzOHpnSE11YS0xZWQ0dXNzREVQYUt3eU5veFoyVC1yZ3lDVFJ2bFFodl9xTXU0ODY4bXg2UjQtbnY?oc=5",
+   "outlet": "TalkEsport",
+   "via": "Google News",
+   "published": "2026-12-26T08:42:57+00:00",
+   "seen": "2026-12-26T10:13:58+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
