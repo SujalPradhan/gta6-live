@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T15:40:48+00:00",
- "started": "2026-12-26T15:40:43+00:00",
+ "updated": "2026-12-26T15:45:46+00:00",
+ "started": "2026-12-26T15:45:43+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 100,
-   "checked": "2026-12-26T15:40:44+00:00"
+   "hits": 99,
+   "checked": "2026-12-26T15:45:43+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 22,
-   "checked": "2026-12-26T15:40:44+00:00"
+   "checked": "2026-12-26T15:45:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 34,
-   "checked": "2026-12-26T15:40:45+00:00"
+   "hits": 35,
+   "checked": "2026-12-26T15:45:44+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T15:40:45+00:00"
+   "checked": "2026-12-26T15:45:44+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T15:40:45+00:00"
+   "checked": "2026-12-26T15:45:44+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-26T15:40:45+00:00"
+   "checked": "2026-12-26T15:45:45+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-26T15:40:46+00:00"
+   "checked": "2026-12-26T15:45:45+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-12-26T15:40:46+00:00"
+   "hits": 7,
+   "checked": "2026-12-26T15:45:45+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-26T15:40:47+00:00"
+   "checked": "2026-12-26T15:45:45+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T15:40:47+00:00"
+   "checked": "2026-12-26T15:45:45+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T15:40:48+00:00"
+   "checked": "2026-12-26T15:45:46+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-26T15:40:48+00:00"
+   "checked": "2026-12-26T15:45:46+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T15:40:48+00:00"
+   "checked": "2026-12-26T15:45:46+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-26T15:40:48+00:00"
+   "checked": "2026-12-26T15:45:46+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 patch add long requested vignette setting but it s hidden from players",
+   "title": "GTA 6 patch add long-requested vignette setting but it’s hidden from players",
+   "link": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-26T15:36:09+00:00",
+   "seen": "2026-12-26T15:45:45+00:00",
+   "summary": "Rockstar Games has reportedly added a hidden setting to GTA 6 that could address the vignette effect that receives numerous complaints from players.",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 online roleplay gets major boost after a trademark filing",
    "title": "GTA 6 Online Roleplay Gets Major Boost After A Trademark Filing",
@@ -1446,6 +1458,18 @@
    "seen": "2026-12-25T18:49:23+00:00",
    "summary": "",
    "topic": "Streaming",
+   "record": false
+  },
+  {
+   "id": "dedicated video game servers take two s sixm trademark filings cover modding and server hosting",
+   "title": "\"Dedicated video game servers\": Take-Two's SixM trademark filings cover modding and server hosting",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWWZlU0FhMkp6WVJaQWVaWm8wYlhZNEFGdmhfSVV6QnhiNXJ2aUZLNDRYU2x5c3V0MHJxR2VtVDVjQ2FBck56SnVjVGJacGthNmtQN2NmbW1CZ2FxUUhWa0ZhYTJlVWZJYnNqbG9iYVNsUFB6ZXRxeUlXWG5nSlIyWkIzQmFSNHE2dTRvVDNSNG5oZGlsSmV6amZ5U0ItbUgyejMxWVZjeEY5b3VhS1lxYml5Y2l6WkJWQXpLMXAzQVRTR1Q4OFpwVGd3b0tFakRUU2Jr?oc=5",
+   "outlet": "Inven Global",
+   "via": "Google News",
+   "published": "2026-12-25T18:38:06+00:00",
+   "seen": "2026-12-26T15:45:44+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
