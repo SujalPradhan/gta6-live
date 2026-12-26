@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T17:21:11+00:00",
- "started": "2026-12-26T17:21:07+00:00",
+ "updated": "2026-12-26T17:26:14+00:00",
+ "started": "2026-12-26T17:26:09+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-26T17:21:08+00:00"
+   "checked": "2026-12-26T17:26:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 24,
-   "checked": "2026-12-26T17:21:08+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-26T17:26:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-26T17:21:09+00:00"
+   "hits": 40,
+   "checked": "2026-12-26T17:26:11+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T17:21:09+00:00"
+   "checked": "2026-12-26T17:26:11+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T17:21:09+00:00"
+   "checked": "2026-12-26T17:26:11+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-26T17:21:09+00:00"
+   "checked": "2026-12-26T17:26:12+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-26T17:21:09+00:00"
+   "checked": "2026-12-26T17:26:12+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-26T17:21:10+00:00"
+   "checked": "2026-12-26T17:26:12+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T17:21:10+00:00"
+   "checked": "2026-12-26T17:26:13+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T17:21:10+00:00"
+   "checked": "2026-12-26T17:26:13+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T17:21:11+00:00"
+   "checked": "2026-12-26T17:26:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-26T17:21:11+00:00"
+   "checked": "2026-12-26T17:26:14+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T17:21:11+00:00"
+   "checked": "2026-12-26T17:26:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-26T17:21:11+00:00"
+   "checked": "2026-12-26T17:26:14+00:00"
   }
  },
  "items": [
+  {
+   "id": "the geforce rtx 5070 ti accelerates grand theft auto vi in 4k from 24 to 100 fps using dlss 5 and 4x frame generation",
+   "title": "The GeForce RTX 5070 Ti accelerates Grand Theft Auto VI in 4K from 24 to 100 FPS using DLSS 5 and 4x frame generation.",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWpBZDgyTUJHanpfWnM2aTRRdTBWaVRlUGJrZ1hNRjNuMXhYdW9nTmN3U3Rmbm5kS0p0RlZmR29VT040XzV4dHVMcjZ6U2g0NmlSSzRVX2VOVF9aQVc1VXJ4MDh1cEVVcURJdXYwU2tzSFZDS01hbEUxSjNUQ2lPc002ckNnQUhfWXJOV3ZVS3pmTy1yT1MzcER2ekpxM3dlY1pCOXl3ZTdaQTFxaEN2cEdPVWg0QThEa29tdGV0VEZTZEl4N2xEc0JVNjV3T2tUenh5VTNzaUpCdw?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-26T17:20:47+00:00",
+   "seen": "2026-12-26T17:26:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "xbox series x s gains gta 6 and forza horizon 6",
+   "title": "Xbox Series X/S Gains GTA 6 and Forza Horizon 6",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQWFrcF9tVmNsNDJOa3pJaUZzRmZoTy04OXVaMko0Y1NGbFhXVGtvY25SdnlUdml4SmQ2bjNPbjlSYXFFdEwzeGI2dHdrS1JuX0NYZGZYWEZ3MVg0b1hWc241YWEyUDNIN1ZTdnJOVGhIZDlHSmY4VzhPN3A2ZlZWRHJn?oc=5",
+   "outlet": "JournalArta",
+   "via": "Google News",
+   "published": "2026-12-26T17:20:05+00:00",
+   "seen": "2026-12-26T17:26:11+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "what happened after a roommate quit his job to play gta 6",
+   "title": "What happened after a roommate quit his job to play GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQTzRjZlU0LXZNdXAxT0k4OG85Y1JacnFqUEJTTktUQTRnSWZfMXVXeEplaEFrLVlVR1lLbmFCNWtHWW50UHoxNENLNzlyNG01aFd6LUtHR0hOY2tXUjJkcURnZ1ctLXpPUE5zY1YtSjJDZnVsaGN3TXlzbUNqS0FKOFJmY0ZQdUlsZzZEQkpnbHVhckQybkZHX191blNJQzU3c0UzWlZhcUxMT3VKVEp3SldyNXUtblJwa3R3c0lFdzhET19HeTVmc1pFcm8zU2xfTktZV1BOUVJjRzZqd0lRSXkxSWluX2JwSmpqc3BoMVVhbGNiVHM5cHF0OGRLZlVTcXRQLW1n?oc=5",
+   "outlet": "Attack of the Fanboy",
+   "via": "Google News",
+   "published": "2026-12-26T17:15:00+00:00",
+   "seen": "2026-12-26T17:26:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "electric callboy call out crazy hate towards gta 6",
    "title": "Electric Callboy Call Out “Crazy” Hate Towards GTA 6",
