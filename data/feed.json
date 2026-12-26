@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T16:15:53+00:00",
- "started": "2026-12-26T16:15:50+00:00",
+ "updated": "2026-12-26T16:20:55+00:00",
+ "started": "2026-12-26T16:20:52+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-26T16:15:51+00:00"
+   "checked": "2026-12-26T16:20:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 22,
-   "checked": "2026-12-26T16:15:51+00:00"
+   "checked": "2026-12-26T16:20:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2026-12-26T16:15:52+00:00"
+   "hits": 35,
+   "checked": "2026-12-26T16:20:53+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T16:15:52+00:00"
+   "checked": "2026-12-26T16:20:53+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T16:15:52+00:00"
+   "checked": "2026-12-26T16:20:53+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-26T16:15:52+00:00"
+   "checked": "2026-12-26T16:20:53+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-26T16:15:52+00:00"
+   "checked": "2026-12-26T16:20:54+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-26T16:15:52+00:00"
+   "checked": "2026-12-26T16:20:54+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T16:15:52+00:00"
+   "checked": "2026-12-26T16:20:54+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T16:15:53+00:00"
+   "checked": "2026-12-26T16:20:54+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T16:15:53+00:00"
+   "checked": "2026-12-26T16:20:54+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-26T16:15:53+00:00"
+   "checked": "2026-12-26T16:20:54+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T16:15:53+00:00"
+   "checked": "2026-12-26T16:20:54+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-26T16:15:53+00:00"
+   "checked": "2026-12-26T16:20:55+00:00"
   }
  },
  "items": [
@@ -196,6 +196,18 @@
    "via": "Dexerto",
    "published": "2026-12-26T15:36:09+00:00",
    "seen": "2026-12-26T15:45:45+00:00",
+   "summary": "Rockstar Games has reportedly added a hidden setting to GTA 6 that could address the vignette effect that receives numerous complaints from players.",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "gta 6 patch finally adds vignette setting but it s hidden from players",
+   "title": "GTA 6 patch finally adds vignette setting but it’s hidden from players",
+   "link": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-26T15:36:09+00:00",
+   "seen": "2026-12-26T16:20:54+00:00",
    "summary": "Rockstar Games has reportedly added a hidden setting to GTA 6 that could address the vignette effect that receives numerous complaints from players.",
    "topic": "Players",
    "record": false
@@ -472,6 +484,18 @@
    "via": "Google News",
    "published": "2026-12-26T12:42:04+00:00",
    "seen": "2026-12-26T12:49:55+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi or orbitals our pick of the best video games of 2026",
+   "title": "\"GTA VI\" or \"Orbitals\"?: our pick of the best video games of 2026",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVJ4VGdBTmthLW1TdVY5YW1CSUMzNHNNc0VELWJYWndCMFNYekttOWx3UllsVk9TS2RsTUdGTTBrVm03RG5QMnNkNzdua0h2bkRnLW90a1JuUGZrMHVSMHB2Q1Ixbm5xUzE3bDVFOGlNRV83SFRCcnM2Y1BkUFFLUFhwb3AzcmxFTlYzZGlRUTBPMzdlNHFkLXRBS2huajBWdkpXX2NR?oc=5",
+   "outlet": "Le Temps",
+   "via": "Google News",
+   "published": "2026-12-26T12:41:29+00:00",
+   "seen": "2026-12-26T16:20:52+00:00",
    "summary": "",
    "topic": "News",
    "record": false
