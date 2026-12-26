@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-26T17:01:06+00:00",
- "started": "2026-12-26T17:01:03+00:00",
+ "updated": "2026-12-26T17:06:09+00:00",
+ "started": "2026-12-26T17:06:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-26T17:01:03+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-26T17:06:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 23,
-   "checked": "2026-12-26T17:01:04+00:00"
+   "checked": "2026-12-26T17:06:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 38,
-   "checked": "2026-12-26T17:01:04+00:00"
+   "checked": "2026-12-26T17:06:06+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T17:01:04+00:00"
+   "checked": "2026-12-26T17:06:07+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T17:01:04+00:00"
+   "checked": "2026-12-26T17:06:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-26T17:01:04+00:00"
+   "checked": "2026-12-26T17:06:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-26T17:01:05+00:00"
+   "checked": "2026-12-26T17:06:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-26T17:01:05+00:00"
+   "checked": "2026-12-26T17:06:08+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T17:01:05+00:00"
+   "checked": "2026-12-26T17:06:08+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T17:01:05+00:00"
+   "checked": "2026-12-26T17:06:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T17:01:05+00:00"
+   "checked": "2026-12-26T17:06:09+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-26T17:01:05+00:00"
+   "checked": "2026-12-26T17:06:09+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T17:01:05+00:00"
+   "checked": "2026-12-26T17:06:09+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-26T17:01:06+00:00"
+   "checked": "2026-12-26T17:06:09+00:00"
   }
  },
  "items": [
+  {
+   "id": "electric callboy call out crazy hate towards gta 6",
+   "title": "Electric Callboy Call Out “Crazy” Hate Towards GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYkphOGttMnF5U3NCeWZBZ0hfWkwxc3p3T2pkaWQycHdPQ01NTXZfZUtzVE9Ec19CZ2FUREhPbUZTMm1fWkZRVkcweWY4WjNVTlVnWnRnVXE5aE5Dd2F2Mmg2SER5a1RNZUxCVnpEUzFVVzBHOW5xeGg5dDZxMU4wd25B?oc=5",
+   "outlet": "TheGamer",
+   "via": "Google News",
+   "published": "2026-12-26T17:00:18+00:00",
+   "seen": "2026-12-26T17:06:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar just gave us the best christmas present more time without gta online",
+   "title": "Rockstar Just Gave Us the Best Christmas Present: More Time Without GTA Online",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHhRRzNmMWZ5Rm16cnJsSE8xRFJsQ2FFZ2JDNTc2U0RvM1RPelR2ZG9yM2ktM1hhdGF3QXZrbFlhOEQ0QVc5aUY0NWNObDRscXU4MWJrNzhpamdsZlhWODZhYnlMMWdqTURNSW1HVG5meDFiM2QyR3lNbXRUNGF5UU1rRGttcEk?oc=5",
+   "outlet": "Polygon.com",
+   "via": "Google News",
+   "published": "2026-12-26T17:00:17+00:00",
+   "seen": "2026-12-26T17:06:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why gta 6 is the ultimate argument against ai according to devs a game like this can only be made by humans",
+   "title": "Why GTA 6 is the ultimate argument against AI, according to devs: \"A game like this can only be made by humans\"",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbjVzN0JXemQ1ejJpSDlta0FGQXZrcEU5eUc2d3pTbThGXzN3Yk1GSmxNaFhESDJ5Rjg1endJTi1xS0plVFZBUDJXM3ZxcnFTanBDcHdjVE14US1DNXlxNlBDSXJ0S3hYZmhDTUl4OXJrdElyREZCanFBZHg3RTYxMzFNeDZJU01sUUJDVkQ5Ym1KTjdwRXJ3dHNpR0RaV2pMMmNwNFJtb0RwRkdXNE04aU5NUzZUOU5QaWlUY211TFg1Yy1HdEo5UkFyU29Ud2JLcDFYbmR3eUxsMkVaNlpMaHZTRHZxS2RJcFZQYnpsOA?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-26T17:00:00+00:00",
+   "seen": "2026-12-26T17:06:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why gta 6 is the ultimate argument against ai according to devs can only be made by humans",
+   "title": "Why GTA 6 is the ultimate argument against AI, according to devs: \"Can only be made by humans\"",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-26T17:00:00+00:00",
+   "seen": "2026-12-26T17:06:07+00:00",
+   "summary": "Game developers examine the long-term impact of Grand Theft Auto 6 on games",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 lmb 0 9 0 port remains based on larp and has full path tracing",
    "title": "GTA 6 LMB 0.9.0 port remains based on Larp and has full path tracing",
