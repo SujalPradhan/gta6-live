@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T00:41:08+00:00",
- "started": "2026-12-26T00:41:03+00:00",
+ "updated": "2026-12-26T00:46:08+00:00",
+ "started": "2026-12-26T00:46:04+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-26T00:41:04+00:00"
+   "checked": "2026-12-26T00:46:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-26T00:41:04+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 15,
+   "checked": "2026-12-26T00:46:05+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-26T00:41:05+00:00"
+   "checked": "2026-12-26T00:46:05+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T00:41:05+00:00"
+   "checked": "2026-12-26T00:46:05+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T00:41:06+00:00"
+   "checked": "2026-12-26T00:46:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-26T00:41:06+00:00"
+   "checked": "2026-12-26T00:46:06+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-26T00:41:06+00:00"
+   "checked": "2026-12-26T00:46:06+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-26T00:41:06+00:00"
+   "checked": "2026-12-26T00:46:06+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-26T00:41:06+00:00"
+   "checked": "2026-12-26T00:46:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T00:41:07+00:00"
+   "checked": "2026-12-26T00:46:07+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-26T00:41:07+00:00"
+   "checked": "2026-12-26T00:46:07+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-26T00:41:08+00:00"
+   "checked": "2026-12-26T00:46:08+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-26T00:41:08+00:00"
+   "checked": "2026-12-26T00:46:08+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-26T00:41:08+00:00"
+   "checked": "2026-12-26T00:46:08+00:00"
   }
  },
  "items": [
+  {
+   "id": "grand theft auto vi s unofficial pc port vipt gets path tracing with ray reconstruction improving lighting in the already stunning vice city",
+   "title": "Grand Theft Auto VI’s Unofficial PC Port VIPT Gets Path Tracing with Ray Reconstruction, Improving Lighting in the Already Stunning Vice City (But Dropping 40% Performance)",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlIzNFE2dFN5bDhOS0xGTmFYQm1OS2xyRl9HYnpkVUM1bjRRU1BqeEV6X2sxb1dSMU1jR2VjWDJDTm43TnJRcFdJUVh1cXM4RUo3OE5KR3JWUzg4eVRUNWZ4WW1wck9kSE85eXNoWXUxaHVyN2FzdmlmTjdrT1pCSUlYSFjSAYoBQVVfeXFMTmNkQVlWWExlVzAxLURCalN2Z0JseldEaTY4QzN6SzRhSTZ3MVk0SE1pRklpcEd2WlF3R3haajA4MFZDb3NjVHBoZ1Z5aENZNzRGNWhPdTdRX2Jnalp2V2psMWlVYkVFVlZQZG10Vlp6RU9fdEhzY0t2dkJ4YlhUd3dhSU5iWlFqTTJR?oc=5",
+   "outlet": "Wccftech",
+   "via": "Google News",
+   "published": "2026-12-26T00:30:00+00:00",
+   "seen": "2026-12-26T00:46:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 pc multiplayer sixm servers and beta testing",
    "title": "GTA 6 PC multiplayer: SixM servers and beta testing",
