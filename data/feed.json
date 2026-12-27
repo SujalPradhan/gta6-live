@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T13:17:12+00:00",
- "started": "2026-12-27T13:17:08+00:00",
+ "updated": "2026-12-27T13:22:06+00:00",
+ "started": "2026-12-27T13:22:03+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-27T13:17:08+00:00"
+   "checked": "2026-12-27T13:22:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 25,
-   "checked": "2026-12-27T13:17:09+00:00"
+   "checked": "2026-12-27T13:22:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-27T13:17:09+00:00"
+   "checked": "2026-12-27T13:22:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-27T13:17:09+00:00"
+   "checked": "2026-12-27T13:22:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-27T13:17:09+00:00"
+   "checked": "2026-12-27T13:22:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-27T13:17:10+00:00"
+   "checked": "2026-12-27T13:22:04+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-27T13:17:10+00:00"
+   "checked": "2026-12-27T13:22:04+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-27T13:17:10+00:00"
+   "checked": "2026-12-27T13:22:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-27T13:17:10+00:00"
+   "checked": "2026-12-27T13:22:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-27T13:17:11+00:00"
+   "checked": "2026-12-27T13:22:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-27T13:17:11+00:00"
+   "checked": "2026-12-27T13:22:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-27T13:17:11+00:00"
+   "checked": "2026-12-27T13:22:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-27T13:17:11+00:00"
+   "checked": "2026-12-27T13:22:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-27T13:17:12+00:00"
+   "checked": "2026-12-27T13:22:06+00:00"
   }
  },
  "items": [
@@ -232,6 +232,18 @@
    "via": "Google News",
    "published": "2026-12-27T12:03:20+00:00",
    "seen": "2026-12-27T13:01:57+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 collectible cards why selling one won t empty your album",
+   "title": "GTA 6 Collectible Cards: Why Selling One Won’t Empty Your Album",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMmZaclVyVXA3dDlhOVVUSUhhQ1dyVFE5VXBSRDFKTGZQOU1LRi1TOFJ2YngzYmVEV0hQVDM4UGM0S0IwRHZmR3VqY3NPRVF2TTFuTFNwZTUwbk01V3BPbXBNdU5xa2FXdGpETm1nY0FmcGtU?oc=5",
+   "outlet": "jeu.video",
+   "via": "Google News",
+   "published": "2026-12-27T12:00:24+00:00",
+   "seen": "2026-12-27T13:22:03+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -450,6 +462,18 @@
    "seen": "2026-12-27T08:10:27+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "take two trademarks sixm for gta 6 fivem style multiplayer report",
+   "title": "Take-Two Trademarks SixM for GTA 6, FiveM-Style Multiplayer - Report",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0bUxSUEo4bkFEQm15WENmM01RaC1LbEpUcWVRLVZjTkE3dWxhVjFfSHdZZ2k0NkZ4Z2VYWWttNjh1UEEyTUx6Mm1sYUMwOUZaeUZZb2gxZGd3ZTZxZHNuX21ONlNSNlNCRDVUUHVIc2lRVGpab0VWRDdB?oc=5",
+   "outlet": "Khel Now",
+   "via": "Google News",
+   "published": "2026-12-27T07:30:00+00:00",
+   "seen": "2026-12-27T13:22:04+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
