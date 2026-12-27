@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-27T20:40:07+00:00",
- "started": "2026-12-27T20:39:41+00:00",
+ "updated": "2026-12-27T20:44:40+00:00",
+ "started": "2026-12-27T20:44:37+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-27T20:39:49+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-27T20:44:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-27T20:39:57+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 22,
+   "checked": "2026-12-27T20:44:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-27T20:40:04+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 34,
+   "checked": "2026-12-27T20:44:38+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-27T20:40:05+00:00"
+   "checked": "2026-12-27T20:44:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-27T20:40:05+00:00"
+   "checked": "2026-12-27T20:44:39+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-27T20:40:05+00:00"
+   "checked": "2026-12-27T20:44:39+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-27T20:40:05+00:00"
+   "checked": "2026-12-27T20:44:39+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-27T20:40:05+00:00"
+   "checked": "2026-12-27T20:44:39+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-27T20:40:06+00:00"
+   "checked": "2026-12-27T20:44:39+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-27T20:40:06+00:00"
+   "checked": "2026-12-27T20:44:39+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-27T20:40:06+00:00"
+   "checked": "2026-12-27T20:44:40+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-27T20:40:06+00:00"
+   "checked": "2026-12-27T20:44:40+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-27T20:40:06+00:00"
+   "checked": "2026-12-27T20:44:40+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-27T20:40:07+00:00"
+   "checked": "2026-12-27T20:44:40+00:00"
   }
  },
  "items": [
+  {
+   "id": "homemade portable xbox series s runs gta vi on its built in battery",
+   "title": "Homemade portable Xbox Series S runs GTA VI on its built-in battery",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSlpmamN1RlBuRTZBbGVMbFdKN180V2NRdWV4UFhfS0dmWEV5UUJndzBZWW9mWnZSaUJHajh2dGVNV2FwUUk5QzdldmhJVXFqSFJyUFV0WVZVc09KV3Z4ZWttYkM3NDJXZTR2Zm1mWWJzcVk5dkcxV0FXSkVCLTVoV29mMjFiRnpZRWQyUTB2UVFKb0FoVEYwdmRWbTk5SkZucTVsTnJoYjliWlF4cFhVeXlBQjJ4U0NpVTNqTw?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-27T20:41:19+00:00",
+   "seen": "2026-12-27T20:44:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 now launches three times faster on pc",
+   "title": "GTA 6 now launches three times faster on PC",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vdHdMRXZLYkxmck9WNzh0UHg5VTBIQmVhSWsxYnZaVGJYdnVBdWprdmk1X25hZXk0aG5LaHBjQ2FfYVp5VHkzUU5YTk41UnJaM25nVHdNcDBlQ0xRMUE4YzJxZlJrb2RxZGd2aVZsN0RHRTl0LWc?oc=5",
+   "outlet": "mobidevices.com",
+   "via": "Google News",
+   "published": "2026-12-27T20:38:48+00:00",
+   "seen": "2026-12-27T20:44:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 san4san locations all 5 la perle hideouts both safe codes and the fastest loop to clear the whole gang",
+   "title": "GTA 6 San4San Locations: All 5 La Perle Hideouts, Both Safe Codes and the Fastest Loop to Clear the Whole Gang",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYTVHMWpYMTV5QkptTm1pSlE2WXJhMmVwVkVGX25KcUxna2tvM29od0pfUzR4c0tJeHBDQzBCUWh3Rmtld0FsMzhTUUcyOVhxSlV0eFR3TkpKcUpjbjdfLXRqdGh2aGhxM0hZanhwMUpsN19DZFRkVEtwX0tPUS1hTTRkYmVfMVdmOFZ1andrS25xc3B3dTI2QlI4Smg5WWwyRHJmTU9SNVpXOGN3RU1ucV9WZ0RBbFJsNDFiNFU5WGN2UXAtOUZMMkZEeVNvQU0?oc=5",
+   "outlet": "www.mcgoo.com.au",
+   "via": "Google News",
+   "published": "2026-12-27T20:35:51+00:00",
+   "seen": "2026-12-27T20:44:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "all 13 gta 6 criminal operations mapped every robbery opportunity key valuable and the sites players keep missing",
+   "title": "All 13 GTA 6 Criminal Operations Mapped: Every Robbery Opportunity, Key Valuable and the Sites Players Keep Missing",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVTRYQlgwQnA4M0oteVVac01RVmE4eTItLUFmTkRXNlNRZWJFMUpWLUhoLVMwWktTZmo5ZXpPQm5GSW5rWk1jajBaX005Sk1WVzZ5Tnh4c0hodVBPS0J1U1VVSVdrRS1Gc3RvZklyNmNNVENEd0tqTFdMWnVFbzZuMnR6Vkd4d2liRG5pN0pnaW9UbjJDbFBBU1dYRFVfLTdFLUJZZ1ZvT2FSSUQzUk05aDlqa0R3cmgzMGlhYS1na3hZYllHaHNHemZsczN3UnN3ckVBT2R3?oc=5",
+   "outlet": "www.mcgoo.com.au",
+   "via": "Google News",
+   "published": "2026-12-27T20:34:00+00:00",
+   "seen": "2026-12-27T20:44:38+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
   {
    "id": "gta 6 runs on xbox one through cloud gaming",
    "title": "GTA 6 Runs on Xbox One Through Cloud Gaming",
@@ -642,6 +690,18 @@
    "seen": "2026-12-27T14:42:42+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "take two files sixm trademark in the uk and us fueling talk of a fivem successor for gta 6",
+   "title": "Take-Two Files SixM Trademark in the UK and US, Fueling Talk of a FiveM Successor for GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uRWk3Z0ZnUmx2Z2I0MzBESnhQeDJXdmpBLUE2OTlTZnBoOGY4VXdseUVwM3hGTmtPNl8yZTh0X0U1QUNxOElOTzlTZmFuc1d0VVdkdE9TZkJoNTB6NTlNRjR0NDc2MnJ2MXlfN0lYNS1CLUdzTmdoM0RR?oc=5",
+   "outlet": "New Game Network",
+   "via": "Google News",
+   "published": "2026-12-27T14:16:15+00:00",
+   "seen": "2026-12-27T20:44:38+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
