@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T19:47:22+00:00",
- "started": "2026-12-28T19:47:17+00:00",
+ "updated": "2026-12-28T19:52:09+00:00",
+ "started": "2026-12-28T19:52:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-28T19:47:18+00:00"
+   "checked": "2026-12-28T19:52:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 27,
-   "checked": "2026-12-28T19:47:18+00:00"
+   "checked": "2026-12-28T19:52:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 27,
-   "checked": "2026-12-28T19:47:19+00:00"
+   "hits": 28,
+   "checked": "2026-12-28T19:52:06+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T19:47:19+00:00"
+   "checked": "2026-12-28T19:52:06+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T19:47:19+00:00"
+   "checked": "2026-12-28T19:52:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-28T19:47:19+00:00"
+   "checked": "2026-12-28T19:52:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-28T19:47:20+00:00"
+   "checked": "2026-12-28T19:52:07+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-28T19:47:20+00:00"
+   "checked": "2026-12-28T19:52:07+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T19:47:21+00:00"
+   "checked": "2026-12-28T19:52:07+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T19:47:21+00:00"
+   "checked": "2026-12-28T19:52:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T19:47:21+00:00"
+   "checked": "2026-12-28T19:52:08+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-28T19:47:21+00:00"
+   "checked": "2026-12-28T19:52:09+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T19:47:21+00:00"
+   "checked": "2026-12-28T19:52:09+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-28T19:47:22+00:00"
+   "checked": "2026-12-28T19:52:09+00:00"
   }
  },
  "items": [
+  {
+   "id": "an unofficial version of gta 6 showed up to 45 fps with frame rates in 720p on the rtx 2050",
+   "title": "An unofficial version of GTA 6 showed up to 45 FPS with frame rates in 720p on the RTX 2050.",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQME55WVRxTDlPNU45dGlrTEREOWdhTFBUU2JZbkxQR25ycmhhaDNQa1ZBbXRNVjB0Sl9fQUZMTDdjZlhqUzVoa19pbzEtRjhpcjJtQjUyQnA0c3FfQnV2OEQxb09tNXlWSnp1YVVHLUYtQVYzbzJZeGFFc1ZKU0RRbHEwdDdUYkc1MkZJQ2U1Y0RVRFdIcXpaaFFYbzdFNGViZ3lwRXlaN2hPRlhJNHN3Z1UzWkU4dDNYRUladQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-28T19:47:41+00:00",
+   "seen": "2026-12-28T19:52:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 star calls video games waste of time after three years working on one",
    "title": "GTA 6 star calls video games ‘waste of time' after three years working on one",
@@ -126,6 +138,18 @@
    "seen": "2026-12-28T19:37:05+00:00",
    "summary": "",
    "topic": "News",
+   "record": true
+  },
+  {
+   "id": "gta 6 could soon fix one of players biggest visual complaints",
+   "title": "'GTA 6' could soon fix one of players' biggest visual complaints",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHZSUkNld0ZzYWQyZUJFamRVcFhDRWhnQU90NzFyRDV1blVHWktfaE9mdG8tc19VdjhsTGJ4dU5jRkRkUzV2U2dybmhmY0JKVXF5emd4LVhpY2pWVG53bHJaX3JyVklXNFhpcmw4WTY5RE50OWg0RHRPMHhlSG8yYnFSMm4xbTRsWENTUFBmT1luVGRmbkhhSlpLVm9BUQ?oc=5",
+   "outlet": "Mashable SEA",
+   "via": "Google News",
+   "published": "2026-12-28T19:26:33+00:00",
+   "seen": "2026-12-28T19:52:06+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": true
   },
   {
