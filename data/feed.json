@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T17:26:11+00:00",
- "started": "2026-12-28T17:26:07+00:00",
+ "updated": "2026-12-28T17:31:12+00:00",
+ "started": "2026-12-28T17:31:07+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-28T17:26:07+00:00"
+   "checked": "2026-12-28T17:31:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests",
    "hits": 0,
-   "checked": "2026-12-28T17:26:07+00:00"
+   "checked": "2026-12-28T17:31:08+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 27,
-   "checked": "2026-12-28T17:26:08+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-28T17:31:08+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:26:08+00:00"
+   "checked": "2026-12-28T17:31:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T17:26:08+00:00"
+   "checked": "2026-12-28T17:31:09+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-28T17:26:09+00:00"
+   "checked": "2026-12-28T17:31:09+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2026-12-28T17:26:09+00:00"
+   "hits": 7,
+   "checked": "2026-12-28T17:31:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-28T17:26:09+00:00"
+   "checked": "2026-12-28T17:31:10+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:26:10+00:00"
+   "checked": "2026-12-28T17:31:10+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:26:10+00:00"
+   "checked": "2026-12-28T17:31:11+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T17:26:11+00:00"
+   "checked": "2026-12-28T17:31:11+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-28T17:26:11+00:00"
+   "checked": "2026-12-28T17:31:11+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:26:11+00:00"
+   "checked": "2026-12-28T17:31:11+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-28T17:26:11+00:00"
+   "checked": "2026-12-28T17:31:12+00:00"
   }
  },
  "items": [
+  {
+   "id": "rockstar devs didn t want gta 6 s postgame to feel like gta 4 s purgatory because that didn t make sense for jason and lucia",
+   "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory,\" because that \"didn't make sense\" for Jason and Lucia",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObEdWalA4UUM3VkwtREtmV1hQbmpobXV2ZFFyZnpBUkwySVkwNnRXY1pwelhKbTFYcnhSTnk3Mk16MzdVeVBYQVlMWTVzbk9ybGRrbS00Tm0tYzdhbGRkOWlNZzYwbEU5U2drLW85MVNjTHBEWXVlckNiVWdwOFotU1g5VEJ5Z2diRjNrTnd5blVWM3U5UU5DNlUyYUVkd0JRNVJ3MXpXNUllMzBxV2pkbmVlNzlrMTVPNnY1bmhUcFMzUy1FU2lJSHU5MUNObHRSTzg5enpfSThYTXhxcTQ3dmluYzFNbzItVTczMmxzVVdXcmZVNndYdHc1YVp2dVg2?oc=5",
+   "outlet": "GamesRadar+",
+   "via": "Google News",
+   "published": "2026-12-28T17:24:38+00:00",
+   "seen": "2026-12-28T17:31:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "rockstar devs didn t want gta 6 s postgame to feel like gta 4 s purgatory",
+   "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
+   "link": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
+   "outlet": "GamesRadar+",
+   "via": "GamesRadar+",
+   "published": "2026-12-28T17:24:38+00:00",
+   "seen": "2026-12-28T17:31:09+00:00",
+   "summary": "\"Why would they still be criminals?\"",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "a modder made godzilla a playable characer in gta 6",
    "title": "A Modder Made Godzilla a Playable Characer in GTA 6",
@@ -304,6 +328,18 @@
    "via": "Google News",
    "published": "2026-12-28T15:35:47+00:00",
    "seen": "2026-12-28T15:40:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "doctors reportedly want gta 6 s violence to stop at the hospital doors",
+   "title": "Doctors reportedly want GTA 6’s violence to stop at the hospital doors",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzUzRyZFRhS1NCNzIwNFFzTGU4YUNMNXI2c0lTTHVkNm5EMU5hemRhZ0xNVWp5WVQ4aDJ3ZEdyYm56X09mN2RRcGZVTFNwcnpZ?oc=5",
+   "outlet": "Digg",
+   "via": "Google News",
+   "published": "2026-12-28T15:34:33+00:00",
+   "seen": "2026-12-28T17:31:07+00:00",
    "summary": "",
    "topic": "News",
    "record": false
