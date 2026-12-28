@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T17:41:19+00:00",
- "started": "2026-12-28T17:41:15+00:00",
+ "updated": "2026-12-28T17:46:15+00:00",
+ "started": "2026-12-28T17:46:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-28T17:41:16+00:00"
+   "checked": "2026-12-28T17:46:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 32,
-   "checked": "2026-12-28T17:41:16+00:00"
+   "checked": "2026-12-28T17:46:13+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-28T17:41:17+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 27,
+   "checked": "2026-12-28T17:46:14+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:41:17+00:00"
+   "checked": "2026-12-28T17:46:14+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T17:41:17+00:00"
+   "checked": "2026-12-28T17:46:14+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-28T17:41:17+00:00"
+   "checked": "2026-12-28T17:46:14+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-28T17:41:18+00:00"
+   "checked": "2026-12-28T17:46:14+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-28T17:41:18+00:00"
+   "checked": "2026-12-28T17:46:14+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:41:18+00:00"
+   "checked": "2026-12-28T17:46:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:41:19+00:00"
+   "checked": "2026-12-28T17:46:15+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T17:41:19+00:00"
+   "checked": "2026-12-28T17:46:15+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-28T17:41:19+00:00"
+   "checked": "2026-12-28T17:46:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:41:19+00:00"
+   "checked": "2026-12-28T17:46:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-28T17:41:19+00:00"
+   "checked": "2026-12-28T17:46:15+00:00"
   }
  },
  "items": [
@@ -196,6 +196,18 @@
    "via": "Google News",
    "published": "2026-12-28T17:04:00+00:00",
    "seen": "2026-12-28T17:36:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "michael jai white 59 gta 6 actor there s nothing about it that interests me as a grown man sitting there",
+   "title": "Michael Jai White (59), GTA 6 actor: “There’s nothing about it that interests me as a grown man sitting there",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMEJUZVNhbkRuLWJRY0tEODZPcHo3MkpQTGZXZVJWVmFUV0M0emFMOC1FODgwWXBZaEhaX0xKSFFRT3pzTGRWaVdJZWFIekxxTHF1Rkc3RXhseTZYX0dUSHE5RFl1dWNBYnp1TWo4LWdaeUQyS2RPUFRTSFY4MGlBSG9pX24tREw1b1J4ZVZpS0VpQjVGNTZWNUZLelM1blZKNGpKblQybTBfaTBWVVh0UWRWMVI0UDVsbjMtMTduT0xqZGxqMUQ0elVVdlBKdDV5MGkyYlJOZWdNd2lDWDVhYTg5bldGUGpXbEFYNl9NLXVhY1RnUThv0gGLAkFVX3lxTE00QVk1djRuVjZfVFZNQW9BN0laUDBMR0dlQmpLMVQyZjc5Y3NOeWVIeFNWb19ybW5wdXBhMFlKa3M1Z1hQWFZMNXZWTXA4VnJFY05fV2FoSnRyX0dHNE52R3E1R3ZrS3pCS1BOUkR5dGdlTXlOT3NUSkxsRmRhZVNWdVN1c202RW1VMVBHN3V0ZEsycHZ1WFBwOGRueElWNTRLUHprdnEwUFE2NFhYb0lic0F5OVpmb1dfWEw5NDdKOU1KVjJhMEVwMkJUQ19LTldZSl9wOEU0RTM1M05PV1RHdEQxVDIxcDdGRjQ1alhyR1NRODJOYTZTOW5Ya3RfWTZBcE9BWDk5TE84NA?oc=5",
+   "outlet": "Diario AS",
+   "via": "Google News",
+   "published": "2026-12-28T16:50:00+00:00",
+   "seen": "2026-12-28T17:46:13+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -654,6 +666,18 @@
    "seen": "2026-12-28T11:44:07+00:00",
    "summary": "",
    "topic": "Outage",
+   "record": false
+  },
+  {
+   "id": "gta 6 online release date what we know and what is just rumor",
+   "title": "GTA 6 Online: Release Date, What We Know and What Is Just Rumor",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY0lqMzZnLWt2MU0xRmFXOVp6MldTS1BHUW9VNGkyQ2doU09idHJxQmVKUHBTcE9BZ1RSSDlXamo3aXVWNHRoNll0Z3kxQy16U2pENXpzeFZCSlpUR3lqV2RpYlN2eURJUWdxNjROVHdXMENNa0FxYTIyT3lheHkzTGxB?oc=5",
+   "outlet": "hablamosdegamers.com",
+   "via": "Google News",
+   "published": "2026-12-28T11:33:01+00:00",
+   "seen": "2026-12-28T17:46:14+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
