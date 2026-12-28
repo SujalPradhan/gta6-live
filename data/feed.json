@@ -1,109 +1,121 @@
 {
- "updated": "2026-12-28T23:18:45+00:00",
- "started": "2026-12-28T23:18:16+00:00",
+ "updated": "2026-12-28T23:24:13+00:00",
+ "started": "2026-12-28T23:24:10+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-28T23:18:26+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 99,
+   "checked": "2026-12-28T23:24:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-28T23:18:36+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 27,
+   "checked": "2026-12-28T23:24:11+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-28T23:18:42+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 27,
+   "checked": "2026-12-28T23:24:11+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-28T23:18:42+00:00"
+   "checked": "2026-12-28T23:24:11+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T23:18:43+00:00"
+   "checked": "2026-12-28T23:24:11+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-28T23:18:43+00:00"
+   "checked": "2026-12-28T23:24:11+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-28T23:18:43+00:00"
+   "checked": "2026-12-28T23:24:12+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-28T23:18:43+00:00"
+   "checked": "2026-12-28T23:24:12+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-28T23:18:44+00:00"
+   "checked": "2026-12-28T23:24:12+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T23:18:44+00:00"
+   "checked": "2026-12-28T23:24:12+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T23:18:45+00:00"
+   "checked": "2026-12-28T23:24:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-28T23:18:45+00:00"
+   "checked": "2026-12-28T23:24:13+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T23:18:45+00:00"
+   "checked": "2026-12-28T23:24:13+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-28T23:18:45+00:00"
+   "checked": "2026-12-28T23:24:13+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 has a rare supercar more hidden at this secret location",
+   "title": "GTA 6 Has a Rare Supercar & More Hidden at This Secret Location",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkZsakh4djhfYmt2UnNibmE2V3RwNnpDZVp0Zl9GNEV4clNzMzN2SUE2ZHBoXzJySGEyU3JzWDN4Q2ZYM2ZpTU5EYlNDWmpQa1RZMld3alNleHNvMkY2WmlhS1licm0zNlQ2c0pfbDdVQ2YxQnotLXJ4LUFtaDdPbGN2TnhPcWQwSlctVWpOMXNXUdIBlwFBVV95cUxOMVMxY3pLMDR2b3hPNV9tV2l0a3NiNTduQXZudzN5emlHWm54R25Ic3NYWDh6NWlIcC02WS1UQzkyd0IwQS1oSkFzdWs0c0hOMzM3SEdKTEVPSFdsS1lKcEgwejRXdFRwN2M3aHIxRDNMcGJGYkZXVTVDMWVGbk5RZENxY0NpRzhoUGstNlVqcjJoUGl1Qjlr?oc=5",
+   "outlet": "PlayStation LifeStyle",
+   "via": "Google News",
+   "published": "2026-12-28T22:57:37+00:00",
+   "seen": "2026-12-28T23:24:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "video card radeon rx the 6950 xt delivered 56 fps in gta 6 with ray tracing via the controversial wingvin port",
    "title": "Video card Radeon RX The 6950 XT delivered 56 FPS in GTA 6 with ray tracing via the controversial WingVin port.",
