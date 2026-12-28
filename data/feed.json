@@ -1,109 +1,133 @@
 {
- "updated": "2026-12-28T17:16:08+00:00",
- "started": "2026-12-28T17:16:04+00:00",
+ "updated": "2026-12-28T17:21:14+00:00",
+ "started": "2026-12-28T17:21:10+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-28T17:16:05+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 97,
+   "checked": "2026-12-28T17:21:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 33,
-   "checked": "2026-12-28T17:16:05+00:00"
+   "checked": "2026-12-28T17:21:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2026-12-28T17:16:05+00:00"
+   "hits": 26,
+   "checked": "2026-12-28T17:21:11+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:16:06+00:00"
+   "checked": "2026-12-28T17:21:11+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T17:16:06+00:00"
+   "checked": "2026-12-28T17:21:11+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-28T17:16:06+00:00"
+   "checked": "2026-12-28T17:21:12+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-28T17:16:06+00:00"
+   "checked": "2026-12-28T17:21:12+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-28T17:16:06+00:00"
+   "checked": "2026-12-28T17:21:12+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:16:07+00:00"
+   "checked": "2026-12-28T17:21:12+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:16:07+00:00"
+   "checked": "2026-12-28T17:21:13+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-28T17:16:07+00:00"
+   "checked": "2026-12-28T17:21:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-28T17:16:07+00:00"
+   "checked": "2026-12-28T17:21:14+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-28T17:16:07+00:00"
+   "checked": "2026-12-28T17:21:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-28T17:16:08+00:00"
+   "checked": "2026-12-28T17:21:14+00:00"
   }
  },
  "items": [
+  {
+   "id": "a modder made godzilla a playable characer in gta 6",
+   "title": "A Modder Made Godzilla a Playable Characer in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2NVNmw2S2tMT0REd3FfRG9ZQVhoZmhRc1lPYzc2c2lwcmhTNXYweTVuMEFBd0x6MXRvRHNoUTdsSkNNVVpXSUhQM1c4WHlMLUY5RUMxallfMVcxN2Uzam1pNUtibnplWndIVmdfUDlpb1RNaHpiX2Q0aWUtUDJ3ZkhQbU1iM2pmOUt4dw?oc=5",
+   "outlet": "Consequence of Sound",
+   "via": "Google News",
+   "published": "2026-12-28T17:17:16+00:00",
+   "seen": "2026-12-28T17:21:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "13 gta 6 secrets that will send you down a real life conspiracy theory rabbit hole",
+   "title": "13 GTA 6 secrets that will send you down a real-life conspiracy theory rabbit hole",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEFvMDZVeF8wNEZTM1JRWUZmWU1MaDdZbTE2Mmd3WlFvX2dodGJtY1pONjRmZDV0YjJRWTJxZXY2TlBoLTJWNDk2Tkc0bDJCRmVGcHVDOUtudENFa1lHRWt5aDRLc3l4VXItTXRtcm56VVhpVUpkQ3hUTlkzSDl2MnJFVS1acGJGOXpCOXl1X3l2bjg0cjV0OWtjWFg?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-28T17:10:58+00:00",
+   "seen": "2026-12-28T17:21:10+00:00",
+   "summary": "",
+   "topic": "Outage",
+   "record": false
+  },
   {
    "id": "gta 6 chapter 4 limits jason and lucia to walking at hotel",
    "title": "GTA 6 Chapter 4 Limits Jason and Lucia to Walking at Hotel",
@@ -112,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-28T17:06:16+00:00",
    "seen": "2026-12-28T17:11:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "us emergency doctors have a request for gta 6 maker rockstar games make hospitals no violence zones j",
+   "title": "US emergency doctors have a request for GTA 6 maker Rockstar Games: Make hospitals ‘no-violence zones’, j",
+   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOb0VzYUxObXlNSWxBbW55bXJza1A5T1NkSXFNWmhQUEFiOVNNNVRFSElqUHNpblM1MTZ2RWs5YUJxLWEwS0RncVZUZGJnMTczQnJvRWc4UV9fdHoybjlERjE3SGFOMDdBbnBHWTY4T1RONjRwZDdXWWdUMXc3NUZwdHZQa3Q0T29vLW5PVE9mQ0JDVTA3RnVOejFHXzRYa1JITWZKMGo5TklaU2hqX21TMjJUQmhaRHljT0gzSzFNTWFFalI1dDlLamJkZUxYa3BQdW1MdnFqYno0TGhCUVNPdUpvQ0IwenZpaW5IWXFyM3MzdGpwMHhsdEVVM3RxOEdEYXZvOVdNcjlRQUFTQm0zM1NCZ2hLN1kxa084MHRDWWlaR3N1cFI4YVVpNEp2Z3h5cWFPdmp1MEl0d3g4T1d5My1n0gHHAkFVX3lxTE50TFlFV3ozZTFKWFNZTExxbzhmTjZ1UFh5NkMwUUg3VGtZcmdtQng1LWg4Mlh3T1gyU2hPQU9VYkVlelhUTlBQZlpjaHR1aXpmOHktMVNSNm9JZDFvUGxXZ05PQjUtRVlnX1A5MkxmOURBLVJaMFI1SFlpY0RIVGhteHRXaGVOWmxscjRyLVFwRDdwM1c3XzA5X0V2YjVsOXZyNzZOLTNtR2kyejBrWENQYmlDb3NOTkpWN3ZOVWRtc0N0VnpiX280Z0Frd0dEQ2ZjaGF5QkY0aE5TeDBhRnVfaDFoemdMdEZ4clJkSUV4RGlRTllmdDVlanFiZW5TU3BSTDVSV1pkYzd1N1h5OVEzTnQ0dkpxcF9XSHdfak1JTFk4dXF3WEhqSlN1anN0V3Y1Yk5nMVlaM1RiWEpRUlk4d0w0dU5LRQ?oc=5",
+   "outlet": "The Times of India",
+   "via": "Google News",
+   "published": "2026-12-28T17:04:00+00:00",
+   "seen": "2026-12-28T17:21:10+00:00",
    "summary": "",
    "topic": "News",
    "record": false
