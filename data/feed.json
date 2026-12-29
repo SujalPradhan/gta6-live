@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T17:44:13+00:00",
- "started": "2026-12-29T17:44:08+00:00",
+ "updated": "2026-12-29T17:49:14+00:00",
+ "started": "2026-12-29T17:49:12+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-29T17:44:09+00:00"
+   "checked": "2026-12-29T17:49:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 32,
-   "checked": "2026-12-29T17:44:09+00:00"
+   "hits": 31,
+   "checked": "2026-12-29T17:49:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-29T17:44:10+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 50,
+   "checked": "2026-12-29T17:49:13+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 5,
-   "checked": "2026-12-29T17:44:10+00:00"
+   "checked": "2026-12-29T17:49:13+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T17:44:10+00:00"
+   "checked": "2026-12-29T17:49:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-29T17:44:10+00:00"
+   "checked": "2026-12-29T17:49:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-29T17:44:11+00:00"
+   "hits": 8,
+   "checked": "2026-12-29T17:49:14+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-29T17:44:11+00:00"
+   "checked": "2026-12-29T17:49:14+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-29T17:44:12+00:00"
+   "checked": "2026-12-29T17:49:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-29T17:44:12+00:00"
+   "checked": "2026-12-29T17:49:14+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-29T17:44:12+00:00"
+   "checked": "2026-12-29T17:49:14+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-29T17:44:12+00:00"
+   "checked": "2026-12-29T17:49:14+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-29T17:44:13+00:00"
+   "checked": "2026-12-29T17:49:14+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-29T17:44:13+00:00"
+   "checked": "2026-12-29T17:49:14+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 has reportedly become one of the 10 best selling games of all time",
+   "title": "GTA 6 Has Reportedly Become One Of The 10 Best-Selling Games Of All Time",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHdUd3pFMmlIWVEtdFRVSWhDck1JWUlENDJUb1kzUExGYnc1V0JVaVk1X0dkb0g2WXZVQjItdGJqWVJpQUppZ2JUNExjbTh5cTF4NklKOTRYWEtYRHl6NzZ4Uk5iTGZvNUhpRl85NHFRR3RKQXNuNXRHemtLOGJlTEpGZmFHeDVKS1hjYUIwbEF2d1IteDNxVGxDTmFhZWVZQmJSQ3BOMHNhNUs4U1FnR2x3?oc=5",
+   "outlet": "wolfsgamingblog.com",
+   "via": "Google News",
+   "published": "2026-12-29T17:43:35+00:00",
+   "seen": "2026-12-29T17:49:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": true
+  },
+  {
+   "id": "broadway actor george anthony richardson sues gta vi makers alleging his likeness was used for strip club owner boobie ike",
+   "title": "Broadway Actor George Anthony Richardson Sues GTA VI Makers, Alleging His Likeness Was Used for Strip Club Owner Boobie Ike",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcWVYbXdnOGx2WllMZTl5ZUxyN3RiLTZLZGxHQ3RhUlkwanFmYnZGMmdZeXpHbTJya2Rld19adWltMGxDX3Z5c21CeVBSTEJLUlhEQnlRa1FfYkF1TXFCZ29sVFllYXlmMkpoWmZMUVZteEt2ak9rNjJocXBaMGZaUDlTdElteGg1dGp3MTJobHRoUU1TbUVxSUgzMmlnVW8zUTdDdGxvOGtVYXZTWEMtQVV6RnhvenBiYldRMm94SlZ3MURnY2Q1MU1pZ3padUIzbFlIbVh4cmJnYjk3QjZOZlYtMzdZZUc2V2hXY2lKSDVkYXZDOHVMVzNlaWVLQQ?oc=5",
+   "outlet": "BroadwayWorld",
+   "via": "Google News",
+   "published": "2026-12-29T17:39:43+00:00",
+   "seen": "2026-12-29T17:49:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "7 craziest gta 6 mods created by the community ranked",
    "title": "7 Craziest GTA 6 Mods Created by the Community, Ranked",
@@ -172,6 +196,18 @@
    "via": "Google News",
    "published": "2026-12-29T17:12:31+00:00",
    "seen": "2026-12-29T17:18:53+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how to get pegassi infernus in gta 6 explained",
+   "title": "How to get Pegassi Infernus in GTA 6 explained",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNVIwZklZcVdLbUkyVkJiYnd4NHRxcC1DS185Y2ZORDJpTFQ2ZDVWbEZNU2dOVzFoWk5OZlRheVNtc013TG1BeVZSOE1QZWhpVHhWSXAxb3ZnVTJiTm5xelBCVWhrM3VMV2d1N0NzalFxQVllalJIZXlBOXN0Q3VMenVMcXB5SXdFNmhFUEJ5bmU5NFBNNGc?oc=5",
+   "outlet": "Radio Times",
+   "via": "Google News",
+   "published": "2026-12-29T16:57:56+00:00",
+   "seen": "2026-12-29T17:49:13+00:00",
    "summary": "",
    "topic": "News",
    "record": false
