@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T09:56:22+00:00",
- "started": "2026-12-29T09:56:20+00:00",
+ "updated": "2026-12-29T10:01:25+00:00",
+ "started": "2026-12-29T10:01:21+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2026-12-29T09:56:20+00:00"
+   "checked": "2026-12-29T10:01:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 27,
-   "checked": "2026-12-29T09:56:20+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-29T10:01:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 39,
-   "checked": "2026-12-29T09:56:21+00:00"
+   "hits": 38,
+   "checked": "2026-12-29T10:01:22+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-29T09:56:21+00:00"
+   "checked": "2026-12-29T10:01:22+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T09:56:21+00:00"
+   "checked": "2026-12-29T10:01:23+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
-   "hits": 8,
-   "checked": "2026-12-29T09:56:21+00:00"
+   "hits": 9,
+   "checked": "2026-12-29T10:01:23+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-29T09:56:21+00:00"
+   "checked": "2026-12-29T10:01:23+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
-   "hits": 7,
-   "checked": "2026-12-29T09:56:22+00:00"
+   "hits": 8,
+   "checked": "2026-12-29T10:01:23+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-29T09:56:22+00:00"
+   "checked": "2026-12-29T10:01:24+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T09:56:22+00:00"
+   "checked": "2026-12-29T10:01:24+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T09:56:22+00:00"
+   "checked": "2026-12-29T10:01:25+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-29T09:56:22+00:00"
+   "checked": "2026-12-29T10:01:25+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-29T09:56:22+00:00"
+   "checked": "2026-12-29T10:01:25+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-29T09:56:22+00:00"
+   "checked": "2026-12-29T10:01:25+00:00"
   }
  },
  "items": [
+  {
+   "id": "my favourite moment of the year was the worst part of gta 6",
+   "title": "My favourite moment of the year was the worst part of GTA 6",
+   "link": "https://www.eurogamer.net/gta-6-best-of-2026",
+   "outlet": "Eurogamer",
+   "via": "Eurogamer",
+   "published": "2026-12-29T10:00:00+00:00",
+   "seen": "2026-12-29T10:01:23+00:00",
+   "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 actor sues rockstar for using his likeness",
+   "title": "GTA 6 actor sues Rockstar for using his likeness",
+   "link": "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-29T09:59:47+00:00",
+   "seen": "2026-12-29T10:01:23+00:00",
+   "summary": "An actor who worked on GTA 6 is suing Rockstar Games, claiming that the developer used his likeness for the character Boobie without having the rights to do so.",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 actor is suing rockstar over character likeness claim",
    "title": "GTA 6 Actor Is Suing Rockstar Over Character Likeness Claim",
@@ -114,6 +138,18 @@
    "seen": "2026-12-29T09:56:20+00:00",
    "summary": "",
    "topic": "Reviews",
+   "record": false
+  },
+  {
+   "id": "actor george anthony richardson is suing rockstar games for using his likeness in gta vi",
+   "title": "Actor George Anthony Richardson is suing Rockstar Games for using his likeness in GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMk1rWHpHakNjRlMyRERxeFVfazBOX0pnWmZWcEJieXRia0RfM0dYd3JRelpnSW5EclpiUTlkZ2xDdFZuc1JCLWE2NFBzRi1FdTVBby1HTnMySlY1ZV9wZVpBbnRoVWhIaFlsdzJKV3JWN2xwN1drOUtCa0w4ajFwT2pweWxBTl9Qd1ZtcTNKa281ZmRrRDNTcmtkQ2ZqbzAxZjRQY0I1OUR2bVdDSW9HUGFNQndiOF95SW8zclNxc2VyS3YzUHowOVFMZVJQZy1MY1RwYg?oc=5",
+   "outlet": "Instant Gaming News",
+   "via": "Google News",
+   "published": "2026-12-29T09:52:36+00:00",
+   "seen": "2026-12-29T10:01:21+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -198,6 +234,18 @@
    "seen": "2026-12-29T09:31:16+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 accounted for one sixth of total console and pc premium revenue in 2026",
+   "title": "GTA 6 Accounted For One-Sixth Of Total Console And PC Premium Revenue In 2026",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04SzM1Uzh4eEwyUmU4MzJtdnNCRnVMRHp4TVZkRkFQVUE3dXJJOGc4WnZQUXhxZmxNZ1N4TkVJVkdCQUlNdXg2UzJxc1NLQk9jTnlNVnBnU1VHY0pLeE54MkFmaW5VRlZHdEZTZFhBZ1VWTG9vQTlnOVpR?oc=5",
+   "outlet": "Tech4Gamers",
+   "via": "Google News",
+   "published": "2026-12-29T09:10:14+00:00",
+   "seen": "2026-12-29T10:01:21+00:00",
+   "summary": "",
+   "topic": "Sales",
    "record": false
   },
   {
