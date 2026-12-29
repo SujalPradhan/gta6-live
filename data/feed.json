@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T08:56:04+00:00",
- "started": "2026-12-29T08:56:00+00:00",
+ "updated": "2026-12-29T09:01:06+00:00",
+ "started": "2026-12-29T09:01:03+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2026-12-29T08:56:01+00:00"
+   "checked": "2026-12-29T09:01:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
-   "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 27,
-   "checked": "2026-12-29T08:56:01+00:00"
-  },
-  "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests",
    "hits": 0,
-   "checked": "2026-12-29T08:56:02+00:00"
+   "checked": "2026-12-29T09:01:04+00:00"
+  },
+  "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
+   "name": "Google News",
+   "ok": true,
+   "error": "",
+   "hits": 40,
+   "checked": "2026-12-29T09:01:05+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-29T08:56:02+00:00"
+   "checked": "2026-12-29T09:01:05+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T08:56:02+00:00"
+   "checked": "2026-12-29T09:01:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-29T08:56:03+00:00"
+   "checked": "2026-12-29T09:01:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-29T08:56:03+00:00"
+   "checked": "2026-12-29T09:01:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-29T08:56:03+00:00"
+   "checked": "2026-12-29T09:01:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-29T08:56:03+00:00"
+   "checked": "2026-12-29T09:01:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T08:56:04+00:00"
+   "checked": "2026-12-29T09:01:06+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T08:56:04+00:00"
+   "checked": "2026-12-29T09:01:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-29T08:56:04+00:00"
+   "checked": "2026-12-29T09:01:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-29T08:56:04+00:00"
+   "checked": "2026-12-29T09:01:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-29T08:56:04+00:00"
+   "checked": "2026-12-29T09:01:06+00:00"
   }
  },
  "items": [
@@ -736,6 +736,18 @@
    "via": "Google News",
    "published": "2026-12-28T22:57:37+00:00",
    "seen": "2026-12-28T23:24:10+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "how and where to find the emotional arthur morgan easter egg in gta 6",
+   "title": "How and Where to Find the Emotional Arthur Morgan Easter Egg in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTnZYNGwxZ0VSSjNUNnFZVFROVDNVWjhaVUs4UlZETjR0NE1VYXNldmJCRVZSOWRPcUFZQ29WTzNsa0I2dkpScUZMQXk0ejBJSU1zbmVCcTY5YWVndDVLTUxBRFlnbjF6NjEtQXFiZ0NqaDJaeWNjaGtkTXhfMGxXbGR6cjA3NEFEMHU3eFdRbW4zbGs?oc=5",
+   "outlet": "EGW.News",
+   "via": "Google News",
+   "published": "2026-12-28T22:53:11+00:00",
+   "seen": "2026-12-29T09:01:05+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1915,6 +1927,18 @@
    "summary": "",
    "topic": "Sales",
    "record": true
+  },
+  {
+   "id": "insider teases story dlc for gta 6 similar to episodes liberty city for gta 4",
+   "title": "Insider Teases Story DLC for GTA 6 Similar to Episodes Liberty City for GTA 4",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbDBhQjJFTmp4Z1dmQnZwVUlNOHJUeG05bURwQlNBa1N5NVJJeEFmNGhUYVNPZEFBSVJBaWtPOGZRLUJTM1lsUUl1ZkNLeW5VWVNkeDl3ZTlFMks4VC14bWZlNUVtb0lRQUtIU2FkYjUtVzRfRXJGQXhSQkd1Z3F0djNxQldnb3Z4RVlodVpHVFZveVE?oc=5",
+   "outlet": "EGW.News",
+   "via": "Google News",
+   "published": "2026-12-28T14:35:25+00:00",
+   "seen": "2026-12-29T09:01:05+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
   },
   {
    "id": "new gta 6 money glitch makes 200k every 20 seconds",
