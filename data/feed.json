@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T10:01:25+00:00",
- "started": "2026-12-29T10:01:21+00:00",
+ "updated": "2026-12-29T10:06:26+00:00",
+ "started": "2026-12-29T10:06:22+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2026-12-29T10:01:21+00:00"
+   "checked": "2026-12-29T10:06:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-29T10:01:22+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 27,
+   "checked": "2026-12-29T10:06:23+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-29T10:01:22+00:00"
+   "hits": 39,
+   "checked": "2026-12-29T10:06:23+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-29T10:01:22+00:00"
+   "checked": "2026-12-29T10:06:24+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T10:01:23+00:00"
+   "checked": "2026-12-29T10:06:24+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 9,
-   "checked": "2026-12-29T10:01:23+00:00"
+   "checked": "2026-12-29T10:06:24+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-29T10:01:23+00:00"
+   "checked": "2026-12-29T10:06:25+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-29T10:01:23+00:00"
+   "checked": "2026-12-29T10:06:25+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-29T10:01:24+00:00"
+   "checked": "2026-12-29T10:06:25+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T10:01:24+00:00"
+   "checked": "2026-12-29T10:06:25+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T10:01:25+00:00"
+   "checked": "2026-12-29T10:06:26+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-29T10:01:25+00:00"
+   "checked": "2026-12-29T10:06:26+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-29T10:01:25+00:00"
+   "checked": "2026-12-29T10:06:26+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-29T10:01:25+00:00"
+   "checked": "2026-12-29T10:06:26+00:00"
   }
  },
  "items": [
+  {
+   "id": "new gta 6 update leaks ahead of time and addresses most hated feature",
+   "title": "New GTA 6 update leaks ahead of time and addresses most-hated feature",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGE0SE5GamFCeHA1U2tBY0tGamhQYS02MGlZNThNTTRSQURFdENzUzdVVlgtY0N3RjJQa1NYZFFzYmY0cVU2WEItRUF6MHkzaUNQSlVCYThsVG1fVU01SEs0SFcxNGtES0IzODZPQ05QREJQZkZKOC0tNk5HdV83WHJqdUNXd3plTXNRQ1l1cnJQTHNYWHc?oc=5",
+   "outlet": "GAMINGbible",
+   "via": "Google News",
+   "published": "2026-12-29T10:00:02+00:00",
+   "seen": "2026-12-29T10:06:22+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "my favourite moment of the year was the worst part of gta 6",
    "title": "My favourite moment of the year was the worst part of GTA 6",
@@ -113,6 +125,18 @@
    "published": "2026-12-29T10:00:00+00:00",
    "seen": "2026-12-29T10:01:23+00:00",
    "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "the worst part of gta 6 is also the best thing about it its sad and lonely postgame is an essential part of its power",
+   "title": "The worst part of GTA 6 is also the best thing about it - its sad and lonely postgame is an essential part of its power",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YcENnQW9QTDNtUUtxaHVVTVcwYnJsN2x3VTB3MWYtZVp1QWtkRjMwT0ZhMkp1cGNONGhmY1BGd3dGZ2NkSVY0S1JWWmlhV2RqNjQzRVZaYw?oc=5",
+   "outlet": "Eurogamer.net",
+   "via": "Google News",
+   "published": "2026-12-29T10:00:00+00:00",
+   "seen": "2026-12-29T10:06:22+00:00",
+   "summary": "",
    "topic": "News",
    "record": false
   },
