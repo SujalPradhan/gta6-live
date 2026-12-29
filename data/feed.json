@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T02:59:21+00:00",
- "started": "2026-12-29T02:59:18+00:00",
+ "updated": "2026-12-29T03:04:31+00:00",
+ "started": "2026-12-29T03:04:27+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2026-12-29T02:59:19+00:00"
+   "checked": "2026-12-29T03:04:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 24,
-   "checked": "2026-12-29T02:59:19+00:00"
+   "checked": "2026-12-29T03:04:28+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 38,
-   "checked": "2026-12-29T02:59:19+00:00"
+   "hits": 37,
+   "checked": "2026-12-29T03:04:29+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-29T02:59:20+00:00"
+   "checked": "2026-12-29T03:04:29+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T02:59:20+00:00"
+   "checked": "2026-12-29T03:04:29+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-29T02:59:20+00:00"
+   "checked": "2026-12-29T03:04:29+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-29T02:59:20+00:00"
+   "checked": "2026-12-29T03:04:30+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-29T02:59:20+00:00"
+   "checked": "2026-12-29T03:04:30+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-29T02:59:20+00:00"
+   "checked": "2026-12-29T03:04:30+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T02:59:21+00:00"
+   "checked": "2026-12-29T03:04:31+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-29T02:59:21+00:00"
+   "checked": "2026-12-29T03:04:31+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-29T02:59:21+00:00"
+   "checked": "2026-12-29T03:04:31+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-29T02:59:21+00:00"
+   "checked": "2026-12-29T03:04:31+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-29T02:59:21+00:00"
+   "checked": "2026-12-29T03:04:31+00:00"
   }
  },
  "items": [
@@ -136,6 +136,18 @@
    "via": "Google News",
    "published": "2026-12-29T01:56:00+00:00",
    "seen": "2026-12-29T02:04:04+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "actor sues rockstar games over gta 6 character likeness",
+   "title": "Actor Sues Rockstar Games Over GTA 6 Character Likeness",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sVHgzTVdrcXIwa1BEX0l5TmVhN2NVdkpKUFNfUmRDSGpWcnBkWjFKQzVRaUJTdVJwb2RVcHhnZ1BFWVNOeVFwOEliNTRJNVk5ekcxck1yT2dxZlB2Zm8zcFFzS3BHVVVCWndXVHJB?oc=5",
+   "outlet": "Demokratis.co.id",
+   "via": "Google News",
+   "published": "2026-12-29T01:52:51+00:00",
+   "seen": "2026-12-29T03:04:29+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -388,6 +400,18 @@
    "via": "Google News",
    "published": "2026-12-28T22:39:00+00:00",
    "seen": "2026-12-28T22:42:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 pc mods add path tracing and amd gpu support",
+   "title": "GTA 6 PC Mods Add Path Tracing and AMD GPU Support",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSZy1RU1NxQVR4YV9hZUVzYXpMZGpyNUl0dFBSQkZGZ3RyM2lUNWRJb3BvR0pSNnVxYzYtT01EQ0pneEhGWWNBYTJHcGdVOFdENUlES01CZTljTWRHWXBHTTF4VQ?oc=5",
+   "outlet": "Peradaban.id",
+   "via": "Google News",
+   "published": "2026-12-28T22:34:00+00:00",
+   "seen": "2026-12-29T03:04:29+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1590,6 +1614,18 @@
    "seen": "2026-12-28T13:04:29+00:00",
    "summary": "",
    "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "when does gta 6 online come out",
+   "title": "When Does GTA 6 Online Come Out?",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yaTkxSWN0UGQ4S3hidkpVWncxTVhvbjJyeG1jNmtaOXpCc052QXpYd1pZc2dFS2JybEZDRFNEOElnanZoanlNSkZ1Tjh1bjN6dTA4VWlFd19yTUhESkJQenBB?oc=5",
+   "outlet": "Technobezz",
+   "via": "Google News",
+   "published": "2026-12-28T12:37:39+00:00",
+   "seen": "2026-12-29T03:04:29+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
