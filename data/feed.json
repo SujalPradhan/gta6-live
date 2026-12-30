@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T17:57:24+00:00",
- "started": "2026-12-30T17:57:20+00:00",
+ "updated": "2026-12-30T18:02:13+00:00",
+ "started": "2026-12-30T18:02:09+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-30T17:57:21+00:00"
+   "checked": "2026-12-30T18:02:09+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2026-12-30T17:57:21+00:00"
+   "checked": "2026-12-30T18:02:10+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 47,
-   "checked": "2026-12-30T17:57:22+00:00"
+   "checked": "2026-12-30T18:02:10+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-30T17:57:22+00:00"
+   "checked": "2026-12-30T18:02:11+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-30T17:57:22+00:00"
+   "checked": "2026-12-30T18:02:11+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-30T17:57:22+00:00"
+   "checked": "2026-12-30T18:02:11+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T17:57:23+00:00"
+   "checked": "2026-12-30T18:02:11+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T17:57:23+00:00"
+   "checked": "2026-12-30T18:02:12+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T17:57:23+00:00"
+   "checked": "2026-12-30T18:02:12+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T17:57:23+00:00"
+   "checked": "2026-12-30T18:02:12+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T17:57:24+00:00"
+   "checked": "2026-12-30T18:02:13+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-30T17:57:24+00:00"
+   "checked": "2026-12-30T18:02:13+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T17:57:24+00:00"
+   "checked": "2026-12-30T18:02:13+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-30T17:57:24+00:00"
+   "checked": "2026-12-30T18:02:13+00:00"
   }
  },
  "items": [
+  {
+   "id": "ex gta dev says rockstar paid someone 64k to campaign against the game to boost sales",
+   "title": "Ex-GTA dev says Rockstar paid someone $64K to campaign “against the game” to boost sales",
+   "link": "https://www.dexerto.com/gaming/ex-gta-dev-says-rockstar-paid-someone-64k-to-campaign-against-the-game-to-boost-sales-3440323/",
+   "outlet": "Dexerto",
+   "via": "Dexerto",
+   "published": "2026-12-30T17:57:55+00:00",
+   "seen": "2026-12-30T18:02:12+00:00",
+   "summary": "Obbe Vermeij said a publicist took $64,000 to stir up outrage over the 1997 original, and it reached the House of Lords.",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "gta 6 holiday sales hit an estimated 203 9 million",
    "title": "GTA 6 Holiday Sales Hit an Estimated $203.9 Million",
@@ -652,6 +664,18 @@
    "via": "Google News",
    "published": "2026-12-30T15:02:52+00:00",
    "seen": "2026-12-30T15:21:15+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "actor sues rockstar over alleged misuse of his likeness in gta 6",
+   "title": "Actor sues Rockstar over alleged misuse of his likeness in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN0laX1k3TVJJNldpbGhPVTFfYWt2dFlKWWEwY3ZwV0drMmZIZU5VVnYyTVVJVloyNHl4ZU9LaHBQRW9NM0lkNlNqVy0zNWYtQ3BVek5UVERsSmdXc01TT2JEQmV3VGhJR3J3SDVFVFFfUVQ0ZC1WajJBMFF4dFlIdG9BbWRidXBpc2pyX1hxSXprSXdDUmRaejV5dW0tMTJRNFdaV252ZWFaOU9jaGppRQ?oc=5",
+   "outlet": "KitGuru",
+   "via": "Google News",
+   "published": "2026-12-30T14:59:17+00:00",
+   "seen": "2026-12-30T18:02:09+00:00",
    "summary": "",
    "topic": "News",
    "record": false
