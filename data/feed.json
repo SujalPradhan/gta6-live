@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T15:06:11+00:00",
- "started": "2026-12-30T15:06:09+00:00",
+ "updated": "2026-12-30T15:11:15+00:00",
+ "started": "2026-12-30T15:11:11+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,137 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-30T15:06:09+00:00"
+   "checked": "2026-12-30T15:11:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 21,
-   "checked": "2026-12-30T15:06:10+00:00"
+   "hits": 22,
+   "checked": "2026-12-30T15:11:12+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-30T15:06:10+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 50,
+   "checked": "2026-12-30T15:11:12+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-30T15:06:10+00:00"
+   "checked": "2026-12-30T15:11:13+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-30T15:06:10+00:00"
+   "checked": "2026-12-30T15:11:13+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-30T15:06:10+00:00"
+   "checked": "2026-12-30T15:11:13+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T15:06:10+00:00"
+   "checked": "2026-12-30T15:11:14+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T15:06:11+00:00"
+   "checked": "2026-12-30T15:11:14+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T15:06:11+00:00"
+   "checked": "2026-12-30T15:11:14+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T15:06:11+00:00"
+   "checked": "2026-12-30T15:11:14+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T15:06:11+00:00"
+   "checked": "2026-12-30T15:11:15+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-30T15:06:11+00:00"
+   "checked": "2026-12-30T15:11:15+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T15:06:11+00:00"
+   "checked": "2026-12-30T15:11:15+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-30T15:06:11+00:00"
+   "checked": "2026-12-30T15:11:15+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 is a blockbuster but that may not be enough to lift take two s stock what will drive its next chapter in 2027",
+   "title": "GTA 6 Is a Blockbuster, but That May Not Be Enough to Lift Take-Two’s Stock: What Will Drive Its Next Chapter in 2027?",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQVpHRmlKbjF4QkJiWXBuTXdkTHBrdHZjLVUxUEt2QmNoTFBSN0hyT3FBQVJkZjhPQzVOMXVkeC1RSGN2UUxxQUhGUm5fc2lGLXVObmxabHJXeFgxVGpIR0tJVENVa3B0NmVHTDMtVV9renlyWVlILXRJcGc0N25ndHVoX00xYjB3NERUVnlGWk1CZEh1UHJKUHA1VTdSVm05WmlQc3Aza0hyQlV5N1JDbU44Zk5LV2V0dnNZd0FmWmpGS1VKYkh4cWlGQzJzTWh2WDlZa2RuUC0xdEVhN1J5cl9WX3FNNS1ud0YzOTRTNGtTSFJDSmxhaUVhUGJYS3RWRFE?oc=5",
+   "outlet": "WEEX",
+   "via": "Google News",
+   "published": "2026-12-30T15:10:36+00:00",
+   "seen": "2026-12-30T15:11:12+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta vi players claim rockstar quietly nerfed the relationship system",
+   "title": "GTA VI Players Claim Rockstar Quietly Nerfed the Relationship System",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80aWlMdFprSjA5NjRnNGxmNll6LTFTQVpqOC0ydzA4ckYtQkRucEt0Y0Z0Tnhlc0syX21QNkh5MmdJcFhFdlBobktGNXlxSmpuSlBDUjcxUVZZc3Fna2xxLTRCb3FEZTRCSU5mTjJvamJjUjhoR05BQkZ3?oc=5",
+   "outlet": "CGMagazine",
+   "via": "Google News",
+   "published": "2026-12-30T15:08:43+00:00",
+   "seen": "2026-12-30T15:11:12+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
+  },
+  {
+   "id": "an enthusiast ran grand theft auto vi in the tequila port with lecram dlss 5 on a geforce rtx 5070 ti",
+   "title": "An enthusiast ran Grand Theft Auto VI in the Tequila port with Lecram DLSS 5 on a GeForce RTX 5070 Ti.",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSk1tV3c3S2o2X1ZuYnpGTjg2TFBCcTBoMXE1ZDNxNzljRFdla2hVZnlCZklQQnNsZWkweE5BX2NjSXJNemRRYm8ydEpHODF0ODF3aWx5OHZnWVdNVkM1RVJBdE9lZ3lxOXNEVnhsOFplZGszWVFXdnBQMmlFd0xEN2oxa0RVVUVJcU1LWEZhazB0bjVQeTR1OWJaMUVPdnVfTTBxNEZDTzR6SXpoVUZ6YnA2cGFScDl5SWU4LWZXbjYyekxS?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-30T15:07:03+00:00",
+   "seen": "2026-12-30T15:11:12+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 sold an estimated 2 5 million copies over christmas week",
    "title": "GTA 6 Sold an Estimated 2.5 Million Copies Over Christmas Week",
