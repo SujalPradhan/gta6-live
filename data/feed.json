@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-30T08:24:49+00:00",
- "started": "2026-12-30T08:24:24+00:00",
+ "updated": "2026-12-30T08:29:10+00:00",
+ "started": "2026-12-30T08:29:06+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-30T08:24:32+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2026-12-30T08:29:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-30T08:24:40+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 18,
+   "checked": "2026-12-30T08:29:07+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2026-12-30T08:24:47+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 47,
+   "checked": "2026-12-30T08:29:07+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T08:24:47+00:00"
+   "checked": "2026-12-30T08:29:08+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-30T08:24:48+00:00"
+   "checked": "2026-12-30T08:29:08+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-30T08:24:48+00:00"
+   "checked": "2026-12-30T08:29:08+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T08:24:48+00:00"
+   "checked": "2026-12-30T08:29:09+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T08:24:48+00:00"
+   "checked": "2026-12-30T08:29:09+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T08:24:48+00:00"
+   "checked": "2026-12-30T08:29:09+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T08:24:49+00:00"
+   "checked": "2026-12-30T08:29:09+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T08:24:49+00:00"
+   "checked": "2026-12-30T08:29:10+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-30T08:24:49+00:00"
+   "checked": "2026-12-30T08:29:10+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T08:24:49+00:00"
+   "checked": "2026-12-30T08:29:10+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-30T08:24:49+00:00"
+   "checked": "2026-12-30T08:29:10+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 reportedly made over 200 million during christmas week alone",
+   "title": "GTA 6 Reportedly Made Over $200 Million During Christmas Week Alone",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUjBCazVkaXp5Y2xuLXZsMS1aUEdmSDFKYXRwWVptc3g1alU3RmJ0Rzh0Uk82UUgxQ3ZsSHhwbzRqTFRhbUlwempoNzE2OENxb25IajE1V1ZKYU5jR3BLYVdkdFVrQVIydDRJbU5lQWhtN0haOGk2TFhWR0dfaWYyT0xBdnVLWHJaTG5EMkNvamR4cVFUbXU4?oc=5",
+   "outlet": "TechJuice",
+   "via": "Google News",
+   "published": "2026-12-30T08:22:37+00:00",
+   "seen": "2026-12-30T08:29:07+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "this gta 6 pc mod yes pc is a katamari damacy tribute everything sticks to the ball",
+   "title": "This GTA 6 PC Mod – Yes, PC! – Is a Katamari Damacy Tribute, Everything Sticks to the Ball",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN25xWF80NkxrNWZscWhzdXlreXhreEkwMjExVzBWemp1SjNkV21QNWFmQzAzeHR3ZFJlSDVSMzFyaUlzQjhXRk1NaHYxS0pMRHdFQklyZlNmM2RDVk9kcDBHUUx0QzJ6a2JQTUZxOWNJMGI0NWRYUjIyckdRSXplYmN3V1NadWo5WXFYOFpaelVOZG5sRHl5WHV4LVdWQlBJa3RRbTdtM1IxZ0t2Unp4d3dQbHp4YXp4aUVHblZvWXFjNnNzeGdWdUl3?oc=5",
+   "outlet": "autoevolution",
+   "via": "Google News",
+   "published": "2026-12-30T08:20:29+00:00",
+   "seen": "2026-12-30T08:29:07+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 made an estimated 61 7 million on boxing day alone",
+   "title": "GTA 6 made an estimated $61.7 million on Boxing Day alone",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGlqczYtSnRIQnVYU2ZlemV0Y1NhSzVyZGxFVUl0d2NMaE5iZUZ0LURjNzd6TW1ncFl4LW1HNW5XaEZtSnpsUHZUTTlIb1dxYlVYdWJ0aVdCcVoyajFiWlhqXzY5MUVxZzV0SmNWcGcwVWptRE9Mem5rRE1jR0wtSVotVkc?oc=5",
+   "outlet": "GGRecon",
+   "via": "Google News",
+   "published": "2026-12-30T08:19:49+00:00",
+   "seen": "2026-12-30T08:29:07+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "where to find all 13 magazine styles for jason in gta 6",
    "title": "Where to Find All 13 Magazine Styles for Jason in GTA 6",
