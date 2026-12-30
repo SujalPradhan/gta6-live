@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T21:28:08+00:00",
- "started": "2026-12-30T21:28:05+00:00",
+ "updated": "2026-12-30T21:33:09+00:00",
+ "started": "2026-12-30T21:33:05+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-30T21:28:05+00:00"
+   "checked": "2026-12-30T21:33:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 20,
-   "checked": "2026-12-30T21:28:06+00:00"
+   "checked": "2026-12-30T21:33:06+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-30T21:28:06+00:00"
+   "hits": 44,
+   "checked": "2026-12-30T21:33:07+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 4,
-   "checked": "2026-12-30T21:28:06+00:00"
+   "checked": "2026-12-30T21:33:07+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-30T21:28:07+00:00"
+   "checked": "2026-12-30T21:33:07+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-30T21:28:07+00:00"
+   "checked": "2026-12-30T21:33:07+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-30T21:28:07+00:00"
+   "checked": "2026-12-30T21:33:08+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T21:28:07+00:00"
+   "checked": "2026-12-30T21:33:08+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T21:28:07+00:00"
+   "checked": "2026-12-30T21:33:08+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T21:28:08+00:00"
+   "checked": "2026-12-30T21:33:08+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T21:28:08+00:00"
+   "checked": "2026-12-30T21:33:09+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-30T21:28:08+00:00"
+   "checked": "2026-12-30T21:33:09+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T21:28:08+00:00"
+   "checked": "2026-12-30T21:33:09+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-30T21:28:08+00:00"
+   "checked": "2026-12-30T21:33:09+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi is a game for smart people industry veteran praises rockstar games new project and compares it to a story generator",
+   "title": "GTA VI is a game for smart people: industry veteran praises Rockstar Games’ new project and compares it to a “story generator”",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPN3JqNkJyT0Jza0dJX1d5ckhFNGhMTzd4RV90bVVwaDgxY195cnl4RUtqME8xOHB1aFlSb2NiRzVEcGM2Q25TbmxGMmJXdzVoS3YzbHlabUcxOG53VzZtTktxaWU0a3c0TkFLY2RncXRIdnpmZnk5NFBvV212eFZCNW5WeVBBeUphT2wzRFU0elFCZm5wYkREdnBXREtIUmNab1QzRkVOcVptTHhiOEdRUWNhYXJNTkpJenVZLTZiY3RNbkxxNnUybkM4cVd5Mmh5anZsWGNBY2FFTW9CSnF3NlUydFMzcmpLVWtjZk9QQ185Nk1ka2NoeNIB_gFBVV95cUxOdUJVVHdYc2lRUWxHNHpNSnhGRGFJaldoMHN6dE5IWnlXcjdpRkFqZExWT1Nzblo1emp0eDdYaXI4WVRDOUtrcjNSZEtmS01QWTFtRTlKRFlfajZnNnpHTktBNmIyLVNURkp2dWltS19YZXU4N0J3X2JESk5GSXM4SldCUnZmN2JxbW0wUGpNbmItaGd5ZFFVTXRjM1luWlB4d2pta0lYVXE2TE04M1hHdDE5d0xRYVBxVUxCdXd5RkF5enpPVnB4X2V2bVdCSXJ6cGQwbE51bFZBQ0pLOTNGcWxmOERXNFRXUjlBUmFvUVhUTjJXSkU2TFlBcnB6UQ?oc=5",
+   "outlet": "iXBT.games",
+   "via": "Google News",
+   "published": "2026-12-30T21:22:00+00:00",
+   "seen": "2026-12-30T21:33:06+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 radio stations full list hosts and how to change",
    "title": "GTA 6 Radio Stations: Full List, Hosts and How to Change",
