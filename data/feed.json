@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T16:56:56+00:00",
- "started": "2026-12-30T16:56:53+00:00",
+ "updated": "2026-12-30T17:01:54+00:00",
+ "started": "2026-12-30T17:01:51+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-30T16:56:53+00:00"
+   "checked": "2026-12-30T17:01:51+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 19,
-   "checked": "2026-12-30T16:56:54+00:00"
+   "hits": 16,
+   "checked": "2026-12-30T17:01:52+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 44,
-   "checked": "2026-12-30T16:56:54+00:00"
+   "checked": "2026-12-30T17:01:52+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-30T16:56:54+00:00"
+   "checked": "2026-12-30T17:01:52+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-30T16:56:55+00:00"
+   "checked": "2026-12-30T17:01:52+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-30T16:56:55+00:00"
+   "checked": "2026-12-30T17:01:52+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-30T16:56:55+00:00"
+   "checked": "2026-12-30T17:01:53+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T16:56:55+00:00"
+   "checked": "2026-12-30T17:01:53+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T16:56:55+00:00"
+   "checked": "2026-12-30T17:01:53+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T16:56:56+00:00"
+   "checked": "2026-12-30T17:01:53+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T16:56:56+00:00"
+   "checked": "2026-12-30T17:01:53+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-30T16:56:56+00:00"
+   "checked": "2026-12-30T17:01:54+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T16:56:56+00:00"
+   "checked": "2026-12-30T17:01:54+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-30T16:56:56+00:00"
+   "checked": "2026-12-30T17:01:54+00:00"
   }
  },
  "items": [
+  {
+   "id": "tequila 1 0 update turns gta vi port into a demo path tracing and dlss 5 neural rendering",
+   "title": "Tequila 1.0 update turns GTA VI port into a demo Path Tracing and DLSS 5 neural rendering",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUkl3dEtOT0VjbFUyS2JJYzQ0Xzc1Qm51WjhSdEtfNG9aZXZYVmZvLVlQUElGY0trVnV5UkZnYS1mVEdJZ3JsOUtMd1ZsMjVCVzlkWVRGSDNoVXZuR1JZanZ3a1JzTWd2OE5pbEY1X2JJb21pd3EzeW04aUhIUkRTellISWVRZ0E4cnhrZnJpbUVwc0hLUDliaFRNSm1jVGg5dnlmdG8weWpEeF8zZGdQS2RXdmVCOUw2cFJrTE14ZWVUTk1jSTNHX3B2XzN2bHRvbk52cTBB?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-30T16:56:51+00:00",
+   "seen": "2026-12-30T17:01:51+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "youtuber travels to real key lento and meets gta 6 npcs while touring iconic locations",
    "title": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
@@ -643,6 +655,18 @@
    "summary": "",
    "topic": "Sales",
    "record": true
+  },
+  {
+   "id": "7 tips for playing gta vi",
+   "title": "7 Tips for Playing GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ycnZTY0h3SzFmdXRoQXlSaEV0ZXByRnR0eG5OSUE3aDRXeG5GOU9Zd0k1ZGlUNF9RSlZyc1F1anRaanZsaGEwTGtORjhQZEtSaEw3c19VV2dvTE1LOWZ1dXVBNNIBa0FVX3lxTFBhb2lSVmRrNm1JX21maFEwcVI5LWVIU1pKa2RYdXZjYmJiT09Td3AzMUtIUl8wbzJUUUZUbmJQTzVkaWR6eVFxUEVQazJrVWctY3FYZGt2cUNNcnFJWWM1UUtvUjhCNkFieEk4?oc=5",
+   "outlet": "The Punished Backlog",
+   "via": "Google News",
+   "published": "2026-12-30T14:00:00+00:00",
+   "seen": "2026-12-30T17:01:51+00:00",
+   "summary": "",
+   "topic": "Players",
+   "record": false
   },
   {
    "id": "gta 6 s new bank vault trick could unlock bigger heist payouts",
