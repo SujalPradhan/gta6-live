@@ -1,109 +1,145 @@
 {
- "updated": "2026-12-30T16:31:51+00:00",
- "started": "2026-12-30T16:31:46+00:00",
+ "updated": "2026-12-30T16:36:58+00:00",
+ "started": "2026-12-30T16:36:56+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-30T16:31:47+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-30T16:36:56+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-30T16:31:47+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 18,
+   "checked": "2026-12-30T16:36:57+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 45,
-   "checked": "2026-12-30T16:31:48+00:00"
+   "hits": 46,
+   "checked": "2026-12-30T16:36:57+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-30T16:31:48+00:00"
+   "checked": "2026-12-30T16:36:57+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-30T16:31:48+00:00"
+   "checked": "2026-12-30T16:36:57+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-30T16:31:49+00:00"
+   "checked": "2026-12-30T16:36:57+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-30T16:31:49+00:00"
+   "checked": "2026-12-30T16:36:57+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-30T16:31:49+00:00"
+   "checked": "2026-12-30T16:36:57+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T16:31:49+00:00"
+   "checked": "2026-12-30T16:36:57+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T16:31:50+00:00"
+   "checked": "2026-12-30T16:36:58+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T16:31:50+00:00"
+   "checked": "2026-12-30T16:36:58+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-30T16:31:50+00:00"
+   "checked": "2026-12-30T16:36:58+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T16:31:50+00:00"
+   "checked": "2026-12-30T16:36:58+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-30T16:31:51+00:00"
+   "checked": "2026-12-30T16:36:58+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 collectibles sets rewards and what s missable",
+   "title": "GTA 6 Collectibles: Sets, Rewards and What’s Missable",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qbzEyd2VTSDlNbmlfbE0wMXVhdzdtaWxVaGozaHB3cno5UDN5LVJyQTJJenRMVmpxLWdiYnNWdUw3YVgtdWh1Yld4ZWpYc2NJUXBFRm12UEVqdFpRUDZ3Mw?oc=5",
+   "outlet": "Digital Boom",
+   "via": "Google News",
+   "published": "2026-12-30T16:26:13+00:00",
+   "seen": "2026-12-30T16:36:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "secret gta 6 relationship system change discovered in update",
+   "title": "Secret GTA 6 relationship system change discovered in update",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGdMcTZucXlzTXVzZ3ltOFI4ZVNWZkNiNGdFazRwVWhTRHlqcGdUb3ctWHBfZmNQVlBoc3RVek5PcDlqTEJQcldOUHhaT25YemRRVTk3bUJwaVowcG5vdDVjbnhqdGJFeHNlTFBxYWtEd1NEaGRpVzhlcTZRc19WVm5VZ2pONmU0SFRudy1JOHdVSmlGUVZnaHFEYk1TZlVoeEQ2RGZ2aw?oc=5",
+   "outlet": "The Independent",
+   "via": "Google News",
+   "published": "2026-12-30T16:26:00+00:00",
+   "seen": "2026-12-30T16:36:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "weekly benchmarks of 10 gta 6 ports on the geforce rtx 5060 ti 8gb revealed the worst result of 2 1 fps at 1 low",
+   "title": "Weekly benchmarks of 10 GTA 6 ports on the GeForce RTX 5060 Ti 8GB revealed the worst result of 2.1 FPS at 1% Low",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRVN4NHc1M093WmhLM1UwVTBnUE5tb0hWc2ktb0dWYnhkMGxON0owZWo3cFpZbVU3c0t2MzNPQXJUSDZVeUdHaUp4QmhKRDRkM09yUnRmenpMWlVxdjg4VmpLZ0FfVTJObVZaY0pCNkttRE1fZ0RmcmRWQS1Sb2M3UGl2YXNTYWdkV3pKbzVILTd2RTZFVS0xYThwdWlqVmVBcS1BWWtXZjR4RmJDeFBPWEpNZlVScXVzZ210VW5VTkJFeURqcGozNWh2YkhRb3Q2?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-30T16:25:14+00:00",
+   "seen": "2026-12-30T16:36:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "how to switch characters in gta 6 on ps5 and xbox",
    "title": "How to Switch Characters in GTA 6 on PS5 and Xbox",
