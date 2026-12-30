@@ -1,109 +1,157 @@
 {
- "updated": "2026-12-30T16:01:29+00:00",
- "started": "2026-12-30T16:01:25+00:00",
+ "updated": "2026-12-30T16:06:40+00:00",
+ "started": "2026-12-30T16:06:37+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-30T16:01:25+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 100,
+   "checked": "2026-12-30T16:06:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 18,
-   "checked": "2026-12-30T16:01:26+00:00"
+   "hits": 17,
+   "checked": "2026-12-30T16:06:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-30T16:01:26+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 46,
+   "checked": "2026-12-30T16:06:38+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-30T16:01:26+00:00"
+   "checked": "2026-12-30T16:06:38+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-30T16:01:27+00:00"
+   "checked": "2026-12-30T16:06:38+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-30T16:01:27+00:00"
+   "checked": "2026-12-30T16:06:38+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-30T16:01:27+00:00"
+   "checked": "2026-12-30T16:06:39+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-30T16:01:27+00:00"
+   "checked": "2026-12-30T16:06:39+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T16:01:27+00:00"
+   "checked": "2026-12-30T16:06:39+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T16:01:28+00:00"
+   "checked": "2026-12-30T16:06:40+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T16:01:28+00:00"
+   "checked": "2026-12-30T16:06:40+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-30T16:01:28+00:00"
+   "checked": "2026-12-30T16:06:40+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T16:01:28+00:00"
+   "checked": "2026-12-30T16:06:40+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-30T16:01:29+00:00"
+   "checked": "2026-12-30T16:06:40+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 free garages all locations and how to unlock them",
+   "title": "GTA 6 Free Garages – All Locations and How to Unlock Them",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96U1YxdTJQOE55RnpKVVYwQVg5bDVkUVpxN1BZWmU1UjQyOHJ2Ui1RS1JZcS1HSl9wTklIeExLeERHdkx6amlDQXpmc0N6aDRadlNFNERVWEx4M0MzY2xzOFQzZG5hdEFiTGVITjdn?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2026-12-30T16:03:15+00:00",
+   "seen": "2026-12-30T16:06:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 actor calls gaming wasted time and has no plans to play rockstar s new game himself",
+   "title": "GTA 6 actor calls gaming ‘wasted time’ and has no plans to play Rockstar’s new game himself",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZW1wMWdrRVJwR3ZVSkxVRnVVSlVqZ2NuMldhYVlHbjZrRUhaOFVKM2FPbGxoMjBQOU1jTUpRN0JPLUZENXlzZUF3bUYySGZzbWFhZjBCd3cxeTFnekFGaHlYSE5aNnNLcUMzbW45UzV5aS1HX0tDT0JMYzNBRnV6LUxtUkt5eHZpSkEzRFNJVlJfbEZxLUFFQ2YxV0dwazZLZFhPVWJHOWVzeXhf?oc=5",
+   "outlet": "eGamers.io",
+   "via": "Google News",
+   "published": "2026-12-30T15:59:43+00:00",
+   "seen": "2026-12-30T16:06:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "grand theft auto vi character raymond has become a leading candidate for a standalone dlc",
+   "title": "Grand Theft Auto VI character Raymond has become a leading candidate for a standalone DLC.",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzVRX3pBT0psSjJNSHZQNk9ZaEJrT1EyNkhOY1NSWkxYT0dDazRTN3dNbklBODJRYVRQcV9ZbTdqRXFHMVhyY0tlZV8yamM5T1IwOTFFY0tCSEtLSU5iYUkyejBMcGVVdnlJTVE3eE5EbHZNclJ3cUt4MG9KemRJdUtfX1d0TUtYWUd2dlBGNEw1ek4tMDF6bEFXN21lN0Q1VkdVYlQ5TlljRFpOd0M0dC01dw?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2026-12-30T15:57:15+00:00",
+   "seen": "2026-12-30T16:06:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi launch yields 3 79b take two update",
+   "title": "GTA VI Launch Yields $3.79B - Take-Two Update",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVkFuRnFJdWNsRzZYQmctLV9WM3NNaTFGNE9NRGtCZzRXRmNxLW1jUlRyZzBHLXl6LXp5VkpsOXMxT1BBLS13Nllld3BraEx2WEdvUDJwejV3NC1JNkhFRXhac3lBZnlqamR4ajA2ZkFGbGJicGhBbFVQTFBZZlJtcjNzemRaUHNhYjZYbHpxQnJmS1UxNXM0MUVUalVDY0xrN0JDSXZ1Y2ZjQQ?oc=5",
+   "outlet": "Briefs Finance",
+   "via": "Google News",
+   "published": "2026-12-30T15:52:00+00:00",
+   "seen": "2026-12-30T16:06:37+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "getting arrested in one gta 6 location leads to a unique weapon",
    "title": "Getting Arrested in One GTA 6 Location Leads to a Unique Weapon",
