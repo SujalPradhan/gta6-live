@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T17:42:09+00:00",
- "started": "2026-12-30T17:42:05+00:00",
+ "updated": "2026-12-30T17:47:07+00:00",
+ "started": "2026-12-30T17:47:03+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-30T17:42:05+00:00"
+   "checked": "2026-12-30T17:47:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 17,
-   "checked": "2026-12-30T17:42:06+00:00"
+   "hits": 16,
+   "checked": "2026-12-30T17:47:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 46,
-   "checked": "2026-12-30T17:42:06+00:00"
+   "hits": 45,
+   "checked": "2026-12-30T17:47:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-30T17:42:06+00:00"
+   "checked": "2026-12-30T17:47:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-30T17:42:06+00:00"
+   "checked": "2026-12-30T17:47:05+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-30T17:42:07+00:00"
+   "checked": "2026-12-30T17:47:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T17:42:07+00:00"
+   "checked": "2026-12-30T17:47:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T17:42:07+00:00"
+   "checked": "2026-12-30T17:47:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T17:42:07+00:00"
+   "checked": "2026-12-30T17:47:06+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T17:42:08+00:00"
+   "checked": "2026-12-30T17:47:06+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T17:42:08+00:00"
+   "checked": "2026-12-30T17:47:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-30T17:42:08+00:00"
+   "checked": "2026-12-30T17:47:07+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T17:42:08+00:00"
+   "checked": "2026-12-30T17:47:07+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-30T17:42:09+00:00"
+   "checked": "2026-12-30T17:47:07+00:00"
   }
  },
  "items": [
@@ -1288,6 +1288,18 @@
    "via": "Google News",
    "published": "2026-12-30T11:25:55+00:00",
    "seen": "2026-12-30T11:30:09+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "nba star donovan mitchell tries explaining gta 6 to his wife coco jones it s like sims with violence",
+   "title": "NBA star Donovan Mitchell tries explaining GTA 6 to his wife Coco Jones 😭“it’s like SIMS with violence”",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZnNlTVYzYWpVY0N6ME5xNXNPZTdVT1NJVVNVQXgyNE9LdU1DSXRlRWhjRnJ0WktLS0o0ZmtEYU42cFp5Y0lZT09ETHhFall1Sjhhb0RMNHctT2JPWEhlZnpVemRsRVZnUWZlcUZGLUxUamxZU2lDVkRuYjhCSG0xZ0dfY002eUVQX25HUzI2WC1LTzZZMmxTVkJ6WURLWjFWVVFienI1dzRER2Ryd2I3b292WHFQTlZMbHpsUnd4V2VNZ0VOSlUxekVsR0FvSHg3eVhoVTBhYnpQdzBwb1lqU3kyN2ljNGRvVEZNazVubGhLS19jaWYzVQ?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "via": "Google News",
+   "published": "2026-12-30T11:21:50+00:00",
+   "seen": "2026-12-30T17:47:03+00:00",
    "summary": "",
    "topic": "News",
    "record": false
