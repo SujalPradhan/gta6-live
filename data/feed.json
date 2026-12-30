@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T15:31:20+00:00",
- "started": "2026-12-30T15:31:16+00:00",
+ "updated": "2026-12-30T15:36:20+00:00",
+ "started": "2026-12-30T15:36:15+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 100,
-   "checked": "2026-12-30T15:31:17+00:00"
+   "checked": "2026-12-30T15:36:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2026-12-30T15:31:17+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 21,
+   "checked": "2026-12-30T15:36:16+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 48,
-   "checked": "2026-12-30T15:31:17+00:00"
+   "hits": 46,
+   "checked": "2026-12-30T15:36:17+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-30T15:31:18+00:00"
+   "checked": "2026-12-30T15:36:17+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-30T15:31:18+00:00"
+   "checked": "2026-12-30T15:36:17+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-30T15:31:18+00:00"
+   "checked": "2026-12-30T15:36:17+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T15:31:19+00:00"
+   "checked": "2026-12-30T15:36:18+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-30T15:31:19+00:00"
+   "checked": "2026-12-30T15:36:18+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T15:31:19+00:00"
+   "checked": "2026-12-30T15:36:18+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T15:31:20+00:00"
+   "checked": "2026-12-30T15:36:19+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-30T15:31:20+00:00"
+   "checked": "2026-12-30T15:36:19+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-30T15:31:20+00:00"
+   "checked": "2026-12-30T15:36:19+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-30T15:31:20+00:00"
+   "checked": "2026-12-30T15:36:19+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-30T15:31:20+00:00"
+   "checked": "2026-12-30T15:36:20+00:00"
   }
  },
  "items": [
@@ -126,6 +126,18 @@
    "seen": "2026-12-30T15:26:15+00:00",
    "summary": "",
    "topic": "News",
+   "record": false
+  },
+  {
+   "id": "new gta 6 leak gives players a first look at two features coming in a future update",
+   "title": "New GTA 6 leak gives players a first look at two features coming in a future update",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNUVMZDk1RXM4MF9DOEkwOGFVMzdNVXdfZVBlbjBvMkQ2U2JjNEQtUEpmWUplckFuU1NYSGJnNDN4Y1BKRENWbEdwVHlFX29FbDVFRV9RWnZETHhUQTUyeWFTWW5PYWZBX0xSS3RyUm00NURxOE9DZ2U4Qi1mQlJDWGJxRTFFc1MtSGVCWDRjOEI0X0tnMFljZnF1V0JhaXZ5XzRzQnlOcFI2NXd1aUpGMGxXdw?oc=5",
+   "outlet": "The Tab",
+   "via": "Google News",
+   "published": "2026-12-30T15:19:54+00:00",
+   "seen": "2026-12-30T15:36:16+00:00",
+   "summary": "",
+   "topic": "Players",
    "record": false
   },
   {
@@ -354,6 +366,18 @@
    "seen": "2026-12-30T14:16:02+00:00",
    "summary": "",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 update makes jason and lucia s relationship harder to maintain fans complain",
+   "title": "GTA 6 update makes Jason and Lucia's relationship harder to maintain, fans complain",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmh0VXN6WlpaOUNBend0MUZVeEdfd1g5WkV4emtCdmU5b0tPd291SmVUNDFxbW95d19la19mcDh4anBDeHBFVDk0Rk5od2xJcHVJelhMeUlZR0hfSENnd0VJcGtoX3RsNE9uSFBwMXhHNk41OGxKTWNsMmFlVExtMGEzdEJmbGEyUU1wQlpJQmFvMTk4ci16eFVZcHFtTU5obURUTlFoZENGR2ROaXdqeDJlVC1CY1JTSGFzaW1zd1nSAbwBQVVfeXFMTW9YUzVIS1AxOHJzQnJnLWUwQjFoaG5wZHpvNmVFaF9rNnJ1YTBlclJvVTEzcHZxdjI5dFRIY09kYl9MYm9oZ1hCdEpEcVpDSW5LUHBCQkFUaFl3VDZyTDg2MjNXT09ibVlLYzBiUmpBRUNjTFQwY0JCUWJVX0g5MHFqekVIaENsLWJ3NlQwTDNzY0w2dzFwQXBFY3pyQUpUdnR3SXdJeE94YUhGdVBpblQ3YkZGNEswbTk1OUE?oc=5",
+   "outlet": "The News International",
+   "via": "Google News",
+   "published": "2026-12-30T13:51:00+00:00",
+   "seen": "2026-12-30T15:36:16+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
