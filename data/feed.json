@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T18:29:38+00:00",
- "started": "2026-12-31T18:29:34+00:00",
+ "updated": "2026-12-31T18:34:36+00:00",
+ "started": "2026-12-31T18:34:33+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 99,
-   "checked": "2026-12-31T18:29:34+00:00"
+   "checked": "2026-12-31T18:34:33+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 18,
-   "checked": "2026-12-31T18:29:35+00:00"
+   "checked": "2026-12-31T18:34:34+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 40,
-   "checked": "2026-12-31T18:29:35+00:00"
+   "hits": 39,
+   "checked": "2026-12-31T18:34:34+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2026-12-31T18:29:35+00:00"
+   "checked": "2026-12-31T18:34:34+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-31T18:29:36+00:00"
+   "checked": "2026-12-31T18:34:35+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2026-12-31T18:29:36+00:00"
+   "checked": "2026-12-31T18:34:35+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 8,
-   "checked": "2026-12-31T18:29:36+00:00"
+   "hits": 7,
+   "checked": "2026-12-31T18:34:35+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2026-12-31T18:29:37+00:00"
+   "checked": "2026-12-31T18:34:35+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-31T18:29:37+00:00"
+   "checked": "2026-12-31T18:34:35+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-31T18:29:37+00:00"
+   "checked": "2026-12-31T18:34:36+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-31T18:29:38+00:00"
+   "checked": "2026-12-31T18:34:36+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-31T18:29:38+00:00"
+   "checked": "2026-12-31T18:34:36+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-31T18:29:38+00:00"
+   "checked": "2026-12-31T18:34:36+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-31T18:29:38+00:00"
+   "checked": "2026-12-31T18:34:36+00:00"
   }
  },
  "items": [
@@ -186,6 +186,18 @@
    "seen": "2026-12-31T17:29:34+00:00",
    "summary": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more",
    "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "finishing gta 4 felt like purgatory to a rockstar boss it shaped the ending of gta vi",
+   "title": "Finishing GTA 4 felt “like purgatory” to a Rockstar boss: it shaped the ending of GTA VI",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUGF1blNmYUpGTHJOaHVjM2p6ZmNGWWpZWTlLaXBZYk1pR19tbXpsWWhxWHNjS1F6YjRsTXZtTFMzcEtYbDdsWUljM1hENjRLUV9WbU1USVRZMUlvQnV5eng0a1h2QTJuNllzRGdZdHQ2MGNFUGlXd3k2UHhQUkxKUDdHQ3FfYmNtWXdnaDRqNTh1RHVlX1d5SzE2NW0zNHZTOTlvZHVPMUFPV0t2Q0lMcVN0Z3ZNeURBcHM2RDdQNEdNVUtKRUgzdndDVdIB3wFBVV95cUxOTXBOd2tnTUxMOENSTTZUeFBuajE0dDh5dVRud2VDdmRhbTJ2a2FDNEFNQmcxUjg0TTJMMW04MTlNSnFmMThLTlFCRzluaTl6bmdkS3ZybEpOWGVNWFNRdDVkdDllcUZqYnRtbU11TGxFODNUQk8yVjFYSUJwRW9Pem9RVjBxQldYbjhpdFdYd3BZYkRnVDBEdURDc1haRENsaXpPQjhHT0xnd3djLUJaNHE2bkVlQjFBS3UtbGNUZ0lvSTc2WVp2VWN5Y2w2ckpEXy0wQ21wRWxoXzdDUndv?oc=5",
+   "outlet": "Diario AS",
+   "via": "Google News",
+   "published": "2026-12-31T17:22:53+00:00",
+   "seen": "2026-12-31T18:34:33+00:00",
+   "summary": "",
+   "topic": "News",
    "record": false
   },
   {
@@ -307,6 +319,18 @@
    "summary": "",
    "topic": "Sales",
    "record": true
+  },
+  {
+   "id": "this vault glitch is still working in gta 6",
+   "title": "This Vault Glitch is Still Working in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE15dXZXVjJoY0cyTXNGWENZbG9SV2l2NWt2eS1ma0h6aGljemgzWHcyUmdQRGFxdUdEUnBkYm1vbGg5Zw?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2026-12-31T16:16:40+00:00",
+   "seen": "2026-12-31T18:34:33+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
   },
   {
    "id": "flowers in a hurricane grand theft auto vi review in progress",
