@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T07:36:20+00:00",
- "started": "2026-12-31T07:36:17+00:00",
+ "updated": "2026-12-31T07:41:21+00:00",
+ "started": "2026-12-31T07:41:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2026-12-31T07:36:18+00:00"
+   "checked": "2026-12-31T07:41:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 32,
-   "checked": "2026-12-31T07:36:18+00:00"
+   "hits": 31,
+   "checked": "2026-12-31T07:41:19+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 49,
-   "checked": "2026-12-31T07:36:19+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-31T07:41:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-31T07:36:19+00:00"
+   "checked": "2026-12-31T07:41:19+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-31T07:36:19+00:00"
+   "checked": "2026-12-31T07:41:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-31T07:36:19+00:00"
+   "checked": "2026-12-31T07:41:20+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-31T07:36:19+00:00"
+   "checked": "2026-12-31T07:41:20+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-31T07:36:19+00:00"
+   "checked": "2026-12-31T07:41:20+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-31T07:36:19+00:00"
+   "checked": "2026-12-31T07:41:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-31T07:36:19+00:00"
+   "checked": "2026-12-31T07:41:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-31T07:36:20+00:00"
+   "checked": "2026-12-31T07:41:20+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-31T07:36:20+00:00"
+   "checked": "2026-12-31T07:41:21+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-31T07:36:20+00:00"
+   "checked": "2026-12-31T07:41:21+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-31T07:36:20+00:00"
+   "checked": "2026-12-31T07:41:21+00:00"
   }
  },
  "items": [
@@ -124,6 +124,18 @@
    "via": "Google News",
    "published": "2026-12-31T07:28:13+00:00",
    "seen": "2026-12-31T07:36:18+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta vi actors were forbidden from taking photos for six years rockstar watched every step",
+   "title": "GTA VI actors were forbidden from taking photos for six years. Rockstar watched every step",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb3NidEVtOHdCMExzbHdydktZUGZVYUk2UFlVbnRTYno1SzZJdUc5b2lqcENOM3lrMTU1UGowVjdUeF8tS0ZieUlYTW5rblZkaVhpY2NON05QSHJtWld4ZFhXRGZESTVqSGF0Tjh0RjNlYVRkUnA1QW4yZGtIaVVfLXBqMVdqNUNQcFplbDFGZEZrLVhrMGZfcTFoMWtCSG1uQlozVFBhZXZqY2hOMTJkR29JUHYwNlpnamxQUS16aHZWOFpsV3VIZVNLNTTSAdIBQVVfeXFMTmVHMWs3REJDcEV6SlNqcDBaR1hxLW0xc3ZUY19sY3JnVFEyMnVlYjlxX05KY3lXdEpaazZRTUJfSnVmSHRhWkgwbnFiTmtNWF9pa2FmY0RKdHhQVnROdlNVR3U3SEJzSGhjZG9xREJjRUNQdHNvNzNDZnR1MjFvTHhySGZnb1hQWlBrSUc2WlpQQmRHM0ZvUHd1R3JaR1ZOdnJBSTFRaEJIeWtoaXJCTG5yaFduc1g4ejlob2dhM3lnRDBOcjQ0U19zNEhNSlpEeXpB?oc=5",
+   "outlet": "iXBT.games",
+   "via": "Google News",
+   "published": "2026-12-31T07:25:00+00:00",
+   "seen": "2026-12-31T07:41:18+00:00",
    "summary": "",
    "topic": "News",
    "record": false
