@@ -1,106 +1,106 @@
 {
- "updated": "2026-12-31T07:26:30+00:00",
- "started": "2026-12-31T07:26:26+00:00",
+ "updated": "2026-12-31T07:31:20+00:00",
+ "started": "2026-12-31T07:31:18+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 99,
-   "checked": "2026-12-31T07:26:26+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2026-12-31T07:31:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 32,
-   "checked": "2026-12-31T07:26:27+00:00"
+   "hits": 31,
+   "checked": "2026-12-31T07:31:18+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 48,
-   "checked": "2026-12-31T07:26:27+00:00"
+   "checked": "2026-12-31T07:31:19+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-31T07:26:27+00:00"
+   "checked": "2026-12-31T07:31:19+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2026-12-31T07:26:28+00:00"
+   "checked": "2026-12-31T07:31:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 10,
-   "checked": "2026-12-31T07:26:28+00:00"
+   "checked": "2026-12-31T07:31:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 8,
-   "checked": "2026-12-31T07:26:28+00:00"
+   "checked": "2026-12-31T07:31:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2026-12-31T07:26:28+00:00"
+   "checked": "2026-12-31T07:31:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-31T07:26:29+00:00"
+   "checked": "2026-12-31T07:31:19+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-31T07:26:29+00:00"
+   "checked": "2026-12-31T07:31:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2026-12-31T07:26:30+00:00"
+   "checked": "2026-12-31T07:31:20+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2026-12-31T07:26:30+00:00"
+   "checked": "2026-12-31T07:31:20+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2026-12-31T07:26:30+00:00"
+   "checked": "2026-12-31T07:31:20+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2026-12-31T07:26:30+00:00"
+   "checked": "2026-12-31T07:31:20+00:00"
   }
  },
  "items": [
@@ -127,6 +127,18 @@
    "summary": "",
    "topic": "News",
    "record": false
+  },
+  {
+   "id": "gta vi surpassed four major sports hits combined sales are impressive",
+   "title": "GTA VI surpassed four major sports hits combined. Sales are impressive",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDJYOUVKLVEtZEJId2lJa3VKeUljcURvaXpiTUthUW5xbEUyVWlycWlLbWhoZnJCYkZWS3cwNXR6NWhsVnBoeTE4NDVnaDhrOU1aWjdDNkZrVFlpUUdGTUk4Wjg1VjBkei0zY0VhWEEyTzRHZzNaT29veHpFeTdIUkpZNkpDN0FUSk5zSklzWlFwaUVlVG05QlQ3MllNQkdyRVoxT09Cd0JzNTZ2MXlCaXJR0gG3AUFVX3lxTE1LVjc4dnNMckMyMHFmTzVDNWdzLVVuSmpIY3BBNmxjN0dUSnFxcmlRbGZyXzVKUE4tV2UyanJKbXF5V0ctbzZkUzkteF9OMWRpejhwVkc3VDNRS09lSnhpWmljbFBpUG1rUnJTX3RxWUlTZUhMeGhGRGpwLVpENk40YXVqVDY3Vkk3aS02aVRMU3hxTTE4OG1ra3pLeDNyU1VLSWtUQlh1dlBlNFpnRk9SQmxmU1FlTQ?oc=5",
+   "outlet": "iXBT.games",
+   "via": "Google News",
+   "published": "2026-12-31T05:39:00+00:00",
+   "seen": "2026-12-31T07:31:19+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": true
   },
   {
    "id": "6 weeks later gta 6 s looney tunes wall claims another victim",
