@@ -1,109 +1,133 @@
 {
- "updated": "2027-01-01T10:45:10+00:00",
- "started": "2027-01-01T10:44:40+00:00",
+ "updated": "2027-01-01T10:49:28+00:00",
+ "started": "2027-01-01T10:49:24+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2027-01-01T10:44:50+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 97,
+   "checked": "2027-01-01T10:49:24+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2027-01-01T10:45:00+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 19,
+   "checked": "2027-01-01T10:49:25+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2027-01-01T10:45:08+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 35,
+   "checked": "2027-01-01T10:49:25+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-01T10:45:08+00:00"
+   "checked": "2027-01-01T10:49:25+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-01T10:45:08+00:00"
+   "checked": "2027-01-01T10:49:26+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-01T10:45:09+00:00"
+   "checked": "2027-01-01T10:49:26+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T10:45:09+00:00"
+   "checked": "2027-01-01T10:49:26+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T10:45:09+00:00"
+   "checked": "2027-01-01T10:49:26+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T10:45:09+00:00"
+   "checked": "2027-01-01T10:49:26+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T10:45:09+00:00"
+   "checked": "2027-01-01T10:49:27+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T10:45:10+00:00"
+   "checked": "2027-01-01T10:49:27+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-01T10:45:10+00:00"
+   "checked": "2027-01-01T10:49:28+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-01T10:45:10+00:00"
+   "checked": "2027-01-01T10:49:28+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-01T10:45:10+00:00"
+   "checked": "2027-01-01T10:49:28+00:00"
   }
  },
  "items": [
+  {
+   "id": "the authors of tequila 1 2 have reduced the enginehook texture cache for gta 6 from 190 gb to 32 gb and replaced path tracing",
+   "title": "The authors of Tequila 1.2 have reduced the EngineHook texture cache for GTA 6 from 190 GB to 32 GB and replaced Path Tracing",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUktLYmdhZDNRSXBCRU5qTWhlSEdzdUp3LXFrMGhMWnJRSERXclQxY1czZW1LODFsRFdsbFVFNmxIOGJUNHllSXFVd3RpcjkwZW5fXzVzQno5TWxKekJtUHY0Y1NpOEhtdDczM3ctSVVkaTJpa29BR1ZHZGYwSUluekRMRU9PR3JJUGU2Wm8tWnlCT2gzLVp2bGIwcjFxSTBvQ0ZrWjkzUkM3R0YzUmJOSnJ2SU1VNkwxUHdkZDRvSko1SDg0elEwT2lDV2JPVVdBRGEtc3V3?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2027-01-01T10:33:52+00:00",
+   "seen": "2027-01-01T10:49:24+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 5 mods insane ultra photorealistic graphics mod and enhanced gta 6 traffic lights on rtx2060",
+   "title": "GTA 5 Mods - Insane Ultra Photorealistic Graphics Mod And Enhanced GTA 6 Traffic Lights On RTX2060",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9CSG9pSnFrR0s3TmoxVG9HWnJVWk5FblBWVWt0bVRKZmdrWXFZMVBVUmVaang2TmhQMW1kYWdmWTdFQQ?oc=5",
+   "outlet": "YouTube",
+   "via": "Google News",
+   "published": "2027-01-01T10:30:27+00:00",
+   "seen": "2027-01-01T10:49:24+00:00",
+   "summary": "",
+   "topic": "Streaming",
+   "record": false
+  },
   {
    "id": "gta 6 actor sues rockstar games and take two over alleged likeness use",
    "title": "GTA 6 actor sues Rockstar Games and Take-Two over alleged likeness use",
