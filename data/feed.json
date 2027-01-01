@@ -1,109 +1,121 @@
 {
- "updated": "2027-01-01T01:56:45+00:00",
- "started": "2027-01-01T01:56:40+00:00",
+ "updated": "2027-01-01T02:01:50+00:00",
+ "started": "2027-01-01T02:01:47+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": true,
-   "error": "",
-   "hits": 98,
-   "checked": "2027-01-01T01:56:41+00:00"
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "hits": 0,
+   "checked": "2027-01-01T02:01:47+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 14,
-   "checked": "2027-01-01T01:56:41+00:00"
+   "checked": "2027-01-01T02:01:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 37,
-   "checked": "2027-01-01T01:56:42+00:00"
+   "hits": 36,
+   "checked": "2027-01-01T02:01:48+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-01T01:56:42+00:00"
+   "checked": "2027-01-01T02:01:48+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-01T01:56:42+00:00"
+   "checked": "2027-01-01T02:01:48+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-01T01:56:43+00:00"
+   "checked": "2027-01-01T02:01:49+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T01:56:43+00:00"
+   "checked": "2027-01-01T02:01:49+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T01:56:43+00:00"
+   "checked": "2027-01-01T02:01:49+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T01:56:43+00:00"
+   "checked": "2027-01-01T02:01:49+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T01:56:44+00:00"
+   "checked": "2027-01-01T02:01:49+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T01:56:44+00:00"
+   "checked": "2027-01-01T02:01:50+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-01T01:56:44+00:00"
+   "checked": "2027-01-01T02:01:50+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-01T01:56:44+00:00"
+   "checked": "2027-01-01T02:01:50+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-01T01:56:45+00:00"
+   "checked": "2027-01-01T02:01:50+00:00"
   }
  },
  "items": [
+  {
+   "id": "it s official grand theft auto 6 has beaten skyrim",
+   "title": "It's Official: Grand Theft Auto 6 Has Beaten Skyrim",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hZEoxUnBsb0NsUmE2WHpkTVB2VUFyMEozeEV1ZVB1OWtzdFRJZjhKTlNOa3VWYmxpaWk1ODY3czJBNzYtMHVKbm9zcFBsemQ0MkE?oc=5",
+   "outlet": "GameRant",
+   "via": "Google News",
+   "published": "2027-01-01T01:57:00+00:00",
+   "seen": "2027-01-01T02:01:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "players have found an alternative to pengvin to run gta 6 on windows with 53 fps in 1440p",
    "title": "Players have found an alternative to PengVIn to run GTA 6 on Windows with 53 FPS in 1440p",
