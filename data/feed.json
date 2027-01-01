@@ -1,109 +1,121 @@
 {
- "updated": "2027-01-01T04:27:54+00:00",
- "started": "2027-01-01T04:27:33+00:00",
+ "updated": "2027-01-01T04:32:56+00:00",
+ "started": "2027-01-01T04:32:53+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2027-01-01T04:27:40+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 97,
+   "checked": "2027-01-01T04:32:53+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2027-01-01T04:27:46+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 15,
+   "checked": "2027-01-01T04:32:54+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2027-01-01T04:27:52+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 36,
+   "checked": "2027-01-01T04:32:54+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-01T04:27:52+00:00"
+   "checked": "2027-01-01T04:32:54+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-01T04:27:52+00:00"
+   "checked": "2027-01-01T04:32:54+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-01T04:27:52+00:00"
+   "checked": "2027-01-01T04:32:54+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T04:27:53+00:00"
+   "checked": "2027-01-01T04:32:55+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T04:27:53+00:00"
+   "checked": "2027-01-01T04:32:55+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T04:27:53+00:00"
+   "checked": "2027-01-01T04:32:55+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T04:27:53+00:00"
+   "checked": "2027-01-01T04:32:56+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T04:27:53+00:00"
+   "checked": "2027-01-01T04:32:56+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-01T04:27:54+00:00"
+   "checked": "2027-01-01T04:32:56+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-01T04:27:54+00:00"
+   "checked": "2027-01-01T04:32:56+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-01T04:27:54+00:00"
+   "checked": "2027-01-01T04:32:56+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta vi launch case study 3 79b day one 32 5m pre sold everything pr",
+   "title": "GTA VI Launch Case Study: $3.79B Day One, 32.5M Pre-Sold - Everything-PR",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fcmxKZTZ3UkptM184YnZXcnlHQ1IxYzlTbklNV0t3R0VpT09EdkRMeTZIQ1dqMUcxZUxGVndxUkFTdVZ3dU80TlVHVllSQVVDNm80ODRfZDM2bWxpN0R3?oc=5",
+   "outlet": "Everything-PR",
+   "via": "Google News",
+   "published": "2027-01-01T04:00:00+00:00",
+   "seen": "2027-01-01T04:32:53+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
   {
    "id": "actor sues rockstar over grand theft auto 6 character boobie ike likeness",
    "title": "Actor sues Rockstar over Grand Theft Auto 6 character Boobie Ike likeness",
@@ -424,6 +436,18 @@
    "via": "Google News",
    "published": "2026-12-31T21:46:09+00:00",
    "seen": "2026-12-31T22:10:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "all dancers at jack of hearts in gta 6",
+   "title": "All Dancers at Jack of Hearts in GTA 6",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4M0pFVk5raVp0U2JldV9IRFVfN0FsWVp6Mm4tbG1QRnRGakZYVXB1S2REdnVkZHdVZUxBQ1hMaWxFNzNQMF9FMDVsV2NPd1dlZGp1NklXc1AyU00yZzEwbQ?oc=5",
+   "outlet": "IMDb",
+   "via": "Google News",
+   "published": "2026-12-31T21:34:40+00:00",
+   "seen": "2027-01-01T04:32:53+00:00",
    "summary": "",
    "topic": "News",
    "record": false
