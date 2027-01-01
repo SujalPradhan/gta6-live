@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T12:15:13+00:00",
- "started": "2027-01-01T12:15:09+00:00",
+ "updated": "2027-01-01T12:19:52+00:00",
+ "started": "2027-01-01T12:19:47+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2027-01-01T12:15:10+00:00"
+   "checked": "2027-01-01T12:19:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 19,
-   "checked": "2027-01-01T12:15:10+00:00"
+   "hits": 18,
+   "checked": "2027-01-01T12:19:48+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2027-01-01T12:15:11+00:00"
+   "hits": 38,
+   "checked": "2027-01-01T12:19:49+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-01T12:15:11+00:00"
+   "checked": "2027-01-01T12:19:49+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-01T12:15:11+00:00"
+   "checked": "2027-01-01T12:19:49+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-01T12:15:11+00:00"
+   "checked": "2027-01-01T12:19:49+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T12:15:12+00:00"
+   "checked": "2027-01-01T12:19:50+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T12:15:12+00:00"
+   "checked": "2027-01-01T12:19:50+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T12:15:12+00:00"
+   "checked": "2027-01-01T12:19:50+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T12:15:12+00:00"
+   "checked": "2027-01-01T12:19:51+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T12:15:13+00:00"
+   "checked": "2027-01-01T12:19:51+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-01T12:15:13+00:00"
+   "checked": "2027-01-01T12:19:51+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-01T12:15:13+00:00"
+   "checked": "2027-01-01T12:19:51+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-01T12:15:13+00:00"
+   "checked": "2027-01-01T12:19:52+00:00"
   }
  },
  "items": [
@@ -460,6 +460,18 @@
    "via": "Google News",
    "published": "2027-01-01T05:46:32+00:00",
    "seen": "2027-01-01T05:52:56+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "move over gta 6 here are 7 games coming this year",
+   "title": "Move Over GTA 6, Here Are 7 Games Coming THIS Year",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObGxpdkJ5OVlfVERkdFV1LWRlVVRsZUhSc2M4WmJOOG1lZE81aUstTmt6aDVZeDRKYXN6YUVIN1hxYWo3bkE5X3JLb0RjZzlMdHdPeUNFd1BiM3RQVTJQWlRKSFluM1FXWkpXVHU0VURaVXFBZGRQX2wwMWtIbFM4MXlHQ21MaU92RmR5NWttdVlPMHhQS2c?oc=5",
+   "outlet": "Gizbot",
+   "via": "Google News",
+   "published": "2027-01-01T05:45:16+00:00",
+   "seen": "2027-01-01T12:19:49+00:00",
    "summary": "",
    "topic": "News",
    "record": false
@@ -1420,6 +1432,18 @@
    "via": "Google News",
    "published": "2026-12-31T16:32:39+00:00",
    "seen": "2026-12-31T16:34:08+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 missable weapons when to save and where to look in each chapter",
+   "title": "GTA 6 Missable Weapons – When to Save and Where to Look in Each Chapter",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE12Tld0amJpeHNJR1l3eW4xdkdaUGFVYmFhX0pEb3lodm5IVTQwYXhtb0p4SnJuRGdLLU9idElmV01DVnpPTUJxM0EzQlU2aExMZDBfUTVqNkNhTF9odjd6ODdqU2E4b2VLZXhnTk1OekI2QQ?oc=5",
+   "outlet": "Guided.news",
+   "via": "Google News",
+   "published": "2026-12-31T16:30:00+00:00",
+   "seen": "2027-01-01T12:19:49+00:00",
    "summary": "",
    "topic": "News",
    "record": false
