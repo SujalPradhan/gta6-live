@@ -1,109 +1,145 @@
 {
- "updated": "2027-01-01T14:51:06+00:00",
- "started": "2027-01-01T14:50:50+00:00",
+ "updated": "2027-01-01T14:55:42+00:00",
+ "started": "2027-01-01T14:55:38+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2027-01-01T14:50:58+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 96,
+   "checked": "2027-01-01T14:55:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable",
-   "hits": 0,
-   "checked": "2027-01-01T14:51:05+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 23,
+   "checked": "2027-01-01T14:55:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2027-01-01T14:51:05+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 33,
+   "checked": "2027-01-01T14:55:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-01T14:51:05+00:00"
+   "checked": "2027-01-01T14:55:39+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-01T14:51:05+00:00"
+   "checked": "2027-01-01T14:55:40+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-01T14:51:06+00:00"
+   "checked": "2027-01-01T14:55:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2027-01-01T14:51:06+00:00"
+   "checked": "2027-01-01T14:55:40+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T14:51:06+00:00"
+   "checked": "2027-01-01T14:55:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T14:51:06+00:00"
+   "checked": "2027-01-01T14:55:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T14:51:06+00:00"
+   "checked": "2027-01-01T14:55:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T14:51:06+00:00"
+   "checked": "2027-01-01T14:55:41+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-01T14:51:06+00:00"
+   "checked": "2027-01-01T14:55:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-01T14:51:06+00:00"
+   "checked": "2027-01-01T14:55:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-01T14:51:06+00:00"
+   "checked": "2027-01-01T14:55:42+00:00"
   }
  },
  "items": [
+  {
+   "id": "hyde island gta 6 how to survive the manhunt and defeat the hunter",
+   "title": "Hyde Island GTA 6: How to survive the manhunt and defeat the hunter",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZFBjS1IwTUloMVNSNE84QmNvTnNmb3lOZW94RUFoc2pPZkV1ZlJpN3M1ZWx6N1p4amRyTzh5eVBKeXhZa3o0QWhjOFNCMGI2NzhSVG90X0JZMXFCWjlWdHBZMXFHLTFVRlNLZERKdzVScWx2cko0TFplaVZ3SHRSUkgtLXR1NDNidHBPb1h0T2VwR3JOaGcydFhvOWgzai1rRDJmbEk5Tnc5ZUROUzAzaVFSMV9zZ2laMW55VXQxNklzYl9rZVBUSjlZb3FVV1lKZ3RhLXg0MWU?oc=5",
+   "outlet": "Sortir à Paris",
+   "via": "Google News",
+   "published": "2027-01-01T14:53:27+00:00",
+   "seen": "2027-01-01T14:55:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "should you swim for it or surrender in gta 6",
+   "title": "Should You Swim for It or Surrender in GTA 6?",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fYXVjQUNYOC1pWnAxRG9ZWW9RckRPMXM3c05laXV2eWg2eUpITVJaa0VYdm5USnpOUzdNU0J6Tzdlb2xMcGtaZGhhSnQwOW5YbVpSX0JHTzE5T2JGd3JUaGJ2ZE9OMmxnMm9MVzVCNHM?oc=5",
+   "outlet": "VICE",
+   "via": "Google News",
+   "published": "2027-01-01T14:51:58+00:00",
+   "seen": "2027-01-01T14:55:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "why did carly rae jepsen sing run away with me on new year s rockin eve gta 6 brought it back",
+   "title": "Why did Carly Rae Jepsen sing 'Run Away With Me' on New Year's Rockin' Eve? GTA 6 brought it back",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdkpxMWx4UDQzM0l1d09CbWRnUjVNb0V2c2NGeTFzZ1BKTlJXSktkbUtRQV9kZGNkSXZ4dER1aG5uLUU1VEJsT3RwS1NDWXNHNGhWNzgzaGl6WkpYQWhUVjRZWXhHZ0NmTnBicjA2QUpjRDFpdWhpaV92QWdmLUZlTFRNWEgzbElFSURzZVY1bDRCblpvaW9PaHNlU1FNLUxYWFhRZmhnZl9SNEU?oc=5",
+   "outlet": "Nacionale",
+   "via": "Google News",
+   "published": "2027-01-01T14:44:15+00:00",
+   "seen": "2027-01-01T14:55:38+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 actor breaks his silence after recent gaming backlash",
    "title": "GTA 6 Actor Breaks His Silence After Recent Gaming Backlash",
