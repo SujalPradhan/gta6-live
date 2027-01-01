@@ -1,106 +1,106 @@
 {
- "updated": "2027-01-01T02:01:50+00:00",
- "started": "2027-01-01T02:01:47+00:00",
+ "updated": "2027-01-01T02:06:46+00:00",
+ "started": "2027-01-01T02:06:43+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+OR+%22GTA+VI%22+OR+%22Grand+Theft+Auto+VI%22+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "hits": 0,
-   "checked": "2027-01-01T02:01:47+00:00"
+   "ok": true,
+   "error": "",
+   "hits": 98,
+   "checked": "2027-01-01T02:06:43+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 14,
-   "checked": "2027-01-01T02:01:48+00:00"
+   "hits": 13,
+   "checked": "2027-01-01T02:06:44+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2027-01-01T02:01:48+00:00"
+   "hits": 38,
+   "checked": "2027-01-01T02:06:44+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-01T02:01:48+00:00"
+   "checked": "2027-01-01T02:06:44+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-01T02:01:48+00:00"
+   "checked": "2027-01-01T02:06:44+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-01T02:01:49+00:00"
+   "checked": "2027-01-01T02:06:45+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T02:01:49+00:00"
+   "checked": "2027-01-01T02:06:45+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T02:01:49+00:00"
+   "checked": "2027-01-01T02:06:45+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T02:01:49+00:00"
+   "checked": "2027-01-01T02:06:45+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T02:01:49+00:00"
+   "checked": "2027-01-01T02:06:45+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T02:01:50+00:00"
+   "checked": "2027-01-01T02:06:46+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-01T02:01:50+00:00"
+   "checked": "2027-01-01T02:06:46+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-01T02:01:50+00:00"
+   "checked": "2027-01-01T02:06:46+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-01T02:01:50+00:00"
+   "checked": "2027-01-01T02:06:46+00:00"
   }
  },
  "items": [
@@ -532,6 +532,18 @@
    "via": "Google News",
    "published": "2026-12-31T19:14:15+00:00",
    "seen": "2026-12-31T19:24:48+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 shark knife location where to dive for the rare unique knife near hyde island",
+   "title": "GTA 6 Shark Knife location: Where to dive for the rare unique knife near Hyde Island",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa3FxdlktSGhfZlhfXzZ5MXI0VnpiOWg2aEIwTlZaemlLbVB6eFFpMllDeTFyMVl6OHRON1h3S3AzbnJNVWR1WnhKU3BfOU11U3FneHMyZzUwWkk5SEhicExDNl94WVl1blRzWXVhYVVCYjVfZy1MbnI4QmFjQjNMczZhT2F2UDJYSWNYMlI5YVV0OWtRLUVtWWVKSWtCcHI1RXpuNTQ2OEFVYzlmTlp1MlFxLXBJd0o5QXZiM0E5NW0yOF9rNXVscXBiVzZKSVNjaHR4ZlExQWtNbkJVTXhtemlId9IB6AFBVV95cUxQc3hJVGtmOFVCZ3VuSWh3bEhkejdMU0xFN0RiQnA4Um9tbnJhU0NOS0xna2N2TS1mVjQ3NVM1b0N4Y193NXpJUkZWR2MwSldpclBOSEZWajhDNWJ4RzB6R2tXNGlaR1ZKU0haU3IzMjBmNWFWLVQ3RlpfWjNZcVY0WlpGRVFEZ3BfNmxHM2praXRSTDQtS01yTW14NEtIUGZZbEVHQlNlMXRfaHp2ZzEyZXdfTGFQSUtXZWVob1lOVEU0YXlkN0FWT184aGpJLW10VndQcHhmcXgwMENickNpVG9fckZEVWJH?oc=5",
+   "outlet": "Indiatimes",
+   "via": "Google News",
+   "published": "2026-12-31T19:13:00+00:00",
+   "seen": "2027-01-01T02:06:44+00:00",
    "summary": "",
    "topic": "News",
    "record": false
