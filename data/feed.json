@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T22:22:43+00:00",
- "started": "2027-01-01T22:22:38+00:00",
+ "updated": "2027-01-01T22:27:44+00:00",
+ "started": "2027-01-01T22:27:40+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 95,
-   "checked": "2027-01-01T22:22:39+00:00"
+   "hits": 96,
+   "checked": "2027-01-01T22:27:40+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 22,
-   "checked": "2027-01-01T22:22:39+00:00"
+   "checked": "2027-01-01T22:27:41+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 25,
-   "checked": "2027-01-01T22:22:40+00:00"
+   "hits": 26,
+   "checked": "2027-01-01T22:27:41+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T22:22:40+00:00"
+   "checked": "2027-01-01T22:27:41+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-01T22:22:40+00:00"
+   "checked": "2027-01-01T22:27:42+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-01T22:22:40+00:00"
+   "checked": "2027-01-01T22:27:42+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2027-01-01T22:22:41+00:00"
+   "checked": "2027-01-01T22:27:43+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T22:22:41+00:00"
+   "checked": "2027-01-01T22:27:43+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-01T22:22:41+00:00"
+   "checked": "2027-01-01T22:27:43+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-01T22:22:42+00:00"
+   "checked": "2027-01-01T22:27:44+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T22:22:42+00:00"
+   "checked": "2027-01-01T22:27:44+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-01T22:22:42+00:00"
+   "checked": "2027-01-01T22:27:44+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-01T22:22:42+00:00"
+   "checked": "2027-01-01T22:27:44+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-01T22:22:43+00:00"
+   "checked": "2027-01-01T22:27:44+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 10 weird secrets and hidden things to discover",
+   "title": "GTA 6: 10 Weird Secrets and Hidden Things to Discover",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX3dDSFE2VnZKNEpobzZCcmwxbjNHYzBZcnVWUVNRTTlqeTkxRHgwRS1pRHR6UkFobDFuLW1MeG82UDZ1dHhuaTFmd0VZZDVhUjR4X0J4U19aeUJrdXcwbFpSeXc5aGh3Uk1kZ0dZWmhJRVZIUEdFWGx1alF4NG10MXNZM1BSeXZJV0ZIYUlxenVWVDQ?oc=5",
+   "outlet": "Wolf's Gaming Blog",
+   "via": "Google News",
+   "published": "2027-01-01T22:21:45+00:00",
+   "seen": "2027-01-01T22:27:40+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 is already the ninth best selling game of all time",
    "title": "GTA 6 Is Already the Ninth Best-Selling Game of All Time",
