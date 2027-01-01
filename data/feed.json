@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T12:40:06+00:00",
- "started": "2027-01-01T12:40:03+00:00",
+ "updated": "2027-01-01T12:45:06+00:00",
+ "started": "2027-01-01T12:45:03+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 96,
-   "checked": "2027-01-01T12:40:03+00:00"
+   "checked": "2027-01-01T12:45:03+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 17,
-   "checked": "2027-01-01T12:40:04+00:00"
+   "hits": 18,
+   "checked": "2027-01-01T12:45:04+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 36,
-   "checked": "2027-01-01T12:40:04+00:00"
+   "hits": 37,
+   "checked": "2027-01-01T12:45:04+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-01T12:40:04+00:00"
+   "checked": "2027-01-01T12:45:04+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-01T12:40:04+00:00"
+   "checked": "2027-01-01T12:45:04+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-01T12:40:05+00:00"
+   "checked": "2027-01-01T12:45:05+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T12:40:05+00:00"
+   "checked": "2027-01-01T12:45:05+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T12:40:05+00:00"
+   "checked": "2027-01-01T12:45:05+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T12:40:05+00:00"
+   "checked": "2027-01-01T12:45:05+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T12:40:05+00:00"
+   "checked": "2027-01-01T12:45:05+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T12:40:06+00:00"
+   "checked": "2027-01-01T12:45:06+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-01T12:40:06+00:00"
+   "checked": "2027-01-01T12:45:06+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-01T12:40:06+00:00"
+   "checked": "2027-01-01T12:45:06+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-01T12:40:06+00:00"
+   "checked": "2027-01-01T12:45:06+00:00"
   }
  },
  "items": [
+  {
+   "id": "an enthusiast overclocked grand theft auto vi on a laptop geforce rtx 4060 to 75 fps with ray tracing",
+   "title": "An enthusiast overclocked Grand Theft Auto VI on a laptop GeForce RTX 4060 to 75 FPS with ray tracing.",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUldBejNrWTR1OUpTT2NyeXplYkZvbnJTNUNsd0Z6U213UllQZHpTRHZXa1R4T05fUGRDd25BX0xsbldLMmxHckJvWEs5QjNpRFZwemVJdmVHZS01UFRhNnAtamhKdU5rekwxZVo0MExGMktmUFhvYWVCSnlvc3pJV1ZuSmsxelFpTi1LdENweTZRLUdCVkd3NnpIWnk3WHhCb2dKZk9GNG5tdlpFaU5WbjBxS0xGcEQ4RHVmdWxJUFliNm9yLTc2NnJqcTZyVF9Z?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2027-01-01T12:40:50+00:00",
+   "seen": "2027-01-01T12:45:03+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 online files hint at cash caps tied to owned properties",
    "title": "GTA 6 Online Files Hint at Cash Caps Tied to Owned Properties",
