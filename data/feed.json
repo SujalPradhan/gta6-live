@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T01:36:39+00:00",
- "started": "2027-01-01T01:36:36+00:00",
+ "updated": "2027-01-01T01:41:42+00:00",
+ "started": "2027-01-01T01:41:38+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,98 +9,98 @@
    "ok": true,
    "error": "",
    "hits": 97,
-   "checked": "2027-01-01T01:36:37+00:00"
+   "checked": "2027-01-01T01:41:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 14,
-   "checked": "2027-01-01T01:36:37+00:00"
+   "hits": 13,
+   "checked": "2027-01-01T01:41:39+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 37,
-   "checked": "2027-01-01T01:36:37+00:00"
+   "checked": "2027-01-01T01:41:39+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-01T01:36:38+00:00"
+   "checked": "2027-01-01T01:41:40+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-01T01:36:38+00:00"
+   "checked": "2027-01-01T01:41:40+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-01T01:36:38+00:00"
+   "checked": "2027-01-01T01:41:40+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T01:36:38+00:00"
+   "checked": "2027-01-01T01:41:41+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-01T01:36:38+00:00"
+   "checked": "2027-01-01T01:41:41+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T01:36:39+00:00"
+   "checked": "2027-01-01T01:41:41+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T01:36:39+00:00"
+   "checked": "2027-01-01T01:41:41+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-01T01:36:39+00:00"
+   "checked": "2027-01-01T01:41:42+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-01T01:36:39+00:00"
+   "checked": "2027-01-01T01:41:42+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-01T01:36:39+00:00"
+   "checked": "2027-01-01T01:41:42+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-01T01:36:39+00:00"
+   "checked": "2027-01-01T01:41:42+00:00"
   }
  },
  "items": [
@@ -688,6 +688,18 @@
    "via": "Google News",
    "published": "2026-12-31T17:14:15+00:00",
    "seen": "2026-12-31T17:19:34+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "what i learned living in vice city",
+   "title": "What I Learned Living in Vice CIty",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbnNvUUZadzFSMTN5MEVHLW56YWs1M2ZjYkZ6SngwUU1vaHhSWWtvVlhNeVZCN1lBdDl4YVQ1Nmt2MlhfSDAySEFYZlM4cVYxV0oxWEdDeWxyZklHdFM0UUtkckJJYVR2Tjlpbi1zZ2tJcy0wVC0wRjZPbXNBS0wxT0thRWFtUWxndndYUDItM2xfNlllTzJxVg?oc=5",
+   "outlet": "Psychology Today",
+   "via": "Google News",
+   "published": "2026-12-31T17:11:27+00:00",
+   "seen": "2027-01-01T01:41:39+00:00",
    "summary": "",
    "topic": "News",
    "record": false
