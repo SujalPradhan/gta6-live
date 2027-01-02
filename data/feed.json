@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T13:42:21+00:00",
- "started": "2027-01-02T13:42:18+00:00",
+ "updated": "2027-01-02T13:47:24+00:00",
+ "started": "2027-01-02T13:47:21+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,125 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2027-01-02T13:42:19+00:00"
+   "checked": "2027-01-02T13:47:21+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 16,
-   "checked": "2027-01-02T13:42:19+00:00"
+   "checked": "2027-01-02T13:47:22+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 29,
-   "checked": "2027-01-02T13:42:20+00:00"
+   "checked": "2027-01-02T13:47:22+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-02T13:42:20+00:00"
+   "checked": "2027-01-02T13:47:22+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-02T13:42:20+00:00"
+   "checked": "2027-01-02T13:47:23+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 12,
-   "checked": "2027-01-02T13:42:20+00:00"
+   "checked": "2027-01-02T13:47:23+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
-   "hits": 6,
-   "checked": "2027-01-02T13:42:20+00:00"
+   "hits": 5,
+   "checked": "2027-01-02T13:47:23+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-02T13:42:20+00:00"
+   "checked": "2027-01-02T13:47:23+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-02T13:42:20+00:00"
+   "checked": "2027-01-02T13:47:23+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-02T13:42:21+00:00"
+   "checked": "2027-01-02T13:47:24+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-02T13:42:21+00:00"
+   "checked": "2027-01-02T13:47:24+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-02T13:42:21+00:00"
+   "checked": "2027-01-02T13:47:24+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-02T13:42:21+00:00"
+   "checked": "2027-01-02T13:47:24+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-02T13:42:21+00:00"
+   "checked": "2027-01-02T13:47:24+00:00"
   }
  },
  "items": [
+  {
+   "id": "unofficial pc port of grand theft auto vi cnf v2 launched on geforce rtx 3070 with 46 fps in 1080p and dlss",
+   "title": "Unofficial PC port of Grand Theft Auto VI CNF v2 launched on GeForce RTX 3070 with 46 FPS in 1080p and DLSS",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcUpMSnNUWTVOd0R1S19sclNuWU5SanBIZGcybk9zOGdQZzRDTVFKWjdNNmRvYldKLUd3SWs0a3FRYXB2UXRlVEZuZUdULU9Qd2pMRjRWOFdlcjZtMWl6TUNBUzRsYkZIX1BHRTcyVFRNeVluREllNFptaEh4Q0dIY2V2TEVpZ1BPU0txSXRhWV9xQlBMaHVXMVZtYWNtaU9jWk96TTAtdGM2cUNPLTVTanBYTUkyVi04Q0o3alJMM0IydEh3YXZBSXUtLWJ5YjZU?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2027-01-02T13:42:02+00:00",
+   "seen": "2027-01-02T13:47:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
+  {
+   "id": "gta 6 fans hope to see pc port announcement at ces 2027",
+   "title": "GTA 6 Fans Hope To See PC Port Announcement At CES 2027",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoYTRkUFU5bW9DaFVrWF94TklpX3B6dFhNYmNHaDd1YlM4alVfQWtma3FHNnBtN3I4ekN6NnNCc2FHSzRSdDR3NUpJSEpYVXlUQUFrenpkNGQ0MFFVNTczYXdqRFRNNFJ4VEJYcEN5MU9za181Nk9NbA?oc=5",
+   "outlet": "Tech4Gamers",
+   "via": "Google News",
+   "published": "2027-01-02T13:39:27+00:00",
+   "seen": "2027-01-02T13:47:21+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "yes you can play gta 6 on xbox one but there are a few compromises",
    "title": "Yes, you can play GTA 6 on Xbox One, but there are a few compromises",
