@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T07:35:41+00:00",
- "started": "2027-01-02T07:35:37+00:00",
+ "updated": "2027-01-02T07:40:41+00:00",
+ "started": "2027-01-02T07:40:37+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -8,102 +8,114 @@
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 98,
-   "checked": "2027-01-02T07:35:37+00:00"
+   "hits": 97,
+   "checked": "2027-01-02T07:40:37+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 20,
-   "checked": "2027-01-02T07:35:38+00:00"
+   "hits": 21,
+   "checked": "2027-01-02T07:40:38+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 26,
-   "checked": "2027-01-02T07:35:38+00:00"
+   "hits": 28,
+   "checked": "2027-01-02T07:40:38+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-02T07:35:38+00:00"
+   "checked": "2027-01-02T07:40:38+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-02T07:35:38+00:00"
+   "checked": "2027-01-02T07:40:39+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-02T07:35:39+00:00"
+   "checked": "2027-01-02T07:40:39+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2027-01-02T07:35:39+00:00"
+   "checked": "2027-01-02T07:40:39+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-02T07:35:39+00:00"
+   "checked": "2027-01-02T07:40:40+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-02T07:35:39+00:00"
+   "checked": "2027-01-02T07:40:40+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-02T07:35:40+00:00"
+   "checked": "2027-01-02T07:40:40+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-02T07:35:40+00:00"
+   "checked": "2027-01-02T07:40:41+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-02T07:35:40+00:00"
+   "checked": "2027-01-02T07:40:41+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-02T07:35:40+00:00"
+   "checked": "2027-01-02T07:40:41+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-02T07:35:41+00:00"
+   "checked": "2027-01-02T07:40:41+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 with dlss 5 and ray reconstruction enabled maintains 1 low at 29 fps with a locked 30 fps",
+   "title": "GTA 6 with DLSS 5 and Ray Reconstruction enabled maintains 1% Low at 29 FPS with a locked 30 FPS",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWTkzNzdKRVVSYkhKdHotdU5CM1R6RGFMZHM0XzdTNGFQWGFyaTNsdERoMTRydHNPV2RDalhJbmZWbnVQQUtVTXp2ZGs0V0lpeEJXclhzdTFLdzJsdGtDQUxGdGQ4a2RteWlTZnE2NGlNMnloSDViN1BQQUhsendNeXlBeVI1OENlSTNXMnFDaWE3aC0wcThEN0ZSM2VHSUhSTldLWnRLRkc3aWpiZzgzQzBxUnBDcEVWVnpDSTkxME43ZzJtSWctemY1OUw2dm8?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2027-01-02T07:32:33+00:00",
+   "seen": "2027-01-02T07:40:37+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 pc online hopes surge as take two ceo joins geoff keighley at ces 2027 what to expect",
    "title": "GTA 6 PC & Online hopes surge as Take-Two CEO joins Geoff Keighley at CES 2027: What to expect",
@@ -160,6 +172,18 @@
    "via": "Google News",
    "published": "2027-01-02T06:38:28+00:00",
    "seen": "2027-01-02T06:40:17+00:00",
+   "summary": "",
+   "topic": "Sales",
+   "record": false
+  },
+  {
+   "id": "gta 6 s holiday haul an estimated 203 9 million and one very busy boxing day",
+   "title": "GTA 6’s holiday haul: an estimated $203.9 million and one very busy Boxing Day",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9td05haWFWaG54Q1dfWXdnZ3BjNDRPaFBGdE9ISVFXZ01vdEs3NGxnajdhZFNKMUs2NjhFZzdHVVpfNEEwOGxB?oc=5",
+   "outlet": "Digg",
+   "via": "Google News",
+   "published": "2027-01-02T06:31:40+00:00",
+   "seen": "2027-01-02T07:40:37+00:00",
    "summary": "",
    "topic": "Sales",
    "record": false
