@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T07:00:27+00:00",
- "started": "2027-01-02T07:00:22+00:00",
+ "updated": "2027-01-02T07:05:35+00:00",
+ "started": "2027-01-02T07:05:31+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2027-01-02T07:00:23+00:00"
+   "checked": "2027-01-02T07:05:31+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 19,
-   "checked": "2027-01-02T07:00:23+00:00"
+   "hits": 20,
+   "checked": "2027-01-02T07:05:32+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
-   "hits": 24,
-   "checked": "2027-01-02T07:00:23+00:00"
+   "hits": 25,
+   "checked": "2027-01-02T07:05:32+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-02T07:00:24+00:00"
+   "checked": "2027-01-02T07:05:33+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-02T07:00:24+00:00"
+   "checked": "2027-01-02T07:05:33+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-02T07:00:24+00:00"
+   "checked": "2027-01-02T07:05:33+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2027-01-02T07:00:25+00:00"
+   "checked": "2027-01-02T07:05:33+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-02T07:00:25+00:00"
+   "checked": "2027-01-02T07:05:33+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-02T07:00:25+00:00"
+   "checked": "2027-01-02T07:05:34+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-02T07:00:26+00:00"
+   "checked": "2027-01-02T07:05:34+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-02T07:00:26+00:00"
+   "checked": "2027-01-02T07:05:35+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-02T07:00:26+00:00"
+   "checked": "2027-01-02T07:05:35+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-02T07:00:26+00:00"
+   "checked": "2027-01-02T07:05:35+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-02T07:00:27+00:00"
+   "checked": "2027-01-02T07:05:35+00:00"
   }
  },
  "items": [
+  {
+   "id": "gta 6 unofficial pc port cnf v2 adds ray tracing dlss and dualsense support on windows and linux",
+   "title": "GTA 6 unofficial PC port CNF v2 adds ray tracing, DLSS and DualSense support on Windows and Linux",
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQbGNmU0xCRkFxa2ZCQzhJNjI0SHNXdGt5RGgzbnRpUWQ1aTZBbGY5ZjdYbVNCSEMzenBwcmxza3FDSG85VlBQSzI0OVNsUjkteEJMLUU4Q05HbllCWnhoVHFYZFpKUHpHemFRSHNPcU94UTNZdWZIOFNQWDBaU2F3cmJtaFRMUnFFcG9lRWlVWlVZZjkyRHJPY3RlazhJZmVnZlk2TElvQVVYbVBDNmdsSkg0c0NFRmFzdWV3ZnN5ckg0d1hIa1lZdDdQcjRuR3ZheVp4ZE81R2ozQzEwOV9lejFzNWN0R0d3ZC12ZnFsQzZzYlJSeEZuS0ZCcEhFZzVkWDhoQndWT1FHd182U2JEOUl1MWo5a1hGVDVRcElOSGhpTEFORzBaUE1tbHZaaGFqQXd1d3BrRlVEaF9IN1VSOXpKTkJyV1hGRG9WaEduSFBjZ3p5QW5IX9IBjgJBVV95cUxQYzRmOHl5LXV4cU1vSFUtTTdoWEtVYVZNLVU2RGJfZ2lSd3F2TmNzNEd2ZmxtS1VoZDFfUnV1bldZOEE0TlRLNXlSdENSNVU1c3RSdFB2dWpXd3dWWUFJVV85UmhPLXRtaWRkQlZwekFuLUlhbnFhWXpodnhLRnNmQmNpcHlJQnUzQjFMMkl2cjFXVHFvT0FINEtPcnprZ0dRcFRBOUJTZlNiQXY5WEFSQVJiU19jUTdJQTVhVnpRNnM5S3U1M1d4X2NrWC1oZHdNY2ZSdk5JT3pLVURIVENsMVRPSFZJT0xGTXhZMXF0djE1V28tTTVmSUhyOU1iR25lRGFiSTg2UE13c1o1NlE?oc=5",
+   "outlet": "The Times of India",
+   "via": "Google News",
+   "published": "2027-01-02T06:57:00+00:00",
+   "seen": "2027-01-02T07:05:31+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "playstation recap 2026 ps5 hits 100 million as gta 6 dominates year",
    "title": "PlayStation Recap 2026: PS5 Hits 100 Million as GTA 6 Dominates Year",
