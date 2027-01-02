@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T02:49:18+00:00",
- "started": "2027-01-02T02:49:15+00:00",
+ "updated": "2027-01-02T02:54:21+00:00",
+ "started": "2027-01-02T02:54:17+00:00",
  "polls": 1,
  "poll_seconds": 300,
  "sources": {
@@ -9,101 +9,113 @@
    "ok": true,
    "error": "",
    "hits": 98,
-   "checked": "2027-01-02T02:49:15+00:00"
+   "checked": "2027-01-02T02:54:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+record+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 20,
-   "checked": "2027-01-02T02:49:15+00:00"
+   "checked": "2027-01-02T02:54:17+00:00"
   },
   "Google News|https://news.google.com/rss/search?q=%22GTA+6%22+sales+OR+viewers+OR+Twitch+OR+Metacritic+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen": {
    "name": "Google News",
    "ok": true,
    "error": "",
    "hits": 28,
-   "checked": "2027-01-02T02:49:16+00:00"
+   "checked": "2027-01-02T02:54:18+00:00"
   },
   "IGN|https://feeds.feedburner.com/ign/all": {
    "name": "IGN",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-02T02:49:16+00:00"
+   "checked": "2027-01-02T02:54:18+00:00"
   },
   "VGC|https://www.videogameschronicle.com/feed/": {
    "name": "VGC",
    "ok": true,
    "error": "",
    "hits": 0,
-   "checked": "2027-01-02T02:49:16+00:00"
+   "checked": "2027-01-02T02:54:19+00:00"
   },
   "Eurogamer|https://www.eurogamer.net/feed": {
    "name": "Eurogamer",
    "ok": true,
    "error": "",
    "hits": 13,
-   "checked": "2027-01-02T02:49:16+00:00"
+   "checked": "2027-01-02T02:54:19+00:00"
   },
   "GamesRadar+|https://www.gamesradar.com/feeds/all/": {
    "name": "GamesRadar+",
    "ok": true,
    "error": "",
    "hits": 6,
-   "checked": "2027-01-02T02:49:17+00:00"
+   "checked": "2027-01-02T02:54:19+00:00"
   },
   "Dexerto|https://www.dexerto.com/feed/": {
    "name": "Dexerto",
    "ok": true,
    "error": "",
    "hits": 7,
-   "checked": "2027-01-02T02:49:17+00:00"
+   "checked": "2027-01-02T02:54:19+00:00"
   },
   "Insider Gaming|https://insider-gaming.com/feed/": {
    "name": "Insider Gaming",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-02T02:49:17+00:00"
+   "checked": "2027-01-02T02:54:20+00:00"
   },
   "Push Square|https://www.pushsquare.com/feeds/latest": {
    "name": "Push Square",
    "ok": true,
    "error": "",
    "hits": 3,
-   "checked": "2027-01-02T02:49:18+00:00"
+   "checked": "2027-01-02T02:54:20+00:00"
   },
   "Pure Xbox|https://www.purexbox.com/feeds/latest": {
    "name": "Pure Xbox",
    "ok": true,
    "error": "",
    "hits": 2,
-   "checked": "2027-01-02T02:49:18+00:00"
+   "checked": "2027-01-02T02:54:21+00:00"
   },
   "Dot Esports|https://dotesports.com/feed": {
    "name": "Dot Esports",
    "ok": false,
    "error": "HTTP Error 403: Forbidden",
    "hits": 0,
-   "checked": "2027-01-02T02:49:18+00:00"
+   "checked": "2027-01-02T02:54:21+00:00"
   },
   "The Verge|https://www.theverge.com/rss/games/index.xml": {
    "name": "The Verge",
    "ok": true,
    "error": "",
    "hits": 1,
-   "checked": "2027-01-02T02:49:18+00:00"
+   "checked": "2027-01-02T02:54:21+00:00"
   },
   "r/GTA6|https://www.reddit.com/r/GTA6/new/.rss": {
    "name": "r/GTA6",
    "ok": false,
    "error": "HTTP Error 404: Not Found",
    "hits": 0,
-   "checked": "2027-01-02T02:49:18+00:00"
+   "checked": "2027-01-02T02:54:21+00:00"
   }
  },
  "items": [
+  {
+   "id": "the developers of cnf v2 have released a version of the gta 6 port for windows and linux with ray tracing and dualsense",
+   "title": "The developers of CNF v2 have released a version of the GTA 6 port for Windows and Linux with ray tracing and DualSense",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVTIxOTZ2RUVSdk1LU0NHTm5BTEUxZXl4cVM1VXlSWjJnQk5vUzl4SmRPc0RVNERKQ0k5R09YNWtSVTA1b25pYjFSVnhDNlFJc3psOVUtMnNNTm56RzgybThlNDQwSmZmbGFuUE8xRFZJRHctcG1UWGRnNUxLV0pjeDZhcnZQa0N5c1p2SEFtVENiMlg2OW9NcEM1ZFo0bFM1d3VyZGZ0TWNaMXhaLTRmZHRGZENoQWRJWUNJSm1LeXFvem1QdlE2dWhrQzJDRl91MWF3MQ?oc=5",
+   "outlet": "GameGPU",
+   "via": "Google News",
+   "published": "2027-01-02T02:48:37+00:00",
+   "seen": "2027-01-02T02:54:17+00:00",
+   "summary": "",
+   "topic": "News",
+   "record": false
+  },
   {
    "id": "gta 6 players reveal the hardest place to rob",
    "title": "GTA 6 Players Reveal the Hardest Place to Rob",
